@@ -17,6 +17,13 @@ export type AudioSource = string | { src: string; fallbackText?: string };
 /** Durações já carregadas, por URL, para somar playlists sem recarregar tudo. */
 const audioDurationCache = new Map<string, number>();
 
+/** Duração estimada da voz do navegador para quando o MP3 do clipe não existe. */
+const estimatedSpeechDurationFor = (text: string) =>
+  Math.max(
+    1,
+    Math.ceil((text.trim().split(/\s+/).filter(Boolean).length / 138) * 60),
+  );
+
 type AudioProps = {
   src: string | readonly AudioSource[];
   ariaLabel?: string;
@@ -163,7 +170,12 @@ export const Audio = ({
     sources.length > 0 &&
     sources.every(({ src: source }) => isAudioFileSource(source));
   const isSpeechPlayback = !isAudioFile || usingSpeechFallback;
-  const sourcePaths = sources.map(({ src: source }) => source).join("|");
+  const sourceSignature = sources
+    .map(
+      ({ src: source, fallbackText: clipFallbackText }) =>
+        `${source}|${clipFallbackText ?? ""}`,
+    )
+    .join("||");
   const isPlaylist = sources.length > 1;
   const playlistOffsets: number[] = [];
   let playlistElapsed = 0;
@@ -222,20 +234,26 @@ export const Audio = ({
       return;
     }
 
-    const paths = sourcePaths ? sourcePaths.split("|") : [];
     const probes: HTMLAudioElement[] = [];
-    const results = paths.map(() => 0);
+    const results = sources.map(() => 0);
     let active = true;
 
-    const loadDuration = (source: string) =>
+    const loadDuration = (
+      source: string,
+      clipFallbackText: string | undefined,
+    ) =>
       new Promise<number>((resolve) => {
+        const estimate = () =>
+          estimatedSpeechDurationFor(
+            clipFallbackText ?? defaultFallbackText ?? "",
+          );
         const cached = audioDurationCache.get(source);
         if (cached !== undefined) {
           resolve(cached);
           return;
         }
         if (typeof window === "undefined") {
-          resolve(0);
+          resolve(estimate());
           return;
         }
 
@@ -259,19 +277,25 @@ export const Audio = ({
               : 0;
             if (clipDuration > 0) {
               audioDurationCache.set(source, clipDuration);
+              finish(clipDuration);
+              return;
             }
-            finish(clipDuration);
+            // Sem metadados válidos o clipe vai falar com a voz do navegador:
+            // entra na soma com a duração estimada em vez de zerar a playlist.
+            finish(estimate());
           },
           { once: true },
         );
-        probe.addEventListener("error", () => finish(0), { once: true });
+        probe.addEventListener("error", () => finish(estimate()), {
+          once: true,
+        });
         probe.src = source;
         probe.load();
       });
 
     void Promise.all(
-      paths.map((path, index) =>
-        loadDuration(path).then((clipDuration) => {
+      sources.map(({ src: path, fallbackText: clipFallbackText }, index) =>
+        loadDuration(path, clipFallbackText).then((clipDuration) => {
           results[index] = clipDuration;
           if (active) setPlaylistDurations([...results]);
           return clipDuration;
@@ -286,7 +310,7 @@ export const Audio = ({
         probe.load();
       }
     };
-  }, [isAudioFile, isPlaylist, sourcePaths]);
+  }, [isAudioFile, isPlaylist, sourceSignature, defaultFallbackText]);
 
   const finishPlaylist = () => {
     const el = audioRef.current;
@@ -786,12 +810,8 @@ export const Audio = ({
       ? defaultFallbackText
       : primarySource.trim() || defaultFallbackText) ||
     "";
-  const estimatedSpeechDuration = Math.max(
-    1,
-    Math.ceil(
-      (speechDurationText.trim().split(/\s+/).filter(Boolean).length / 138) *
-        60,
-    ),
+  const estimatedSpeechDuration = estimatedSpeechDurationFor(
+    speechDurationText,
   );
   const displayedDuration = useJoinedTimeline
     ? playlistElapsed

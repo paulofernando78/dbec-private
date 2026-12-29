@@ -7370,6 +7370,2605 @@
           "src": "massage.avif?v=1",
           "alt": "Two hands massaging a woman’s neck and shoulder."
         }
+      },
+      {
+        "word": "manful",
+        "phonetics": "/ˈmænfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "brave or manly",
+        "ptDefinition": "corajoso; viril",
+        "examples": [
+          {
+            "enExample": "He made a manful effort to finish the race.",
+            "ptExample": "Ele fez um esforço corajoso para terminar a corrida."
+          }
+        ]
+      },
+      {
+        "word": "masterful",
+        "phonetics": "/ˈmæstərfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very skilful or showing authority",
+        "ptDefinition": "magistral; habilidoso",
+        "examples": [
+          {
+            "enExample": "The violinist gave a masterful performance.",
+            "ptExample": "O violinista fez uma apresentação magistral."
+          }
+        ]
+      },
+      {
+        "word": "menseful",
+        "phonetics": "/ˈmɛns.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "decorous, mannerly, or respectful (rare)",
+        "ptDefinition": "respeitoso; educado",
+        "examples": [
+          {
+            "enExample": "The menseful visitor greeted everyone politely.",
+            "ptExample": "O visitante educado cumprimentou todos com polidez."
+          }
+        ]
+      },
+      {
+        "word": "merciful",
+        "phonetics": "/ˈmɜː.sɪ.fl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing kindness or mercy",
+        "ptDefinition": "misericordioso; clemente",
+        "examples": [
+          {
+            "enExample": "The judge was merciful to the young offender.",
+            "ptExample": "O juiz foi clemente com o jovem infrator."
+          }
+        ]
+      },
+      {
+        "word": "mindful",
+        "phonetics": "/ˈmaɪnd.fl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "aware and attentive",
+        "ptDefinition": "atento; consciente",
+        "examples": [
+          {
+            "enExample": "Be mindful of the wet floor near the entrance.",
+            "ptExample": "Esteja atento ao piso molhado perto da entrada."
+          }
+        ]
+      },
+      {
+        "word": "mirthful",
+        "phonetics": "/ˈmɜrθ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of mirth; cheerful",
+        "ptDefinition": "alegre; divertido",
+        "examples": [
+          {
+            "enExample": "The mirthful party lasted until midnight.",
+            "ptExample": "A festa alegre durou até a meia-noite."
+          }
+        ]
+      },
+      {
+        "word": "mistrustful",
+        "phonetics": "/mɪˈstrəstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "suspicious and lacking trust",
+        "ptDefinition": "desconfiado",
+        "examples": [
+          {
+            "enExample": "The mistrustful dog barked at every visitor.",
+            "ptExample": "O cachorro desconfiado latia para cada visitante."
+          }
+        ]
+      },
+      {
+        "word": "moanful",
+        "phonetics": "/ˈmoʊnfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of moaning or sorrow",
+        "ptDefinition": "lamentoso; queixoso",
+        "examples": [
+          {
+            "enExample": "The moanful wind echoed in the empty house.",
+            "ptExample": "O vento lamentoso ecoava na casa vazia."
+          }
+        ]
+      },
+      {
+        "word": "moistful",
+        "phonetics": "/ˈmɔɪstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of moisture; moist",
+        "ptDefinition": "úmido",
+        "examples": [
+          {
+            "enExample": "The moistful air after the rain felt cool.",
+            "ptExample": "O ar úmido depois da chuva estava fresco."
+          }
+        ]
+      },
+      {
+        "word": "mournful",
+        "phonetics": "/ˈmɔrnfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "sad and full of grief",
+        "ptDefinition": "triste; fúnebre",
+        "examples": [
+          {
+            "enExample": "She sang a mournful song at the funeral.",
+            "ptExample": "Ela cantou uma canção triste no funeral."
+          }
+        ]
+      },
+      {
+        "word": "mouthful",
+        "phonetics": "/ˈmaʊθfʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fits in the mouth",
+        "ptDefinition": "boca cheia; bocado",
+        "examples": [
+          {
+            "enExample": "He took a mouthful of hot coffee.",
+            "ptExample": "Ele tomou um bocado de café quente."
+          }
+        ]
+      },
+      {
+        "word": "mugful",
+        "phonetics": "/ˈmʌɡ.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a mug holds",
+        "ptDefinition": "caneca cheia",
+        "examples": [
+          {
+            "enExample": "She poured a mugful of hot chocolate.",
+            "ptExample": "Ela serviu uma caneca cheia de chocolate quente."
+          }
+        ]
+      },
+      {
+        "word": "museful",
+        "phonetics": "/ˈmjuːzfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "thoughtful or meditative",
+        "ptDefinition": "pensativo; meditativo",
+        "examples": [
+          {
+            "enExample": "He sat in a museful silence by the window.",
+            "ptExample": "Ele ficou em silêncio pensativo perto da janela."
+          }
+        ]
+      },
+      {
+        "word": "madness",
+        "phonetics": "/ˈmædnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "obsolete terms for legal insanity",
+        "ptDefinition": "termos obsoletos para insanidade legal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her madness.",
+            "ptExample": "Todos notaram sua loucura"
+          }
+        ]
+      },
+      {
+        "word": "magnanimousness",
+        "phonetics": "/mægˈnænəməsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of elevation of mind and exaltation of character or ideals or conduct",
+        "ptDefinition": "a qualidade de elevação da mente e exaltação de caráter, ideais ou conduta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her magnanimousness.",
+            "ptExample": "Todos notaram sua magnanimidade"
+          }
+        ]
+      },
+      {
+        "word": "maidenliness",
+        "phonetics": "/mˈeɪdʌnlˌaɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "behavior befitting a young maiden",
+        "ptDefinition": "comportamento condizente com uma jovem donzela",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maidenliness.",
+            "ptExample": "Todos notaram sua virgindade"
+          }
+        ]
+      },
+      {
+        "word": "maladroitness",
+        "phonetics": "/ˌmæləˈdrɔɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unskillfulness resulting from a lack of training",
+        "ptDefinition": "inabilidade resultante da falta de treinamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maladroitness.",
+            "ptExample": "Todos notaram sua falta de habilidade"
+          }
+        ]
+      },
+      {
+        "word": "malapertness",
+        "phonetics": "/mˈælʌpʌntrʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being malapert",
+        "ptDefinition": "o estado ou qualidade de ser mal-educado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her malapertness.",
+            "ptExample": "Todos notaram sua falta de perícia"
+          }
+        ]
+      },
+      {
+        "word": "maleness",
+        "phonetics": "/ˈmeɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the properties characteristic of the male sex",
+        "ptDefinition": "as propriedades características do sexo masculino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maleness.",
+            "ptExample": "Todos notaram sua masculinidade"
+          }
+        ]
+      },
+      {
+        "word": "maliciousness",
+        "phonetics": "/məˈlɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling a need to see others suffer",
+        "ptDefinition": "sentindo necessidade de ver os outros sofrerem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maliciousness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "malodorousness",
+        "phonetics": "/mˈælʌdˌɔrʌsnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the attribute of having a strong offensive smell",
+        "ptDefinition": "o atributo de ter um cheiro forte e ofensivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her malodorousness.",
+            "ptExample": "Todos notaram seu mau cheiro"
+          }
+        ]
+      },
+      {
+        "word": "manageableness",
+        "phonetics": "/ˈmænɪdʒəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "capable of being managed or controlled",
+        "ptDefinition": "capaz de ser gerenciado ou controlado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her manageableness.",
+            "ptExample": "Todos notaram sua capacidade de gerenciamento"
+          }
+        ]
+      },
+      {
+        "word": "manfulness",
+        "phonetics": "/ˈmænfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being manly; having the characteristics of an adult male",
+        "ptDefinition": "a característica de ser viril; tendo as características de um homem adulto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her manfulness.",
+            "ptExample": "Todos notaram sua masculinidade"
+          }
+        ]
+      },
+      {
+        "word": "manginess",
+        "phonetics": "/ˈmeɪndʒinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of elegance as a consequence of wearing threadbare or dirty clothing",
+        "ptDefinition": "falta de elegância como consequência do uso de roupas surradas ou sujas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her manginess.",
+            "ptExample": "Todos notaram sua sarna"
+          }
+        ]
+      },
+      {
+        "word": "manifoldness",
+        "phonetics": "/ˈmænɪˌfoʊldnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being manifold",
+        "ptDefinition": "o estado ou qualidade de ser múltiplo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her manifoldness.",
+            "ptExample": "Todos notaram sua diversidade"
+          }
+        ]
+      },
+      {
+        "word": "manliness",
+        "phonetics": "/ˈmænlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being manly; having the characteristics of an adult male",
+        "ptDefinition": "a característica de ser viril; tendo as características de um homem adulto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her manliness.",
+            "ptExample": "Todos notaram sua masculinidade"
+          }
+        ]
+      },
+      {
+        "word": "mannerliness",
+        "phonetics": "/ˈmænərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mannerly",
+        "ptDefinition": "o estado ou qualidade de ser educado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mannerliness.",
+            "ptExample": "Todos notaram sua educação"
+          }
+        ]
+      },
+      {
+        "word": "mannishness",
+        "phonetics": "/mˈænɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mannish",
+        "ptDefinition": "o estado ou qualidade de ser masculino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mannishness.",
+            "ptExample": "Todos notaram sua masculinidade"
+          }
+        ]
+      },
+      {
+        "word": "marchioness",
+        "phonetics": "/ˈmɑr.ʃə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the wife or widow of a marquess, or a woman with the rank of marquess",
+        "ptDefinition": "marquesa",
+        "examples": [
+          {
+            "enExample": "The marchioness lived in a large castle.",
+            "ptExample": "A marquesa morava num grande castelo."
+          }
+        ]
+      },
+      {
+        "word": "markedness",
+        "phonetics": "/ˈmɑrktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being marked",
+        "ptDefinition": "o estado ou qualidade de ser marcado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her markedness.",
+            "ptExample": "Todos notaram sua marcação"
+          }
+        ]
+      },
+      {
+        "word": "marshiness",
+        "phonetics": "/ˈmɑrʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being marshy",
+        "ptDefinition": "o estado ou qualidade de ser pantanoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her marshiness.",
+            "ptExample": "Todos notaram seu pântano"
+          }
+        ]
+      },
+      {
+        "word": "marvelousness",
+        "phonetics": "/ˈmɑrvələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being marvelous",
+        "ptDefinition": "o estado ou qualidade de ser maravilhoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her marvelousness.",
+            "ptExample": "Todos notaram sua maravilha"
+          }
+        ]
+      },
+      {
+        "word": "massiveness",
+        "phonetics": "/ˈmæs.ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an unwieldy largeness",
+        "ptDefinition": "uma grandeza incontrolável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her massiveness.",
+            "ptExample": "Todos notaram sua massividade"
+          }
+        ]
+      },
+      {
+        "word": "masterfulness",
+        "phonetics": "/ˈmæstərfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being masterful",
+        "ptDefinition": "o estado ou qualidade de ser magistral",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her masterfulness.",
+            "ptExample": "Todos notaram sua maestria"
+          }
+        ]
+      },
+      {
+        "word": "masterliness",
+        "phonetics": "/ˈmæstərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being masterly",
+        "ptDefinition": "o estado ou qualidade de ser magistral",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her masterliness.",
+            "ptExample": "Todos notaram sua maestria"
+          }
+        ]
+      },
+      {
+        "word": "materialness",
+        "phonetics": "/məˈtɪr.i.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being material",
+        "ptDefinition": "o estado ou qualidade de ser material",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her materialness.",
+            "ptExample": "Todos notaram sua materialidade"
+          }
+        ]
+      },
+      {
+        "word": "mateyness",
+        "phonetics": "/ˈmeɪtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being matey",
+        "ptDefinition": "o estado ou qualidade de ser amigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mateyness.",
+            "ptExample": "Todos notaram sua amizade"
+          }
+        ]
+      },
+      {
+        "word": "matiness",
+        "phonetics": "/ˈmeɪtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being matey",
+        "ptDefinition": "o estado ou qualidade de ser amigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her matiness.",
+            "ptExample": "Todos notaram sua maturidade"
+          }
+        ]
+      },
+      {
+        "word": "mawkishness",
+        "phonetics": "/ˈmɔkɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "insincere pathos",
+        "ptDefinition": "pathos insincero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mawkishness.",
+            "ptExample": "Todos notaram sua pieguice"
+          }
+        ]
+      },
+      {
+        "word": "maziness",
+        "phonetics": "/mˈeɪziːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mazy",
+        "ptDefinition": "o estado ou qualidade de ser labiríntico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maziness.",
+            "ptExample": "Todos notaram sua loucura"
+          }
+        ]
+      },
+      {
+        "word": "meagerness",
+        "phonetics": "/ˈmigərnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being meager; -George Eliot",
+        "ptDefinition": "a qualidade de ser escasso; -George Eliot",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meagerness.",
+            "ptExample": "Todos notaram sua pobreza"
+          }
+        ]
+      },
+      {
+        "word": "meaningfulness",
+        "phonetics": "/ˈmiː.nɪŋ.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of having great value or significance",
+        "ptDefinition": "a qualidade de ter grande valor ou significado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meaningfulness.",
+            "ptExample": "Todos notaram seu significado"
+          }
+        ]
+      },
+      {
+        "word": "meaninglessness",
+        "phonetics": "/ˈminɪŋləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a message that seems to convey no meaning",
+        "ptDefinition": "uma mensagem que parece não transmitir nenhum significado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meaninglessness.",
+            "ptExample": "Todos notaram sua falta de sentido"
+          }
+        ]
+      },
+      {
+        "word": "meanness",
+        "phonetics": "/ˈmiːnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being deliberately mean",
+        "ptDefinition": "a qualidade de ser deliberadamente mau",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meanness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "meatiness",
+        "phonetics": "/ˈmitinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being meaty",
+        "ptDefinition": "o estado ou qualidade de ser carnudo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meatiness.",
+            "ptExample": "Todos notaram sua carne"
+          }
+        ]
+      },
+      {
+        "word": "meddlesomeness",
+        "phonetics": "/ˈmɛdəlsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "aggressiveness as evidenced by intruding; by advancing yourself or your ideas without invitation",
+        "ptDefinition": "agressividade evidenciada pela intrusão; avançando você mesmo ou suas ideias sem convite",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meddlesomeness.",
+            "ptExample": "Todos notaram sua intromissão"
+          }
+        ]
+      },
+      {
+        "word": "meditativeness",
+        "phonetics": "/ˈmɛdəˌteɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "deep serious thoughtfulness",
+        "ptDefinition": "reflexão profunda e séria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meditativeness.",
+            "ptExample": "Todos notaram sua meditação"
+          }
+        ]
+      },
+      {
+        "word": "meekness",
+        "phonetics": "/ˈmiknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the feeling of patient, submissive humbleness",
+        "ptDefinition": "o sentimento de humildade paciente e submissa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meekness.",
+            "ptExample": "Todos notaram sua mansidão"
+          }
+        ]
+      },
+      {
+        "word": "meetness",
+        "phonetics": "/ˈmiːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being meet",
+        "ptDefinition": "o estado ou qualidade de ser atendido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meetness.",
+            "ptExample": "Todos notaram sua reunião"
+          }
+        ]
+      },
+      {
+        "word": "mellifluousness",
+        "phonetics": "/mˌɛlʌflˈʌsʌns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mellifluous",
+        "ptDefinition": "o estado ou qualidade de ser melífluo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mellifluousness.",
+            "ptExample": "Todos notaram sua melancolia"
+          }
+        ]
+      },
+      {
+        "word": "mellowness",
+        "phonetics": "/ˈmɛloʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "kindheartedness through maturity or old age",
+        "ptDefinition": "bondade através da maturidade ou velhice",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mellowness.",
+            "ptExample": "Todos notaram sua suavidade"
+          }
+        ]
+      },
+      {
+        "word": "melodiousness",
+        "phonetics": "/məˈloʊdiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having a melody",
+        "ptDefinition": "a propriedade de ter uma melodia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her melodiousness.",
+            "ptExample": "Todos notaram sua melodia"
+          }
+        ]
+      },
+      {
+        "word": "memorableness",
+        "phonetics": "/ˈmem.ə.rə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being memorable",
+        "ptDefinition": "o estado ou qualidade de ser memorável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her memorableness.",
+            "ptExample": "Todos notaram sua memorabilidade"
+          }
+        ]
+      },
+      {
+        "word": "mendaciousness",
+        "phonetics": "/mɛnˈdeɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mendacious",
+        "ptDefinition": "o estado ou qualidade de ser mentiroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mendaciousness.",
+            "ptExample": "Todos notaram sua mentira"
+          }
+        ]
+      },
+      {
+        "word": "mercenariness",
+        "phonetics": "/ˈmərsəˌnɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mercenary",
+        "ptDefinition": "o estado ou qualidade de ser mercenário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mercenariness.",
+            "ptExample": "Todos notaram seu mercenário"
+          }
+        ]
+      },
+      {
+        "word": "mercifulness",
+        "phonetics": "/ˈmɜː.sɪ.fl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the feeling that motivates compassion",
+        "ptDefinition": "o sentimento que motiva a compaixão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mercifulness.",
+            "ptExample": "Todos notaram sua misericórdia"
+          }
+        ]
+      },
+      {
+        "word": "mercilessness",
+        "phonetics": "/ˈmərsələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feelings of extreme heartlessness",
+        "ptDefinition": "sentimentos de extrema crueldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mercilessness.",
+            "ptExample": "Todos notaram sua impiedade"
+          }
+        ]
+      },
+      {
+        "word": "mercurialness",
+        "phonetics": "/mərˈkjʊriəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mercurial",
+        "ptDefinition": "o estado ou qualidade de ser mercurial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mercurialness.",
+            "ptExample": "Todos notaram sua inconstância"
+          }
+        ]
+      },
+      {
+        "word": "meritoriousness",
+        "phonetics": "/ˌmɛrəˈtɔriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being deserving (e.g., deserving assistance)",
+        "ptDefinition": "a qualidade de ser merecedor (por exemplo, merecedor de assistência)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meritoriousness.",
+            "ptExample": "Todos notaram seu mérito"
+          }
+        ]
+      },
+      {
+        "word": "merriness",
+        "phonetics": "/ˈmɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of merry joking",
+        "ptDefinition": "a característica da brincadeira alegre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her merriness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "messiness",
+        "phonetics": "/ˈmɛsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of confusion and disorderliness",
+        "ptDefinition": "um estado de confusão e desordem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her messiness.",
+            "ptExample": "Todos notaram sua bagunça"
+          }
+        ]
+      },
+      {
+        "word": "methodicalness",
+        "phonetics": "/məˈθɑdɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of appreciating method and system",
+        "ptDefinition": "a qualidade de apreciar método e sistema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her methodicalness.",
+            "ptExample": "Todos notaram sua metódica"
+          }
+        ]
+      },
+      {
+        "word": "meticulousness",
+        "phonetics": "/məˈtɪkjələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strict attention to minute details",
+        "ptDefinition": "atenção estrita aos mínimos detalhes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meticulousness.",
+            "ptExample": "Todos notaram sua meticulosidade"
+          }
+        ]
+      },
+      {
+        "word": "mightiness",
+        "phonetics": "/ˈmaɪtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "physical strength",
+        "ptDefinition": "força física",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mightiness.",
+            "ptExample": "Todos notaram seu poder"
+          }
+        ]
+      },
+      {
+        "word": "mildness",
+        "phonetics": "/ˈmaɪldnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "good weather with comfortable temperatures",
+        "ptDefinition": "bom tempo com temperaturas confortáveis",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mildness.",
+            "ptExample": "Todos notaram sua suavidade"
+          }
+        ]
+      },
+      {
+        "word": "militantness",
+        "phonetics": "/ˈmɪl.ə.təntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being militant",
+        "ptDefinition": "o estado ou qualidade de ser militante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her militantness.",
+            "ptExample": "Todos notaram sua militância"
+          }
+        ]
+      },
+      {
+        "word": "milkiness",
+        "phonetics": "/ˈmɪlkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being milky",
+        "ptDefinition": "o estado ou qualidade de ser leitoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her milkiness.",
+            "ptExample": "Todos notaram sua leitosa"
+          }
+        ]
+      },
+      {
+        "word": "mindedness",
+        "phonetics": "/ˈmaɪndɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being minded",
+        "ptDefinition": "o estado ou qualidade de ser mentalizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mindedness.",
+            "ptExample": "Todos notaram sua mentalidade"
+          }
+        ]
+      },
+      {
+        "word": "mindfulness",
+        "phonetics": "/ˈmaɪnd.fl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of staying aware of (paying close attention to) your responsibilities",
+        "ptDefinition": "a característica de estar ciente (prestando muita atenção) às suas responsabilidades",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mindfulness.",
+            "ptExample": "Todos notaram sua atenção plena"
+          }
+        ]
+      },
+      {
+        "word": "mindlessness",
+        "phonetics": "/ˈmaɪndləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "total lack of meaning or ideas",
+        "ptDefinition": "total falta de significado ou ideias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mindlessness.",
+            "ptExample": "Todos notaram sua negligência"
+          }
+        ]
+      },
+      {
+        "word": "minuteness",
+        "phonetics": "/ˈmɪn.ɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being very small in size",
+        "ptDefinition": "a propriedade de ser muito pequeno em tamanho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her minuteness.",
+            "ptExample": "Todos notaram sua minúcia"
+          }
+        ]
+      },
+      {
+        "word": "miraculousness",
+        "phonetics": "/mərˈækjələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being miraculous",
+        "ptDefinition": "o estado ou qualidade de ser milagroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her miraculousness.",
+            "ptExample": "Todos notaram seu milagre"
+          }
+        ]
+      },
+      {
+        "word": "miriness",
+        "phonetics": "/mˈɪrɪnʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being miri",
+        "ptDefinition": "o estado ou qualidade de ser miri",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her miriness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "mirthfulness",
+        "phonetics": "/ˈmɜrθ.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "great merriment",
+        "ptDefinition": "grande alegria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mirthfulness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "mischievousness",
+        "phonetics": "/ˈmɪstʃəvəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an attribute of mischievous children",
+        "ptDefinition": "um atributo de crianças travessas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mischievousness.",
+            "ptExample": "Todos notaram sua travessura"
+          }
+        ]
+      },
+      {
+        "word": "miserableness",
+        "phonetics": "/ˈmɪz.ɚ.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of ill-being due to affliction or misfortune",
+        "ptDefinition": "um estado de mal-estar devido a aflição ou infortúnio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her miserableness.",
+            "ptExample": "Todos notaram sua miséria"
+          }
+        ]
+      },
+      {
+        "word": "miserliness",
+        "phonetics": "/ˈmaɪzərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "total lack of generosity with money",
+        "ptDefinition": "total falta de generosidade com dinheiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her miserliness.",
+            "ptExample": "Todos notaram sua avareza"
+          }
+        ]
+      },
+      {
+        "word": "misguidedness",
+        "phonetics": "/mɪsˈgaɪdɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being misguided",
+        "ptDefinition": "o estado ou qualidade de estar mal orientado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her misguidedness.",
+            "ptExample": "Todos notaram seu equívoco"
+          }
+        ]
+      },
+      {
+        "word": "mistiness",
+        "phonetics": "/ˈmɪstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "cloudiness resulting from haze or mist or vapor",
+        "ptDefinition": "nebulosidade resultante de neblina ou névoa ou vapor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mistiness.",
+            "ptExample": "Todos notaram sua nebulosidade"
+          }
+        ]
+      },
+      {
+        "word": "mistrustfulness",
+        "phonetics": "/mɪˈstrəstfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mistrustful",
+        "ptDefinition": "o estado ou qualidade de ser desconfiado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mistrustfulness.",
+            "ptExample": "Todos notaram sua desconfiança"
+          }
+        ]
+      },
+      {
+        "word": "moderateness",
+        "phonetics": "/ˈmɑː.dɚ.reɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being moderate in price or expenditures",
+        "ptDefinition": "a propriedade de ser moderado em preços ou despesas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her moderateness.",
+            "ptExample": "Todos notaram sua moderação"
+          }
+        ]
+      },
+      {
+        "word": "modernness",
+        "phonetics": "/ˈmɑː.dɚnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being current or of the present",
+        "ptDefinition": "qualidade do que é atual ou do presente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her modernness.",
+            "ptExample": "Todos notaram sua modernidade"
+          }
+        ]
+      },
+      {
+        "word": "modishness",
+        "phonetics": "/mˈɑdɪnʃʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "elegance by virtue of being fashionable",
+        "ptDefinition": "elegância em virtude de estar na moda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her modishness.",
+            "ptExample": "Todos notaram sua moda"
+          }
+        ]
+      },
+      {
+        "word": "moistness",
+        "phonetics": "/ˈmɔɪstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a slight wetness",
+        "ptDefinition": "uma leve umidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her moistness.",
+            "ptExample": "Todos notaram sua umidade"
+          }
+        ]
+      },
+      {
+        "word": "moldiness",
+        "phonetics": "/ˈmoʊldinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of smelling or tasting old or stale or mouldy",
+        "ptDefinition": "a qualidade de cheirar ou provar velho, velho ou mofado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her moldiness.",
+            "ptExample": "Todos notaram seu mofo"
+          }
+        ]
+      },
+      {
+        "word": "momentariness",
+        "phonetics": "/ˈmoʊmənˌtɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being momentary",
+        "ptDefinition": "o estado ou qualidade de ser momentâneo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her momentariness.",
+            "ptExample": "Todos notaram sua momentaneidade"
+          }
+        ]
+      },
+      {
+        "word": "momentousness",
+        "phonetics": "/moʊˈmɛntəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "utmost importance",
+        "ptDefinition": "extrema importância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her momentousness.",
+            "ptExample": "Todos notaram sua importância"
+          }
+        ]
+      },
+      {
+        "word": "monotonousness",
+        "phonetics": "/məˈnɑtənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being monotonous",
+        "ptDefinition": "o estado ou qualidade de ser monótono",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her monotonousness.",
+            "ptExample": "Todos notaram sua monotonia"
+          }
+        ]
+      },
+      {
+        "word": "monstrousness",
+        "phonetics": "/ˈmɑnstrəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being monstrous",
+        "ptDefinition": "o estado ou qualidade de ser monstruoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her monstrousness.",
+            "ptExample": "Todos notaram sua monstruosidade"
+          }
+        ]
+      },
+      {
+        "word": "moodiness",
+        "phonetics": "/ˈmudinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sullen gloomy feeling",
+        "ptDefinition": "um sentimento sombrio e sombrio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her moodiness.",
+            "ptExample": "Todos notaram seu mau humor"
+          }
+        ]
+      },
+      {
+        "word": "morbidness",
+        "phonetics": "/ˈmɔrbədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an abnormally gloomy or unhealthy state of mind",
+        "ptDefinition": "um estado de espírito anormalmente sombrio ou doentio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her morbidness.",
+            "ptExample": "Todos notaram sua morbidez"
+          }
+        ]
+      },
+      {
+        "word": "moroseness",
+        "phonetics": "/ˈməroʊsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a gloomy ill-tempered feeling",
+        "ptDefinition": "um sentimento sombrio e mal-humorado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her moroseness.",
+            "ptExample": "Todos notaram sua melancolia"
+          }
+        ]
+      },
+      {
+        "word": "motherlessness",
+        "phonetics": "/ˈməðərlɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being motherless",
+        "ptDefinition": "o estado ou qualidade de ser órfão de mãe",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her motherlessness.",
+            "ptExample": "Todos notaram sua falta de mãe"
+          }
+        ]
+      },
+      {
+        "word": "motherliness",
+        "phonetics": "/ˈməðərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of having or showing the tenderness and warmth and affection of or befitting a mother",
+        "ptDefinition": "a qualidade de ter ou demonstrar ternura, calor e afeto ou condizente com uma mãe",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her motherliness.",
+            "ptExample": "Todos notaram sua maternidade"
+          }
+        ]
+      },
+      {
+        "word": "motionlessness",
+        "phonetics": "/ˈmoʊʃənləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of no motion or movement",
+        "ptDefinition": "um estado de nenhum movimento ou movimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her motionlessness.",
+            "ptExample": "Todos notaram sua imobilidade"
+          }
+        ]
+      },
+      {
+        "word": "mountainousness",
+        "phonetics": "/ˈmaʊntənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mountainous",
+        "ptDefinition": "o estado ou qualidade de ser montanhoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mountainousness.",
+            "ptExample": "Todos notaram sua montanhosa"
+          }
+        ]
+      },
+      {
+        "word": "mournfulness",
+        "phonetics": "/ˈmɔrnfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of gloomy sorrow",
+        "ptDefinition": "um estado de tristeza sombria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mournfulness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "mousiness",
+        "phonetics": "/ˈmaʊsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mousy",
+        "ptDefinition": "o estado ou qualidade de ser tímido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mousiness.",
+            "ptExample": "Todos notaram sua atitude tímida"
+          }
+        ]
+      },
+      {
+        "word": "movableness",
+        "phonetics": "/ˈmuvəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being movable; capable of being moved or rearranged",
+        "ptDefinition": "a qualidade de ser móvel; capaz de ser movido ou reorganizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her movableness.",
+            "ptExample": "Todos notaram sua mobilidade"
+          }
+        ]
+      },
+      {
+        "word": "movelessness",
+        "phonetics": "/mˈʌvlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being moveless",
+        "ptDefinition": "o estado ou qualidade de estar imóvel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her movelessness.",
+            "ptExample": "Todos notaram sua imobilidade"
+          }
+        ]
+      },
+      {
+        "word": "muchness",
+        "phonetics": "/ˈmʌtʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "greatness of quantity or measure or extent",
+        "ptDefinition": "grandeza de quantidade ou medida ou extensão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her muchness.",
+            "ptExample": "Todos notaram sua grandeza"
+          }
+        ]
+      },
+      {
+        "word": "muddiness",
+        "phonetics": "/ˈmədinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the wetness of ground that is covered or soaked with water",
+        "ptDefinition": "a umidade do solo que está coberto ou encharcado de água",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her muddiness.",
+            "ptExample": "Todos notaram sua turvação"
+          }
+        ]
+      },
+      {
+        "word": "mugginess",
+        "phonetics": "/ˈməginəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of warm humidity",
+        "ptDefinition": "um estado de umidade quente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mugginess.",
+            "ptExample": "Todos notaram sua umidade"
+          }
+        ]
+      },
+      {
+        "word": "mulishness",
+        "phonetics": "/mˈʌlɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being difficult to handle or overcome",
+        "ptDefinition": "a característica de ser difícil de lidar ou superar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mulishness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "mundaneness",
+        "phonetics": "/mənˈdeɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or character of being intellectually sophisticated and worldly through cultivation or experience or disillusionment",
+        "ptDefinition": "a qualidade ou caráter de ser intelectualmente sofisticado e mundano por meio de cultivo, experiência ou desilusão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mundaneness.",
+            "ptExample": "Todos notaram sua mundanidade"
+          }
+        ]
+      },
+      {
+        "word": "murderousness",
+        "phonetics": "/ˈmərdərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a bloodthirsty hatred arousing murderous impulses",
+        "ptDefinition": "um ódio sanguinário que desperta impulsos assassinos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her murderousness.",
+            "ptExample": "Todos notaram seu caráter assassino"
+          }
+        ]
+      },
+      {
+        "word": "murkiness",
+        "phonetics": "/ˈmərkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an atmosphere in which visibility is reduced because of a cloud of some substance",
+        "ptDefinition": "uma atmosfera em que a visibilidade é reduzida devido a uma nuvem de alguma substância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her murkiness.",
+            "ptExample": "Todos notaram sua obscuridade"
+          }
+        ]
+      },
+      {
+        "word": "mushiness",
+        "phonetics": "/ˈməʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a mushy pulpy softness",
+        "ptDefinition": "uma suavidade carnuda e mole",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mushiness.",
+            "ptExample": "Todos notaram sua moleza"
+          }
+        ]
+      },
+      {
+        "word": "muskiness",
+        "phonetics": "/ˈməskinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having the olfactory properties of musk",
+        "ptDefinition": "tendo as propriedades olfativas do almíscar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her muskiness.",
+            "ptExample": "Todos notaram seu almíscar"
+          }
+        ]
+      },
+      {
+        "word": "mussiness",
+        "phonetics": "/mˈʌsiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of confusion and disorderliness",
+        "ptDefinition": "um estado de confusão e desordem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mussiness.",
+            "ptExample": "Todos notaram sua bagunça"
+          }
+        ]
+      },
+      {
+        "word": "mustiness",
+        "phonetics": "/ˈməstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of smelling or tasting old or stale or mouldy",
+        "ptDefinition": "a qualidade de cheirar ou provar velho, velho ou mofado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mustiness.",
+            "ptExample": "Todos notaram seu mofo"
+          }
+        ]
+      },
+      {
+        "word": "muteness",
+        "phonetics": "/ˈmjutnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being unable or unwilling to speak",
+        "ptDefinition": "a condição de ser incapaz ou não querer falar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her muteness.",
+            "ptExample": "Todos notaram sua mudez"
+          }
+        ]
+      },
+      {
+        "word": "mutinousness",
+        "phonetics": "/mˈjutənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mutinous",
+        "ptDefinition": "o estado ou qualidade de ser amotinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mutinousness.",
+            "ptExample": "Todos notaram seu motim"
+          }
+        ]
+      },
+      {
+        "word": "muzziness",
+        "phonetics": "/ˈməzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being muzzy",
+        "ptDefinition": "o estado ou qualidade de estar confuso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her muzziness.",
+            "ptExample": "Todos notaram sua tontura"
+          }
+        ]
+      },
+      {
+        "word": "mysteriousness",
+        "phonetics": "/mɪˈstɪr.i.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mysterious",
+        "ptDefinition": "o estado ou qualidade de ser misterioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mysteriousness.",
+            "ptExample": "Todos notaram seu mistério"
+          }
+        ]
+      },
+      {
+        "word": "machinability",
+        "phonetics": "/mˌækʌnˈæʃʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being machinable",
+        "ptDefinition": "o estado ou qualidade de ser usinável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her machinability.",
+            "ptExample": "Todos notaram sua usinabilidade."
+          }
+        ]
+      },
+      {
+        "word": "machineability",
+        "phonetics": "/mˌækʌnʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being machineable",
+        "ptDefinition": "o estado ou qualidade de ser usinável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her machineability.",
+            "ptExample": "Todos notaram sua maquinabilidade."
+          }
+        ]
+      },
+      {
+        "word": "magnanimity",
+        "phonetics": "/ˌmæɡnəˈnɪmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "liberality in bestowing gifts; extremely liberal and generous of spirit",
+        "ptDefinition": "liberalidade na concessão de presentes; extremamente liberal e generoso de espírito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her magnanimity.",
+            "ptExample": "Todos notaram sua magnanimidade."
+          }
+        ]
+      },
+      {
+        "word": "mailability",
+        "phonetics": "/maɪlˈæbʌtiːliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mailable",
+        "ptDefinition": "o estado ou qualidade de ser enviado por correio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mailability.",
+            "ptExample": "Todos notaram sua correspondência."
+          }
+        ]
+      },
+      {
+        "word": "maintainability",
+        "phonetics": "/mˌeɪntʌnˈɪtbɪdiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being maintainable",
+        "ptDefinition": "o estado ou qualidade de ser sustentável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maintainability.",
+            "ptExample": "Todos notaram sua capacidade de manutenção."
+          }
+        ]
+      },
+      {
+        "word": "malignity",
+        "phonetics": "/məˈlaɪnəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "wishing evil to others",
+        "ptDefinition": "desejando o mal aos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her malignity.",
+            "ptExample": "Todos notaram sua malignidade."
+          }
+        ]
+      },
+      {
+        "word": "malleability",
+        "phonetics": "/ˌmæliəˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being physically malleable; the property of something that can be worked or hammered or shaped without breaking",
+        "ptDefinition": "a propriedade de ser fisicamente maleável; a propriedade de algo que pode ser trabalhado, martelado ou modelado sem quebrar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her malleability.",
+            "ptExample": "Todos notaram sua maleabilidade."
+          }
+        ]
+      },
+      {
+        "word": "manageability",
+        "phonetics": "/ˌmæ.nɪ.dʒəˈbɪ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "capable of being managed or controlled",
+        "ptDefinition": "capaz de ser gerenciado ou controlado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her manageability.",
+            "ptExample": "Todos notaram sua capacidade de gerenciamento."
+          }
+        ]
+      },
+      {
+        "word": "maneuverability",
+        "phonetics": "/məˌnuvərəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being maneuverable",
+        "ptDefinition": "qualidade do que é manobrável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maneuverability.",
+            "ptExample": "Todos notaram sua manobrabilidade."
+          }
+        ]
+      },
+      {
+        "word": "manipulability",
+        "phonetics": "/mʌnˈɪpjʌlʌtɪsliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being controllable by skilled movements of the hands",
+        "ptDefinition": "a qualidade de ser controlável por movimentos habilidosos das mãos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her manipulability.",
+            "ptExample": "Todos notaram sua manipulabilidade."
+          }
+        ]
+      },
+      {
+        "word": "marginality",
+        "phonetics": "/ˈmɑːr.dʒɪ.nələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being marginal or on the fringes",
+        "ptDefinition": "a propriedade de ser marginal ou marginal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her marginality.",
+            "ptExample": "Todos notaram sua marginalidade."
+          }
+        ]
+      },
+      {
+        "word": "marketability",
+        "phonetics": "/ˌmɑrkɪtəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being marketable",
+        "ptDefinition": "o estado ou qualidade de ser comercializável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her marketability.",
+            "ptExample": "Todos notaram sua comercialização."
+          }
+        ]
+      },
+      {
+        "word": "marriageability",
+        "phonetics": "/mˌɛriːʌɡˈædʌtʃʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "eligibility for marriage",
+        "ptDefinition": "elegibilidade para casamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her marriageability.",
+            "ptExample": "Todos notaram sua capacidade de casar."
+          }
+        ]
+      },
+      {
+        "word": "masculinity",
+        "phonetics": "/ˌmæskjəˈlɪnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the properties characteristic of the male sex",
+        "ptDefinition": "as propriedades características do sexo masculino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her masculinity.",
+            "ptExample": "Todos notaram sua masculinidade."
+          }
+        ]
+      },
+      {
+        "word": "materiality",
+        "phonetics": "/məˈtɪr.i.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "relevance requiring careful consideration",
+        "ptDefinition": "relevância que requer consideração cuidadosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her materiality.",
+            "ptExample": "Todos notaram sua materialidade."
+          }
+        ]
+      },
+      {
+        "word": "maternity",
+        "phonetics": "/məˈtɜːnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being pregnant; the period from conception to birth when a woman carries a developing fetus in her uterus",
+        "ptDefinition": "o estado de gravidez; o período desde a concepção até o nascimento, quando uma mulher carrega um feto em desenvolvimento em seu útero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maternity.",
+            "ptExample": "Todos notaram sua maternidade."
+          }
+        ]
+      },
+      {
+        "word": "maturity",
+        "phonetics": "/məˈtjʊərɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the period of time in your life after your physical growth has stopped and you are fully developed",
+        "ptDefinition": "o período de tempo em sua vida depois que seu crescimento físico parou e você está totalmente desenvolvido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her maturity.",
+            "ptExample": "Todos notaram sua maturidade."
+          }
+        ]
+      },
+      {
+        "word": "measurability",
+        "phonetics": "/ˈmɛʒərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being measurable",
+        "ptDefinition": "a qualidade do que é mensurável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her measurability.",
+            "ptExample": "Todos notaram sua mensurabilidade."
+          }
+        ]
+      },
+      {
+        "word": "mediocrity",
+        "phonetics": "/miː.dɪˈɒk.rɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "ordinariness as a consequence of being average and not outstanding",
+        "ptDefinition": "normalidade como consequência de ser mediano e não excepcional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mediocrity.",
+            "ptExample": "Todos notaram sua mediocridade."
+          }
+        ]
+      },
+      {
+        "word": "megacity",
+        "phonetics": "/ˈmɛɡ.ə.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very large city; a megalopolis, typically one with population over 10 million",
+        "ptDefinition": "uma cidade muito grande; uma megalópole, normalmente uma com população superior a 10 milhões",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the megacity.",
+            "ptExample": "Todo mundo falou sobre a megacidade."
+          }
+        ]
+      },
+      {
+        "word": "meltability",
+        "phonetics": "/mˌɛltʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being meltable",
+        "ptDefinition": "o estado ou qualidade de ser fundível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meltability.",
+            "ptExample": "Todos notaram sua capacidade de fusão."
+          }
+        ]
+      },
+      {
+        "word": "memorability",
+        "phonetics": "/ˈmem.ə.rə.bələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being worth remembering",
+        "ptDefinition": "qualidade do que vale a pena lembrar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her memorability.",
+            "ptExample": "Todos notaram sua memorabilidade."
+          }
+        ]
+      },
+      {
+        "word": "mendacity",
+        "phonetics": "/mɛnˈdæsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the tendency to be untruthful",
+        "ptDefinition": "a tendência de ser mentiroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mendacity.",
+            "ptExample": "Todos notaram sua falsidade."
+          }
+        ]
+      },
+      {
+        "word": "mendicity",
+        "phonetics": "/mʌndˈɪsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a beggar or mendicant",
+        "ptDefinition": "o estado de ser um mendigo ou mendicante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mendicity.",
+            "ptExample": "Todos notaram sua mendicância."
+          }
+        ]
+      },
+      {
+        "word": "mensurability",
+        "phonetics": "/mˌɛnzɝˈæʃʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mensurable",
+        "ptDefinition": "o estado ou qualidade de ser mensurável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mensurability.",
+            "ptExample": "Todos notaram sua mensurabilidade."
+          }
+        ]
+      },
+      {
+        "word": "mentality",
+        "phonetics": "/mɛnˈtæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a habitual or characteristic mental attitude that determines how you will interpret and respond to situations",
+        "ptDefinition": "uma atitude mental habitual ou característica que determina como você interpretará e responderá às situações",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mentality.",
+            "ptExample": "Todos notaram sua mentalidade."
+          }
+        ]
+      },
+      {
+        "word": "merchantability",
+        "phonetics": "/mˌɛrkʌntʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being fit for market; ready to be bought or sold",
+        "ptDefinition": "o estado de aptidão para o mercado; pronto para ser comprado ou vendido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her merchantability.",
+            "ptExample": "Todos notaram sua comercialização."
+          }
+        ]
+      },
+      {
+        "word": "metastability",
+        "phonetics": "/mˌɛtʌstˈæbɪtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of a physical system that persists in its existing equilibrium when undisturbed (or only slightly disturbed) but able to pass to a more stable equilibrium when sufficiently disturbed",
+        "ptDefinition": "a qualidade de um sistema físico que persiste no seu equilíbrio existente quando não perturbado (ou apenas ligeiramente perturbado), mas capaz de passar para um equilíbrio mais estável quando suficientemente perturbado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her metastability.",
+            "ptExample": "Todos notaram sua metaestabilidade."
+          }
+        ]
+      },
+      {
+        "word": "meticulosity",
+        "phonetics": "/məˈtɪkjələsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strict attention to minute details",
+        "ptDefinition": "atenção estrita aos mínimos detalhes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her meticulosity.",
+            "ptExample": "Todos notaram sua meticulosidade."
+          }
+        ]
+      },
+      {
+        "word": "microgravity",
+        "phonetics": "/mˌaɪkroʊɡrˈætɪviː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of very low acceleration between two free floating objects, as found in sustained freefall, in orbit, or in interstellar space",
+        "ptDefinition": "um estado de aceleração muito baixa entre dois objetos flutuantes livres, como encontrado em queda livre sustentada, em órbita ou no espaço interestelar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her microgravity.",
+            "ptExample": "Todos notaram sua microgravidade."
+          }
+        ]
+      },
+      {
+        "word": "microporosity",
+        "phonetics": "/mˌaɪkrʌprˌoʊˈæmʌtiːv/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being microporous",
+        "ptDefinition": "o estado ou qualidade de ser microporoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her microporosity.",
+            "ptExample": "Todos notaram sua microporosidade."
+          }
+        ]
+      },
+      {
+        "word": "microseismicity",
+        "phonetics": "/mˌaɪkroʊsˌɛmʌstˈaɪʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being microseismic",
+        "ptDefinition": "o estado ou qualidade de ser microssísmico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her microseismicity.",
+            "ptExample": "Todos notaram sua microsismicidade."
+          }
+        ]
+      },
+      {
+        "word": "microtonality",
+        "phonetics": "/mˌaɪkroʊtˌɑntʌlˈɑriː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being microtonal",
+        "ptDefinition": "o estado ou qualidade de ser microtonal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her microtonality.",
+            "ptExample": "Todos notaram sua microtonalidade."
+          }
+        ]
+      },
+      {
+        "word": "minacity",
+        "phonetics": "/mɪnˈæsɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "synonym of menace: The action or process of threatening or the tendency to threaten",
+        "ptDefinition": "sinônimo de ameaça: A ação ou processo de ameaçar ou a tendência de ameaçar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her minacity.",
+            "ptExample": "Todos notaram sua minacidade."
+          }
+        ]
+      },
+      {
+        "word": "miscibility",
+        "phonetics": "/ˌmɪsɪˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being miscible",
+        "ptDefinition": "o estado ou qualidade de ser miscível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her miscibility.",
+            "ptExample": "Todos notaram sua miscibilidade."
+          }
+        ]
+      },
+      {
+        "word": "mitogenicity",
+        "phonetics": "/mˌɪtʌdʒʌnˈɪstɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mitogenic",
+        "ptDefinition": "o estado ou qualidade de ser mitogênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mitogenicity.",
+            "ptExample": "Todos notaram sua mitogenicidade."
+          }
+        ]
+      },
+      {
+        "word": "mity",
+        "phonetics": "/mˈɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being m",
+        "ptDefinition": "o estado ou qualidade de ser m",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mity.",
+            "ptExample": "Todos notaram sua mitia."
+          }
+        ]
+      },
+      {
+        "word": "modality",
+        "phonetics": "/məˈdæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a classification of propositions on the basis of whether they claim necessity or possibility or impossibility",
+        "ptDefinition": "uma classificação de proposições com base no fato de elas reivindicarem necessidade, possibilidade ou impossibilidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her modality.",
+            "ptExample": "Todos notaram sua modalidade."
+          }
+        ]
+      },
+      {
+        "word": "modernity",
+        "phonetics": "/məˈdɜːnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being current or of the present",
+        "ptDefinition": "qualidade do que é atual ou do presente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her modernity.",
+            "ptExample": "Todos notaram sua modernidade."
+          }
+        ]
+      },
+      {
+        "word": "modifiability",
+        "phonetics": "/mʌdˌiːfʌbˈɪʃʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being modifiable",
+        "ptDefinition": "o estado ou qualidade de ser modificável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her modifiability.",
+            "ptExample": "Todos notaram sua modificabilidade."
+          }
+        ]
+      },
+      {
+        "word": "modulability",
+        "phonetics": "/mˌɑdʒʌwʌlˈæbʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being modulable",
+        "ptDefinition": "a propriedade de ser modulável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her modulability.",
+            "ptExample": "Todos notaram sua modulabilidade."
+          }
+        ]
+      },
+      {
+        "word": "modularity",
+        "phonetics": "/ˈmɑdʒələrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being modular",
+        "ptDefinition": "o estado ou qualidade de ser modular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her modularity.",
+            "ptExample": "Todos notaram sua modularidade."
+          }
+        ]
+      },
+      {
+        "word": "molality",
+        "phonetics": "/mʌlˈɑlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "concentration measured by the number of moles of solute per kilogram of solvent",
+        "ptDefinition": "concentração medida pelo número de moles de soluto por quilograma de solvente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her molality.",
+            "ptExample": "Todos notaram sua molalidade."
+          }
+        ]
+      },
+      {
+        "word": "molarity",
+        "phonetics": "/ˈmoʊlərəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "concentration measured by the number of moles of solute per liter of solution",
+        "ptDefinition": "concentração medida pelo número de moles de soluto por litro de solução",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her molarity.",
+            "ptExample": "Todos notaram sua molaridade."
+          }
+        ]
+      },
+      {
+        "word": "monospecificity",
+        "phonetics": "/mˌɑnʌspʌsˈɪftɪkɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being monospecific",
+        "ptDefinition": "o estado ou qualidade de ser monoespecífico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her monospecificity.",
+            "ptExample": "Todos notaram sua monoespecificidade."
+          }
+        ]
+      },
+      {
+        "word": "monosyllabicity",
+        "phonetics": "/mˌɑnʌsʌlɪstˈɪɡʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being monosyllabic",
+        "ptDefinition": "o estado ou qualidade de ser monossilábico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her monosyllabicity.",
+            "ptExample": "Todos notaram sua monossílaba."
+          }
+        ]
+      },
+      {
+        "word": "monotonicity",
+        "phonetics": "/mˌɑnʌtʌnˈɪstiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being monotonic",
+        "ptDefinition": "o estado ou qualidade de ser monotônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her monotonicity.",
+            "ptExample": "Todos notaram sua monotonicidade."
+          }
+        ]
+      },
+      {
+        "word": "monstrosity",
+        "phonetics": "/mɒnˈstrɒsɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person or animal that is markedly unusual or deformed",
+        "ptDefinition": "uma pessoa ou animal que é marcadamente incomum ou deformado",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the monstrosity.",
+            "ptExample": "Todo mundo falou sobre a monstruosidade."
+          }
+        ]
+      },
+      {
+        "word": "monumentality",
+        "phonetics": "/ˌmɑnjəˈmɛnələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being monumental",
+        "ptDefinition": "o estado ou qualidade de ser monumental",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her monumentality.",
+            "ptExample": "Todos notaram sua monumentalidade."
+          }
+        ]
+      },
+      {
+        "word": "morbidity",
+        "phonetics": "/mɔrˈbɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the relative incidence of a particular disease",
+        "ptDefinition": "a incidência relativa de uma doença específica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her morbidity.",
+            "ptExample": "Todos notaram sua morbidade."
+          }
+        ]
+      },
+      {
+        "word": "moribundity",
+        "phonetics": "/ˈmɔrəbəndəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being moribund",
+        "ptDefinition": "o estado ou qualidade de estar moribundo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her moribundity.",
+            "ptExample": "Todos notaram sua moribundo."
+          }
+        ]
+      },
+      {
+        "word": "moronity",
+        "phonetics": "/ˈmɔˌrɑnəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "mild mental retardation",
+        "ptDefinition": "retardo mental leve",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her moronity.",
+            "ptExample": "Todos notaram sua idiotice."
+          }
+        ]
+      },
+      {
+        "word": "morosity",
+        "phonetics": "/ˈməroʊsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being morose",
+        "ptDefinition": "o estado ou qualidade de ser taciturno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her morosity.",
+            "ptExample": "Todos notaram sua morosidade."
+          }
+        ]
+      },
+      {
+        "word": "mortality",
+        "phonetics": "/mɔrˈtælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of being mortal",
+        "ptDefinition": "a qualidade ou estado de ser mortal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mortality.",
+            "ptExample": "Todos notaram sua mortalidade."
+          }
+        ]
+      },
+      {
+        "word": "motility",
+        "phonetics": "/moʊˈtɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "ability to move spontaneously and independently",
+        "ptDefinition": "capacidade de se mover de forma espontânea e independente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her motility.",
+            "ptExample": "Todos notaram sua motilidade."
+          }
+        ]
+      },
+      {
+        "word": "motivity",
+        "phonetics": "/moʊtiːvˈeɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power or ability to move",
+        "ptDefinition": "o poder ou habilidade de se mover",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her motivity.",
+            "ptExample": "Todos notaram sua motividade."
+          }
+        ]
+      },
+      {
+        "word": "movability",
+        "phonetics": "/ˈmuvəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being movable; capable of being moved or rearranged",
+        "ptDefinition": "a qualidade de ser móvel; capaz de ser movido ou reorganizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her movability.",
+            "ptExample": "Todos notaram sua mobilidade."
+          }
+        ]
+      },
+      {
+        "word": "mucidity",
+        "phonetics": "/mjuːsˈɪdɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mucid",
+        "ptDefinition": "o estado ou qualidade de ser mucido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mucidity.",
+            "ptExample": "Todos notaram sua mucidez."
+          }
+        ]
+      },
+      {
+        "word": "mucosity",
+        "phonetics": "/mˈjukəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mucous",
+        "ptDefinition": "o estado ou qualidade de ser mucoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mucosity.",
+            "ptExample": "Todos notaram sua mucosa."
+          }
+        ]
+      },
+      {
+        "word": "muliebrity",
+        "phonetics": "/ˌmjuːlɪˈɛbrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being an adult woman",
+        "ptDefinition": "o estado de ser uma mulher adulta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her muliebrity.",
+            "ptExample": "Todos notaram sua muliebridade."
+          }
+        ]
+      },
+      {
+        "word": "multicity",
+        "phonetics": "/mˌʌltɪsˈɪtiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "taking place between or relating to two or more cities",
+        "ptDefinition": "entre várias cidades; multiurbano",
+        "examples": [
+          {
+            "enExample": "The band announced a multicity tour.",
+            "ptExample": "A banda anunciou uma turnê por várias cidades."
+          }
+        ]
+      },
+      {
+        "word": "multiformity",
+        "phonetics": "/mˌʌltiːfrˈʌmʌtˌɔriː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being multiform",
+        "ptDefinition": "o estado ou qualidade de ser multiforme",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her multiformity.",
+            "ptExample": "Todos notaram sua multiformidade."
+          }
+        ]
+      },
+      {
+        "word": "multiplicity",
+        "phonetics": "/ˌmʌltɪˈplɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being multiple",
+        "ptDefinition": "a propriedade de ser múltiplo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her multiplicity.",
+            "ptExample": "Todos notaram sua multiplicidade."
+          }
+        ]
+      },
+      {
+        "word": "multipolarity",
+        "phonetics": "/mˌʌltiːplˈɔrʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being multipolar",
+        "ptDefinition": "o estado ou qualidade de ser multipolar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her multipolarity.",
+            "ptExample": "Todos notaram sua multipolaridade."
+          }
+        ]
+      },
+      {
+        "word": "multiversity",
+        "phonetics": "/mˌʌltɪvɝstˈɪrɪtiːz/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a university system having several separate campuses and colleges and research centers",
+        "ptDefinition": "um sistema universitário com vários campi e faculdades e centros de pesquisa separados",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the multiversity.",
+            "ptExample": "Todos falaram sobre a multiversidade."
+          }
+        ]
+      },
+      {
+        "word": "mundanity",
+        "phonetics": "/mʌnˈdænɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or character of being intellectually sophisticated and worldly through cultivation or experience or disillusionment",
+        "ptDefinition": "a qualidade ou caráter de ser intelectualmente sofisticado e mundano por meio de cultivo, experiência ou desilusão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mundanity.",
+            "ptExample": "Todos notaram sua mundanidade."
+          }
+        ]
+      },
+      {
+        "word": "municipality",
+        "phonetics": "/mjʊˌnɪsɪˈpælɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an urban district having corporate status and powers of self-government",
+        "ptDefinition": "um distrito urbano com status corporativo e poderes de autogoverno",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the municipality.",
+            "ptExample": "Todos falavam do município."
+          }
+        ]
+      },
+      {
+        "word": "muscularity",
+        "phonetics": "/ˈməskjələrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physiological state of having or consisting of muscle",
+        "ptDefinition": "o estado fisiológico de ter ou consistir em músculo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her muscularity.",
+            "ptExample": "Todos notaram sua musculatura."
+          }
+        ]
+      },
+      {
+        "word": "musicality",
+        "phonetics": "/ˌmju.zɪˈkæ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of sounding like music",
+        "ptDefinition": "a propriedade de soar como música",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her musicality.",
+            "ptExample": "Todos notaram sua musicalidade."
+          }
+        ]
+      },
+      {
+        "word": "mutability",
+        "phonetics": "/ˌmjuːtəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being capable of mutation",
+        "ptDefinition": "a qualidade de ser capaz de mutação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mutability.",
+            "ptExample": "Todos notaram sua mutabilidade."
+          }
+        ]
+      },
+      {
+        "word": "mutagenicity",
+        "phonetics": "/mjˌuːtʌdʒʌnsˈɪtɪvɪniː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being mutagenic",
+        "ptDefinition": "o estado ou qualidade de ser mutagênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mutagenicity.",
+            "ptExample": "Todos notaram sua mutagenicidade."
+          }
+        ]
+      },
+      {
+        "word": "mutuality",
+        "phonetics": "/ˌmjuːtjuˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a reciprocality of sentiments",
+        "ptDefinition": "uma reciprocidade de sentimentos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her mutuality.",
+            "ptExample": "Todos notaram sua mutualidade."
+          }
+        ]
       }
     ]
   },

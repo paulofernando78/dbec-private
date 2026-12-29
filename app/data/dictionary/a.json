@@ -668,8 +668,12 @@
         ],
         "notes": [
           {
-            "enNote": "Afraid is often used to describe a temporary state of fear.",
-            "ptNote": "Afraid é frequentemente usado para descrever um estado temporário de medo."
+            "enNote": "Afraid is used only after a verb such as be, feel or seem — never before a noun: “She is afraid”, not “an afraid girl”. It is followed by of + noun/-ing (“afraid of dogs”, “afraid of flying”), to + infinitive (“afraid to ask”) or that + clause (“afraid that he’ll fail”).",
+            "ptNote": "Afraid é usado apenas depois de um verbo como be, feel ou seem — nunca antes de um substantivo: “She is afraid”, e não “an afraid girl”. É seguido por of + substantivo/-ing (“afraid of dogs”, “afraid of flying”), to + infinitivo (“afraid to ask”) ou that + oração (“afraid that he’ll fail”)."
+          },
+          {
+            "enNote": "Unlike scared, afraid is also used politely to give bad news or say sorry: “I’m afraid I can’t come”, “I’m afraid so”. In everyday speech, scared of is more common than afraid of for fear, but afraid of is preferred in more formal or written English.",
+            "ptNote": "Ao contrário de scared, afraid também é usado para dar más notícias ou pedir desculpas com cortesia: “I’m afraid I can’t come”, “I’m afraid so”. Na fala cotidiana, scared of é mais comum que afraid of para medo, mas afraid of é preferido em inglês mais formal ou escrito."
           }
         ]
       },
@@ -11557,6 +11561,3271 @@
           {
             "enNote": "In Brazil, the fruit is called “açaí” and is often eaten as a thick frozen pulp.",
             "ptNote": "No Brasil, a fruta é chamada de “açaí” e costuma ser consumida como polpa congelada e espessa."
+          }
+        ]
+      },
+      {
+        "word": "aidful",
+        "phonetics": "/ˈeɪdfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "helpful; providing assistance",
+        "ptDefinition": "prestativo; que ajuda",
+        "examples": [
+          {
+            "enExample": "The aidful neighbour carried our groceries upstairs.",
+            "ptExample": "O vizinho prestativo levou nossas compras escada acima."
+          }
+        ]
+      },
+      {
+        "word": "aimful",
+        "phonetics": "/ˈeɪmfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of purpose; purposeful",
+        "ptDefinition": "com propósito; determinado",
+        "examples": [
+          {
+            "enExample": "The aimful student kept a clear study plan.",
+            "ptExample": "O aluno determinado manteve um plano de estudo claro."
+          }
+        ]
+      },
+      {
+        "word": "armful",
+        "phonetics": "/ˈɑrmˌfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount an arm or arms can hold",
+        "ptDefinition": "braçada; braçado",
+        "examples": [
+          {
+            "enExample": "She carried an armful of books to the library.",
+            "ptExample": "Ela levou uma braçada de livros para a biblioteca."
+          }
+        ]
+      },
+      {
+        "word": "artful",
+        "phonetics": "/ˈɑːtf(ʊ)l/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "clever or skilful, sometimes in a cunning way",
+        "ptDefinition": "habilidoso; astuto",
+        "examples": [
+          {
+            "enExample": "The artful negotiator found a clever solution.",
+            "ptExample": "O negociador astuto encontrou uma solução inteligente."
+          }
+        ]
+      },
+      {
+        "word": "abjectness",
+        "phonetics": "/ˈæbdʒɛktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being abject",
+        "ptDefinition": "o estado ou qualidade de ser abjeto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abjectness.",
+            "ptExample": "Todos notaram sua abjeção"
+          }
+        ]
+      },
+      {
+        "word": "abortiveness",
+        "phonetics": "/əˈbɔrtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being abortive",
+        "ptDefinition": "o estado ou qualidade de ser abortivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abortiveness.",
+            "ptExample": "Todos notaram seu aborto"
+          }
+        ]
+      },
+      {
+        "word": "abrasiveness",
+        "phonetics": "/əˈbreɪsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the roughness of a substance that causes abrasions",
+        "ptDefinition": "a rugosidade de uma substância que causa abrasões",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abrasiveness.",
+            "ptExample": "Todos notaram sua abrasividade"
+          }
+        ]
+      },
+      {
+        "word": "abruptness",
+        "phonetics": "/əˈbrəptnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an abrupt discourteous manner",
+        "ptDefinition": "uma maneira abrupta e descortês",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abruptness.",
+            "ptExample": "Todos notaram sua brusquidão"
+          }
+        ]
+      },
+      {
+        "word": "absoluteness",
+        "phonetics": "/ˈæb.sə.luːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being complete or utter or extreme",
+        "ptDefinition": "a qualidade de ser completo ou absoluto ou extremo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her absoluteness.",
+            "ptExample": "Todos notaram seu caráter absoluto"
+          }
+        ]
+      },
+      {
+        "word": "abstemiousness",
+        "phonetics": "/æbˈsti.mi.əs.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "restricted to bare necessities",
+        "ptDefinition": "restrito às necessidades básicas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abstemiousness.",
+            "ptExample": "Todos notaram sua abstinência"
+          }
+        ]
+      },
+      {
+        "word": "abstractedness",
+        "phonetics": "/ˈæbˌstræktɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "preoccupation with something to the exclusion of all else",
+        "ptDefinition": "preocupação com algo com exclusão de todo o resto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abstractedness.",
+            "ptExample": "Todos notaram sua abstração"
+          }
+        ]
+      },
+      {
+        "word": "abstractness",
+        "phonetics": "/ˈæb.stræktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being considered apart from a specific instance or object",
+        "ptDefinition": "a qualidade de ser considerado separado de uma instância ou objeto específico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abstractness.",
+            "ptExample": "Todos notaram sua abstração"
+          }
+        ]
+      },
+      {
+        "word": "abstruseness",
+        "phonetics": "/əbˈstrusnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being unclear or abstruse and hard to understand",
+        "ptDefinition": "a qualidade de ser obscuro ou obscuro e difícil de entender",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abstruseness.",
+            "ptExample": "Todos notaram sua obscuridade"
+          }
+        ]
+      },
+      {
+        "word": "absurdness",
+        "phonetics": "/əbˈsɝːdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a message whose content is at variance with reason",
+        "ptDefinition": "uma mensagem cujo conteúdo está em desacordo com a razão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her absurdness.",
+            "ptExample": "Todos notaram seu absurdo"
+          }
+        ]
+      },
+      {
+        "word": "abusiveness",
+        "phonetics": "/əˈbjusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being abusive",
+        "ptDefinition": "o estado ou qualidade de ser abusivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abusiveness.",
+            "ptExample": "Todos notaram seu abuso"
+          }
+        ]
+      },
+      {
+        "word": "acceptableness",
+        "phonetics": "/əkˈsep.tə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "satisfactoriness by virtue of conforming to approved standards",
+        "ptDefinition": "satisfação em virtude da conformidade com padrões aprovados",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acceptableness.",
+            "ptExample": "Todos notaram sua aceitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "acceptingness",
+        "phonetics": "/əkˈsɛptɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being accepting",
+        "ptDefinition": "o estado ou qualidade de estar aceitando",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acceptingness.",
+            "ptExample": "Todos notaram sua aceitação"
+          }
+        ]
+      },
+      {
+        "word": "accessibleness",
+        "phonetics": "/əkˈses.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being accessible",
+        "ptDefinition": "o estado ou qualidade de ser acessível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her accessibleness.",
+            "ptExample": "Todos notaram sua acessibilidade"
+          }
+        ]
+      },
+      {
+        "word": "accidentalness",
+        "phonetics": "/ˌæk.səˈden.təlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being accidental",
+        "ptDefinition": "o estado ou qualidade de ser acidental",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her accidentalness.",
+            "ptExample": "Todos notaram sua acidentalidade"
+          }
+        ]
+      },
+      {
+        "word": "accountableness",
+        "phonetics": "/əˈkaʊn.t̬ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being accountable",
+        "ptDefinition": "o estado ou qualidade de ser responsável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her accountableness.",
+            "ptExample": "Todos notaram sua responsabilidade"
+          }
+        ]
+      },
+      {
+        "word": "accurateness",
+        "phonetics": "/ˈæk.jə.rətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being accurate",
+        "ptDefinition": "o estado ou qualidade de ser preciso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her accurateness.",
+            "ptExample": "Todos notaram sua precisão"
+          }
+        ]
+      },
+      {
+        "word": "accursedness",
+        "phonetics": "/əˈkɚ.səd.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being accursed",
+        "ptDefinition": "o estado ou qualidade de ser amaldiçoado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her accursedness.",
+            "ptExample": "Todos notaram sua maldição"
+          }
+        ]
+      },
+      {
+        "word": "accustomedness",
+        "phonetics": "/əˈkəstəmdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being accustomed",
+        "ptDefinition": "o estado ou qualidade de estar acostumado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her accustomedness.",
+            "ptExample": "Todos notaram seu costume"
+          }
+        ]
+      },
+      {
+        "word": "achiness",
+        "phonetics": "/ˈeɪkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being achy",
+        "ptDefinition": "o estado ou qualidade de estar dolorido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her achiness.",
+            "ptExample": "Todos notaram sua dor"
+          }
+        ]
+      },
+      {
+        "word": "acidness",
+        "phonetics": "/ˈæs.ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being acid",
+        "ptDefinition": "o estado ou qualidade de ser ácido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acidness.",
+            "ptExample": "Todos notaram sua acidez"
+          }
+        ]
+      },
+      {
+        "word": "acquisitiveness",
+        "phonetics": "/əkˈwɪzətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strong desire to acquire and possess",
+        "ptDefinition": "forte desejo de adquirir e possuir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acquisitiveness.",
+            "ptExample": "Todos notaram sua ganância"
+          }
+        ]
+      },
+      {
+        "word": "acridness",
+        "phonetics": "/ˈækrɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme bitterness",
+        "ptDefinition": "amargura extrema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acridness.",
+            "ptExample": "Todos notaram sua acidez"
+          }
+        ]
+      },
+      {
+        "word": "acrimoniousness",
+        "phonetics": "/ˌækrəˈmoʊniəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being acrimonious",
+        "ptDefinition": "o estado ou qualidade de ser amargo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acrimoniousness.",
+            "ptExample": "Todos notaram sua aspereza"
+          }
+        ]
+      },
+      {
+        "word": "activeness",
+        "phonetics": "/ˈæk.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being active",
+        "ptDefinition": "o estado de estar ativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her activeness.",
+            "ptExample": "Todos notaram sua atuação ativa"
+          }
+        ]
+      },
+      {
+        "word": "acuteness",
+        "phonetics": "/əˈkjuːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sensitivity that is keen and highly developed",
+        "ptDefinition": "uma sensibilidade aguçada e altamente desenvolvida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acuteness.",
+            "ptExample": "Todos notaram sua agudeza"
+          }
+        ]
+      },
+      {
+        "word": "adaptedness",
+        "phonetics": "/əˈdæptɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adapted",
+        "ptDefinition": "o estado ou qualidade de ser adaptado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adaptedness.",
+            "ptExample": "Todos notaram sua adaptabilidade"
+          }
+        ]
+      },
+      {
+        "word": "adaptiveness",
+        "phonetics": "/əˈdæptɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adaptive",
+        "ptDefinition": "o estado ou qualidade de ser adaptativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adaptiveness.",
+            "ptExample": "Todos notaram sua adaptabilidade"
+          }
+        ]
+      },
+      {
+        "word": "adeptness",
+        "phonetics": "/əˈdɛptnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "skillful performance or ability without difficulty",
+        "ptDefinition": "desempenho habilidoso ou habilidade sem dificuldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adeptness.",
+            "ptExample": "Todos notaram sua habilidade"
+          }
+        ]
+      },
+      {
+        "word": "adequateness",
+        "phonetics": "/ˈæd.ə.kwətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being able to meet a need satisfactorily:",
+        "ptDefinition": "a qualidade de ser capaz de satisfazer uma necessidade satisfatoriamente:",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adequateness.",
+            "ptExample": "Todos notaram sua adequação"
+          }
+        ]
+      },
+      {
+        "word": "adhesiveness",
+        "phonetics": "/əˈdhisɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of sticking together (as of glue and wood) or the joining of surfaces of different composition",
+        "ptDefinition": "a propriedade de aderir (como cola e madeira) ou de unir superfícies de composição diferente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adhesiveness.",
+            "ptExample": "Todos notaram sua adesividade"
+          }
+        ]
+      },
+      {
+        "word": "admirableness",
+        "phonetics": "/ˈædmərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "admirable excellence",
+        "ptDefinition": "excelência admirável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her admirableness.",
+            "ptExample": "Todos notaram sua admirabilidade"
+          }
+        ]
+      },
+      {
+        "word": "adorableness",
+        "phonetics": "/əˈdɔrəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme attractiveness",
+        "ptDefinition": "extrema atratividade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adorableness.",
+            "ptExample": "Todos notaram sua adorabilidade"
+          }
+        ]
+      },
+      {
+        "word": "adroitness",
+        "phonetics": "/əˈdrɔɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "skillful performance or ability without difficulty",
+        "ptDefinition": "desempenho habilidoso ou habilidade sem dificuldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adroitness.",
+            "ptExample": "Todos notaram sua habilidade"
+          }
+        ]
+      },
+      {
+        "word": "adultness",
+        "phonetics": "/əˈdʌltnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adult",
+        "ptDefinition": "o estado ou qualidade de ser adulto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adultness.",
+            "ptExample": "Todos notaram sua idade adulta"
+          }
+        ]
+      },
+      {
+        "word": "adventurousness",
+        "phonetics": "/ædˈvɛntʃərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being adventurous",
+        "ptDefinition": "a característica de ser aventureiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adventurousness.",
+            "ptExample": "Todos notaram sua aventureira"
+          }
+        ]
+      },
+      {
+        "word": "adversariness",
+        "phonetics": "/ˈædvərˌsɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adversary",
+        "ptDefinition": "o estado ou qualidade de ser adversário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adversariness.",
+            "ptExample": "Todos notaram sua adversidade"
+          }
+        ]
+      },
+      {
+        "word": "adverseness",
+        "phonetics": "/ˌædˈvɝːsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adverse",
+        "ptDefinition": "o estado ou qualidade de ser adverso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adverseness.",
+            "ptExample": "Todos notaram sua adversidade"
+          }
+        ]
+      },
+      {
+        "word": "advisableness",
+        "phonetics": "/ədˈvaɪzəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being advisable",
+        "ptDefinition": "o estado ou qualidade de ser aconselhável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her advisableness.",
+            "ptExample": "Todos notaram sua conveniência"
+          }
+        ]
+      },
+      {
+        "word": "affectedness",
+        "phonetics": "/əˈfɛktɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being false or artificial (as to impress others)",
+        "ptDefinition": "a qualidade de ser falso ou artificial (para impressionar os outros)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her affectedness.",
+            "ptExample": "Todos notaram sua afetação"
+          }
+        ]
+      },
+      {
+        "word": "affectlessness",
+        "phonetics": "/ˈaˌfɛktləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being affectless",
+        "ptDefinition": "o estado ou qualidade de ser sem afeto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her affectlessness.",
+            "ptExample": "Todos notaram sua falta de afeto"
+          }
+        ]
+      },
+      {
+        "word": "agedness",
+        "phonetics": "/eɪdʒd/ or /ˈeɪ.dʒɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property characteristic of old age",
+        "ptDefinition": "a propriedade característica da velhice",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her agedness.",
+            "ptExample": "Todos notaram sua velhice"
+          }
+        ]
+      },
+      {
+        "word": "agelessness",
+        "phonetics": "/ˈeɪdʒləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being timeless and eternal",
+        "ptDefinition": "a qualidade de ser atemporal e eterno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her agelessness.",
+            "ptExample": "Todos notaram sua falta de idade"
+          }
+        ]
+      },
+      {
+        "word": "aggregateness",
+        "phonetics": "/ˈægrəgətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being aggregate",
+        "ptDefinition": "o estado ou qualidade de ser agregado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aggregateness.",
+            "ptExample": "Todos notaram sua agregação"
+          }
+        ]
+      },
+      {
+        "word": "aggressiveness",
+        "phonetics": "/əˈɡres.ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being bold and enterprising",
+        "ptDefinition": "a qualidade de ser ousado e empreendedor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aggressiveness.",
+            "ptExample": "Todos notaram sua agressividade"
+          }
+        ]
+      },
+      {
+        "word": "agreeableness",
+        "phonetics": "/əˈgriəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pleasantness resulting from agreeable conditions",
+        "ptDefinition": "agradabilidade resultante de condições agradáveis",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her agreeableness.",
+            "ptExample": "Todos notaram sua simpatia"
+          }
+        ]
+      },
+      {
+        "word": "agribusiness",
+        "phonetics": "/ˈæɡ.rəˌbɪz.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the business of farming and producing food",
+        "ptDefinition": "agronegócio",
+        "examples": [
+          {
+            "enExample": "Agribusiness plays a major role in the local economy.",
+            "ptExample": "O agronegócio desempenha um papel importante na economia local."
+          }
+        ]
+      },
+      {
+        "word": "aimlessness",
+        "phonetics": "/ˈeɪmləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking any definite purpose",
+        "ptDefinition": "qualidade de quem não tem propósito definido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aimlessness.",
+            "ptExample": "Todos notaram sua falta de objetivo"
+          }
+        ]
+      },
+      {
+        "word": "airiness",
+        "phonetics": "/ˈɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of something spacious and abounding in fresh air",
+        "ptDefinition": "a propriedade de algo espaçoso e cheio de ar fresco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her airiness.",
+            "ptExample": "Todos notaram sua leveza"
+          }
+        ]
+      },
+      {
+        "word": "airlessness",
+        "phonetics": "/ˈɛrləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being airless",
+        "ptDefinition": "o estado ou qualidade de estar sem ar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her airlessness.",
+            "ptExample": "Todos notaram sua falta de ar"
+          }
+        ]
+      },
+      {
+        "word": "airsickness",
+        "phonetics": "/ˈɛrsɪknʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "motion sickness experienced while traveling by air (especially during turbulence)",
+        "ptDefinition": "enjôo experimentado durante viagens aéreas (especialmente durante turbulência)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her airsickness.",
+            "ptExample": "Todos notaram seu enjoo aéreo"
+          }
+        ]
+      },
+      {
+        "word": "airtightness",
+        "phonetics": "/ˈɛrˌtaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being airtight",
+        "ptDefinition": "o estado ou qualidade de ser hermético",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her airtightness.",
+            "ptExample": "Todos notaram sua estanqueidade"
+          }
+        ]
+      },
+      {
+        "word": "airworthiness",
+        "phonetics": "/ˈɛrˌwərðinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fitness to fly",
+        "ptDefinition": "aptidão para voar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her airworthiness.",
+            "ptExample": "Todos notaram sua aeronavegabilidade"
+          }
+        ]
+      },
+      {
+        "word": "alertness",
+        "phonetics": "/əˈlɝːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the process of paying close and continuous attention",
+        "ptDefinition": "o processo de prestar atenção próxima e contínua",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alertness.",
+            "ptExample": "Todos notaram seu estado de alerta"
+          }
+        ]
+      },
+      {
+        "word": "alienness",
+        "phonetics": "/ˈeɪ.li.ənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being alien",
+        "ptDefinition": "o estado ou qualidade de ser estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alienness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "alikeness",
+        "phonetics": "/əˈlaɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "similarity in appearance or character or nature between persons or things",
+        "ptDefinition": "semelhança na aparência, caráter ou natureza entre pessoas ou coisas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alikeness.",
+            "ptExample": "Todos notaram sua semelhança"
+          }
+        ]
+      },
+      {
+        "word": "aliveness",
+        "phonetics": "/əˈlaɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of living or the state of being alive",
+        "ptDefinition": "a condição de viver ou o estado de estar vivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aliveness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "allegoricalness",
+        "phonetics": "/ˌæləˈgɔrɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being allegorical",
+        "ptDefinition": "o estado ou qualidade de ser alegórico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her allegoricalness.",
+            "ptExample": "Todos notaram sua alegoria"
+          }
+        ]
+      },
+      {
+        "word": "allusiveness",
+        "phonetics": "/əˈlusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quality characterized by indirect reference",
+        "ptDefinition": "uma qualidade caracterizada por referência indireta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her allusiveness.",
+            "ptExample": "Todos notaram sua alusividade"
+          }
+        ]
+      },
+      {
+        "word": "almightiness",
+        "phonetics": "/ɔlˈmaɪtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being almighty",
+        "ptDefinition": "o estado ou qualidade de ser todo-poderoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her almightiness.",
+            "ptExample": "Todos notaram sua onipotência"
+          }
+        ]
+      },
+      {
+        "word": "aloneness",
+        "phonetics": "/əˈloʊnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition toward being alone",
+        "ptDefinition": "uma disposição para ficar sozinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aloneness.",
+            "ptExample": "Todos notaram sua solidão"
+          }
+        ]
+      },
+      {
+        "word": "aloofness",
+        "phonetics": "/əˈlufnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "indifference by personal withdrawal",
+        "ptDefinition": "indiferença por retirada pessoal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aloofness.",
+            "ptExample": "Todos notaram sua indiferença"
+          }
+        ]
+      },
+      {
+        "word": "alternativeness",
+        "phonetics": "/ɔːlˈtɝː.nə.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being alternative",
+        "ptDefinition": "o estado ou qualidade de ser alternativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alternativeness.",
+            "ptExample": "Todos notaram sua alternativa"
+          }
+        ]
+      },
+      {
+        "word": "amateurishness",
+        "phonetics": "/ˈæməˌtʃərɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "something that demonstrates a lack of professional competency",
+        "ptDefinition": "algo que demonstra falta de competência profissional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amateurishness.",
+            "ptExample": "Todos notaram seu amadorismo"
+          }
+        ]
+      },
+      {
+        "word": "amativeness",
+        "phonetics": "/ˈam.ə.tɪv.nɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the arousal of feelings of sexual desire",
+        "ptDefinition": "a excitação de sentimentos de desejo sexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amativeness.",
+            "ptExample": "Todos notaram sua amabilidade"
+          }
+        ]
+      },
+      {
+        "word": "ambiguousness",
+        "phonetics": "/æmˈbɪgjuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ambiguous",
+        "ptDefinition": "o estado ou qualidade de ser ambíguo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ambiguousness.",
+            "ptExample": "Todos notaram sua ambiguidade"
+          }
+        ]
+      },
+      {
+        "word": "ambitiousness",
+        "phonetics": "/æmˈbɪʃ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a strong drive for success",
+        "ptDefinition": "um forte impulso para o sucesso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ambitiousness.",
+            "ptExample": "Todos notaram sua ambição"
+          }
+        ]
+      },
+      {
+        "word": "amiableness",
+        "phonetics": "/ˈeɪmiəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to be friendly and approachable (easy to talk to)",
+        "ptDefinition": "disposição para ser amigável e acessível (fácil de conversar)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amiableness.",
+            "ptExample": "Todos notaram sua amabilidade"
+          }
+        ]
+      },
+      {
+        "word": "amicableness",
+        "phonetics": "/ˈæmɪkəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disinclination to quarrel",
+        "ptDefinition": "uma relutância em brigar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amicableness.",
+            "ptExample": "Todos notaram sua simpatia"
+          }
+        ]
+      },
+      {
+        "word": "amorousness",
+        "phonetics": "/ˈæmərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of love or fondness",
+        "ptDefinition": "um sentimento de amor ou carinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amorousness.",
+            "ptExample": "Todos notaram sua amorosidade"
+          }
+        ]
+      },
+      {
+        "word": "amorphousness",
+        "phonetics": "/əˈmɔrfəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being amorphous",
+        "ptDefinition": "o estado ou qualidade de ser amorfo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amorphousness.",
+            "ptExample": "Todos notaram sua amorfa"
+          }
+        ]
+      },
+      {
+        "word": "amphibiousness",
+        "phonetics": "/æmˈfɪbiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being amphibious",
+        "ptDefinition": "o estado ou qualidade de ser anfíbio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amphibiousness.",
+            "ptExample": "Todos notaram sua anfíbia"
+          }
+        ]
+      },
+      {
+        "word": "ampleness",
+        "phonetics": "/ˈæmpəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being more than sufficient; comfortable sufficiency",
+        "ptDefinition": "a propriedade de ser mais que suficiente; suficiência confortável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ampleness.",
+            "ptExample": "Todos notaram sua amplitude"
+          }
+        ]
+      },
+      {
+        "word": "amusingness",
+        "phonetics": "/əˈmjuː.zɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being amusing",
+        "ptDefinition": "o estado ou qualidade de ser divertido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amusingness.",
+            "ptExample": "Todos notaram sua diversão"
+          }
+        ]
+      },
+      {
+        "word": "analogousness",
+        "phonetics": "/əˈnæləgəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being analogous",
+        "ptDefinition": "o estado ou qualidade de ser análogo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her analogousness.",
+            "ptExample": "Todos notaram sua analogia"
+          }
+        ]
+      },
+      {
+        "word": "ancientness",
+        "phonetics": "/ˈeɪn.ʃəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme oldness",
+        "ptDefinition": "velhice extrema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ancientness.",
+            "ptExample": "Todos notaram sua antiguidade"
+          }
+        ]
+      },
+      {
+        "word": "angriness",
+        "phonetics": "/ˈæŋɡrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being angry",
+        "ptDefinition": "o estado de estar com raiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her angriness.",
+            "ptExample": "Todos notaram sua raiva"
+          }
+        ]
+      },
+      {
+        "word": "animateness",
+        "phonetics": "/ˈænəˌmeɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being animated; having animal life as distinguished from plant life",
+        "ptDefinition": "a propriedade de ser animado; tendo vida animal distinta da vida vegetal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her animateness.",
+            "ptExample": "Todos notaram sua animação"
+          }
+        ]
+      },
+      {
+        "word": "anomalousness",
+        "phonetics": "/əˈnɑmələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "deviation from the normal or common order or form or rule",
+        "ptDefinition": "desvio da ordem, forma ou regra normal ou comum",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anomalousness.",
+            "ptExample": "Todos notaram sua anomalia"
+          }
+        ]
+      },
+      {
+        "word": "anonymousness",
+        "phonetics": "/əˈnɑː.nə.məsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being anonymous",
+        "ptDefinition": "o estado ou qualidade de ser anônimo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anonymousness.",
+            "ptExample": "Todos notaram seu anonimato"
+          }
+        ]
+      },
+      {
+        "word": "antibusiness",
+        "phonetics": "/ˌæn.tiˈbɪz.nəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "opposed to business or big companies",
+        "ptDefinition": "antiempresarial",
+        "examples": [
+          {
+            "enExample": "The antibusiness law worried local investors.",
+            "ptExample": "A lei antiempresarial preocupou investidores locais."
+          }
+        ]
+      },
+      {
+        "word": "anxiousness",
+        "phonetics": "/ˈæŋk.ʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(psychiatry) a relatively permanent state of worry and nervousness occurring in a variety of mental disorders, usually accompanied by compulsive behavior or attacks of panic",
+        "ptDefinition": "(psiquiatria) um estado relativamente permanente de preocupação e nervosismo que ocorre em uma variedade de transtornos mentais, geralmente acompanhado de comportamento compulsivo ou ataques de pânico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anxiousness.",
+            "ptExample": "Todos notaram sua ansiedade"
+          }
+        ]
+      },
+      {
+        "word": "apartness",
+        "phonetics": "/əˈpɑːrtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being apart",
+        "ptDefinition": "o estado ou qualidade de estar separado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her apartness.",
+            "ptExample": "Todos notaram seu distanciamento"
+          }
+        ]
+      },
+      {
+        "word": "apishness",
+        "phonetics": "/ˈæpɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being apish",
+        "ptDefinition": "o estado ou qualidade de ser simiesco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her apishness.",
+            "ptExample": "Todos notaram sua aparência simiesca"
+          }
+        ]
+      },
+      {
+        "word": "apocryphalness",
+        "phonetics": "/əˈpɑkrəfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being apocryphal",
+        "ptDefinition": "o estado ou qualidade de ser apócrifo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her apocryphalness.",
+            "ptExample": "Todos notaram seu apócrifo"
+          }
+        ]
+      },
+      {
+        "word": "apparentness",
+        "phonetics": "/əˈper.əntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being apparent",
+        "ptDefinition": "a propriedade de ser aparente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her apparentness.",
+            "ptExample": "Todos notaram sua aparência"
+          }
+        ]
+      },
+      {
+        "word": "appositeness",
+        "phonetics": "/ʌpˈɑsʌtʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "appropriateness for the occasion",
+        "ptDefinition": "adequação à ocasião",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her appositeness.",
+            "ptExample": "Todos notaram sua adequação"
+          }
+        ]
+      },
+      {
+        "word": "appropriateness",
+        "phonetics": "/əˈproʊ.pri.ətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "appropriate conduct; doing the right thing",
+        "ptDefinition": "conduta apropriada; fazendo a coisa certa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her appropriateness.",
+            "ptExample": "Todos notaram sua adequação"
+          }
+        ]
+      },
+      {
+        "word": "aptness",
+        "phonetics": "/ˈæptnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to behave in a certain way",
+        "ptDefinition": "uma disposição para se comportar de uma certa maneira",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aptness.",
+            "ptExample": "Todos notaram sua aptidão"
+          }
+        ]
+      },
+      {
+        "word": "arbitrariness",
+        "phonetics": "/ˈɑːr.bə.trer.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of acting unpredictably and more from whim or caprice than from reason or judgment",
+        "ptDefinition": "a característica de agir de forma imprevisível e mais por capricho ou capricho do que por razão ou julgamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her arbitrariness.",
+            "ptExample": "Todos notaram sua arbitrariedade"
+          }
+        ]
+      },
+      {
+        "word": "archness",
+        "phonetics": "/ˈɑrtʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inappropriate playfulness",
+        "ptDefinition": "brincadeira inadequada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her archness.",
+            "ptExample": "Todos notaram sua malícia"
+          }
+        ]
+      },
+      {
+        "word": "arduousness",
+        "phonetics": "/ˈɑrdʒuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme effortfulness",
+        "ptDefinition": "esforço extremo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her arduousness.",
+            "ptExample": "Todos notaram sua arduidade"
+          }
+        ]
+      },
+      {
+        "word": "aridness",
+        "phonetics": "/ˈɛrədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a deficiency of moisture (especially when resulting from a permanent absence of rainfall)",
+        "ptDefinition": "uma deficiência de umidade (especialmente quando resultante de uma ausência permanente de chuva)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aridness.",
+            "ptExample": "Todos notaram sua aridez"
+          }
+        ]
+      },
+      {
+        "word": "artfulness",
+        "phonetics": "/ˈɑːtf(ʊ)lnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being adroit in taking unfair advantage",
+        "ptDefinition": "a qualidade de ser hábil em tirar vantagem injusta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her artfulness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "articulateness",
+        "phonetics": "/ɑːrˈtɪk.jə.leɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being facile in speech and writing",
+        "ptDefinition": "a qualidade de ser fácil na fala e na escrita",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her articulateness.",
+            "ptExample": "Todos notaram sua articulação"
+          }
+        ]
+      },
+      {
+        "word": "artificialness",
+        "phonetics": "/ˌɑːr.təˈfɪʃ.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being artificial",
+        "ptDefinition": "o estado ou qualidade de ser artificial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her artificialness.",
+            "ptExample": "Todos notaram sua artificialidade"
+          }
+        ]
+      },
+      {
+        "word": "artiness",
+        "phonetics": "/ˈɑrtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being arty",
+        "ptDefinition": "o estado ou qualidade de ser artístico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her artiness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "artlessness",
+        "phonetics": "/ˈɑrtlʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of innocent naivete",
+        "ptDefinition": "a qualidade da ingenuidade inocente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her artlessness.",
+            "ptExample": "Todos notaram sua ingenuidade"
+          }
+        ]
+      },
+      {
+        "word": "ashiness",
+        "phonetics": "/ˈæʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ashy",
+        "ptDefinition": "o estado ou qualidade de ser cinza",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ashiness.",
+            "ptExample": "Todos notaram sua cinza"
+          }
+        ]
+      },
+      {
+        "word": "askewness",
+        "phonetics": "/əˈskjunəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being askew",
+        "ptDefinition": "o estado ou qualidade de ser torto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her askewness.",
+            "ptExample": "Todos notaram sua distorção"
+          }
+        ]
+      },
+      {
+        "word": "assaultiveness",
+        "phonetics": "/əˈsɔltɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being assaultive",
+        "ptDefinition": "o estado ou qualidade de ser agressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assaultiveness.",
+            "ptExample": "Todos notaram sua agressividade"
+          }
+        ]
+      },
+      {
+        "word": "assertiveness",
+        "phonetics": "/əˈsərtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "aggressive self-assurance; given to making bold assertions",
+        "ptDefinition": "autoconfiança agressiva; dado a fazer afirmações ousadas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assertiveness.",
+            "ptExample": "Todos notaram sua assertividade"
+          }
+        ]
+      },
+      {
+        "word": "assiduousness",
+        "phonetics": "/əˈsɪdwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "great and constant diligence and attention",
+        "ptDefinition": "grande e constante diligência e atenção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assiduousness.",
+            "ptExample": "Todos notaram sua assiduidade"
+          }
+        ]
+      },
+      {
+        "word": "assuredness",
+        "phonetics": "/əˈʃʊrdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "great coolness and composure under strain",
+        "ptDefinition": "grande frieza e compostura sob tensão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assuredness.",
+            "ptExample": "Todos notaram sua segurança"
+          }
+        ]
+      },
+      {
+        "word": "astuteness",
+        "phonetics": "/əˈstutnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intelligence manifested by being astute (as in business dealings)",
+        "ptDefinition": "inteligência manifestada por ser astuto (como em negociações comerciais)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her astuteness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "atrabiliousness",
+        "phonetics": "/ˌæt.rəˈbɪl.i.əs.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being atrabilious",
+        "ptDefinition": "o estado ou qualidade de ser atrabilioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her atrabiliousness.",
+            "ptExample": "Todos notaram sua atrabiliosidade"
+          }
+        ]
+      },
+      {
+        "word": "atrociousness",
+        "phonetics": "/əˈtroʊʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being shockingly cruel and inhumane",
+        "ptDefinition": "a qualidade de ser chocantemente cruel e desumano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her atrociousness.",
+            "ptExample": "Todos notaram sua atrocidade"
+          }
+        ]
+      },
+      {
+        "word": "attentiveness",
+        "phonetics": "/əˈtɛntɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "paying particular notice (as to children or helpless people)",
+        "ptDefinition": "prestar atenção especial (em relação a crianças ou pessoas indefesas)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her attentiveness.",
+            "ptExample": "Todos notaram sua atenção"
+          }
+        ]
+      },
+      {
+        "word": "attractiveness",
+        "phonetics": "/əˈtræk.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of arousing interest; being attractive or something that attracts",
+        "ptDefinition": "a qualidade de despertar interesse; ser atraente ou algo que atrai",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her attractiveness.",
+            "ptExample": "Todos notaram sua atratividade"
+          }
+        ]
+      },
+      {
+        "word": "audaciousness",
+        "phonetics": "/ɑˈdeɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fearless daring",
+        "ptDefinition": "ousadia destemida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her audaciousness.",
+            "ptExample": "Todos notaram sua audácia"
+          }
+        ]
+      },
+      {
+        "word": "augustness",
+        "phonetics": "/ˈɔː.ɡəstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being august",
+        "ptDefinition": "o estado ou qualidade de ser agosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her augustness.",
+            "ptExample": "Todos notaram sua augusta"
+          }
+        ]
+      },
+      {
+        "word": "auspiciousness",
+        "phonetics": "/ɑˈspɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the favorable quality of strongly indicating a successful result",
+        "ptDefinition": "a qualidade favorável de indicar fortemente um resultado bem-sucedido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her auspiciousness.",
+            "ptExample": "Todos notaram sua auspiciosidade"
+          }
+        ]
+      },
+      {
+        "word": "austereness",
+        "phonetics": "/ɔˈstɪrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme plainness",
+        "ptDefinition": "extrema simplicidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her austereness.",
+            "ptExample": "Todos notaram sua austeridade"
+          }
+        ]
+      },
+      {
+        "word": "availableness",
+        "phonetics": "/əˈveɪ.lə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being at hand when needed",
+        "ptDefinition": "a qualidade de estar disponível quando necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her availableness.",
+            "ptExample": "Todos notaram sua disponibilidade"
+          }
+        ]
+      },
+      {
+        "word": "avariciousness",
+        "phonetics": "/ʌvˌɛriːʌsˈiːniːzʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme greed for material wealth",
+        "ptDefinition": "extrema ganância por riqueza material",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her avariciousness.",
+            "ptExample": "Todos notaram sua avareza"
+          }
+        ]
+      },
+      {
+        "word": "averageness",
+        "phonetics": "/ˈæv.ɚ.ɪdʒnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being that is average; indicates normality but with connotations of mediocrity",
+        "ptDefinition": "o estado de ser que é médio; indica normalidade, mas com conotações de mediocridade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her averageness.",
+            "ptExample": "Todos notaram sua mediania"
+          }
+        ]
+      },
+      {
+        "word": "averseness",
+        "phonetics": "/əˈvərsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being averse",
+        "ptDefinition": "o estado ou qualidade de ser avesso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her averseness.",
+            "ptExample": "Todos notaram sua aversão"
+          }
+        ]
+      },
+      {
+        "word": "aversiveness",
+        "phonetics": "/əˈvərsəvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being aversive",
+        "ptDefinition": "o estado ou qualidade de ser aversivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aversiveness.",
+            "ptExample": "Todos notaram sua aversividade"
+          }
+        ]
+      },
+      {
+        "word": "avidness",
+        "phonetics": "/ˈævɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a positive feeling of wanting to push ahead with something",
+        "ptDefinition": "um sentimento positivo de querer avançar com algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her avidness.",
+            "ptExample": "Todos notaram sua avidez"
+          }
+        ]
+      },
+      {
+        "word": "awayness",
+        "phonetics": "/əˈweɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being elsewhere than in particular place",
+        "ptDefinition": "o estado de estar em outro lugar que não em um lugar específico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her awayness.",
+            "ptExample": "Todos notaram seu distanciamento"
+          }
+        ]
+      },
+      {
+        "word": "awesomeness",
+        "phonetics": "/ˈɔsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being awesome",
+        "ptDefinition": "o estado ou qualidade de ser incrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her awesomeness.",
+            "ptExample": "Todos notaram sua grandiosidade"
+          }
+        ]
+      },
+      {
+        "word": "awfulness",
+        "phonetics": "/ˈɑː.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quality of extreme unpleasantness",
+        "ptDefinition": "uma qualidade de extremo desagrado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her awfulness.",
+            "ptExample": "Todos notaram seu horror"
+          }
+        ]
+      },
+      {
+        "word": "awkwardness",
+        "phonetics": "/ˈɑː.kwɚdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unskillfulness resulting from a lack of training",
+        "ptDefinition": "inabilidade resultante da falta de treinamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her awkwardness.",
+            "ptExample": "Todos notaram seu constrangimento"
+          }
+        ]
+      },
+      {
+        "word": "abnormality",
+        "phonetics": "/ˌæbnɔːˈmælɪtɪ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an abnormal physical condition resulting from defective genes or developmental deficiencies",
+        "ptDefinition": "uma condição física anormal resultante de genes defeituosos ou deficiências de desenvolvimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abnormality.",
+            "ptExample": "Todos notaram sua anormalidade."
+          }
+        ]
+      },
+      {
+        "word": "absorbability",
+        "phonetics": "/əbˌsɔrb.əˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being absorbable",
+        "ptDefinition": "o estado ou qualidade de ser absorvível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her absorbability.",
+            "ptExample": "Todos notaram sua capacidade de absorção."
+          }
+        ]
+      },
+      {
+        "word": "absorptivity",
+        "phonetics": "/æbˌsɔrpˈtɪvə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(physics) the property of a body that determines the fraction of the incident radiation or sound flux absorbed or absorbable by the body",
+        "ptDefinition": "(física) a propriedade de um corpo que determina a fração da radiação incidente ou fluxo sonoro absorvido ou absorvível pelo corpo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her absorptivity.",
+            "ptExample": "Todos notaram sua absortividade."
+          }
+        ]
+      },
+      {
+        "word": "abstrusity",
+        "phonetics": "/əbˈstruː.sə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "wisdom that is recondite and abstruse and profound",
+        "ptDefinition": "sabedoria que é recôndita, abstrusa e profunda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her abstrusity.",
+            "ptExample": "Todos notaram sua obscuridade."
+          }
+        ]
+      },
+      {
+        "word": "absurdity",
+        "phonetics": "/əbˈsɜːd.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a message whose content is at variance with reason",
+        "ptDefinition": "uma mensagem cujo conteúdo está em desacordo com a razão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her absurdity.",
+            "ptExample": "Todos notaram seu absurdo."
+          }
+        ]
+      },
+      {
+        "word": "acceptability",
+        "phonetics": "/ˌækˌsɛp.təˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "satisfactoriness by virtue of conforming to approved standards",
+        "ptDefinition": "satisfação em virtude da conformidade com padrões aprovados",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acceptability.",
+            "ptExample": "Todos notaram sua aceitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "accessibility",
+        "phonetics": "/əkˌsɛs.əˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being at hand when needed",
+        "ptDefinition": "a qualidade de estar disponível quando necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her accessibility.",
+            "ptExample": "Todos notaram sua acessibilidade."
+          }
+        ]
+      },
+      {
+        "word": "acclivity",
+        "phonetics": "/əˈklɪv.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an upward slope or grade (as in a road)",
+        "ptDefinition": "uma inclinação ascendente ou declive (como em uma estrada)",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the acclivity.",
+            "ptExample": "Todo mundo falou sobre a subida."
+          }
+        ]
+      },
+      {
+        "word": "acerbity",
+        "phonetics": "/əˈsɜːbɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sharp bitterness",
+        "ptDefinition": "uma amargura aguda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acerbity.",
+            "ptExample": "Todos notaram sua aspereza."
+          }
+        ]
+      },
+      {
+        "word": "acidity",
+        "phonetics": "/əˈsɪd.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being acidic",
+        "ptDefinition": "a propriedade de ser ácido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acidity.",
+            "ptExample": "Todos notaram sua acidez."
+          }
+        ]
+      },
+      {
+        "word": "acridity",
+        "phonetics": "/ˈækrɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having an acrid smell",
+        "ptDefinition": "tendo um cheiro acre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acridity.",
+            "ptExample": "Todos notaram sua acidez."
+          }
+        ]
+      },
+      {
+        "word": "actability",
+        "phonetics": "/ˌæktʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being actable",
+        "ptDefinition": "o estado ou qualidade de ser acionável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her actability.",
+            "ptExample": "Todos notaram sua atuabilidade."
+          }
+        ]
+      },
+      {
+        "word": "actuality",
+        "phonetics": "/ˌæktʃuˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of actually existing objectively",
+        "ptDefinition": "o estado de realmente existir objetivamente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her actuality.",
+            "ptExample": "Todos notaram sua realidade."
+          }
+        ]
+      },
+      {
+        "word": "acuity",
+        "phonetics": "/əˈkjuːɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sharpness of vision; the visual ability to resolve fine detail (usually measured by a Snellen chart)",
+        "ptDefinition": "nitidez de visão; a capacidade visual de resolver detalhes finos (geralmente medido por um gráfico de Snellen)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her acuity.",
+            "ptExample": "Todos notaram sua acuidade."
+          }
+        ]
+      },
+      {
+        "word": "adaptability",
+        "phonetics": "/əˌdæptəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the ability to change (or be changed) to fit changed circumstances",
+        "ptDefinition": "a capacidade de mudar (ou ser mudado) para se adequar às novas circunstâncias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adaptability.",
+            "ptExample": "Todos notaram sua adaptabilidade."
+          }
+        ]
+      },
+      {
+        "word": "adaptivity",
+        "phonetics": "/ʌdˈæptʌpˌaɪt/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adaptiv",
+        "ptDefinition": "o estado ou qualidade de ser adaptativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adaptivity.",
+            "ptExample": "Todos notaram sua adaptabilidade."
+          }
+        ]
+      },
+      {
+        "word": "additivity",
+        "phonetics": "/ʌdˈɪtɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being additiv",
+        "ptDefinition": "o estado ou qualidade de ser aditivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her additivity.",
+            "ptExample": "Todos notaram sua aditividade."
+          }
+        ]
+      },
+      {
+        "word": "addressability",
+        "phonetics": "/æˈdrɛsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being addressable",
+        "ptDefinition": "o estado ou qualidade de ser endereçável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her addressability.",
+            "ptExample": "Todos notaram sua endereçabilidade."
+          }
+        ]
+      },
+      {
+        "word": "adiposity",
+        "phonetics": "/ˌædʌpˈɑzʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having the property of containing fat",
+        "ptDefinition": "tendo a propriedade de conter gordura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adiposity.",
+            "ptExample": "Todos notaram sua adiposidade."
+          }
+        ]
+      },
+      {
+        "word": "adjustability",
+        "phonetics": "/əˈdʒəstəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adjustable",
+        "ptDefinition": "o estado ou qualidade de ser ajustável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adjustability.",
+            "ptExample": "Todos notaram sua adaptabilidade."
+          }
+        ]
+      },
+      {
+        "word": "admirability",
+        "phonetics": "/ædmɪrəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "admirable excellence",
+        "ptDefinition": "excelência admirável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her admirability.",
+            "ptExample": "Todos notaram sua admirabilidade."
+          }
+        ]
+      },
+      {
+        "word": "admissibility",
+        "phonetics": "/ədˌmɪsəˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "acceptability by virtue of being admissible",
+        "ptDefinition": "aceitabilidade em virtude de ser admissível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her admissibility.",
+            "ptExample": "Todos notaram sua admissibilidade."
+          }
+        ]
+      },
+      {
+        "word": "adoptability",
+        "phonetics": "/əˈdɑptəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being adoptable",
+        "ptDefinition": "o estado ou qualidade de ser adotável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adoptability.",
+            "ptExample": "Todos notaram sua adotabilidade."
+          }
+        ]
+      },
+      {
+        "word": "adorability",
+        "phonetics": "/əˈdɔrəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme attractiveness",
+        "ptDefinition": "extrema atratividade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adorability.",
+            "ptExample": "Todos notaram sua adorabilidade."
+          }
+        ]
+      },
+      {
+        "word": "adversity",
+        "phonetics": "/ædˈvɜː.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of misfortune or affliction",
+        "ptDefinition": "um estado de infortúnio ou aflição",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her adversity.",
+            "ptExample": "Todos notaram sua adversidade."
+          }
+        ]
+      },
+      {
+        "word": "advisability",
+        "phonetics": "/ædˌvaɪz.əˈbɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being advisable",
+        "ptDefinition": "qualidade do que é aconselhável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her advisability.",
+            "ptExample": "Todos notaram sua conveniência."
+          }
+        ]
+      },
+      {
+        "word": "aeroelasticity",
+        "phonetics": "/ˌɛroʊsˌɛlʌtˈɛsɪtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being aeroelastic",
+        "ptDefinition": "o estado ou qualidade de ser aeroelástico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aeroelasticity.",
+            "ptExample": "Todos notaram sua aeroelasticidade."
+          }
+        ]
+      },
+      {
+        "word": "affability",
+        "phonetics": "/ˌæfəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to be friendly and approachable (easy to talk to)",
+        "ptDefinition": "disposição para ser amigável e acessível (fácil de conversar)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her affability.",
+            "ptExample": "Todos notaram sua afabilidade."
+          }
+        ]
+      },
+      {
+        "word": "affectability",
+        "phonetics": "/əfɛktəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being affectable",
+        "ptDefinition": "o estado ou qualidade de ser afetável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her affectability.",
+            "ptExample": "Todos notaram sua afetabilidade."
+          }
+        ]
+      },
+      {
+        "word": "affectivity",
+        "phonetics": "/ˌæfɛkˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being affectiv",
+        "ptDefinition": "o estado ou qualidade de ser afetivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her affectivity.",
+            "ptExample": "Todos notaram sua afetividade."
+          }
+        ]
+      },
+      {
+        "word": "affinity",
+        "phonetics": "/əˈfɪnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(immunology) the attraction between an antigen and an antibody",
+        "ptDefinition": "(imunologia) a atração entre um antígeno e um anticorpo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her affinity.",
+            "ptExample": "Todos notaram sua afinidade."
+          }
+        ]
+      },
+      {
+        "word": "affordability",
+        "phonetics": "/əˈfɔːr.də.bələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being affordable",
+        "ptDefinition": "o estado ou qualidade de ser acessível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her affordability.",
+            "ptExample": "Todos notaram sua acessibilidade."
+          }
+        ]
+      },
+      {
+        "word": "agglutinability",
+        "phonetics": "/ˌæɡlʌtʌnˈɪbʌltiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being agglutinable",
+        "ptDefinition": "o estado ou qualidade de ser aglutinável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her agglutinability.",
+            "ptExample": "Todos notaram sua aglutinabilidade."
+          }
+        ]
+      },
+      {
+        "word": "aggressivity",
+        "phonetics": "/əgrɛˈsɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being aggressiv",
+        "ptDefinition": "o estado ou qualidade de ser agressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aggressivity.",
+            "ptExample": "Todos notaram sua agressividade."
+          }
+        ]
+      },
+      {
+        "word": "agility",
+        "phonetics": "/əˈdʒɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the gracefulness of a person or animal that is quick and nimble",
+        "ptDefinition": "a graciosidade de uma pessoa ou animal que é rápida e ágil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her agility.",
+            "ptExample": "Todos notaram sua agilidade."
+          }
+        ]
+      },
+      {
+        "word": "agreeability",
+        "phonetics": "/əˈgriəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a temperamental disposition to be agreeable",
+        "ptDefinition": "uma disposição temperamental para ser agradável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her agreeability.",
+            "ptExample": "Todos notaram sua agradabilidade."
+          }
+        ]
+      },
+      {
+        "word": "alacrity",
+        "phonetics": "/əˈlakrᵻti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "liveliness and eagerness",
+        "ptDefinition": "vivacidade e ânsia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alacrity.",
+            "ptExample": "Todos notaram seu entusiasmo."
+          }
+        ]
+      },
+      {
+        "word": "algidity",
+        "phonetics": "/ældʒˈɪdʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "prostration characterized by cold and clammy skin and low blood pressure",
+        "ptDefinition": "prostração caracterizada por pele fria e úmida e pressão arterial baixa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her algidity.",
+            "ptExample": "Todos notaram sua algidez."
+          }
+        ]
+      },
+      {
+        "word": "alienability",
+        "phonetics": "/ˌæliːʌnˈæʃʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being alienable",
+        "ptDefinition": "o estado ou qualidade de ser alienável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alienability.",
+            "ptExample": "Todos notaram sua alienabilidade."
+          }
+        ]
+      },
+      {
+        "word": "alkalinity",
+        "phonetics": "/ˌælkəˈlɪnəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pH values above 7",
+        "ptDefinition": "valores de pH acima de 7",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alkalinity.",
+            "ptExample": "Todos notaram sua alcalinidade."
+          }
+        ]
+      },
+      {
+        "word": "allergenicity",
+        "phonetics": "/ˌælɝdʒʌnsˈɪtɪviː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being allergenic",
+        "ptDefinition": "o estado ou qualidade de ser alergênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her allergenicity.",
+            "ptExample": "Todos notaram sua alergenicidade."
+          }
+        ]
+      },
+      {
+        "word": "alterability",
+        "phonetics": "/ˌæltɝʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being alterable",
+        "ptDefinition": "qualidade do que é alterável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her alterability.",
+            "ptExample": "Todos notaram sua alterabilidade."
+          }
+        ]
+      },
+      {
+        "word": "ambidexterity",
+        "phonetics": "/ˌæmbɪktʌdrˈɪstɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being equally skillful with each hand",
+        "ptDefinition": "a propriedade de ser igualmente habilidoso com cada mão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ambidexterity.",
+            "ptExample": "Todos notaram sua ambidestria."
+          }
+        ]
+      },
+      {
+        "word": "ambiguity",
+        "phonetics": "/æm.bɪˈɡjuː.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an expression whose meaning cannot be determined from its context",
+        "ptDefinition": "uma expressão cujo significado não pode ser determinado a partir do seu contexto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ambiguity.",
+            "ptExample": "Todos notaram sua ambigüidade."
+          }
+        ]
+      },
+      {
+        "word": "ambisexuality",
+        "phonetics": "/æmbˌɪsɪkwʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ambisexual",
+        "ptDefinition": "o estado ou qualidade de ser ambissexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ambisexuality.",
+            "ptExample": "Todos notaram sua ambissexualidade."
+          }
+        ]
+      },
+      {
+        "word": "amenability",
+        "phonetics": "/əˈmɛnəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being cooperative",
+        "ptDefinition": "a característica de ser cooperativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amenability.",
+            "ptExample": "Todos notaram sua receptividade."
+          }
+        ]
+      },
+      {
+        "word": "amenity",
+        "phonetics": "/əˈmiːnəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pleasantness resulting from agreeable conditions",
+        "ptDefinition": "agradabilidade resultante de condições agradáveis",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amenity.",
+            "ptExample": "Todos notaram sua comodidade."
+          }
+        ]
+      },
+      {
+        "word": "amiability",
+        "phonetics": "/eɪ.mi.ʌˈbɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a cheerful and agreeable mood",
+        "ptDefinition": "um clima alegre e agradável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amiability.",
+            "ptExample": "Todos notaram sua amabilidade."
+          }
+        ]
+      },
+      {
+        "word": "amicability",
+        "phonetics": "/ˌæ.mɪ.kəˈbɪ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disinclination to quarrel",
+        "ptDefinition": "uma relutância em brigar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amicability.",
+            "ptExample": "Todos notaram sua amizade."
+          }
+        ]
+      },
+      {
+        "word": "aminity",
+        "phonetics": "/ɑˈminəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being amin",
+        "ptDefinition": "o estado ou qualidade de ser amin",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aminity.",
+            "ptExample": "Todos notaram sua intimidade."
+          }
+        ]
+      },
+      {
+        "word": "amity",
+        "phonetics": "/ˈæmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a cordial disposition",
+        "ptDefinition": "uma disposição cordial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amity.",
+            "ptExample": "Todos notaram sua amizade."
+          }
+        ]
+      },
+      {
+        "word": "amorality",
+        "phonetics": "/eɪˈmɔrələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being amoral",
+        "ptDefinition": "qualidade do que é amoral",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her amorality.",
+            "ptExample": "Todos notaram sua amoralidade."
+          }
+        ]
+      },
+      {
+        "word": "anality",
+        "phonetics": "/ˈeɪnələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being anal",
+        "ptDefinition": "o estado ou qualidade de ser anal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anality.",
+            "ptExample": "Todos notaram sua analidade."
+          }
+        ]
+      },
+      {
+        "word": "analyticity",
+        "phonetics": "/ˌænəlɪˈtɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being analytic",
+        "ptDefinition": "a propriedade de ser analítico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her analyticity.",
+            "ptExample": "Todos notaram sua analiticidade."
+          }
+        ]
+      },
+      {
+        "word": "analyzability",
+        "phonetics": "/ˈænəˌlaɪzəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being analyzable",
+        "ptDefinition": "o estado ou qualidade de ser analisável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her analyzability.",
+            "ptExample": "Todos notaram sua analisabilidade."
+          }
+        ]
+      },
+      {
+        "word": "anelasticity",
+        "phonetics": "/ˌænʌlʌstˈeɪtɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being anelastic",
+        "ptDefinition": "o estado ou qualidade de ser anelástico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anelasticity.",
+            "ptExample": "Todos notaram sua anelasticidade."
+          }
+        ]
+      },
+      {
+        "word": "anfractuosity",
+        "phonetics": "/ˌænfrˌæktʃuːsˈeɪʃiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being anfractuous",
+        "ptDefinition": "o estado ou qualidade de ser anfratuoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anfractuosity.",
+            "ptExample": "Todos notaram sua anfratuosidade."
+          }
+        ]
+      },
+      {
+        "word": "angularity",
+        "phonetics": "/ˈæŋgjələrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a shape having one or more sharp angles",
+        "ptDefinition": "uma forma com um ou mais ângulos agudos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her angularity.",
+            "ptExample": "Todos notaram sua angularidade."
+          }
+        ]
+      },
+      {
+        "word": "anility",
+        "phonetics": "/ˈen.iəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being any",
+        "ptDefinition": "o estado ou qualidade de ser qualquer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anility.",
+            "ptExample": "Todos notaram sua anilidade."
+          }
+        ]
+      },
+      {
+        "word": "animality",
+        "phonetics": "/ˈæn.ə.mələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical (or animal) side of a person as opposed to the spirit or intellect",
+        "ptDefinition": "o lado físico (ou animal) de uma pessoa em oposição ao espírito ou intelecto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her animality.",
+            "ptExample": "Todos notaram sua animalidade."
+          }
+        ]
+      },
+      {
+        "word": "animosity",
+        "phonetics": "/æn.ɪˈmɒs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of ill will arousing active hostility",
+        "ptDefinition": "um sentimento de má vontade que desperta hostilidade ativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her animosity.",
+            "ptExample": "Todos notaram sua animosidade."
+          }
+        ]
+      },
+      {
+        "word": "annuity",
+        "phonetics": "/əˈn(j)uɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "income from capital investment paid in a series of regular payments",
+        "ptDefinition": "rendimento de investimento de capital pago em uma série de pagamentos regulares",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the annuity.",
+            "ptExample": "Todo mundo falou sobre a anuidade."
+          }
+        ]
+      },
+      {
+        "word": "anonymity",
+        "phonetics": "/ænəˈnɪmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being anonymous",
+        "ptDefinition": "o estado de ser anônimo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anonymity.",
+            "ptExample": "Todos notaram seu anonimato."
+          }
+        ]
+      },
+      {
+        "word": "antiauthority",
+        "phonetics": "/ˌæntiːʌθˈɔrɪtiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "opposed to authority or authority figures",
+        "ptDefinition": "anti-autoridade; contrário à autoridade",
+        "examples": [
+          {
+            "enExample": "The antiauthority protest challenged the local rules.",
+            "ptExample": "O protesto contra a autoridade desafiou as regras locais."
+          }
+        ]
+      },
+      {
+        "word": "anticity",
+        "phonetics": "/ˈæntɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being antic",
+        "ptDefinition": "o estado ou qualidade de ser estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her anticity.",
+            "ptExample": "Todos notaram sua antipatia."
+          }
+        ]
+      },
+      {
+        "word": "antifertility",
+        "phonetics": "/ˌæntʌfˈɛtrʌltiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being antifertil",
+        "ptDefinition": "o estado ou qualidade de ser antifértil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her antifertility.",
+            "ptExample": "Todos notaram sua antifertilidade."
+          }
+        ]
+      },
+      {
+        "word": "antigenicity",
+        "phonetics": "/ˌæntʌdʒʌnˈɛstɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being antigenic",
+        "ptDefinition": "o estado ou qualidade de ser antigênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her antigenicity.",
+            "ptExample": "Todos notaram sua antigenicidade."
+          }
+        ]
+      },
+      {
+        "word": "antigravity",
+        "phonetics": "/ˌæn.tiˈɡræv.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a force or technology that works against gravity",
+        "ptDefinition": "antigravidade",
+        "examples": [
+          {
+            "enExample": "The science fiction film showed cars using antigravity.",
+            "ptExample": "O filme de ficção científica mostrava carros usando antigravidade."
+          }
+        ]
+      },
+      {
+        "word": "antiobesity",
+        "phonetics": "/ˌæntiːoʊbˈɪsʌtiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "intended to prevent or treat obesity",
+        "ptDefinition": "antiobesidade; contra a obesidade",
+        "examples": [
+          {
+            "enExample": "The government launched an antiobesity campaign in schools.",
+            "ptExample": "O governo lançou uma campanha contra a obesidade nas escolas."
+          }
+        ]
+      },
+      {
+        "word": "antiobscenity",
+        "phonetics": "/ˌæntiːʌʃˈɛnɪtiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "serving to counter obscenity",
+        "ptDefinition": "antiobscenidade; contra a obscenidade",
+        "examples": [
+          {
+            "enExample": "The antiobscenity law was debated in parliament.",
+            "ptExample": "A lei contra a obscenidade foi debatida no parlamento."
+          }
+        ]
+      },
+      {
+        "word": "antiquity",
+        "phonetics": "/ænˈtɪk.wɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the historic period preceding the Middle Ages in Europe",
+        "ptDefinition": "o período histórico anterior à Idade Média na Europa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her antiquity.",
+            "ptExample": "Todos notaram sua antiguidade."
+          }
+        ]
+      },
+      {
+        "word": "antirationality",
+        "phonetics": "/ˌæntɝʌzʌntˈeɪʃʌl/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being antirational",
+        "ptDefinition": "o estado ou qualidade de ser antirracional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her antirationality.",
+            "ptExample": "Todos notaram sua antirracionalidade."
+          }
+        ]
+      },
+      {
+        "word": "antisexuality",
+        "phonetics": "/ˌæntɪskwʌsˈɛntʃʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being antisexual",
+        "ptDefinition": "o estado ou qualidade de ser antissexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her antisexuality.",
+            "ptExample": "Todos notaram sua antissexualidade."
+          }
+        ]
+      },
+      {
+        "word": "antiuniversity",
+        "phonetics": "/ˌæntiːʌvˈɝʃʌnstiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "opposing a university or universities in general",
+        "ptDefinition": "antiuniversitário",
+        "examples": [
+          {
+            "enExample": "The antiuniversity protest blocked the main gate.",
+            "ptExample": "O protesto antiuniversitário bloqueou o portão principal."
+          }
+        ]
+      },
+      {
+        "word": "aperiodicity",
+        "phonetics": "/ˌæpɝʌdˌiːʌtˈɪsdiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being aperiodic",
+        "ptDefinition": "o estado ou qualidade de ser aperiódico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aperiodicity.",
+            "ptExample": "Todos notaram sua aperiodicidade."
+          }
+        ]
+      },
+      {
+        "word": "apostolicity",
+        "phonetics": "/əˌpɒstəˈlɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being apostolic",
+        "ptDefinition": "o estado ou qualidade de ser apostólico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her apostolicity.",
+            "ptExample": "Todos notaram sua apostolicidade."
+          }
+        ]
+      },
+      {
+        "word": "appealability",
+        "phonetics": "/əˈpiləbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being appealable",
+        "ptDefinition": "o estado ou qualidade de ser passível de recurso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her appealability.",
+            "ptExample": "Todos notaram sua atratividade."
+          }
+        ]
+      },
+      {
+        "word": "applicability",
+        "phonetics": "/əˈplɪk.ə.bələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "relevance by virtue of being applicable to the matter at hand",
+        "ptDefinition": "relevância em virtude de ser aplicável ao assunto em questão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her applicability.",
+            "ptExample": "Todos notaram sua aplicabilidade."
+          }
+        ]
+      },
+      {
+        "word": "approachability",
+        "phonetics": "/əˈproʊtʃəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the attribute of being easy to meet or deal with",
+        "ptDefinition": "o atributo de ser fácil de encontrar ou lidar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her approachability.",
+            "ptExample": "Todos notaram sua acessibilidade."
+          }
+        ]
+      },
+      {
+        "word": "apriority",
+        "phonetics": "/ʌpriːˈɔrʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of being known a priori",
+        "ptDefinition": "a qualidade ou estado de ser conhecido a priori",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her apriority.",
+            "ptExample": "Todos notaram sua prioridade."
+          }
+        ]
+      },
+      {
+        "word": "aquilinity",
+        "phonetics": "/ʌkwˈɪlʌnʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being aquilin",
+        "ptDefinition": "o estado ou qualidade de ser aquilino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aquilinity.",
+            "ptExample": "Todos notaram sua aquilinidade."
+          }
+        ]
+      },
+      {
+        "word": "arability",
+        "phonetics": "/ˈærəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of land that is appropriate for cultivation",
+        "ptDefinition": "a qualidade da terra apropriada para o cultivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her arability.",
+            "ptExample": "Todos notaram sua arabilidade."
+          }
+        ]
+      },
+      {
+        "word": "aridity",
+        "phonetics": "/ɚˈɪd.əti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of yielding nothing of value",
+        "ptDefinition": "qualidade de não produzir nada de valor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aridity.",
+            "ptExample": "Todos notaram sua aridez."
+          }
+        ]
+      },
+      {
+        "word": "aromaticity",
+        "phonetics": "/ˌɛrəˈmætɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being aromatic",
+        "ptDefinition": "o estado ou qualidade de ser aromático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her aromaticity.",
+            "ptExample": "Todos notaram sua aromatização."
+          }
+        ]
+      },
+      {
+        "word": "artificiality",
+        "phonetics": "/ˌɑː.tɪˌfɪʃ.iˈæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being produced by people and not occurring naturally",
+        "ptDefinition": "a qualidade de ser produzido por pessoas e não ocorrer naturalmente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her artificiality.",
+            "ptExample": "Todos notaram sua artificialidade."
+          }
+        ]
+      },
+      {
+        "word": "asexuality",
+        "phonetics": "/ˌeɪ.sɛk.ʃuːˈæ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having no evident sex or sex organs",
+        "ptDefinition": "não ter sexo ou órgãos sexuais evidentes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her asexuality.",
+            "ptExample": "Todos notaram sua assexualidade."
+          }
+        ]
+      },
+      {
+        "word": "asininity",
+        "phonetics": "/ʌsˈɪnʌntiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being asinine; stupidity combined with stubbornness",
+        "ptDefinition": "a qualidade de ser estúpido; estupidez combinada com teimosia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her asininity.",
+            "ptExample": "Todos notaram sua estupidez."
+          }
+        ]
+      },
+      {
+        "word": "asperity",
+        "phonetics": "/əˈspɛrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "something hard to endure",
+        "ptDefinition": "algo difícil de suportar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her asperity.",
+            "ptExample": "Todos notaram sua aspereza."
+          }
+        ]
+      },
+      {
+        "word": "assiduity",
+        "phonetics": "/ˌæs.ɪˈdjuː.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "great and constant diligence and attention",
+        "ptDefinition": "grande e constante diligência e atenção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assiduity.",
+            "ptExample": "Todos notaram sua assiduidade."
+          }
+        ]
+      },
+      {
+        "word": "assignability",
+        "phonetics": "/ʌsˌɪɡnʌbˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being assignable",
+        "ptDefinition": "o estado ou qualidade de ser atribuível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assignability.",
+            "ptExample": "Todos notaram sua atribuibilidade."
+          }
+        ]
+      },
+      {
+        "word": "assimilability",
+        "phonetics": "/ʌsˌɪzʌmʌlˈaɪtʌbiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being assimilable",
+        "ptDefinition": "o estado ou qualidade de ser assimilável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assimilability.",
+            "ptExample": "Todos notaram sua assimilabilidade."
+          }
+        ]
+      },
+      {
+        "word": "associativity",
+        "phonetics": "/ʌsˌoʊsiːʌtˈeɪʃʌpiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being associativ",
+        "ptDefinition": "o estado ou qualidade de ser associativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her associativity.",
+            "ptExample": "Todos notaram sua associatividade."
+          }
+        ]
+      },
+      {
+        "word": "assumability",
+        "phonetics": "/ʌswˌɑmʌbʌtˈɪliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being assumable",
+        "ptDefinition": "o estado ou qualidade de ser assumivel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her assumability.",
+            "ptExample": "Todos notaram sua presunção."
+          }
+        ]
+      },
+      {
+        "word": "atonality",
+        "phonetics": "/eɪˈtoʊnələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the absence of a key; alternative to the diatonic system",
+        "ptDefinition": "a ausência de chave; alternativa ao sistema diatônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her atonality.",
+            "ptExample": "Todos notaram sua atonalidade."
+          }
+        ]
+      },
+      {
+        "word": "attainability",
+        "phonetics": "/əˈteɪnəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being achievable",
+        "ptDefinition": "o estado de ser alcançável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her attainability.",
+            "ptExample": "Todos notaram sua acessibilidade."
+          }
+        ]
+      },
+      {
+        "word": "atypicality",
+        "phonetics": "/ˌeɪˈtɪpɪkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "any state that is not typical",
+        "ptDefinition": "qualquer estado que não seja típico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her atypicality.",
+            "ptExample": "Todos notaram sua atipicidade."
+          }
+        ]
+      },
+      {
+        "word": "audacity",
+        "phonetics": "/ɔːˈdæs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fearless daring",
+        "ptDefinition": "ousadia destemida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her audacity.",
+            "ptExample": "Todos notaram sua audácia."
+          }
+        ]
+      },
+      {
+        "word": "audibility",
+        "phonetics": "/ˈɑdəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "quality or fact or degree of being audible or perceptible by the ear",
+        "ptDefinition": "qualidade ou fato ou grau de ser audível ou perceptível pelo ouvido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her audibility.",
+            "ptExample": "Todos notaram sua audibilidade."
+          }
+        ]
+      },
+      {
+        "word": "austerity",
+        "phonetics": "/ɔˈstɛrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of great self-denial (especially refraining from worldly pleasures)",
+        "ptDefinition": "a característica de grande abnegação (especialmente abstenção dos prazeres mundanos)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her austerity.",
+            "ptExample": "Todos notaram sua austeridade."
+          }
+        ]
+      },
+      {
+        "word": "authenticity",
+        "phonetics": "/ɑθɛnˈtɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "undisputed credibility",
+        "ptDefinition": "credibilidade indiscutível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her authenticity.",
+            "ptExample": "Todos notaram sua autenticidade."
+          }
+        ]
+      },
+      {
+        "word": "autoimmunity",
+        "phonetics": "/ˌɔː.təʊ.ɪˈmjuː.nɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "production of antibodies against the tissues of your own body; produces autoimmune disease or hypersensitivity reactions",
+        "ptDefinition": "produção de anticorpos contra os tecidos do seu próprio corpo; produz doenças autoimunes ou reações de hipersensibilidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her autoimmunity.",
+            "ptExample": "Todos notaram sua autoimunidade."
+          }
+        ]
+      },
+      {
+        "word": "automaticity",
+        "phonetics": "/ˌɔːtəʊməˈtɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being automatic",
+        "ptDefinition": "o estado ou qualidade de ser automático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her automaticity.",
+            "ptExample": "Todos notaram sua automaticidade."
+          }
+        ]
+      },
+      {
+        "word": "automobility",
+        "phonetics": "/ˌɔtʌmoʊbˈɪtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being automobil",
+        "ptDefinition": "o estado ou qualidade de ser automóvel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her automobility.",
+            "ptExample": "Todos notaram sua automobilidade."
+          }
+        ]
+      },
+      {
+        "word": "avascularity",
+        "phonetics": "/ˌævʌskˌɑlɝˈɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being avascular",
+        "ptDefinition": "o estado ou qualidade de ser avascular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her avascularity.",
+            "ptExample": "Todos notaram sua avascularidade."
+          }
+        ]
+      },
+      {
+        "word": "avidity",
+        "phonetics": "/əˈvɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a positive feeling of wanting to push ahead with something",
+        "ptDefinition": "um sentimento positivo de querer avançar com algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her avidity.",
+            "ptExample": "Todos notaram sua avidez."
+          }
+        ]
+      },
+      {
+        "word": "avuncularity",
+        "phonetics": "/əˈvəŋkjələrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being avuncular",
+        "ptDefinition": "o estado ou qualidade de ser avuncular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her avuncularity.",
+            "ptExample": "Todos notaram sua avuncularidade."
+          }
+        ]
+      },
+      {
+        "word": "axiality",
+        "phonetics": "/ˈæksiələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being axial",
+        "ptDefinition": "o estado ou qualidade de ser axial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her axiality.",
+            "ptExample": "Todos notaram sua axialidade."
           }
         ]
       }

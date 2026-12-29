@@ -129,7 +129,9 @@ const getSectionBlocks = (
 
 const sectionHasListenContent = (section: AudiobookSection) =>
   getSectionBlocks(section).length > 0 ||
-  Boolean(section.r2 || section.r2Audio);
+  Boolean(
+    section.r2 || section.r2Audio || (section.sentences?.length ?? 0) > 0,
+  );
 
 const getSectionNarration = (section: AudiobookSection) =>
   getSectionBlocks(section)
@@ -180,7 +182,7 @@ export default function ListeningBookPage() {
   const audiobookSections: readonly AudiobookSection[] = audiobook.sections;
   // No livro de preview, o áudio fica aberto em todas as seções para o aluno poder testar sem login.
   const audioLocked = !isAuthenticated && !isPreview;
-  // Player único acima das pílulas: toca a fala corrida de cada seção em sequência (prose.mp3 nas páginas com frases, o MP3 da seção nas demais), sem parar entre uma página e a seguinte. Seções sem narração, como o Retell, ficam de fora.
+  // Player único acima das pílulas: toca a fala corrida de cada seção em sequência (os clipes rápidos das frases nas páginas com frases, o MP3 da seção nas demais), sem parar entre uma página e a seguinte. Seções sem narração, como o Retell, ficam de fora.
   const wholeBookPlaylist = audiobookSections.flatMap((section) => {
     if (section.retell) return [];
     const sectionSentences = section.sentences ?? [];
@@ -246,14 +248,15 @@ export default function ListeningBookPage() {
     const sentences = section.sentences ?? [];
     // A fala corrida (prose) junta os clipes rápidos das frases em sequência;
     // seções sem frases usam o MP3 próprio da seção.
-    const audioSources = section.r2Audio
-      ? sentences.length > 0
+    const audioSources =
+      sentences.length > 0
         ? sentences.map((sentence) => ({
             src: sentence.audio,
             fallbackText: sentence.text,
           }))
-        : [section.r2Audio]
-      : [];
+        : section.r2Audio
+          ? [section.r2Audio]
+          : [];
 
     const hasListen = sectionHasListenContent(section);
     const isSummaryOrIntroduction =

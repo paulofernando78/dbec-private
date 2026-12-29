@@ -1040,18 +1040,6 @@
         ]
       },
       {
-        "word": "it looks like",
-        "enDefinition": "It’s likely that.",
-        "partOfSpeech": "phrase",
-        "ptDefinition": "parece que",
-        "examples": [
-          {
-            "enExample": "It looks like it’s going to rain.",
-            "ptExample": "Parece que vai chover."
-          }
-        ]
-      },
-      {
         "word": "in good spirits",
         "enDefinition": "Happy; in a good mood.",
         "partOfSpeech": "adjective",
@@ -5445,6 +5433,4967 @@
           }
         ],
         "seeAlso": ["eye", "inflammation", "uveitis", "pain"]
+      },
+      {
+        "word": "insightful",
+        "phonetics": "/ɪnˈsaɪt.f(ə)l/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having or showing deep understanding",
+        "ptDefinition": "perspicaz; esclarecedor",
+        "examples": [
+          {
+            "enExample": "The teacher gave insightful feedback on the essay.",
+            "ptExample": "A professora deu um feedback esclarecedor sobre a redação."
+          }
+        ]
+      },
+      {
+        "word": "ireful",
+        "phonetics": "/ˈaɪrfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of anger",
+        "ptDefinition": "irado; colérico",
+        "examples": [
+          {
+            "enExample": "The ireful customer demanded to see the manager.",
+            "ptExample": "O cliente irado exigiu falar com o gerente."
+          }
+        ]
+      },
+      {
+        "word": "iciness",
+        "phonetics": "/ˈaɪsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "coldness due to a cold environment",
+        "ptDefinition": "frieza devido a um ambiente frio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her iciness.",
+            "ptExample": "Todos notaram sua frieza"
+          }
+        ]
+      },
+      {
+        "word": "ickiness",
+        "phonetics": "/ˈɪkʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being icky",
+        "ptDefinition": "o estado ou qualidade de ser nojento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ickiness.",
+            "ptExample": "Todos notaram sua nojeira"
+          }
+        ]
+      },
+      {
+        "word": "identicalness",
+        "phonetics": "/aɪˈden.tɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "exact sameness",
+        "ptDefinition": "semelhança exata",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her identicalness.",
+            "ptExample": "Todos notaram sua identidade"
+          }
+        ]
+      },
+      {
+        "word": "idiomaticness",
+        "phonetics": "/ˌɪdiəˈmætɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being idiomatic",
+        "ptDefinition": "o estado ou qualidade de ser idiomático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her idiomaticness.",
+            "ptExample": "Todos notaram sua linguagem idiomática"
+          }
+        ]
+      },
+      {
+        "word": "idleness",
+        "phonetics": "/ˈaɪdəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having no employment",
+        "ptDefinition": "não ter emprego",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her idleness.",
+            "ptExample": "Todos notaram sua ociosidade"
+          }
+        ]
+      },
+      {
+        "word": "idolatrousness",
+        "phonetics": "/aɪˈdɑlətrəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being idolatrous",
+        "ptDefinition": "o estado ou qualidade de ser idólatra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her idolatrousness.",
+            "ptExample": "Todos notaram sua idolatria"
+          }
+        ]
+      },
+      {
+        "word": "iffiness",
+        "phonetics": "/ˈɪfinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being iffy",
+        "ptDefinition": "o estado ou qualidade de ser duvidoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her iffiness.",
+            "ptExample": "Todos notaram sua insegurança"
+          }
+        ]
+      },
+      {
+        "word": "ignobleness",
+        "phonetics": "/ˌɪgˈnoʊbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ignoble",
+        "ptDefinition": "qualidade do que é ignóbil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ignobleness.",
+            "ptExample": "Todos notaram sua ignóbil"
+          }
+        ]
+      },
+      {
+        "word": "ignominiousness",
+        "phonetics": "/ˌɪgnəˈmɪniəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unworthiness meriting public disgrace and dishonor",
+        "ptDefinition": "indignidade merecendo desgraça pública e desonra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ignominiousness.",
+            "ptExample": "Todos notaram sua ignomínia"
+          }
+        ]
+      },
+      {
+        "word": "ignorantness",
+        "phonetics": "/ˈɪgnərəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "ignorance (especially of orthodox beliefs)",
+        "ptDefinition": "ignorância (especialmente de crenças ortodoxas)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ignorantness.",
+            "ptExample": "Todos notaram sua ignorância"
+          }
+        ]
+      },
+      {
+        "word": "illiberalness",
+        "phonetics": "/ɪlˈɪbɝʌlʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being illiberal",
+        "ptDefinition": "o estado ou qualidade de ser iliberal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illiberalness.",
+            "ptExample": "Todos notaram sua falta de liberalidade"
+          }
+        ]
+      },
+      {
+        "word": "illicitness",
+        "phonetics": "/ˌɪˈlɪsətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not conforming strictly to law",
+        "ptDefinition": "a qualidade de não se conformar estritamente com a lei",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illicitness.",
+            "ptExample": "Todos notaram sua ilicitude"
+          }
+        ]
+      },
+      {
+        "word": "illimitableness",
+        "phonetics": "/ɪlˈɪmʌtʌnʌsliːz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being illimitable",
+        "ptDefinition": "o estado ou qualidade de ser ilimitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illimitableness.",
+            "ptExample": "Todos notaram sua ilimitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "illiterateness",
+        "phonetics": "/ˌɪˈlɪtərətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being illiterate",
+        "ptDefinition": "o estado ou qualidade de ser analfabeto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illiterateness.",
+            "ptExample": "Todos notaram seu analfabetismo"
+          }
+        ]
+      },
+      {
+        "word": "illogicalness",
+        "phonetics": "/ˌɪˈlɑdʒɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "invalid or incorrect reasoning",
+        "ptDefinition": "raciocínio inválido ou incorreto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illogicalness.",
+            "ptExample": "Todos notaram sua falta de lógica"
+          }
+        ]
+      },
+      {
+        "word": "illusiveness",
+        "phonetics": "/ˌɪˈlusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being illusive",
+        "ptDefinition": "o estado ou qualidade de ser ilusório",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illusiveness.",
+            "ptExample": "Todos notaram sua ilusão"
+          }
+        ]
+      },
+      {
+        "word": "illusoriness",
+        "phonetics": "/ˌɪˈlusərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being illusory",
+        "ptDefinition": "o estado ou qualidade de ser ilusório",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illusoriness.",
+            "ptExample": "Todos notaram sua ilusão"
+          }
+        ]
+      },
+      {
+        "word": "illustriousness",
+        "phonetics": "/ˌɪˈləstriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by something or someone of outstanding importance or eminence",
+        "ptDefinition": "a propriedade possuída por algo ou alguém de notável importância ou eminência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illustriousness.",
+            "ptExample": "Todos notaram sua ilustreza"
+          }
+        ]
+      },
+      {
+        "word": "imaginableness",
+        "phonetics": "/ˌɪˈmædʒənəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being imaginable",
+        "ptDefinition": "o estado ou qualidade de ser imaginável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imaginableness.",
+            "ptExample": "Todos notaram sua imaginação"
+          }
+        ]
+      },
+      {
+        "word": "imaginariness",
+        "phonetics": "/ɪˈmædʒ.ə.ner.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being imaginary",
+        "ptDefinition": "o estado ou qualidade de ser imaginário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imaginariness.",
+            "ptExample": "Todos notaram sua imaginação"
+          }
+        ]
+      },
+      {
+        "word": "imaginativeness",
+        "phonetics": "/ˌɪˈmædʒənətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the formation of a mental image of something that is not perceived as real and is not present to the senses",
+        "ptDefinition": "a formação de uma imagem mental de algo que não é percebido como real e não está presente aos sentidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imaginativeness.",
+            "ptExample": "Todos notaram sua imaginação"
+          }
+        ]
+      },
+      {
+        "word": "imitativeness",
+        "phonetics": "/ˈɪməˌteɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being imitative",
+        "ptDefinition": "o estado ou qualidade de ser imitativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imitativeness.",
+            "ptExample": "Todos notaram sua imitatividade"
+          }
+        ]
+      },
+      {
+        "word": "immediateness",
+        "phonetics": "/ɪˈmiː.di.ətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quickness of action or occurrence",
+        "ptDefinition": "a rapidez da ação ou ocorrência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immediateness.",
+            "ptExample": "Todos notaram sua imediatez"
+          }
+        ]
+      },
+      {
+        "word": "immenseness",
+        "phonetics": "/ɪˈmensnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unusual largeness in size or extent or number",
+        "ptDefinition": "grandeza incomum em tamanho, extensão ou número",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immenseness.",
+            "ptExample": "Todos notaram sua imensidão"
+          }
+        ]
+      },
+      {
+        "word": "immoderateness",
+        "phonetics": "/ˌɪmoʊdɝˈeɪntʌst/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being excessive and lacking in moderation",
+        "ptDefinition": "qualidade do que é excessivo e carente de moderação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immoderateness.",
+            "ptExample": "Todos notaram seu imoderado"
+          }
+        ]
+      },
+      {
+        "word": "immovableness",
+        "phonetics": "/ˌɪˈmuvəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "not capable of being moved or rearranged",
+        "ptDefinition": "não é capaz de ser movido ou reorganizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immovableness.",
+            "ptExample": "Todos notaram sua imobilidade"
+          }
+        ]
+      },
+      {
+        "word": "immutableness",
+        "phonetics": "/ˌɪmˈjutəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being incapable of mutation",
+        "ptDefinition": "a qualidade de ser incapaz de mutação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immutableness.",
+            "ptExample": "Todos notaram sua imutabilidade"
+          }
+        ]
+      },
+      {
+        "word": "impassableness",
+        "phonetics": "/ˌɪmˈpæsəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impassable",
+        "ptDefinition": "o estado ou qualidade de ser intransitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impassableness.",
+            "ptExample": "Todos notaram sua impassibilidade"
+          }
+        ]
+      },
+      {
+        "word": "impassiveness",
+        "phonetics": "/ˌɪmˈpæsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "apathy demonstrated by an absence of emotional reactions",
+        "ptDefinition": "apatia demonstrada por ausência de reações emocionais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impassiveness.",
+            "ptExample": "Todos notaram sua impassibilidade"
+          }
+        ]
+      },
+      {
+        "word": "impecuniousness",
+        "phonetics": "/ɪmpˈɛkʃʌnˌaɪzʌns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of lacking money",
+        "ptDefinition": "um estado de falta de dinheiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impecuniousness.",
+            "ptExample": "Todos notaram sua falta de dinheiro"
+          }
+        ]
+      },
+      {
+        "word": "imperativeness",
+        "phonetics": "/ˌɪmˈpɛrətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of demanding notice or attention",
+        "ptDefinition": "o estado de exigir aviso ou atenção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imperativeness.",
+            "ptExample": "Todos notaram sua imperatividade"
+          }
+        ]
+      },
+      {
+        "word": "imperfectness",
+        "phonetics": "/ˌɪmˈpərfɪktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or an instance of being imperfect",
+        "ptDefinition": "o estado ou uma instância de ser imperfeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imperfectness.",
+            "ptExample": "Todos notaram sua imperfeição"
+          }
+        ]
+      },
+      {
+        "word": "imperiousness",
+        "phonetics": "/ˌɪmˈpɪriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being imperious and overbearing",
+        "ptDefinition": "a característica de ser imperioso e autoritário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imperiousness.",
+            "ptExample": "Todos notaram sua arrogância"
+          }
+        ]
+      },
+      {
+        "word": "imperviousness",
+        "phonetics": "/ˌɪmˈpərviəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being impenetrable (by people or light or missiles etc.)",
+        "ptDefinition": "a qualidade de ser impenetrável (por pessoas, luz ou mísseis, etc.)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imperviousness.",
+            "ptExample": "Todos notaram sua impermeabilidade"
+          }
+        ]
+      },
+      {
+        "word": "impetuousness",
+        "phonetics": "/ˌɪmˈpɛtʃwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "rash impulsiveness",
+        "ptDefinition": "impulsividade precipitada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impetuousness.",
+            "ptExample": "Todos notaram sua impetuosidade"
+          }
+        ]
+      },
+      {
+        "word": "impishness",
+        "phonetics": "/ˈɪmpɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of behaving like an imp",
+        "ptDefinition": "a característica de se comportar como um diabrete",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impishness.",
+            "ptExample": "Todos notaram sua travessura"
+          }
+        ]
+      },
+      {
+        "word": "implicativeness",
+        "phonetics": "/ɪmplˈɪktʌvʌnts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being implicative",
+        "ptDefinition": "o estado ou qualidade de ser implicativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her implicativeness.",
+            "ptExample": "Todos notaram sua implicatividade"
+          }
+        ]
+      },
+      {
+        "word": "implicitness",
+        "phonetics": "/ˌɪmˈplɪsətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inexplicitness as a consequence of being implied or indirect",
+        "ptDefinition": "inexplicidade como consequência de ser implícito ou indireto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her implicitness.",
+            "ptExample": "Todos notaram sua implicância"
+          }
+        ]
+      },
+      {
+        "word": "impoliteness",
+        "phonetics": "/ˌɪmpəˈlaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a discourteous manner that ignores accepted social usage",
+        "ptDefinition": "uma maneira descortês que ignora o uso social aceito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impoliteness.",
+            "ptExample": "Todos notaram sua indelicadeza"
+          }
+        ]
+      },
+      {
+        "word": "importunateness",
+        "phonetics": "/ɪmpˌɔrtˈuːntʌns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being importunate",
+        "ptDefinition": "o estado ou qualidade de ser importuno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her importunateness.",
+            "ptExample": "Todos notaram sua importunação"
+          }
+        ]
+      },
+      {
+        "word": "impossibleness",
+        "phonetics": "/ɪmˈpɑː.sə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "incapability of existing or occurring",
+        "ptDefinition": "incapacidade de existir ou ocorrer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impossibleness.",
+            "ptExample": "Todos notaram sua impossibilidade"
+          }
+        ]
+      },
+      {
+        "word": "impreciseness",
+        "phonetics": "/ˈɪmprəˌsaɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking precision",
+        "ptDefinition": "a qualidade de falta de precisão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impreciseness.",
+            "ptExample": "Todos notaram sua imprecisão"
+          }
+        ]
+      },
+      {
+        "word": "impregnableness",
+        "phonetics": "/ˌɪmˈprɛgnəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impregnable",
+        "ptDefinition": "o estado ou qualidade de ser inexpugnável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impregnableness.",
+            "ptExample": "Todos notaram sua inexpugnabilidade"
+          }
+        ]
+      },
+      {
+        "word": "impressiveness",
+        "phonetics": "/ɪmˈpres.ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "splendid or imposing in size or appearance",
+        "ptDefinition": "esplêndido ou imponente em tamanho ou aparência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impressiveness.",
+            "ptExample": "Todos notaram sua imponência"
+          }
+        ]
+      },
+      {
+        "word": "improperness",
+        "phonetics": "/ˌɪmˈprɑpərnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an improper demeanor",
+        "ptDefinition": "um comportamento impróprio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her improperness.",
+            "ptExample": "Todos notaram sua impropriedade"
+          }
+        ]
+      },
+      {
+        "word": "impulsiveness",
+        "phonetics": "/ˌɪmˈpəlsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of acting suddenly on impulse without reflection",
+        "ptDefinition": "a característica de agir repentinamente por impulso, sem reflexão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impulsiveness.",
+            "ptExample": "Todos notaram sua impulsividade"
+          }
+        ]
+      },
+      {
+        "word": "impureness",
+        "phonetics": "/ˌɪmˈpjʊrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being impure",
+        "ptDefinition": "a condição de ser impuro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impureness.",
+            "ptExample": "Todos notaram sua impureza"
+          }
+        ]
+      },
+      {
+        "word": "inadequateness",
+        "phonetics": "/ɪˈnæd.ə.kwətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unsatisfactoriness by virtue of being inadequate",
+        "ptDefinition": "insatisfação em virtude de ser inadequado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inadequateness.",
+            "ptExample": "Todos notaram sua inadequação"
+          }
+        ]
+      },
+      {
+        "word": "inalterableness",
+        "phonetics": "/ɪnˈæltɝʌbʌns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inalterable",
+        "ptDefinition": "o estado ou qualidade de ser inalterável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inalterableness.",
+            "ptExample": "Todos notaram sua inalterabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inaneness",
+        "phonetics": "/ˌɪˈneɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inane",
+        "ptDefinition": "o estado ou qualidade de ser fútil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inaneness.",
+            "ptExample": "Todos notaram sua futilidade"
+          }
+        ]
+      },
+      {
+        "word": "inanimateness",
+        "phonetics": "/ˌɪˈnænəmətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "not having life",
+        "ptDefinition": "não ter vida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inanimateness.",
+            "ptExample": "Todos notaram sua inanimação"
+          }
+        ]
+      },
+      {
+        "word": "inappositeness",
+        "phonetics": "/ɪnˈapəzɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inappropriateness",
+        "ptDefinition": "inadequação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inappositeness.",
+            "ptExample": "Todos notaram sua inadequação"
+          }
+        ]
+      },
+      {
+        "word": "inaptness",
+        "phonetics": "/ɪnˈæptnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inappropriateness",
+        "ptDefinition": "inadequação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inaptness.",
+            "ptExample": "Todos notaram sua inaptidão"
+          }
+        ]
+      },
+      {
+        "word": "inattentiveness",
+        "phonetics": "/ˌɪnəˈtɛntɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of attentiveness (as to children or helpless people)",
+        "ptDefinition": "falta de atenção (em relação a crianças ou pessoas indefesas)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inattentiveness.",
+            "ptExample": "Todos notaram sua desatenção"
+          }
+        ]
+      },
+      {
+        "word": "incapableness",
+        "phonetics": "/ˌɪnˈkeɪpəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of potential for development",
+        "ptDefinition": "falta de potencial de desenvolvimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incapableness.",
+            "ptExample": "Todos notaram sua incapacidade"
+          }
+        ]
+      },
+      {
+        "word": "incautiousness",
+        "phonetics": "/ɪnkˈaʊtiːʌsnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of forgetting or ignoring possible danger",
+        "ptDefinition": "a característica de esquecer ou ignorar um possível perigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incautiousness.",
+            "ptExample": "Todos notaram sua imprudência"
+          }
+        ]
+      },
+      {
+        "word": "incestuousness",
+        "phonetics": "/ˌɪnˈsɛstʃwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being incestuous",
+        "ptDefinition": "o estado ou qualidade de ser incestuoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incestuousness.",
+            "ptExample": "Todos notaram sua incestuosidade"
+          }
+        ]
+      },
+      {
+        "word": "inchoateness",
+        "phonetics": "/ˈɪntʃoʊʌntsˌiːz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inchoate",
+        "ptDefinition": "o estado ou qualidade de ser incipiente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inchoateness.",
+            "ptExample": "Todos notaram sua incoerência"
+          }
+        ]
+      },
+      {
+        "word": "incisiveness",
+        "phonetics": "/ˌɪnˈsaɪsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "keenness and forcefulness of thought or expression or intellect",
+        "ptDefinition": "agudeza e força de pensamento ou expressão ou intelecto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incisiveness.",
+            "ptExample": "Todos notaram sua incisividade"
+          }
+        ]
+      },
+      {
+        "word": "inclusiveness",
+        "phonetics": "/ˌɪnˈklusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inclusive",
+        "ptDefinition": "o estado ou qualidade de ser inclusivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inclusiveness.",
+            "ptExample": "Todos notaram sua inclusão"
+          }
+        ]
+      },
+      {
+        "word": "incompleteness",
+        "phonetics": "/ˌɪnkəmˈplitnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being crude and incomplete and imperfect",
+        "ptDefinition": "o estado de ser bruto, incompleto e imperfeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incompleteness.",
+            "ptExample": "Todos notaram sua incompletude"
+          }
+        ]
+      },
+      {
+        "word": "incongruousness",
+        "phonetics": "/ˌɪŋˈkɔŋruəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of disagreeing; being unsuitable and inappropriate",
+        "ptDefinition": "a qualidade de discordar; sendo inadequado e inapropriado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incongruousness.",
+            "ptExample": "Todos notaram sua incongruência"
+          }
+        ]
+      },
+      {
+        "word": "incorrectness",
+        "phonetics": "/ˌɪn.kəˈrektnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of conformity to social expectations",
+        "ptDefinition": "falta de conformidade com as expectativas sociais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incorrectness.",
+            "ptExample": "Todos notaram sua incorreção"
+          }
+        ]
+      },
+      {
+        "word": "incorruptness",
+        "phonetics": "/ɪnkˈɔrpʌnts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "characterized by integrity or probity",
+        "ptDefinition": "caracterizado pela integridade ou probidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incorruptness.",
+            "ptExample": "Todos notaram sua incorrupção"
+          }
+        ]
+      },
+      {
+        "word": "incredibleness",
+        "phonetics": "/ɪnˈkred.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being incredible",
+        "ptDefinition": "a qualidade de ser incrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incredibleness.",
+            "ptExample": "Todos notaram sua incredulidade"
+          }
+        ]
+      },
+      {
+        "word": "incuriousness",
+        "phonetics": "/ɪnkjˈʊriːʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being incurious",
+        "ptDefinition": "o estado ou qualidade de ser indiferente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incuriousness.",
+            "ptExample": "Todos notaram sua falta de curiosidade"
+          }
+        ]
+      },
+      {
+        "word": "indebtedness",
+        "phonetics": "/ˌɪnˈdɛtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an obligation to pay money to another party",
+        "ptDefinition": "obrigação de pagar dinheiro a outra parte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indebtedness.",
+            "ptExample": "Todos notaram seu endividamento"
+          }
+        ]
+      },
+      {
+        "word": "indecisiveness",
+        "phonetics": "/ˌɪndɪˈsaɪsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "doubt concerning two or more possible alternatives or courses of action",
+        "ptDefinition": "dúvida sobre duas ou mais alternativas ou cursos de ação possíveis",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indecisiveness.",
+            "ptExample": "Todos notaram sua indecisão"
+          }
+        ]
+      },
+      {
+        "word": "indecorousness",
+        "phonetics": "/ɪndˈɛkrʌsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of decorum",
+        "ptDefinition": "falta de decoro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indecorousness.",
+            "ptExample": "Todos notaram sua indecorosidade"
+          }
+        ]
+      },
+      {
+        "word": "indefinableness",
+        "phonetics": "/ˌɪndɪˈfaɪnəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indefinable",
+        "ptDefinition": "o estado ou qualidade de ser indefinível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indefinableness.",
+            "ptExample": "Todos notaram sua indefinibilidade"
+          }
+        ]
+      },
+      {
+        "word": "indefiniteness",
+        "phonetics": "/ˌɪnˈdɛfənətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being vague and poorly defined",
+        "ptDefinition": "qualidade do que é vago e mal definido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indefiniteness.",
+            "ptExample": "Todos notaram sua indefinição"
+          }
+        ]
+      },
+      {
+        "word": "indelicateness",
+        "phonetics": "/ˌɪnˈdɛlɪkətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indelicate",
+        "ptDefinition": "o estado ou qualidade de ser indelicado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indelicateness.",
+            "ptExample": "Todos notaram sua indelicadeza"
+          }
+        ]
+      },
+      {
+        "word": "indigenousness",
+        "phonetics": "/ɪnˈdɪdʒ.ə.nəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "nativeness by virtue of originating or occurring naturally (as in a particular place)",
+        "ptDefinition": "natividade em virtude de se originar ou ocorrer naturalmente (como em um lugar específico)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indigenousness.",
+            "ptExample": "Todos notaram sua indigenidade"
+          }
+        ]
+      },
+      {
+        "word": "indirectness",
+        "phonetics": "/ˌɪn.dəˈrektnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having the characteristic of lacking a true course toward a goal",
+        "ptDefinition": "tendo a característica de não ter um rumo verdadeiro em direção a uma meta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indirectness.",
+            "ptExample": "Todos notaram sua indiretividade"
+          }
+        ]
+      },
+      {
+        "word": "indiscreetness",
+        "phonetics": "/ˌɪndɪˈskritnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lacking good judgment",
+        "ptDefinition": "falta de bom senso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indiscreetness.",
+            "ptExample": "Todos notaram sua indiscrição"
+          }
+        ]
+      },
+      {
+        "word": "indistinctness",
+        "phonetics": "/ˌɪndɪˈstɪŋktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being indistinct and without sharp outlines",
+        "ptDefinition": "a qualidade de ser indistinto e sem contornos nítidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indistinctness.",
+            "ptExample": "Todos notaram sua indistinção"
+          }
+        ]
+      },
+      {
+        "word": "indomitableness",
+        "phonetics": "/ˌɪnˈdɑmətəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indomitable",
+        "ptDefinition": "o estado ou qualidade de ser indomável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indomitableness.",
+            "ptExample": "Todos notaram sua indomabilidade"
+          }
+        ]
+      },
+      {
+        "word": "indubitableness",
+        "phonetics": "/ɪndˈʌbʌtʌsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indubitable",
+        "ptDefinition": "o estado ou qualidade de ser indubitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indubitableness.",
+            "ptExample": "Todos notaram sua indubitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "industriousness",
+        "phonetics": "/ˌɪnˈdəstriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "persevering determination to perform a task",
+        "ptDefinition": "determinação perseverante para realizar uma tarefa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her industriousness.",
+            "ptExample": "Todos notaram sua diligência"
+          }
+        ]
+      },
+      {
+        "word": "ineffableness",
+        "phonetics": "/ˌɪˈnɛfəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ineffable",
+        "ptDefinition": "o estado ou qualidade de ser inefável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineffableness.",
+            "ptExample": "Todos notaram sua inefabilidade"
+          }
+        ]
+      },
+      {
+        "word": "ineffectiveness",
+        "phonetics": "/ˌɪnɪˈfɛktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lacking the power to be effective",
+        "ptDefinition": "sem o poder de ser eficaz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineffectiveness.",
+            "ptExample": "Todos notaram sua ineficácia"
+          }
+        ]
+      },
+      {
+        "word": "ineffectualness",
+        "phonetics": "/ˌɪnəˈfɛktʃuəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lacking the power to be effective",
+        "ptDefinition": "sem o poder de ser eficaz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineffectualness.",
+            "ptExample": "Todos notaram sua ineficácia"
+          }
+        ]
+      },
+      {
+        "word": "ineptness",
+        "phonetics": "/ˌɪˈnɛptnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unskillfulness resulting from a lack of training",
+        "ptDefinition": "inabilidade resultante da falta de treinamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineptness.",
+            "ptExample": "Todos notaram sua inépcia"
+          }
+        ]
+      },
+      {
+        "word": "inertness",
+        "phonetics": "/ˌɪˈnərtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "immobility by virtue of being inert",
+        "ptDefinition": "imobilidade em virtude de ser inerte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inertness.",
+            "ptExample": "Todos notaram sua inércia"
+          }
+        ]
+      },
+      {
+        "word": "inevitableness",
+        "phonetics": "/ɪˈnev.ə.t̬ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being unavoidable",
+        "ptDefinition": "qualidade do que é inevitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inevitableness.",
+            "ptExample": "Todos notaram sua inevitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inexactness",
+        "phonetics": "/ˌɪnɪgˈzæktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being inaccurate and having errors",
+        "ptDefinition": "a qualidade de ser impreciso e ter erros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inexactness.",
+            "ptExample": "Todos notaram sua inexatidão"
+          }
+        ]
+      },
+      {
+        "word": "inexcusableness",
+        "phonetics": "/ˌɪnɪkˈskjuzəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inexcusable",
+        "ptDefinition": "o estado ou qualidade de ser indesculpável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inexcusableness.",
+            "ptExample": "Todos notaram sua indesculpabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inexorableness",
+        "phonetics": "/ˌɪˈnɛksərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "mercilessness characterized by an unwillingness to relent or let up",
+        "ptDefinition": "impiedade caracterizada por uma relutância em ceder ou desistir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inexorableness.",
+            "ptExample": "Todos notaram sua inexorabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inexpensiveness",
+        "phonetics": "/ˌɪnɪkˈspɛnsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being affordable",
+        "ptDefinition": "a qualidade de ser acessível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inexpensiveness.",
+            "ptExample": "Todos notaram seu baixo custo"
+          }
+        ]
+      },
+      {
+        "word": "inexpertness",
+        "phonetics": "/ɪnˈɛkprɪtsnʌst/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inexpert",
+        "ptDefinition": "o estado ou qualidade de ser inexperiente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inexpertness.",
+            "ptExample": "Todos notaram sua inexperiência"
+          }
+        ]
+      },
+      {
+        "word": "infectiousness",
+        "phonetics": "/ɪnˈfek.ʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being infectious",
+        "ptDefinition": "o estado ou qualidade de ser infeccioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infectiousness.",
+            "ptExample": "Todos notaram sua contagiosidade"
+          }
+        ]
+      },
+      {
+        "word": "infiniteness",
+        "phonetics": "/ˈɪnfənətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being infinite; without bound or limit",
+        "ptDefinition": "a qualidade de ser infinito; sem limite ou limite",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infiniteness.",
+            "ptExample": "Todos notaram sua infinidade"
+          }
+        ]
+      },
+      {
+        "word": "inflammableness",
+        "phonetics": "/ɪnˈflæməbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inflammable",
+        "ptDefinition": "o estado ou qualidade de ser inflamável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inflammableness.",
+            "ptExample": "Todos notaram sua inflamabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inflexibleness",
+        "phonetics": "/ˌɪnˈflɛksəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of physical flexibility",
+        "ptDefinition": "falta de flexibilidade física",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inflexibleness.",
+            "ptExample": "Todos notaram sua inflexibilidade"
+          }
+        ]
+      },
+      {
+        "word": "informativeness",
+        "phonetics": "/ˌɪnˈfɔrmətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being informative",
+        "ptDefinition": "o estado ou qualidade de ser informativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her informativeness.",
+            "ptExample": "Todos notaram sua informatividade"
+          }
+        ]
+      },
+      {
+        "word": "infusibleness",
+        "phonetics": "/ɪnfjˈuːzʌlʌnsts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being infusible",
+        "ptDefinition": "o estado ou qualidade de ser infusível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infusibleness.",
+            "ptExample": "Todos notaram sua infusibilidade"
+          }
+        ]
+      },
+      {
+        "word": "ingeniousness",
+        "phonetics": "/ˌɪnˈdʒinjəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power of creative imagination",
+        "ptDefinition": "o poder da imaginação criativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ingeniousness.",
+            "ptExample": "Todos notaram sua engenhosidade"
+          }
+        ]
+      },
+      {
+        "word": "ingenuousness",
+        "phonetics": "/ˌɪnˈdʒɛnjuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of innocent naivete",
+        "ptDefinition": "a qualidade da ingenuidade inocente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ingenuousness.",
+            "ptExample": "Todos notaram sua ingenuidade"
+          }
+        ]
+      },
+      {
+        "word": "ingloriousness",
+        "phonetics": "/ˌɪnˈglɔriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inglorious",
+        "ptDefinition": "estado ou qualidade de ser inglório",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ingloriousness.",
+            "ptExample": "Todos notaram sua inglória"
+          }
+        ]
+      },
+      {
+        "word": "ingressiveness",
+        "phonetics": "/ɪŋɡrˈɛsfʌnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ingressive",
+        "ptDefinition": "o estado ou qualidade de ser ingressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ingressiveness.",
+            "ptExample": "Todos notaram sua agressividade"
+          }
+        ]
+      },
+      {
+        "word": "ingrownness",
+        "phonetics": "/ˈɪŋɡrʌnfsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ingrown",
+        "ptDefinition": "o estado ou qualidade de estar encravado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ingrownness.",
+            "ptExample": "Todos notaram seu encravamento"
+          }
+        ]
+      },
+      {
+        "word": "inheritableness",
+        "phonetics": "/ˌɪnˈhɛrətəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inheritable",
+        "ptDefinition": "o estado ou qualidade de ser herdável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inheritableness.",
+            "ptExample": "Todos notaram sua herdabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inhumanness",
+        "phonetics": "/ˌɪnˈhjumənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inhuman",
+        "ptDefinition": "o estado ou qualidade de ser desumano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inhumanness.",
+            "ptExample": "Todos notaram sua desumanidade"
+          }
+        ]
+      },
+      {
+        "word": "inimitableness",
+        "phonetics": "/ˌɪˈnɪmətəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inimitable",
+        "ptDefinition": "o estado ou qualidade de ser inimitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inimitableness.",
+            "ptExample": "Todos notaram sua inimitável"
+          }
+        ]
+      },
+      {
+        "word": "iniquitousness",
+        "phonetics": "/ɪnˈɪkwʌstʌns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being iniquitous",
+        "ptDefinition": "o estado ou qualidade de ser iníquo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her iniquitousness.",
+            "ptExample": "Todos notaram sua iniqüidade"
+          }
+        ]
+      },
+      {
+        "word": "initialness",
+        "phonetics": "/ɪˈnɪʃ.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being initial",
+        "ptDefinition": "o estado ou qualidade de ser inicial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her initialness.",
+            "ptExample": "Todos notaram sua inicialidade"
+          }
+        ]
+      },
+      {
+        "word": "injudiciousness",
+        "phonetics": "/ˌɪnˌdʒəˈdɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lacking good judgment",
+        "ptDefinition": "falta de bom senso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her injudiciousness.",
+            "ptExample": "Todos notaram sua imprudência"
+          }
+        ]
+      },
+      {
+        "word": "injuriousness",
+        "phonetics": "/ˌɪnˈdʒʊriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "destructiveness that causes harm or injury",
+        "ptDefinition": "destrutividade que causa dano ou lesão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her injuriousness.",
+            "ptExample": "Todos notaram sua lesão"
+          }
+        ]
+      },
+      {
+        "word": "inkiness",
+        "phonetics": "/ˈɪŋkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of the achromatic color of least lightness (bearing the least resemblance to white)",
+        "ptDefinition": "a qualidade ou estado da cor acromática de menor luminosidade (com menor semelhança com o branco)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inkiness.",
+            "ptExample": "Todos notaram sua tinta"
+          }
+        ]
+      },
+      {
+        "word": "innateness",
+        "phonetics": "/ˌɪˈneɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being innate",
+        "ptDefinition": "qualidade do que é inato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her innateness.",
+            "ptExample": "Todos notaram sua natureza inata"
+          }
+        ]
+      },
+      {
+        "word": "innocuousness",
+        "phonetics": "/ˌɪˈnɑkjuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being innocuous",
+        "ptDefinition": "o estado ou qualidade de ser inócuo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her innocuousness.",
+            "ptExample": "Todos notaram sua inocuidade"
+          }
+        ]
+      },
+      {
+        "word": "innovativeness",
+        "phonetics": "/ˈɪn.ə.veɪ.t̬ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "originality by virtue of introducing new ideas",
+        "ptDefinition": "originalidade em virtude da introdução de novas ideias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her innovativeness.",
+            "ptExample": "Todos notaram sua inovação"
+          }
+        ]
+      },
+      {
+        "word": "inoffensiveness",
+        "phonetics": "/ˌɪnəˈfɛnsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inoffensive",
+        "ptDefinition": "o estado ou qualidade de ser inofensivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inoffensiveness.",
+            "ptExample": "Todos notaram sua inofensividade"
+          }
+        ]
+      },
+      {
+        "word": "inoperativeness",
+        "phonetics": "/ˌɪˈnɑpərətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inoperative",
+        "ptDefinition": "o estado ou qualidade de estar inoperante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inoperativeness.",
+            "ptExample": "Todos notaram sua inoperância"
+          }
+        ]
+      },
+      {
+        "word": "inopportuneness",
+        "phonetics": "/ˌɪˌnɑpərˈtunnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of occurring at an inconvenient time",
+        "ptDefinition": "a qualidade de ocorrer em um momento inconveniente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inopportuneness.",
+            "ptExample": "Todos notaram sua inoportunidade"
+          }
+        ]
+      },
+      {
+        "word": "inordinateness",
+        "phonetics": "/ˌɪˈnɔrdənɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "immoderation as a consequence of going beyond sufficient or permitted limits",
+        "ptDefinition": "imoderada como consequência de ir além dos limites suficientes ou permitidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inordinateness.",
+            "ptExample": "Todos notaram seu excesso"
+          }
+        ]
+      },
+      {
+        "word": "inquisitiveness",
+        "phonetics": "/ˌɪnkˈwɪzɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of active curiosity",
+        "ptDefinition": "um estado de curiosidade ativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inquisitiveness.",
+            "ptExample": "Todos notaram sua curiosidade"
+          }
+        ]
+      },
+      {
+        "word": "insaneness",
+        "phonetics": "/ɪnˈseɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "obsolete terms for legal insanity",
+        "ptDefinition": "termos obsoletos para insanidade legal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insaneness.",
+            "ptExample": "Todos notaram sua insanidade"
+          }
+        ]
+      },
+      {
+        "word": "insatiableness",
+        "phonetics": "/ˌɪnˈseɪʃəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being insatiable",
+        "ptDefinition": "o estado ou qualidade de ser insaciável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insatiableness.",
+            "ptExample": "Todos notaram sua insaciabilidade"
+          }
+        ]
+      },
+      {
+        "word": "insatiateness",
+        "phonetics": "/ɪnsˈeɪʃʌnʌts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being insatiate",
+        "ptDefinition": "o estado ou qualidade de estar insaciável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insatiateness.",
+            "ptExample": "Todos notaram sua insaciabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inscrutableness",
+        "phonetics": "/ˌɪnˈskrutəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inscrutable",
+        "ptDefinition": "o estado ou qualidade de ser inescrutável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inscrutableness.",
+            "ptExample": "Todos notaram sua inescrutabilidade"
+          }
+        ]
+      },
+      {
+        "word": "insecureness",
+        "phonetics": "/ˈɪnsəkjərnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being exposed to risk or anxiety",
+        "ptDefinition": "o estado de estar exposto a risco ou ansiedade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insecureness.",
+            "ptExample": "Todos notaram sua insegurança"
+          }
+        ]
+      },
+      {
+        "word": "insensibleness",
+        "phonetics": "/ˌɪnˈsɛnsəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being insensible",
+        "ptDefinition": "o estado ou qualidade de ser insensível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insensibleness.",
+            "ptExample": "Todos notaram sua insensibilidade"
+          }
+        ]
+      },
+      {
+        "word": "insensitiveness",
+        "phonetics": "/ˌɪnˈsɛnsɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the inability to respond to affective changes in your interpersonal environment",
+        "ptDefinition": "a incapacidade de responder às mudanças afetivas em seu ambiente interpessoal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insensitiveness.",
+            "ptExample": "Todos notaram sua insensibilidade"
+          }
+        ]
+      },
+      {
+        "word": "inseparableness",
+        "phonetics": "/ˌɪnˈsɛpərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inseparable",
+        "ptDefinition": "o estado ou qualidade de ser inseparável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inseparableness.",
+            "ptExample": "Todos notaram sua inseparabilidade"
+          }
+        ]
+      },
+      {
+        "word": "insidiousness",
+        "phonetics": "/ɪnˈsɪdiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "subtle and cumulative harmfulness (especially of a disease)",
+        "ptDefinition": "nocividade sutil e cumulativa (especialmente de uma doença)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insidiousness.",
+            "ptExample": "Todos notaram sua insidiosidade"
+          }
+        ]
+      },
+      {
+        "word": "insolubleness",
+        "phonetics": "/ˌɪnˈsɑljəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being insoluble",
+        "ptDefinition": "o estado ou qualidade de ser insolúvel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insolubleness.",
+            "ptExample": "Todos notaram sua insolubilidade"
+          }
+        ]
+      },
+      {
+        "word": "instantness",
+        "phonetics": "/ˈɪn.stəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being instant",
+        "ptDefinition": "o estado ou qualidade de ser instantâneo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her instantness.",
+            "ptExample": "Todos notaram sua instantaneidade"
+          }
+        ]
+      },
+      {
+        "word": "instructiveness",
+        "phonetics": "/ˌɪnˈstrəktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being instructive",
+        "ptDefinition": "o estado ou qualidade de ser instrutivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her instructiveness.",
+            "ptExample": "Todos notaram sua instrutividade"
+          }
+        ]
+      },
+      {
+        "word": "intactness",
+        "phonetics": "/ɪnˈtæktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being unimpaired",
+        "ptDefinition": "o estado de estar intacto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intactness.",
+            "ptExample": "Todos notaram sua integridade"
+          }
+        ]
+      },
+      {
+        "word": "intangibleness",
+        "phonetics": "/ˌɪnˈtændʒəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being intangible and not perceptible by touch",
+        "ptDefinition": "a qualidade de ser intangível e não perceptível pelo toque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intangibleness.",
+            "ptExample": "Todos notaram sua intangibilidade"
+          }
+        ]
+      },
+      {
+        "word": "intemperateness",
+        "phonetics": "/ˌɪnˈtɛmpərətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "consumption of alcoholic drinks",
+        "ptDefinition": "consumo de bebidas alcoólicas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intemperateness.",
+            "ptExample": "Todos notaram sua intemperança"
+          }
+        ]
+      },
+      {
+        "word": "intenseness",
+        "phonetics": "/ɪnˈtensnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intense",
+        "ptDefinition": "o estado ou qualidade de ser intenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intenseness.",
+            "ptExample": "Todos notaram sua intensidade"
+          }
+        ]
+      },
+      {
+        "word": "intensiveness",
+        "phonetics": "/ɪnˈten.sɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "high level or degree; the property of being intense",
+        "ptDefinition": "alto nível ou graduação; a propriedade de ser intenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intensiveness.",
+            "ptExample": "Todos notaram sua intensidade"
+          }
+        ]
+      },
+      {
+        "word": "intentness",
+        "phonetics": "/ɪnˈtentnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being intent and concentrated",
+        "ptDefinition": "a qualidade de estar atento e concentrado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intentness.",
+            "ptExample": "Todos notaram sua intenção"
+          }
+        ]
+      },
+      {
+        "word": "interestingness",
+        "phonetics": "/ˈɪn.trəs.tɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power of attracting or holding one’s attention (because it is unusual or exciting etc.)",
+        "ptDefinition": "o poder de atrair ou prender a atenção (porque é incomum ou excitante, etc.)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her interestingness.",
+            "ptExample": "Todos notaram seu interesse"
+          }
+        ]
+      },
+      {
+        "word": "intimateness",
+        "phonetics": "/ˈɪn.t̬ə.meɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intimate",
+        "ptDefinition": "o estado ou qualidade de ser íntimo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intimateness.",
+            "ptExample": "Todos notaram sua intimidade"
+          }
+        ]
+      },
+      {
+        "word": "intolerableness",
+        "phonetics": "/ˌɪnˈtɑlərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intolerable",
+        "ptDefinition": "o estado ou qualidade de ser intolerável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intolerableness.",
+            "ptExample": "Todos notaram sua intolerabilidade"
+          }
+        ]
+      },
+      {
+        "word": "intolerantness",
+        "phonetics": "/ˌɪnˈtɑlərəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intolerant",
+        "ptDefinition": "o estado ou qualidade de ser intolerante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intolerantness.",
+            "ptExample": "Todos notaram sua intolerância"
+          }
+        ]
+      },
+      {
+        "word": "intrepidness",
+        "phonetics": "/ˌɪnˈtrɛpədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intrepid",
+        "ptDefinition": "o estado ou qualidade de ser intrépido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intrepidness.",
+            "ptExample": "Todos notaram sua intrepidez"
+          }
+        ]
+      },
+      {
+        "word": "intricateness",
+        "phonetics": "/ˈɪntrəkətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intricate",
+        "ptDefinition": "o estado ou qualidade de ser intricado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intricateness.",
+            "ptExample": "Todos notaram sua complexidade"
+          }
+        ]
+      },
+      {
+        "word": "intrusiveness",
+        "phonetics": "/ˌɪnˈtrusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "aggressiveness as evidenced by intruding; by advancing yourself or your ideas without invitation",
+        "ptDefinition": "agressividade evidenciada pela intrusão; avançando você mesmo ou suas ideias sem convite",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intrusiveness.",
+            "ptExample": "Todos notaram sua intrusividade"
+          }
+        ]
+      },
+      {
+        "word": "intuitiveness",
+        "phonetics": "/ˌɪnˈtuətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intuitive",
+        "ptDefinition": "o estado ou qualidade de ser intuitivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intuitiveness.",
+            "ptExample": "Todos notaram sua intuição"
+          }
+        ]
+      },
+      {
+        "word": "invaluableness",
+        "phonetics": "/ˌɪnˈvæljəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the positive quality of being precious and beyond value",
+        "ptDefinition": "a qualidade positiva de ser precioso e sem valor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invaluableness.",
+            "ptExample": "Todos notaram sua inestimabilidade"
+          }
+        ]
+      },
+      {
+        "word": "invasiveness",
+        "phonetics": "/ˌɪnˈveɪsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being invasive",
+        "ptDefinition": "o estado ou qualidade de ser invasivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invasiveness.",
+            "ptExample": "Todos notaram sua invasividade"
+          }
+        ]
+      },
+      {
+        "word": "invectiveness",
+        "phonetics": "/ˌɪnˈvɛktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being invective",
+        "ptDefinition": "o estado ou qualidade de ser invectivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invectiveness.",
+            "ptExample": "Todos notaram sua injúria"
+          }
+        ]
+      },
+      {
+        "word": "inventiveness",
+        "phonetics": "/ˌɪnˈvɛntɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power of creative imagination",
+        "ptDefinition": "o poder da imaginação criativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inventiveness.",
+            "ptExample": "Todos notaram sua inventividade"
+          }
+        ]
+      },
+      {
+        "word": "inverness",
+        "phonetics": "/ˌɪn.vɚˈnes/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long loose coat with a removable cape",
+        "ptDefinition": "sobretudo Inverness",
+        "examples": [
+          {
+            "enExample": "She wore a warm inverness on the rainy day.",
+            "ptExample": "Ela usou um sobretudo Inverness no dia chuvoso."
+          }
+        ]
+      },
+      {
+        "word": "invidiousness",
+        "phonetics": "/ˌɪnˈvɪdiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being invidious",
+        "ptDefinition": "o estado ou qualidade de ser invejoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invidiousness.",
+            "ptExample": "Todos notaram sua inveja"
+          }
+        ]
+      },
+      {
+        "word": "invincibleness",
+        "phonetics": "/ˌɪnˈvɪnsəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being invincible",
+        "ptDefinition": "o estado ou qualidade de ser invencível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invincibleness.",
+            "ptExample": "Todos notaram sua invencibilidade"
+          }
+        ]
+      },
+      {
+        "word": "inviolableness",
+        "phonetics": "/ˌɪnˈvaɪələbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inviolable",
+        "ptDefinition": "o estado ou qualidade de ser inviolável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inviolableness.",
+            "ptExample": "Todos notaram sua inviolabilidade"
+          }
+        ]
+      },
+      {
+        "word": "inviolateness",
+        "phonetics": "/ˌɪnˈvaɪəlɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inviolate",
+        "ptDefinition": "o estado ou qualidade de ser inviolável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inviolateness.",
+            "ptExample": "Todos notaram sua inviolabilidade"
+          }
+        ]
+      },
+      {
+        "word": "invisibleness",
+        "phonetics": "/ɪnˈvɪz.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not being perceivable by the eye",
+        "ptDefinition": "qualidade de não ser perceptível a olho nu",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invisibleness.",
+            "ptExample": "Todos notaram sua invisibilidade"
+          }
+        ]
+      },
+      {
+        "word": "involuntariness",
+        "phonetics": "/ˌɪnˈvɑlənˌtɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being unwilling",
+        "ptDefinition": "a característica de não querer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her involuntariness.",
+            "ptExample": "Todos notaram sua involuntária"
+          }
+        ]
+      },
+      {
+        "word": "inwardness",
+        "phonetics": "/ˈɪnwərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the choicest or most essential or most vital part of some idea or experience",
+        "ptDefinition": "a parte mais escolhida, mais essencial ou mais vital de alguma ideia ou experiência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inwardness.",
+            "ptExample": "Todos notaram sua interioridade"
+          }
+        ]
+      },
+      {
+        "word": "irascibleness",
+        "phonetics": "/ˌɪˈræsɪbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irascible",
+        "ptDefinition": "estado ou qualidade de ser irascível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irascibleness.",
+            "ptExample": "Todos notaram sua irascibilidade"
+          }
+        ]
+      },
+      {
+        "word": "irateness",
+        "phonetics": "/aɪˈreɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irate",
+        "ptDefinition": "o estado ou qualidade de estar irado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irateness.",
+            "ptExample": "Todos notaram sua iracidade"
+          }
+        ]
+      },
+      {
+        "word": "irksomeness",
+        "phonetics": "/ˈərksəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irksome",
+        "ptDefinition": "estado ou qualidade de ser cansativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irksomeness.",
+            "ptExample": "Todos notaram seu aborrecimento"
+          }
+        ]
+      },
+      {
+        "word": "ironicalness",
+        "phonetics": "/aɪˈrɑnɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ironical",
+        "ptDefinition": "o estado ou qualidade de ser irônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ironicalness.",
+            "ptExample": "Todos notaram sua ironia"
+          }
+        ]
+      },
+      {
+        "word": "ironness",
+        "phonetics": "/ˈaɪ.ɚnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being iron",
+        "ptDefinition": "o estado ou qualidade de ser ferro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ironness.",
+            "ptExample": "Todos notaram sua ironia"
+          }
+        ]
+      },
+      {
+        "word": "irreparableness",
+        "phonetics": "/ˌɪˈrɛpərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irreparable",
+        "ptDefinition": "o estado ou qualidade de ser irreparável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irreparableness.",
+            "ptExample": "Todos notaram sua irreparabilidade"
+          }
+        ]
+      },
+      {
+        "word": "irresoluteness",
+        "phonetics": "/ˌɪrʌsˈuːlʌtʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being irresolute; lacking firmness of purpose",
+        "ptDefinition": "a característica de ser indeciso; falta de firmeza de propósito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irresoluteness.",
+            "ptExample": "Todos notaram sua indecisão"
+          }
+        ]
+      },
+      {
+        "word": "irrevocableness",
+        "phonetics": "/ˌɪˈrɛvəkəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irrevocable",
+        "ptDefinition": "o estado ou qualidade de ser irrevogável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irrevocableness.",
+            "ptExample": "Todos notaram sua irrevogabilidade"
+          }
+        ]
+      },
+      {
+        "word": "irritableness",
+        "phonetics": "/ˈɪrətəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irritable",
+        "ptDefinition": "o estado ou qualidade de ser irritável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irritableness.",
+            "ptExample": "Todos notaram sua irritabilidade"
+          }
+        ]
+      },
+      {
+        "word": "itchiness",
+        "phonetics": "/ˈɪtʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an irritating cutaneous sensation that produces a desire to scratch",
+        "ptDefinition": "uma sensação cutânea irritante que produz vontade de coçar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her itchiness.",
+            "ptExample": "Todos notaram sua coceira"
+          }
+        ]
+      },
+      {
+        "word": "iconicity",
+        "phonetics": "/ˌaɪˈkɑnɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being iconic",
+        "ptDefinition": "o estado ou qualidade de ser icônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her iconicity.",
+            "ptExample": "Todos notaram sua Iconicidade."
+          }
+        ]
+      },
+      {
+        "word": "ideality",
+        "phonetics": "/aɪdiˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ideal",
+        "ptDefinition": "qualidade do que é ideal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ideality.",
+            "ptExample": "Todos notaram sua idealidade."
+          }
+        ]
+      },
+      {
+        "word": "idoneity",
+        "phonetics": "/aɪdˈɑnʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being idoneous",
+        "ptDefinition": "o estado ou qualidade de ser idôneo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her idoneity.",
+            "ptExample": "Todos notaram sua idoneidade."
+          }
+        ]
+      },
+      {
+        "word": "ignitability",
+        "phonetics": "/ɪɡnʌtˈɪbʌtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ignitable",
+        "ptDefinition": "o estado ou qualidade de ser inflamável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ignitability.",
+            "ptExample": "Todos notaram sua inflamabilidade."
+          }
+        ]
+      },
+      {
+        "word": "ignobility",
+        "phonetics": "/ˌɪgˈnoʊbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ignoble",
+        "ptDefinition": "qualidade do que é ignóbil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ignobility.",
+            "ptExample": "Todos notaram sua ignobilidade."
+          }
+        ]
+      },
+      {
+        "word": "illegality",
+        "phonetics": "/ɪˈliː.ɡələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unlawfulness by virtue of violating some legal statute",
+        "ptDefinition": "ilegalidade em virtude de violar algum estatuto legal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illegality.",
+            "ptExample": "Todos notaram sua ilegalidade."
+          }
+        ]
+      },
+      {
+        "word": "illegibility",
+        "phonetics": "/ˌɪˈlɛdʒəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of writing (print or handwriting) that cannot be deciphered",
+        "ptDefinition": "a qualidade da escrita (impressão ou caligrafia) que não pode ser decifrada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illegibility.",
+            "ptExample": "Todos notaram sua ilegibilidade."
+          }
+        ]
+      },
+      {
+        "word": "illiberality",
+        "phonetics": "/ɪlɪbˈɛrʌtɪliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition not to be liberal (generous) with money",
+        "ptDefinition": "uma disposição para não ser liberal (generoso) com dinheiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illiberality.",
+            "ptExample": "Todos notaram sua iliberalidade."
+          }
+        ]
+      },
+      {
+        "word": "illimitability",
+        "phonetics": "/ɪlˌɪmʌtˈɪntʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being illimitable",
+        "ptDefinition": "o estado ou qualidade de ser ilimitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illimitability.",
+            "ptExample": "Todos notaram sua ilimitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "illiquidity",
+        "phonetics": "/ˌɪlɪˈkwɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being illiquid",
+        "ptDefinition": "o estado ou qualidade de ser ilíquido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illiquidity.",
+            "ptExample": "Todos notaram sua falta de liquidez."
+          }
+        ]
+      },
+      {
+        "word": "illogicality",
+        "phonetics": "/ˌɪˈlɑdʒɪkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "invalid or incorrect reasoning",
+        "ptDefinition": "raciocínio inválido ou incorreto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her illogicality.",
+            "ptExample": "Todos notaram sua ilogicidade."
+          }
+        ]
+      },
+      {
+        "word": "imbecility",
+        "phonetics": "/ˌɪmbəˈsɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "retardation more severe than a moron but not as severe as an idiot",
+        "ptDefinition": "retardo mais grave que um idiota, mas não tão grave quanto um idiota",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imbecility.",
+            "ptExample": "Todos notaram sua imbecilidade."
+          }
+        ]
+      },
+      {
+        "word": "immateriality",
+        "phonetics": "/ˌɪməˈtɪriələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "complete irrelevance requiring no further consideration",
+        "ptDefinition": "irrelevância completa que não requer consideração adicional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immateriality.",
+            "ptExample": "Todos notaram sua imaterialidade."
+          }
+        ]
+      },
+      {
+        "word": "immaturity",
+        "phonetics": "/ɪməˈtʃʊrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "not having reached maturity",
+        "ptDefinition": "não ter atingido a maturidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immaturity.",
+            "ptExample": "Todos notaram sua imaturidade."
+          }
+        ]
+      },
+      {
+        "word": "immensity",
+        "phonetics": "/ɪˈmɛn.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unusual largeness in size or extent or number",
+        "ptDefinition": "grandeza incomum em tamanho, extensão ou número",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immensity.",
+            "ptExample": "Todos notaram sua imensidão."
+          }
+        ]
+      },
+      {
+        "word": "immiscibility",
+        "phonetics": "/ˌɪˈmɪsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being immiscible",
+        "ptDefinition": "o estado ou qualidade de ser imiscível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immiscibility.",
+            "ptExample": "Todos notaram sua imiscibilidade."
+          }
+        ]
+      },
+      {
+        "word": "immobility",
+        "phonetics": "/ˌɪmoʊˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "remaining in place",
+        "ptDefinition": "permanecendo no lugar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immobility.",
+            "ptExample": "Todos notaram sua imobilidade."
+          }
+        ]
+      },
+      {
+        "word": "immorality",
+        "phonetics": "/ɪməˈrælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not being in accord with standards of right or good conduct",
+        "ptDefinition": "a qualidade de não estar de acordo com os padrões de conduta correta ou boa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immorality.",
+            "ptExample": "Todos notaram sua imoralidade."
+          }
+        ]
+      },
+      {
+        "word": "immortality",
+        "phonetics": "/ˌɪmɔːˈtæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of being immortal",
+        "ptDefinition": "a qualidade ou estado de ser imortal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immortality.",
+            "ptExample": "Todos notaram sua imortalidade."
+          }
+        ]
+      },
+      {
+        "word": "immovability",
+        "phonetics": "/ˌɪˈmuvəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "not capable of being moved or rearranged",
+        "ptDefinition": "não é capaz de ser movido ou reorganizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immovability.",
+            "ptExample": "Todos notaram sua imobilidade."
+          }
+        ]
+      },
+      {
+        "word": "immunogenicity",
+        "phonetics": "/ˌɪmjuːndʒʌsˈɪntɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of eliciting an immune response",
+        "ptDefinition": "a propriedade de provocar uma resposta imunológica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immunogenicity.",
+            "ptExample": "Todos notaram sua imunogenicidade."
+          }
+        ]
+      },
+      {
+        "word": "immutability",
+        "phonetics": "/ˌɪmˈjutəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being incapable of mutation",
+        "ptDefinition": "a qualidade de ser incapaz de mutação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her immutability.",
+            "ptExample": "Todos notaram sua imutabilidade."
+          }
+        ]
+      },
+      {
+        "word": "impalpability",
+        "phonetics": "/ɪmpælpəˈbɪlɪtɪ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being intangible and not perceptible by touch",
+        "ptDefinition": "a qualidade de ser intangível e não perceptível pelo toque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impalpability.",
+            "ptExample": "Todos notaram sua impalpabilidade."
+          }
+        ]
+      },
+      {
+        "word": "imparity",
+        "phonetics": "/ɪmpˈɑrʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inequality",
+        "ptDefinition": "desigualdade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imparity.",
+            "ptExample": "Todos notaram sua imparidade."
+          }
+        ]
+      },
+      {
+        "word": "impartiality",
+        "phonetics": "/ˌɪmˌpɑrʃiˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an inclination to weigh both views or opinions equally",
+        "ptDefinition": "uma inclinação para pesar ambos os pontos de vista ou opiniões igualmente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impartiality.",
+            "ptExample": "Todos notaram sua imparcialidade."
+          }
+        ]
+      },
+      {
+        "word": "impassability",
+        "phonetics": "/ˌɪmˈpæsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impassable",
+        "ptDefinition": "o estado ou qualidade de ser intransitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impassability.",
+            "ptExample": "Todos notaram sua impassibilidade."
+          }
+        ]
+      },
+      {
+        "word": "impassibility",
+        "phonetics": "/ɪmpˌæsʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impassible",
+        "ptDefinition": "o estado ou qualidade de ser impassível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impassibility.",
+            "ptExample": "Todos notaram sua impassibilidade."
+          }
+        ]
+      },
+      {
+        "word": "impassivity",
+        "phonetics": "/ɪmpˈæsɪtiːvɪtʃ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "apathy demonstrated by an absence of emotional reactions",
+        "ptDefinition": "apatia demonstrada por ausência de reações emocionais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impassivity.",
+            "ptExample": "Todos notaram sua impassibilidade."
+          }
+        ]
+      },
+      {
+        "word": "impeccability",
+        "phonetics": "/ˌɪmˈpɛkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being without an error or fault",
+        "ptDefinition": "a qualidade de estar sem erro ou falha",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impeccability.",
+            "ptExample": "Todos notaram sua impecabilidade."
+          }
+        ]
+      },
+      {
+        "word": "impecuniosity",
+        "phonetics": "/ɪmpˌɛkʌjˈuːʌniːtˌaɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impecunious",
+        "ptDefinition": "o estado ou qualidade de ser pobre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impecuniosity.",
+            "ptExample": "Todos notaram sua falta de recursos."
+          }
+        ]
+      },
+      {
+        "word": "impenetrability",
+        "phonetics": "/ˌɪmˈpɛnətrəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being impenetrable (by people or light or missiles etc.)",
+        "ptDefinition": "a qualidade de ser impenetrável (por pessoas, luz ou mísseis, etc.)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impenetrability.",
+            "ptExample": "Todos notaram sua impenetrabilidade."
+          }
+        ]
+      },
+      {
+        "word": "imperishability",
+        "phonetics": "/ˌɪmpɝʌzʌbˈɪθɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being resistant to decay",
+        "ptDefinition": "a propriedade de ser resistente à decomposição",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imperishability.",
+            "ptExample": "Todos notaram sua imperecibilidade."
+          }
+        ]
+      },
+      {
+        "word": "impermeability",
+        "phonetics": "/ɪmˌpɝmi.əˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of something that cannot be pervaded by a liquid",
+        "ptDefinition": "a propriedade de algo que não pode ser permeado por um líquido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impermeability.",
+            "ptExample": "Todos notaram sua impermeabilidade."
+          }
+        ]
+      },
+      {
+        "word": "impersonality",
+        "phonetics": "/ˌɪmˌpərsəˈnæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impersonal",
+        "ptDefinition": "o estado ou qualidade de ser impessoal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impersonality.",
+            "ptExample": "Todos notaram sua impessoalidade."
+          }
+        ]
+      },
+      {
+        "word": "impetuosity",
+        "phonetics": "/ˌɪmˈpɛtʃwəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "rash impulsiveness",
+        "ptDefinition": "impulsividade precipitada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impetuosity.",
+            "ptExample": "Todos notaram sua impetuosidade."
+          }
+        ]
+      },
+      {
+        "word": "implacability",
+        "phonetics": "/ˌɪmˈplækəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being implacable",
+        "ptDefinition": "o estado ou qualidade de ser implacável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her implacability.",
+            "ptExample": "Todos notaram sua implacabilidade."
+          }
+        ]
+      },
+      {
+        "word": "implausibility",
+        "phonetics": "/ˌɪmˈplɔzəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of provoking disbelief",
+        "ptDefinition": "qualidade de provocar descrença",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her implausibility.",
+            "ptExample": "Todos notaram sua implausibilidade."
+          }
+        ]
+      },
+      {
+        "word": "imponderability",
+        "phonetics": "/ˌɪmˈpɑndərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being imponderable",
+        "ptDefinition": "o estado ou qualidade de ser imponderável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imponderability.",
+            "ptExample": "Todos notaram sua imponderabilidade."
+          }
+        ]
+      },
+      {
+        "word": "importunity",
+        "phonetics": "/ˌɪmpəˈtjuːnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "insistent solicitation and entreaty",
+        "ptDefinition": "solicitação e súplica insistentes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her importunity.",
+            "ptExample": "Todos notaram sua importunação."
+          }
+        ]
+      },
+      {
+        "word": "impossibility",
+        "phonetics": "/ɪmˌpɒsɪˈbɪliti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "incapability of existing or occurring",
+        "ptDefinition": "incapacidade de existir ou ocorrer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impossibility.",
+            "ptExample": "Todos notaram sua impossibilidade."
+          }
+        ]
+      },
+      {
+        "word": "impracticality",
+        "phonetics": "/ɪmˌpræktəˈkæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "concerned with theoretical possibilities rather than actual use",
+        "ptDefinition": "preocupado com possibilidades teóricas e não com o uso real",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impracticality.",
+            "ptExample": "Todos notaram sua impraticabilidade."
+          }
+        ]
+      },
+      {
+        "word": "impregnability",
+        "phonetics": "/ˌɪmˈprɛgnəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having the strength to withstand attack",
+        "ptDefinition": "ter força para resistir ao ataque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impregnability.",
+            "ptExample": "Todos notaram sua inexpugnabilidade."
+          }
+        ]
+      },
+      {
+        "word": "impressibility",
+        "phonetics": "/ɪmprˌɛsʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impressible",
+        "ptDefinition": "o estado ou qualidade de ser impressionável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impressibility.",
+            "ptExample": "Todos notaram sua impressionabilidade."
+          }
+        ]
+      },
+      {
+        "word": "improbability",
+        "phonetics": "/ɪmˌprɒb.əˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being improbable",
+        "ptDefinition": "qualidade do que é improvável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her improbability.",
+            "ptExample": "Todos notaram sua improbabilidade."
+          }
+        ]
+      },
+      {
+        "word": "improvability",
+        "phonetics": "/ˌɪmprʌvˈɔrʌbʌlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being improvable",
+        "ptDefinition": "o estado ou qualidade de ser melhorável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her improvability.",
+            "ptExample": "Todos notaram sua improvabilidade."
+          }
+        ]
+      },
+      {
+        "word": "impudicity",
+        "phonetics": "/ɪmpjˌuːdˈɪsɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "immodesty; shamelessness",
+        "ptDefinition": "imodéstia; falta de vergonha",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impudicity.",
+            "ptExample": "Todos notaram sua impudicícia."
+          }
+        ]
+      },
+      {
+        "word": "impulsivity",
+        "phonetics": "/ɪmpjˌuːlʌsˈɪtɪvliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being impulsiv",
+        "ptDefinition": "o estado ou qualidade de ser impulsivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impulsivity.",
+            "ptExample": "Todos notaram sua impulsividade."
+          }
+        ]
+      },
+      {
+        "word": "impunity",
+        "phonetics": "/ɪmˈpjuːnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "exemption from punishment or loss",
+        "ptDefinition": "isenção de punição ou perda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her impunity.",
+            "ptExample": "Todos notaram sua impunidade."
+          }
+        ]
+      },
+      {
+        "word": "impurity",
+        "phonetics": "/ɪmˈpjɝɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "worthless or dangerous material that should be removed",
+        "ptDefinition": "material inútil ou perigoso que deve ser removido",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the impurity.",
+            "ptExample": "Todos falaram sobre a impureza."
+          }
+        ]
+      },
+      {
+        "word": "imputability",
+        "phonetics": "/ɪmpjˌuːtʌbˈætʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being imputable",
+        "ptDefinition": "o estado ou qualidade de ser imputável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her imputability.",
+            "ptExample": "Todos notaram sua imputabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inaccessibility",
+        "phonetics": "/ˌɪn.əkˌsɛ.sɪˈbɪ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not being available when needed",
+        "ptDefinition": "a qualidade de não estar disponível quando necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inaccessibility.",
+            "ptExample": "Todos notaram sua inacessibilidade."
+          }
+        ]
+      },
+      {
+        "word": "inactivity",
+        "phonetics": "/ˌɪn.ækˈtɪ.vɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being inactive",
+        "ptDefinition": "o estado de estar inativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inactivity.",
+            "ptExample": "Todos notaram sua inatividade."
+          }
+        ]
+      },
+      {
+        "word": "inadmissibility",
+        "phonetics": "/ˌɪnədmɪsəˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unacceptability as a consequence of not being admissible",
+        "ptDefinition": "inaceitabilidade como consequência de não ser admissível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inadmissibility.",
+            "ptExample": "Todos notaram sua inadmissibilidade."
+          }
+        ]
+      },
+      {
+        "word": "inadvisability",
+        "phonetics": "/ˌɪnədˈvaɪzəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ill-advised",
+        "ptDefinition": "qualidade de ser mal aconselhado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inadvisability.",
+            "ptExample": "Todos notaram sua inconveniência."
+          }
+        ]
+      },
+      {
+        "word": "inalienability",
+        "phonetics": "/ˌɪˈneɪljənəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inalienable",
+        "ptDefinition": "o estado ou qualidade de ser inalienável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inalienability.",
+            "ptExample": "Todos notaram sua inalienabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inalterability",
+        "phonetics": "/ɪnˌæltɝɪtˈɪbɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inalterable",
+        "ptDefinition": "o estado ou qualidade de ser inalterável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inalterability.",
+            "ptExample": "Todos notaram sua inalterabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inanity",
+        "phonetics": "/ɪˈnænɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "total lack of meaning or ideas",
+        "ptDefinition": "total falta de significado ou ideias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inanity.",
+            "ptExample": "Todos notaram sua inanidade."
+          }
+        ]
+      },
+      {
+        "word": "inapplicability",
+        "phonetics": "/ˌɪˈnæplɪkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "irrelevance by virtue of being inapplicable to the matter at hand",
+        "ptDefinition": "irrelevância em virtude de ser inaplicável ao assunto em questão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inapplicability.",
+            "ptExample": "Todos notaram sua inaplicabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inaudibility",
+        "phonetics": "/ˌɪˈnɔdəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not being perceptible by the ear",
+        "ptDefinition": "qualidade de não ser perceptível ao ouvido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inaudibility.",
+            "ptExample": "Todos notaram sua inaudibilidade."
+          }
+        ]
+      },
+      {
+        "word": "inauthenticity",
+        "phonetics": "/ɪnɑθɛnˈtɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inauthentic",
+        "ptDefinition": "o estado ou qualidade de ser inautêntico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inauthenticity.",
+            "ptExample": "Todos notaram sua inautenticidade."
+          }
+        ]
+      },
+      {
+        "word": "incalculability",
+        "phonetics": "/ˌɪnˈkælkjələbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being incalculable",
+        "ptDefinition": "o estado ou qualidade de ser incalculável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incalculability.",
+            "ptExample": "Todos notaram sua incalculabilidade."
+          }
+        ]
+      },
+      {
+        "word": "incapability",
+        "phonetics": "/ɪnˌkeɪ.pəˈbɪ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of potential for development",
+        "ptDefinition": "falta de potencial de desenvolvimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incapability.",
+            "ptExample": "Todos notaram sua incapacidade."
+          }
+        ]
+      },
+      {
+        "word": "incapacity",
+        "phonetics": "/ˌɪnkəˈpæsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of intellectual power",
+        "ptDefinition": "falta de poder intelectual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incapacity.",
+            "ptExample": "Todos notaram sua incapacidade."
+          }
+        ]
+      },
+      {
+        "word": "incivility",
+        "phonetics": "/ɪnsɪˈvɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "deliberate discourtesy",
+        "ptDefinition": "descortesia deliberada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incivility.",
+            "ptExample": "Todos notaram sua incivilidade."
+          }
+        ]
+      },
+      {
+        "word": "incommodity",
+        "phonetics": "/ɪn.kəˈmɑ.də.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being incommod",
+        "ptDefinition": "o estado ou qualidade de ser desconfortável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incommodity.",
+            "ptExample": "Todos notaram sua incommodidade."
+          }
+        ]
+      },
+      {
+        "word": "incomparability",
+        "phonetics": "/ˌɪnˈkɑmpərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being incomparable",
+        "ptDefinition": "o estado ou qualidade de ser incomparável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incomparability.",
+            "ptExample": "Todos notaram sua incomparabilidade."
+          }
+        ]
+      },
+      {
+        "word": "incompatibility",
+        "phonetics": "/ˌɪnkəmˌpætɪˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the relation between propositions that cannot both be true at the same time",
+        "ptDefinition": "a relação entre proposições que não podem ser ambas verdadeiras ao mesmo tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incompatibility.",
+            "ptExample": "Todos notaram sua incompatibilidade."
+          }
+        ]
+      },
+      {
+        "word": "inconcinnity",
+        "phonetics": "/ɪnkˌɑnsʌnˈeɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of harmony or suitability",
+        "ptDefinition": "falta de harmonia ou adequação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inconcinnity.",
+            "ptExample": "Todos notaram sua inconsciência."
+          }
+        ]
+      },
+      {
+        "word": "inconformity",
+        "phonetics": "/ɪŋkˈɑnfrʌtˌɪdʒmiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of conformity; inconsistency",
+        "ptDefinition": "falta de conformidade; inconsistência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inconformity.",
+            "ptExample": "Todos notaram sua inconformidade."
+          }
+        ]
+      },
+      {
+        "word": "incongruity",
+        "phonetics": "/ɪnkɑŋˈɡruɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of disagreeing; being unsuitable and inappropriate",
+        "ptDefinition": "a qualidade de discordar; sendo inadequado e inapropriado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incongruity.",
+            "ptExample": "Todos notaram sua incongruência."
+          }
+        ]
+      },
+      {
+        "word": "incorporeity",
+        "phonetics": "/ɪnkˈɔrpɝʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or characteristic of being incorporeal",
+        "ptDefinition": "o estado ou característica de ser incorpóreo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incorporeity.",
+            "ptExample": "Todos notaram sua incorporação."
+          }
+        ]
+      },
+      {
+        "word": "incorrigibility",
+        "phonetics": "/ˌɪnˈkɑrədʒəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being incorrigible",
+        "ptDefinition": "o estado ou qualidade de ser incorrigível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incorrigibility.",
+            "ptExample": "Todos notaram sua incorrigibilidade."
+          }
+        ]
+      },
+      {
+        "word": "incredibility",
+        "phonetics": "/ɪnˈkred.ə.bələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being incredible",
+        "ptDefinition": "a qualidade de ser incrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incredibility.",
+            "ptExample": "Todos notaram sua incredibilidade."
+          }
+        ]
+      },
+      {
+        "word": "incredulity",
+        "phonetics": "/ˌɪnkrɪˈdjuːlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "doubt about the truth of something",
+        "ptDefinition": "dúvida sobre a verdade de algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incredulity.",
+            "ptExample": "Todos notaram sua incredulidade."
+          }
+        ]
+      },
+      {
+        "word": "incuriosity",
+        "phonetics": "/ɪnkjʊriːˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being incurious",
+        "ptDefinition": "o estado ou qualidade de ser indiferente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her incuriosity.",
+            "ptExample": "Todos notaram sua falta de curiosidade."
+          }
+        ]
+      },
+      {
+        "word": "indefeasibility",
+        "phonetics": "/ɪndɪˌfiːzɪˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indefeasible",
+        "ptDefinition": "o estado ou qualidade de ser inviável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indefeasibility.",
+            "ptExample": "Todos notaram sua invencibilidade."
+          }
+        ]
+      },
+      {
+        "word": "indefectibility",
+        "phonetics": "/ˌɪndɪfˈɛktɪbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indefectible",
+        "ptDefinition": "o estado ou qualidade de ser indefectível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indefectibility.",
+            "ptExample": "Todos notaram sua indefectibilidade."
+          }
+        ]
+      },
+      {
+        "word": "indefensibility",
+        "phonetics": "/ˌɪndɪˈfɛnsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indefensible",
+        "ptDefinition": "o estado ou qualidade de ser indefensável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indefensibility.",
+            "ptExample": "Todos notaram sua indefensabilidade."
+          }
+        ]
+      },
+      {
+        "word": "indefinability",
+        "phonetics": "/ˌɪndɪˈfaɪnəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indefinable",
+        "ptDefinition": "o estado ou qualidade de ser indefinível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indefinability.",
+            "ptExample": "Todos notaram sua indefinibilidade."
+          }
+        ]
+      },
+      {
+        "word": "indelibility",
+        "phonetics": "/ˌɪnˈdɛlɪbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indelible",
+        "ptDefinition": "o estado ou qualidade de ser indelével",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indelibility.",
+            "ptExample": "Todos notaram sua indelébilidade."
+          }
+        ]
+      },
+      {
+        "word": "indemnity",
+        "phonetics": "/ɪnˈdɛmnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "protection against future loss",
+        "ptDefinition": "proteção contra perdas futuras",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indemnity.",
+            "ptExample": "Todos notaram sua indenização."
+          }
+        ]
+      },
+      {
+        "word": "indigestibility",
+        "phonetics": "/ˌɪndɪdʒɪstˈɪbɪtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being difficult to digest",
+        "ptDefinition": "a propriedade de ser difícil de digerir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indigestibility.",
+            "ptExample": "Todos notaram sua indigestibilidade."
+          }
+        ]
+      },
+      {
+        "word": "indignity",
+        "phonetics": "/ɪnˈdɪɡ.nɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an affront to one’s dignity or self-esteem",
+        "ptDefinition": "uma afronta à dignidade ou auto-estima de alguém",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indignity.",
+            "ptExample": "Todos notaram sua indignidade."
+          }
+        ]
+      },
+      {
+        "word": "indissolubility",
+        "phonetics": "/ˌɪndɪsʌlˈɪbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indissoluble",
+        "ptDefinition": "o estado ou qualidade de ser indissolúvel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indissolubility.",
+            "ptExample": "Todos notaram sua indissolubilidade."
+          }
+        ]
+      },
+      {
+        "word": "individuality",
+        "phonetics": "/ˌɪndɪvɪdʒuˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being individual",
+        "ptDefinition": "a qualidade de ser individual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her individuality.",
+            "ptExample": "Todos notaram sua individualidade."
+          }
+        ]
+      },
+      {
+        "word": "indivisibility",
+        "phonetics": "/ˌɪn.dɪˌvɪ.zɪˈbɪ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indivisible",
+        "ptDefinition": "o estado ou qualidade de ser indivisível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indivisibility.",
+            "ptExample": "Todos notaram sua indivisibilidade."
+          }
+        ]
+      },
+      {
+        "word": "indocility",
+        "phonetics": "/ɪndˈɔsʌlaɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being indocil",
+        "ptDefinition": "o estado ou qualidade de ser indocil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indocility.",
+            "ptExample": "Todos notaram sua indolência."
+          }
+        ]
+      },
+      {
+        "word": "indomitability",
+        "phonetics": "/ɪnˌdɒm.ɪ.təˈbɪl.ɪ.tiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property being difficult or impossible to defeat",
+        "ptDefinition": "a propriedade sendo difícil ou impossível de derrotar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indomitability.",
+            "ptExample": "Todos notaram sua indomabilidade."
+          }
+        ]
+      },
+      {
+        "word": "indubitability",
+        "phonetics": "/ɪndˌuːʌtʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being beyond question or dispute or doubt",
+        "ptDefinition": "a qualidade de estar além de questão, disputa ou dúvida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her indubitability.",
+            "ptExample": "Todos notaram sua indubitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inducibility",
+        "phonetics": "/ɪndˌʌsʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inducible",
+        "ptDefinition": "o estado ou qualidade de ser induzível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inducibility.",
+            "ptExample": "Todos notaram sua indutibilidade."
+          }
+        ]
+      },
+      {
+        "word": "ineducability",
+        "phonetics": "/ɪnˌɛdʌkʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ineducable",
+        "ptDefinition": "o estado ou qualidade de ser ineducável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineducability.",
+            "ptExample": "Todos notaram sua ineducabilidade."
+          }
+        ]
+      },
+      {
+        "word": "ineffability",
+        "phonetics": "/ˌɪˈnɛfəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ineffable",
+        "ptDefinition": "o estado ou qualidade de ser inefável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineffability.",
+            "ptExample": "Todos notaram sua inefabilidade."
+          }
+        ]
+      },
+      {
+        "word": "ineffaceability",
+        "phonetics": "/ˌɪnɪfʌsˈɪbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ineffaceable",
+        "ptDefinition": "o estado ou qualidade de ser inapagável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineffaceability.",
+            "ptExample": "Todos notaram sua inapagabilidade."
+          }
+        ]
+      },
+      {
+        "word": "ineffectuality",
+        "phonetics": "/ˌɪnəˈfɛktʃuələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lacking the power to be effective",
+        "ptDefinition": "sem o poder de ser eficaz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineffectuality.",
+            "ptExample": "Todos notaram sua ineficácia."
+          }
+        ]
+      },
+      {
+        "word": "inelasticity",
+        "phonetics": "/ˌɪnəˈlæstɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the lack of elasticity",
+        "ptDefinition": "a falta de elasticidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inelasticity.",
+            "ptExample": "Todos notaram sua inelasticidade."
+          }
+        ]
+      },
+      {
+        "word": "ineligibility",
+        "phonetics": "/ˌɪˈnɛlɪdʒəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of being ineligible",
+        "ptDefinition": "a qualidade ou estado de ser inelegível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineligibility.",
+            "ptExample": "Todos notaram sua inelegibilidade."
+          }
+        ]
+      },
+      {
+        "word": "ineluctability",
+        "phonetics": "/ɪnˌɛlʌktʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being impossible to avoid or evade",
+        "ptDefinition": "a qualidade de ser impossível de evitar ou fugir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineluctability.",
+            "ptExample": "Todos notaram sua inelutabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inequity",
+        "phonetics": "/ɪnˈɛk.wɨ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "injustice by virtue of not conforming with rules or standards",
+        "ptDefinition": "injustiça em virtude de não se conformar com regras ou padrões",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inequity.",
+            "ptExample": "Todos notaram sua desigualdade."
+          }
+        ]
+      },
+      {
+        "word": "ineradicability",
+        "phonetics": "/ˌɪnərˈædəˌkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ineradicable",
+        "ptDefinition": "o estado ou qualidade de ser inerradicável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ineradicability.",
+            "ptExample": "Todos notaram sua inerradicabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inevitability",
+        "phonetics": "/ɪˌnɛvɪtəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being unavoidable",
+        "ptDefinition": "qualidade do que é inevitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inevitability.",
+            "ptExample": "Todos notaram sua inevitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inexorability",
+        "phonetics": "/ˌɪˈnɛksərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "mercilessness characterized by an unwillingness to relent or let up",
+        "ptDefinition": "impiedade caracterizada por uma relutância em ceder ou desistir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inexorability.",
+            "ptExample": "Todos notaram sua inexorabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inexplicability",
+        "phonetics": "/ˌɪnəkˈsplɪkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inexplicable",
+        "ptDefinition": "o estado ou qualidade de ser inexplicável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inexplicability.",
+            "ptExample": "Todos notaram sua inexplicabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inextricability",
+        "phonetics": "/ˌɪˈnɛkstrɪˌkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inextricable",
+        "ptDefinition": "o estado ou qualidade de ser inextricável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inextricability.",
+            "ptExample": "Todos notaram sua inextricabilidade."
+          }
+        ]
+      },
+      {
+        "word": "infallibility",
+        "phonetics": "/ɪnˌfæləˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of never making an error",
+        "ptDefinition": "a qualidade de nunca cometer um erro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infallibility.",
+            "ptExample": "Todos notaram sua infalibilidade."
+          }
+        ]
+      },
+      {
+        "word": "infantility",
+        "phonetics": "/ɪnfˈæntʌlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being infantil",
+        "ptDefinition": "o estado ou qualidade de ser infantil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infantility.",
+            "ptExample": "Todos notaram sua infantilidade."
+          }
+        ]
+      },
+      {
+        "word": "infeasibility",
+        "phonetics": "/ˌɪnˈfizəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not being doable",
+        "ptDefinition": "a qualidade de não ser factível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infeasibility.",
+            "ptExample": "Todos notaram sua inviabilidade."
+          }
+        ]
+      },
+      {
+        "word": "infectivity",
+        "phonetics": "/ɪnfˌɛktˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being infectiv",
+        "ptDefinition": "o estado ou qualidade de ser infeccioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infectivity.",
+            "ptExample": "Todos notaram sua infectividade."
+          }
+        ]
+      },
+      {
+        "word": "infelicity",
+        "phonetics": "/ˌɪnfʌlˈɪsɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inappropriate and unpleasing manner or style (especially manner or style of expression)",
+        "ptDefinition": "maneira ou estilo inadequado e desagradável (especialmente maneira ou estilo de expressão)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infelicity.",
+            "ptExample": "Todos notaram sua infelicidade."
+          }
+        ]
+      },
+      {
+        "word": "inferiority",
+        "phonetics": "/ˌɪnfɪriˈɔrɪˌti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being inferior",
+        "ptDefinition": "o estado de ser inferior",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inferiority.",
+            "ptExample": "Todos notaram sua inferioridade."
+          }
+        ]
+      },
+      {
+        "word": "infertility",
+        "phonetics": "/ɪnfɚˈtɪləˌti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being unable to produce offspring; in a woman it is an inability to conceive; in a man it is an inability to impregnate",
+        "ptDefinition": "o estado de incapacidade de produzir descendentes; na mulher é a incapacidade de conceber; em um homem é uma incapacidade de engravidar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infertility.",
+            "ptExample": "Todos notaram sua infertilidade."
+          }
+        ]
+      },
+      {
+        "word": "infidelity",
+        "phonetics": "/ˌɪnfɪˈdɛlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being unfaithful",
+        "ptDefinition": "qualidade de ser infiel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infidelity.",
+            "ptExample": "Todos notaram sua infidelidade."
+          }
+        ]
+      },
+      {
+        "word": "infinity",
+        "phonetics": "/ɪnˈfɪnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "time without end",
+        "ptDefinition": "tempo sem fim",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infinity.",
+            "ptExample": "Todos notaram seu infinito."
+          }
+        ]
+      },
+      {
+        "word": "infirmity",
+        "phonetics": "/ɪnˈfɜːmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being weak in health or body (especially from old age)",
+        "ptDefinition": "o estado de fraqueza na saúde ou no corpo (especialmente na velhice)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infirmity.",
+            "ptExample": "Todos notaram sua enfermidade."
+          }
+        ]
+      },
+      {
+        "word": "inflammability",
+        "phonetics": "/ɪnˈflæməbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being easily ignited and burning rapidly",
+        "ptDefinition": "a qualidade de ser facilmente inflamado e queimar rapidamente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inflammability.",
+            "ptExample": "Todos notaram sua inflamabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inflexibility",
+        "phonetics": "/ˌɪnˌflɛksɪˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of physical flexibility",
+        "ptDefinition": "falta de flexibilidade física",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inflexibility.",
+            "ptExample": "Todos notaram sua inflexibilidade."
+          }
+        ]
+      },
+      {
+        "word": "informality",
+        "phonetics": "/ɪnˈfɔːr.mələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a manner that does not take forms and ceremonies seriously",
+        "ptDefinition": "uma maneira que não leva a sério formas e cerimônias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her informality.",
+            "ptExample": "Todos notaram sua informalidade."
+          }
+        ]
+      },
+      {
+        "word": "infrangibility",
+        "phonetics": "/ɪnfrˌændʒɪdˈɪlbɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being infrangible",
+        "ptDefinition": "o estado ou qualidade de ser infrangível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infrangibility.",
+            "ptExample": "Todos notaram sua infrangibilidade."
+          }
+        ]
+      },
+      {
+        "word": "infusibility",
+        "phonetics": "/ɪnfjˈuːzʌtʌblˌaɪt/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being infusible",
+        "ptDefinition": "o estado ou qualidade de ser infusível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her infusibility.",
+            "ptExample": "Todos notaram sua infusibilidade."
+          }
+        ]
+      },
+      {
+        "word": "ingenuity",
+        "phonetics": "/ˌɪndʒəˈn(j)uːəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power of creative imagination",
+        "ptDefinition": "o poder da imaginação criativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ingenuity.",
+            "ptExample": "Todos notaram sua engenhosidade."
+          }
+        ]
+      },
+      {
+        "word": "inheritability",
+        "phonetics": "/ˌɪnˈhɛrətəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inheritable",
+        "ptDefinition": "o estado ou qualidade de ser herdável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inheritability.",
+            "ptExample": "Todos notaram sua herdabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inhomogeneity",
+        "phonetics": "/ɪnhoʊmoʊdʒʌntˈeɪriː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being inhomogeneous",
+        "ptDefinition": "qualidade do que é heterogêneo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inhomogeneity.",
+            "ptExample": "Todos notaram sua falta de homogeneidade."
+          }
+        ]
+      },
+      {
+        "word": "inhospitality",
+        "phonetics": "/ɪnhˌɑspʌtˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unkind and inconsiderate welcome",
+        "ptDefinition": "boas-vindas rudes e imprudentes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inhospitality.",
+            "ptExample": "Todos notaram sua inospitalidade."
+          }
+        ]
+      },
+      {
+        "word": "inhumanity",
+        "phonetics": "/ˌɪnhjuˈmænəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking compassion or consideration for others",
+        "ptDefinition": "a qualidade de falta de compaixão ou consideração pelos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inhumanity.",
+            "ptExample": "Todos notaram sua desumanidade."
+          }
+        ]
+      },
+      {
+        "word": "iniquity",
+        "phonetics": "/ɪnˈɪkwɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "absence of moral or spiritual values",
+        "ptDefinition": "ausência de valores morais ou espirituais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her iniquity.",
+            "ptExample": "Todos notaram sua iniquidade."
+          }
+        ]
+      },
+      {
+        "word": "insalubrity",
+        "phonetics": "/ɪnsˈɔlʌbrˌaɪt/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being insalubrious and debilitating",
+        "ptDefinition": "qualidade do que é insalubre e debilitante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insalubrity.",
+            "ptExample": "Todos notaram sua insalubridade."
+          }
+        ]
+      },
+      {
+        "word": "insanity",
+        "phonetics": "/ɪnˈsænɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "relatively permanent disorder of the mind",
+        "ptDefinition": "desordem relativamente permanente da mente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insanity.",
+            "ptExample": "Todos notaram sua insanidade."
+          }
+        ]
+      },
+      {
+        "word": "insatiability",
+        "phonetics": "/ˌɪnˈseɪʃəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being insatiable",
+        "ptDefinition": "o estado ou qualidade de ser insaciável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insatiability.",
+            "ptExample": "Todos notaram sua insaciabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inscrutability",
+        "phonetics": "/ˌɪnˈskrutəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being impossible to investigate",
+        "ptDefinition": "a qualidade de ser impossível de investigar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inscrutability.",
+            "ptExample": "Todos notaram sua inescrutabilidade."
+          }
+        ]
+      },
+      {
+        "word": "insecurity",
+        "phonetics": "/ˌɪnsɪˈkjʊrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being subject to danger or injury",
+        "ptDefinition": "o estado de estar sujeito a perigo ou lesão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insecurity.",
+            "ptExample": "Todos notaram sua insegurança."
+          }
+        ]
+      },
+      {
+        "word": "insensibility",
+        "phonetics": "/ˌɪn.sɛn.sɪˈbɪ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of sensibility",
+        "ptDefinition": "falta de sensibilidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insensibility.",
+            "ptExample": "Todos notaram sua insensibilidade."
+          }
+        ]
+      },
+      {
+        "word": "insensitivity",
+        "phonetics": "/ˌɪnˌsɛnsəˈtɪvəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the inability to respond to affective changes in your interpersonal environment",
+        "ptDefinition": "a incapacidade de responder às mudanças afetivas em seu ambiente interpessoal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insensitivity.",
+            "ptExample": "Todos notaram sua insensibilidade."
+          }
+        ]
+      },
+      {
+        "word": "inseparability",
+        "phonetics": "/ˌɪnˈsɛpərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inseparable",
+        "ptDefinition": "o estado ou qualidade de ser inseparável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inseparability.",
+            "ptExample": "Todos notaram sua inseparabilidade."
+          }
+        ]
+      },
+      {
+        "word": "insincerity",
+        "phonetics": "/ɪnsɪnˈsɛrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not being open or truthful; deceitful or hypocritical",
+        "ptDefinition": "a qualidade de não ser aberto ou verdadeiro; enganoso ou hipócrita",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insincerity.",
+            "ptExample": "Todos notaram sua falta de sinceridade."
+          }
+        ]
+      },
+      {
+        "word": "insipidity",
+        "phonetics": "/ˌɪnˈsɪpədəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme dullness; lacking spirit or interest",
+        "ptDefinition": "embotamento extremo; falta de espírito ou interesse",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insipidity.",
+            "ptExample": "Todos notaram sua insipidez."
+          }
+        ]
+      },
+      {
+        "word": "insociability",
+        "phonetics": "/ɪnsˌoʊʌsˈɪtɪbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being insociable",
+        "ptDefinition": "o estado ou qualidade de ser insociável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insociability.",
+            "ptExample": "Todos notaram sua insociabilidade."
+          }
+        ]
+      },
+      {
+        "word": "insolubility",
+        "phonetics": "/ˌɪnˈsɑljəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property (of a problem or difficulty) that makes it impossible to solve",
+        "ptDefinition": "a propriedade (de um problema ou dificuldade) que torna impossível resolvê-lo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insolubility.",
+            "ptExample": "Todos notaram sua insolubilidade."
+          }
+        ]
+      },
+      {
+        "word": "instability",
+        "phonetics": "/ɪnstəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an unstable order",
+        "ptDefinition": "uma ordem instável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her instability.",
+            "ptExample": "Todos notaram sua instabilidade."
+          }
+        ]
+      },
+      {
+        "word": "instantaneity",
+        "phonetics": "/ɪnstˌæntʌntˈeɪɪniː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being instantaneous",
+        "ptDefinition": "a condição de ser instantâneo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her instantaneity.",
+            "ptExample": "Todos notaram sua instantaneidade."
+          }
+        ]
+      },
+      {
+        "word": "instrumentality",
+        "phonetics": "/ˌɪnstrʊmɛnˈtælɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a subsidiary organ of government created for a special purpose",
+        "ptDefinition": "um órgão subsidiário do governo criado para um propósito especial",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the instrumentality.",
+            "ptExample": "Todos falaram sobre a instrumentalidade."
+          }
+        ]
+      },
+      {
+        "word": "insularity",
+        "phonetics": "/ɪn.sjuːˈlæ.rɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being isolated or detached",
+        "ptDefinition": "o estado de estar isolado ou desapegado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insularity.",
+            "ptExample": "Todos notaram seu isolamento."
+          }
+        ]
+      },
+      {
+        "word": "insurability",
+        "phonetics": "/ɪnsɝjˈæbɪtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being insurable; the conditions under which an insurance company will issue insurance to an applicant (based on standards set by the insurance company)",
+        "ptDefinition": "a qualidade de ser segurável; as condições sob as quais uma seguradora emitirá seguro a um requerente (com base nos padrões estabelecidos pela seguradora)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her insurability.",
+            "ptExample": "Todos notaram sua segurabilidade."
+          }
+        ]
+      },
+      {
+        "word": "intangibility",
+        "phonetics": "/ˌɪnˈtændʒəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being intangible and not perceptible by touch",
+        "ptDefinition": "a qualidade de ser intangível e não perceptível pelo toque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intangibility.",
+            "ptExample": "Todos notaram sua intangibilidade."
+          }
+        ]
+      },
+      {
+        "word": "integrability",
+        "phonetics": "/ˌɪntʌɡrʌtˈæbɪlaɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being integrable",
+        "ptDefinition": "o estado ou qualidade de ser integrável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her integrability.",
+            "ptExample": "Todos notaram sua integrabilidade."
+          }
+        ]
+      },
+      {
+        "word": "integrality",
+        "phonetics": "/ˈɪn.tə.ɡrələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being total and complete",
+        "ptDefinition": "o estado de ser total e completo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her integrality.",
+            "ptExample": "Todos notaram sua integralidade."
+          }
+        ]
+      },
+      {
+        "word": "intellectuality",
+        "phonetics": "/ˌɪn.təlˈek.tʃu.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intellectual",
+        "ptDefinition": "o estado ou qualidade de ser intelectual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intellectuality.",
+            "ptExample": "Todos notaram sua intelectualidade."
+          }
+        ]
+      },
+      {
+        "word": "intelligibility",
+        "phonetics": "/ɪnˌtɛl.ə.dʒəˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of language that is comprehensible",
+        "ptDefinition": "a qualidade da linguagem que é compreensível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intelligibility.",
+            "ptExample": "Todos notaram sua inteligibilidade."
+          }
+        ]
+      },
+      {
+        "word": "intensionality",
+        "phonetics": "/ɪntˌɛnsʌnˈæʃʌlɪntiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intensional",
+        "ptDefinition": "o estado ou qualidade de ser intensional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intensionality.",
+            "ptExample": "Todos notaram sua intencionalidade."
+          }
+        ]
+      },
+      {
+        "word": "intentionality",
+        "phonetics": "/ˌɪnˈtɛnʃənələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "expressive of intentions",
+        "ptDefinition": "expressivo de intenções",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intentionality.",
+            "ptExample": "Todos notaram sua intencionalidade."
+          }
+        ]
+      },
+      {
+        "word": "intercity",
+        "phonetics": "/ˌɪn.təˈsɪ.ti/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "between cities; connecting cities",
+        "ptDefinition": "interurbano",
+        "examples": [
+          {
+            "enExample": "We took an intercity bus to the coast.",
+            "ptExample": "Pegamos um ônibus interurbano para o litoral."
+          }
+        ]
+      },
+      {
+        "word": "intercommunity",
+        "phonetics": "/ˌɪntɝkʌmjˈuːntiːd/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "between communities",
+        "ptDefinition": "intercomunitário",
+        "examples": [
+          {
+            "enExample": "They organized an intercommunity sports day.",
+            "ptExample": "Eles organizaram um dia esportivo intercomunitário."
+          }
+        ]
+      },
+      {
+        "word": "interfertility",
+        "phonetics": "/ˌɪntɝfˈɝtʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being interfertil",
+        "ptDefinition": "o estado ou qualidade de ser interfértil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her interfertility.",
+            "ptExample": "Todos notaram sua interfertilidade."
+          }
+        ]
+      },
+      {
+        "word": "interfraternity",
+        "phonetics": "/ˌɪntɝfrˌæntɝˈɪtniː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "between fraternities",
+        "ptDefinition": "interfraternidade",
+        "examples": [
+          {
+            "enExample": "The interfraternity council planned the event.",
+            "ptExample": "O conselho interfratenidade planejou o evento."
+          }
+        ]
+      },
+      {
+        "word": "interiority",
+        "phonetics": "/ɪnˈtɪr.i.ɚəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being interior",
+        "ptDefinition": "o estado ou qualidade de ser interior",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her interiority.",
+            "ptExample": "Todos notaram sua interioridade."
+          }
+        ]
+      },
+      {
+        "word": "internality",
+        "phonetics": "/ɪnˈtɝː.nələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "preoccupation with what concerns human inner nature (especially ethical or ideological values); - H.R.Finch",
+        "ptDefinition": "preocupação com o que diz respeito à natureza interior humana (especialmente valores éticos ou ideológicos); - HRFinch",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her internality.",
+            "ptExample": "Todos notaram sua internalidade."
+          }
+        ]
+      },
+      {
+        "word": "intersexuality",
+        "phonetics": "/ˌɪn.tə.sɛk.ʃuːˈæ.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intersexual",
+        "ptDefinition": "o estado ou qualidade de ser intersexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intersexuality.",
+            "ptExample": "Todos notaram sua intersexualidade."
+          }
+        ]
+      },
+      {
+        "word": "intersterility",
+        "phonetics": "/ˌɪntɝstˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intersteril",
+        "ptDefinition": "o estado ou qualidade de ser interesteril",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intersterility.",
+            "ptExample": "Todos notaram sua interesterilidade."
+          }
+        ]
+      },
+      {
+        "word": "intertextuality",
+        "phonetics": "/ˌɪntɝkʌstˈeɪtuːliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intertextual",
+        "ptDefinition": "o estado ou qualidade de ser intertextual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intertextuality.",
+            "ptExample": "Todos notaram sua intertextualidade."
+          }
+        ]
+      },
+      {
+        "word": "interuniversity",
+        "phonetics": "/ˌɪntɝʌnvˈɪrstɪtʃ/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing or taking place between universities",
+        "ptDefinition": "interuniversitário",
+        "examples": [
+          {
+            "enExample": "The interuniversity debate attracted many students.",
+            "ptExample": "O debate interuniversitário atraiu muitos estudantes."
+          }
+        ]
+      },
+      {
+        "word": "intervisibility",
+        "phonetics": "/ˌɪntɝvˈɪsʌbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intervisible",
+        "ptDefinition": "o estado ou qualidade de ser intervisível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intervisibility.",
+            "ptExample": "Todos notaram sua intervisibilidade."
+          }
+        ]
+      },
+      {
+        "word": "intolerability",
+        "phonetics": "/ˌɪnˈtɑlərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being intolerable",
+        "ptDefinition": "o estado ou qualidade de ser intolerável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intolerability.",
+            "ptExample": "Todos notaram sua intolerabilidade."
+          }
+        ]
+      },
+      {
+        "word": "intractability",
+        "phonetics": "/ˌɪnˈtræktəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being hard to influence or control",
+        "ptDefinition": "a característica de ser difícil de influenciar ou controlar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intractability.",
+            "ptExample": "Todos notaram sua intratabilidade."
+          }
+        ]
+      },
+      {
+        "word": "intransitivity",
+        "phonetics": "/ɪntrˌænsɪtˈævɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the grammatical relation created by an intransitive verb",
+        "ptDefinition": "a relação gramatical criada por um verbo intransitivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intransitivity.",
+            "ptExample": "Todos notaram sua intransitividade."
+          }
+        ]
+      },
+      {
+        "word": "intrepidity",
+        "phonetics": "/ˌɪnˈtrɛpədəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "resolute courageousness",
+        "ptDefinition": "coragem resoluta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her intrepidity.",
+            "ptExample": "Todos notaram sua intrepidez."
+          }
+        ]
+      },
+      {
+        "word": "inutility",
+        "phonetics": "/ɪnjuːtˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of having no practical use",
+        "ptDefinition": "qualidade de não ter utilidade prática",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inutility.",
+            "ptExample": "Todos notaram sua inutilidade."
+          }
+        ]
+      },
+      {
+        "word": "invalidity",
+        "phonetics": "/ˌɪnˈvælədəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "illogicality as a consequence of having a conclusion that does not follow from the premisses",
+        "ptDefinition": "ilogicidade como consequência de se ter uma conclusão que não decorre das premissas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invalidity.",
+            "ptExample": "Todos notaram sua invalidez."
+          }
+        ]
+      },
+      {
+        "word": "invariability",
+        "phonetics": "/ˌɪnˈvɛriəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quality of uniformity and lack of variation",
+        "ptDefinition": "uma qualidade de uniformidade e falta de variação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invariability.",
+            "ptExample": "Todos notaram sua invariabilidade."
+          }
+        ]
+      },
+      {
+        "word": "inverity",
+        "phonetics": "/ɪnvˈɛrʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "untruth, falsehood",
+        "ptDefinition": "inverdade, falsidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inverity.",
+            "ptExample": "Todos notaram sua inverdade."
+          }
+        ]
+      },
+      {
+        "word": "inviability",
+        "phonetics": "/ɪnvˌaɪʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inviable",
+        "ptDefinition": "o estado ou qualidade de ser inviável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inviability.",
+            "ptExample": "Todos notaram sua inviabilidade."
+          }
+        ]
+      },
+      {
+        "word": "invincibility",
+        "phonetics": "/ɪnˌvɪn.səˈbɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property being difficult or impossible to defeat",
+        "ptDefinition": "a propriedade sendo difícil ou impossível de derrotar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invincibility.",
+            "ptExample": "Todos notaram sua invencibilidade."
+          }
+        ]
+      },
+      {
+        "word": "inviolability",
+        "phonetics": "/ˌɪnˈvaɪələbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being inviolable",
+        "ptDefinition": "o estado ou qualidade de ser inviolável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her inviolability.",
+            "ptExample": "Todos notaram sua inviolabilidade."
+          }
+        ]
+      },
+      {
+        "word": "invisibility",
+        "phonetics": "/ɪnˈvɪz.ə.bələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of not being perceivable by the eye",
+        "ptDefinition": "qualidade de não ser perceptível a olho nu",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invisibility.",
+            "ptExample": "Todos notaram sua invisibilidade."
+          }
+        ]
+      },
+      {
+        "word": "invulnerability",
+        "phonetics": "/ˌɪnˌvəlnərəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having the strength to withstand attack",
+        "ptDefinition": "ter força para resistir ao ataque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her invulnerability.",
+            "ptExample": "Todos notaram sua invulnerabilidade."
+          }
+        ]
+      },
+      {
+        "word": "ionicity",
+        "phonetics": "/ˌaɪˈɑnɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ionic",
+        "ptDefinition": "o estado ou qualidade de ser iônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ionicity.",
+            "ptExample": "Todos notaram sua ionicidade."
+          }
+        ]
+      },
+      {
+        "word": "irascibility",
+        "phonetics": "/ɪˌræsəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of resentful anger",
+        "ptDefinition": "um sentimento de raiva ressentida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irascibility.",
+            "ptExample": "Todos notaram sua irascibilidade."
+          }
+        ]
+      },
+      {
+        "word": "irrationality",
+        "phonetics": "/ɪˌræʃ.əˈnæl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being irrational; lacking powers of understanding",
+        "ptDefinition": "o estado de ser irracional; sem poderes de compreensão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irrationality.",
+            "ptExample": "Todos notaram sua irracionalidade."
+          }
+        ]
+      },
+      {
+        "word": "irreality",
+        "phonetics": "/ɪrˈɛlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being insubstantial or imaginary; not existing objectively or in fact",
+        "ptDefinition": "o estado de ser insubstancial ou imaginário; não existindo objetivamente ou de fato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irreality.",
+            "ptExample": "Todos notaram sua irrealidade."
+          }
+        ]
+      },
+      {
+        "word": "irreducibility",
+        "phonetics": "/ˌɪrʌdʌzˈɪbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irreducible",
+        "ptDefinition": "o estado ou qualidade de ser irredutível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irreducibility.",
+            "ptExample": "Todos notaram sua irredutibilidade."
+          }
+        ]
+      },
+      {
+        "word": "irreformability",
+        "phonetics": "/ɪrˌiːfrʌmˈæsʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irreformable",
+        "ptDefinition": "o estado ou qualidade de ser irreformável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irreformability.",
+            "ptExample": "Todos notaram sua irreformabilidade."
+          }
+        ]
+      },
+      {
+        "word": "irrefragability",
+        "phonetics": "/ɪrfrʌɡˈænʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irrefragable",
+        "ptDefinition": "o estado ou qualidade de ser irrefragável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irrefragability.",
+            "ptExample": "Todos notaram sua irrefragabilidade."
+          }
+        ]
+      },
+      {
+        "word": "irrefutability",
+        "phonetics": "/ˌɪrəfˈjutəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irrefutable",
+        "ptDefinition": "o estado ou qualidade de ser irrefutável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irrefutability.",
+            "ptExample": "Todos notaram sua irrefutabilidade."
+          }
+        ]
+      },
+      {
+        "word": "irregularity",
+        "phonetics": "/ɪˌrɛ.ɡjʊˈlæ.rɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "behavior that breaches the rule or etiquette or custom or morality",
+        "ptDefinition": "comportamento que viola a regra ou etiqueta ou costume ou moralidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irregularity.",
+            "ptExample": "Todos notaram sua irregularidade."
+          }
+        ]
+      },
+      {
+        "word": "irremovability",
+        "phonetics": "/ɪrˌoʊmʌpʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irremovable",
+        "ptDefinition": "o estado ou qualidade de ser inamovível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irremovability.",
+            "ptExample": "Todos notaram sua inamovibilidade."
+          }
+        ]
+      },
+      {
+        "word": "irrepealability",
+        "phonetics": "/ɪrˌɛpʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irrepealable",
+        "ptDefinition": "o estado ou qualidade de ser irrevogável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irrepealability.",
+            "ptExample": "Todos notaram sua irrevogabilidade."
+          }
+        ]
+      },
+      {
+        "word": "irresistibility",
+        "phonetics": "/ˌɪrɪˈzɪstəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being overpowering and impossible to resist",
+        "ptDefinition": "a qualidade de ser avassalador e impossível de resistir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irresistibility.",
+            "ptExample": "Todos notaram sua irresistibilidade."
+          }
+        ]
+      },
+      {
+        "word": "irreversibility",
+        "phonetics": "/ˌɪrɪˈvərsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being irreversible (once done it cannot be changed)",
+        "ptDefinition": "a qualidade de ser irreversível (uma vez feito, não pode ser alterado)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irreversibility.",
+            "ptExample": "Todos notaram sua irreversibilidade."
+          }
+        ]
+      },
+      {
+        "word": "irrevocability",
+        "phonetics": "/ɪˌrɛvəkəˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being irrevocable",
+        "ptDefinition": "o estado ou qualidade de ser irrevogável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irrevocability.",
+            "ptExample": "Todos notaram sua irrevogabilidade."
+          }
+        ]
+      },
+      {
+        "word": "irritability",
+        "phonetics": "/ˌɪrɪtəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an irritable petulant feeling",
+        "ptDefinition": "um sentimento irritável e petulante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her irritability.",
+            "ptExample": "Todos notaram sua irritabilidade."
+          }
+        ]
+      },
+      {
+        "word": "isotonicity",
+        "phonetics": "/ˌaɪsəʊtəˈnɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being isotonic",
+        "ptDefinition": "o estado ou qualidade de ser isotônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her isotonicity.",
+            "ptExample": "Todos notaram sua isotonicidade."
+          }
+        ]
       }
     ]
   },

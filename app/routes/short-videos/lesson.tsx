@@ -49,6 +49,7 @@ export default function ShortVideoLesson() {
             video={lesson.video}
             questions={lesson.questions}
             instruction={lesson.instruction}
+            script={lesson.script}
             defaultOpen
             onCompletionChange={handleCompletionChange}
           />

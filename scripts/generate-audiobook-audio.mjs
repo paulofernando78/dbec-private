@@ -1,7 +1,8 @@
 // Gera o MP3 de narração de cada seção dos audiobooks com a mesma voz
-// ElevenLabs do dicionário (River). Seções com `sentences` recebem a fala
-// corrida em `{section}/prose.mp3` e os clipes `{section}/sentence-N.mp3` do
-// player “Sentence by sentence”; as demais recebem `{section}.mp3`.
+// ElevenLabs do dicionário (River). Seções com `sentences` recebem os clipes
+// rápidos `{section}/sentence-N.mp3` na raiz da seção (fala corrida da página e
+// coelho); a versão lenta do player “Sentence by sentence” (tartaruga) fica em
+// `{section}/sentence-by-sentence/`. As demais recebem `{section}.mp3`.
 //
 // Uso:
 //   node ./scripts/generate-audiobook-audio.mjs --level starter
@@ -249,21 +250,6 @@ for (const file of files) {
   const sections = await readBookSections(resolve(levelDir, file));
   for (const section of sections) {
     if (section.sentences.length > 0) {
-      if (section.prose) {
-        jobs.push({
-          slug,
-          sectionId: section.id,
-          label: `${section.id}/prose`,
-          text: section.prose,
-          target: resolve(
-            mediaDir,
-            audioLevel,
-            slug,
-            section.id,
-            "prose.mp3",
-          ),
-        });
-      }
       section.sentences.forEach((text, index) => {
         const target = resolve(
           mediaDir,

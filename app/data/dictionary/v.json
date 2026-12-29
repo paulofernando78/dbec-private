@@ -2080,6 +2080,1553 @@
           }
         ],
         "seeAlso": ["vulvitis", "vaginitis", "inflammation", "infection"]
+      },
+      {
+        "word": "vatful",
+        "phonetics": "/ˈvætfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a vat holds",
+        "ptDefinition": "dorna cheia; tina cheia",
+        "examples": [
+          {
+            "enExample": "The factory produced a vatful of dye.",
+            "ptExample": "A fábrica produziu uma dorna cheia de corante."
+          }
+        ]
+      },
+      {
+        "word": "vauntful",
+        "phonetics": "/ˈvɔntfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "boastful or ostentatious",
+        "ptDefinition": "vaidoso; fanfarrão",
+        "examples": [
+          {
+            "enExample": "The vauntful prince showed off his golden horse.",
+            "ptExample": "O príncipe vaidoso exibia seu cavalo dourado."
+          }
+        ]
+      },
+      {
+        "word": "vengeful",
+        "phonetics": "/ˈvɛnʒ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "wanting revenge",
+        "ptDefinition": "vingativo",
+        "examples": [
+          {
+            "enExample": "The vengeful neighbour refused to forgive them.",
+            "ptExample": "O vizinho vingativo se recusou a perdoá-los."
+          }
+        ]
+      },
+      {
+        "word": "voiceful",
+        "phonetics": "/ˈvɔɪsfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of voice or vocal expression",
+        "ptDefinition": "sonoro; expressivo",
+        "examples": [
+          {
+            "enExample": "The voiceful choir filled the church with music.",
+            "ptExample": "O coral sonoro encheu a igreja de música."
+          }
+        ]
+      },
+      {
+        "word": "vacantness",
+        "phonetics": "/ˈveɪkəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vacant",
+        "ptDefinition": "o estado ou qualidade de estar vago",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vacantness.",
+            "ptExample": "Todos notaram sua vacância"
+          }
+        ]
+      },
+      {
+        "word": "vacuousness",
+        "phonetics": "/ˈvækjuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "indicative of or marked by mental vacuity and an absence of ideas",
+        "ptDefinition": "indicativo ou marcado por vazio mental e ausência de ideias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vacuousness.",
+            "ptExample": "Todos notaram seu vazio"
+          }
+        ]
+      },
+      {
+        "word": "vagueness",
+        "phonetics": "/ˈveɪɡnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unclearness by virtue of being poorly expressed or not coherent in meaning",
+        "ptDefinition": "falta de clareza em virtude de ser mal expresso ou não ter significado coerente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vagueness.",
+            "ptExample": "Todos notaram sua imprecisão"
+          }
+        ]
+      },
+      {
+        "word": "vainness",
+        "phonetics": "/ˈveɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vain",
+        "ptDefinition": "o estado ou qualidade de ser vaidoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vainness.",
+            "ptExample": "Todos notaram sua vaidade"
+          }
+        ]
+      },
+      {
+        "word": "valiantness",
+        "phonetics": "/ˈvæljəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being valiant",
+        "ptDefinition": "o estado ou qualidade de ser valente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her valiantness.",
+            "ptExample": "Todos notaram sua valentia"
+          }
+        ]
+      },
+      {
+        "word": "valuableness",
+        "phonetics": "/ˈvæl.jə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the positive quality of being precious and beyond value",
+        "ptDefinition": "a qualidade positiva de ser precioso e sem valor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her valuableness.",
+            "ptExample": "Todos notaram seu valor"
+          }
+        ]
+      },
+      {
+        "word": "valuelessness",
+        "phonetics": "/ˈvæljuləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having none of the properties that endow something with value",
+        "ptDefinition": "não tendo nenhuma das propriedades que conferem valor a algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her valuelessness.",
+            "ptExample": "Todos notaram sua inutilidade"
+          }
+        ]
+      },
+      {
+        "word": "vapidness",
+        "phonetics": "/ˈvæpɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being vapid and unsophisticated",
+        "ptDefinition": "qualidade do que é insípido e pouco sofisticado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vapidness.",
+            "ptExample": "Todos notaram sua insipidez"
+          }
+        ]
+      },
+      {
+        "word": "vaporishness",
+        "phonetics": "/vˈeɪpɝʌnsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vaporish",
+        "ptDefinition": "o estado ou qualidade de ser vaporoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vaporishness.",
+            "ptExample": "Todos notaram sua vaporização"
+          }
+        ]
+      },
+      {
+        "word": "vaporousness",
+        "phonetics": "/vˈeɪpɝzʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "cloudiness resulting from haze or mist or vapor",
+        "ptDefinition": "nebulosidade resultante de neblina ou névoa ou vapor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vaporousness.",
+            "ptExample": "Todos notaram sua vaporosidade"
+          }
+        ]
+      },
+      {
+        "word": "variableness",
+        "phonetics": "/ˈver.i.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being subject to variation",
+        "ptDefinition": "qualidade do que está sujeito a variações",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her variableness.",
+            "ptExample": "Todos notaram sua variabilidade"
+          }
+        ]
+      },
+      {
+        "word": "variousness",
+        "phonetics": "/ˈver.i.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being various",
+        "ptDefinition": "o estado ou qualidade de ser vários",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her variousness.",
+            "ptExample": "Todos notaram sua variedade"
+          }
+        ]
+      },
+      {
+        "word": "vastness",
+        "phonetics": "/ˈvæstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unusual largeness in size or extent or number",
+        "ptDefinition": "grandeza incomum em tamanho, extensão ou número",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vastness.",
+            "ptExample": "Todos notaram sua vastidão"
+          }
+        ]
+      },
+      {
+        "word": "vegetativeness",
+        "phonetics": "/ˌvɛdʒəˈteɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vegetative",
+        "ptDefinition": "o estado ou qualidade de ser vegetativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vegetativeness.",
+            "ptExample": "Todos notaram sua vegetatividade"
+          }
+        ]
+      },
+      {
+        "word": "venerableness",
+        "phonetics": "/ˈvɛnərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of deserving veneration",
+        "ptDefinition": "a qualidade de merecer veneração",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venerableness.",
+            "ptExample": "Todos notaram sua venerabilidade"
+          }
+        ]
+      },
+      {
+        "word": "vengefulness",
+        "phonetics": "/ˈvɛnʒ.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a malevolent desire for revenge",
+        "ptDefinition": "um desejo malévolo de vingança",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vengefulness.",
+            "ptExample": "Todos notaram sua vingança"
+          }
+        ]
+      },
+      {
+        "word": "venialness",
+        "phonetics": "/vˈiːniːʌlʌnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being venial",
+        "ptDefinition": "o estado ou qualidade de ser venial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venialness.",
+            "ptExample": "Todos notaram sua venialidade"
+          }
+        ]
+      },
+      {
+        "word": "venomousness",
+        "phonetics": "/ˈvɛnəməsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being venomous",
+        "ptDefinition": "o estado ou qualidade de ser venenoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venomousness.",
+            "ptExample": "Todos notaram seu veneno"
+          }
+        ]
+      },
+      {
+        "word": "venturesomeness",
+        "phonetics": "/ˈvɛntʃərsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being adventurous",
+        "ptDefinition": "a característica de ser aventureiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venturesomeness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "venturousness",
+        "phonetics": "/vˈɛntɝʌnsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being venturous",
+        "ptDefinition": "o estado ou qualidade de ser aventureiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venturousness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "veraciousness",
+        "phonetics": "/vˌɛrˈeɪʃʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being veracious",
+        "ptDefinition": "o estado ou qualidade de ser verdadeiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her veraciousness.",
+            "ptExample": "Todos notaram sua veracidade"
+          }
+        ]
+      },
+      {
+        "word": "verboseness",
+        "phonetics": "/vˈɝbʌsˌiːnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an expressive style that uses excessive or empty words",
+        "ptDefinition": "um estilo expressivo que usa palavras excessivas ou vazias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her verboseness.",
+            "ptExample": "Todos notaram sua verbosidade"
+          }
+        ]
+      },
+      {
+        "word": "verifiableness",
+        "phonetics": "/ˈvɛrəˌfaɪəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being verifiable",
+        "ptDefinition": "o estado ou qualidade de ser verificável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her verifiableness.",
+            "ptExample": "Todos notaram sua verificabilidade"
+          }
+        ]
+      },
+      {
+        "word": "veritableness",
+        "phonetics": "/ˈvɛrɪtəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being veritable",
+        "ptDefinition": "o estado ou qualidade de ser verdadeiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her veritableness.",
+            "ptExample": "Todos notaram sua veracidade"
+          }
+        ]
+      },
+      {
+        "word": "versatileness",
+        "phonetics": "/ˈvərsətəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being versatile",
+        "ptDefinition": "o estado ou qualidade de ser versátil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her versatileness.",
+            "ptExample": "Todos notaram sua versatilidade"
+          }
+        ]
+      },
+      {
+        "word": "verticalness",
+        "phonetics": "/ˈvɝː.t̬ɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "position at right angles to the horizon",
+        "ptDefinition": "posição perpendicular ao horizonte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her verticalness.",
+            "ptExample": "Todos notaram sua verticalidade"
+          }
+        ]
+      },
+      {
+        "word": "vexatiousness",
+        "phonetics": "/vɛkˈseɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vexatious",
+        "ptDefinition": "o estado ou qualidade de ser vexatório",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vexatiousness.",
+            "ptExample": "Todos notaram seu vexame"
+          }
+        ]
+      },
+      {
+        "word": "vicariousness",
+        "phonetics": "/vaɪˈkɛriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vicarious",
+        "ptDefinition": "o estado ou qualidade de ser vicário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vicariousness.",
+            "ptExample": "Todos notaram sua vicariabilidade"
+          }
+        ]
+      },
+      {
+        "word": "viciousness",
+        "phonetics": "/ˈvɪʃ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of extreme cruelty",
+        "ptDefinition": "o traço de extrema crueldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viciousness.",
+            "ptExample": "Todos notaram sua crueldade"
+          }
+        ]
+      },
+      {
+        "word": "victoriousness",
+        "phonetics": "/vɪkˈtɔriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being victorious",
+        "ptDefinition": "o estado ou qualidade de ser vitorioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her victoriousness.",
+            "ptExample": "Todos notaram sua vitória"
+          }
+        ]
+      },
+      {
+        "word": "vigorousness",
+        "phonetics": "/ˈvɪɡ.ɚ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vigorous",
+        "ptDefinition": "o estado ou qualidade de ser vigoroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vigorousness.",
+            "ptExample": "Todos notaram seu vigor"
+          }
+        ]
+      },
+      {
+        "word": "vileness",
+        "phonetics": "/ˈvaɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being wicked",
+        "ptDefinition": "qualidade do que é mau",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vileness.",
+            "ptExample": "Todos notaram sua vileza"
+          }
+        ]
+      },
+      {
+        "word": "villainess",
+        "phonetics": "/ˈvɪl.ə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a female villain",
+        "ptDefinition": "vilã",
+        "examples": [
+          {
+            "enExample": "The villainess tried to steal the treasure.",
+            "ptExample": "A vilã tentou roubar o tesouro."
+          }
+        ]
+      },
+      {
+        "word": "villainousness",
+        "phonetics": "/ˈvɪlənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of evil by virtue of villainous behavior",
+        "ptDefinition": "a qualidade do mal em virtude do comportamento vilão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her villainousness.",
+            "ptExample": "Todos notaram sua vilania"
+          }
+        ]
+      },
+      {
+        "word": "vindictiveness",
+        "phonetics": "/vɪnˈdɪktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a malevolent desire for revenge",
+        "ptDefinition": "um desejo malévolo de vingança",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vindictiveness.",
+            "ptExample": "Todos notaram sua vingança"
+          }
+        ]
+      },
+      {
+        "word": "violableness",
+        "phonetics": "/ˈvaɪələbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being violable",
+        "ptDefinition": "o estado ou qualidade de ser violável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her violableness.",
+            "ptExample": "Todos notaram sua violabilidade"
+          }
+        ]
+      },
+      {
+        "word": "virtuousness",
+        "phonetics": "/ˈvərtʃuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of doing what is right and avoiding what is wrong",
+        "ptDefinition": "a qualidade de fazer o que é certo e evitar o que é errado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her virtuousness.",
+            "ptExample": "Todos notaram sua virtuosidade"
+          }
+        ]
+      },
+      {
+        "word": "viscousness",
+        "phonetics": "/ˈvɪskəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "resistance of a liquid to shear forces (and hence to flow)",
+        "ptDefinition": "resistência de um líquido às forças de cisalhamento (e, portanto, ao fluxo)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viscousness.",
+            "ptExample": "Todos notaram sua viscosidade"
+          }
+        ]
+      },
+      {
+        "word": "visibleness",
+        "phonetics": "/ˈvɪz.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "quality or fact or degree of being visible; perceptible by the eye or obvious to the eye",
+        "ptDefinition": "qualidade ou fato ou grau de visibilidade; perceptível a olho nu ou óbvio a olho nu",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her visibleness.",
+            "ptExample": "Todos notaram sua visibilidade"
+          }
+        ]
+      },
+      {
+        "word": "visionariness",
+        "phonetics": "/ˈvɪʒəˌnɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being visionary",
+        "ptDefinition": "o estado ou qualidade de ser visionário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her visionariness.",
+            "ptExample": "Todos notaram sua visionariedade"
+          }
+        ]
+      },
+      {
+        "word": "vivaciousness",
+        "phonetics": "/vəˈveɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vivacious",
+        "ptDefinition": "o estado ou qualidade de ser vivaz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vivaciousness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "vividness",
+        "phonetics": "/ˈvɪvɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "interest and variety and intensity",
+        "ptDefinition": "interesse, variedade e intensidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vividness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "vociferousness",
+        "phonetics": "/voʊˈsɪfərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vociferous",
+        "ptDefinition": "o estado ou qualidade de ser vociferante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vociferousness.",
+            "ptExample": "Todos notaram sua vociferação"
+          }
+        ]
+      },
+      {
+        "word": "voguishness",
+        "phonetics": "/wˈɑɡɪʃˌɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being voguish",
+        "ptDefinition": "o estado ou qualidade de ser voguista",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voguishness.",
+            "ptExample": "Todos notaram sua moda"
+          }
+        ]
+      },
+      {
+        "word": "voicefulness",
+        "phonetics": "/ˈvɔɪsfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being voiceful",
+        "ptDefinition": "o estado ou qualidade de ser vocal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voicefulness.",
+            "ptExample": "Todos notaram sua voz"
+          }
+        ]
+      },
+      {
+        "word": "voicelessness",
+        "phonetics": "/ˈvɔɪsləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disorder of the vocal organs that results in the loss of voice",
+        "ptDefinition": "um distúrbio dos órgãos vocais que resulta na perda da voz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voicelessness.",
+            "ptExample": "Todos notaram sua falta de voz"
+          }
+        ]
+      },
+      {
+        "word": "voidableness",
+        "phonetics": "/vˈɔɪdʌblʌnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being voidable",
+        "ptDefinition": "o estado ou qualidade de ser anulável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voidableness.",
+            "ptExample": "Todos notaram sua anulidade"
+          }
+        ]
+      },
+      {
+        "word": "voidness",
+        "phonetics": "/ˈvɔɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being void",
+        "ptDefinition": "o estado ou qualidade de ser vazio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voidness.",
+            "ptExample": "Todos notaram sua vacuidade"
+          }
+        ]
+      },
+      {
+        "word": "volatileness",
+        "phonetics": "/ˈvɑlətəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being volatile",
+        "ptDefinition": "o estado ou qualidade de ser volátil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her volatileness.",
+            "ptExample": "Todos notaram sua volatilidade"
+          }
+        ]
+      },
+      {
+        "word": "volubleness",
+        "phonetics": "/ˈvɑljəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being voluble",
+        "ptDefinition": "o estado ou qualidade de ser volúvel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her volubleness.",
+            "ptExample": "Todos notaram sua loquacidade"
+          }
+        ]
+      },
+      {
+        "word": "voluminousness",
+        "phonetics": "/vəˈlumənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "greatness of volume",
+        "ptDefinition": "grandeza do volume",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voluminousness.",
+            "ptExample": "Todos notaram seu volume"
+          }
+        ]
+      },
+      {
+        "word": "voluntariness",
+        "phonetics": "/ˈvɑː.lən.ter.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being voluntary",
+        "ptDefinition": "o estado ou qualidade de ser voluntário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voluntariness.",
+            "ptExample": "Todos notaram sua voluntariedade"
+          }
+        ]
+      },
+      {
+        "word": "voluptuousness",
+        "phonetics": "/vəˈləptʃəwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being attractive and exciting (especially sexually exciting)",
+        "ptDefinition": "a qualidade de ser atraente e excitante (especialmente sexualmente excitante)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voluptuousness.",
+            "ptExample": "Todos notaram sua volúpia"
+          }
+        ]
+      },
+      {
+        "word": "voraciousness",
+        "phonetics": "/vɔˈreɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive desire to eat",
+        "ptDefinition": "vontade excessiva de comer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voraciousness.",
+            "ptExample": "Todos notaram sua voracidade"
+          }
+        ]
+      },
+      {
+        "word": "votiveness",
+        "phonetics": "/vˈoʊtɪvɪnzɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being votive",
+        "ptDefinition": "o estado ou qualidade de ser votivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her votiveness.",
+            "ptExample": "Todos notaram sua votividade"
+          }
+        ]
+      },
+      {
+        "word": "vulnerableness",
+        "phonetics": "/ˈvʌl.nɚ.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vulnerable",
+        "ptDefinition": "o estado ou qualidade de ser vulnerável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vulnerableness.",
+            "ptExample": "Todos notaram sua vulnerabilidade"
+          }
+        ]
+      },
+      {
+        "word": "vacuity",
+        "phonetics": "/væˈkjuːɪtɪ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the absence of matter",
+        "ptDefinition": "a ausência de matéria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vacuity.",
+            "ptExample": "Todos notaram seu vazio."
+          }
+        ]
+      },
+      {
+        "word": "vagility",
+        "phonetics": "/vʌdʒˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vagil",
+        "ptDefinition": "o estado ou qualidade de ser vacil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vagility.",
+            "ptExample": "Todos notaram sua vagilidade."
+          }
+        ]
+      },
+      {
+        "word": "vanity",
+        "phonetics": "/ˈvænɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feelings of excessive pride",
+        "ptDefinition": "sentimentos de orgulho excessivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vanity.",
+            "ptExample": "Todos notaram sua vaidade."
+          }
+        ]
+      },
+      {
+        "word": "vapidity",
+        "phonetics": "/ˈvæpɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being vapid and unsophisticated",
+        "ptDefinition": "qualidade do que é insípido e pouco sofisticado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vapidity.",
+            "ptExample": "Todos notaram sua insipidez."
+          }
+        ]
+      },
+      {
+        "word": "variability",
+        "phonetics": "/ˌvɛər.i.əˈbɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being subject to variation",
+        "ptDefinition": "qualidade do que está sujeito a variações",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her variability.",
+            "ptExample": "Todos notaram sua variabilidade."
+          }
+        ]
+      },
+      {
+        "word": "varicosity",
+        "phonetics": "/vɝɪkˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "varix or varicose condition in which a vein is swollen and tortuous",
+        "ptDefinition": "variz ou condição varicosa em que uma veia está inchada e tortuosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her varicosity.",
+            "ptExample": "Todos notaram suas varicosidades."
+          }
+        ]
+      },
+      {
+        "word": "varsity",
+        "phonetics": "/ˈvɑː.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a British abbreviation of `university’; usually refers to Oxford University or Cambridge University",
+        "ptDefinition": "uma abreviatura britânica de “universidade”; geralmente se refere à Universidade de Oxford ou à Universidade de Cambridge",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the varsity.",
+            "ptExample": "Todo mundo falou sobre o time do colégio."
+          }
+        ]
+      },
+      {
+        "word": "vascularity",
+        "phonetics": "/vaskjʊˈlarɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property being vascular",
+        "ptDefinition": "a propriedade é vascular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vascularity.",
+            "ptExample": "Todos notaram sua vascularização."
+          }
+        ]
+      },
+      {
+        "word": "vasoactivity",
+        "phonetics": "/vˌæsoʊkʌtˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vasoactiv",
+        "ptDefinition": "o estado ou qualidade de ser vasoativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vasoactivity.",
+            "ptExample": "Todos notaram sua vasoatividade."
+          }
+        ]
+      },
+      {
+        "word": "vastity",
+        "phonetics": "/ˈvɑːstɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vast",
+        "ptDefinition": "o estado ou qualidade de ser vasto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vastity.",
+            "ptExample": "Todos notaram sua vastidão."
+          }
+        ]
+      },
+      {
+        "word": "velleity",
+        "phonetics": "/vɛˈliː.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a mere wish, unaccompanied by effort to obtain",
+        "ptDefinition": "um mero desejo, desacompanhado de esforço para obter",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her velleity.",
+            "ptExample": "Todos notaram sua velleidade."
+          }
+        ]
+      },
+      {
+        "word": "velocity",
+        "phonetics": "/vəˈlɒsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "distance travelled per unit time",
+        "ptDefinition": "distância percorrida por unidade de tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her velocity.",
+            "ptExample": "Todos notaram sua velocidade."
+          }
+        ]
+      },
+      {
+        "word": "venality",
+        "phonetics": "/vɪˈnælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "prostitution of talents or offices or services for reward",
+        "ptDefinition": "prostituição de talentos ou cargos ou serviços por recompensa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venality.",
+            "ptExample": "Todos notaram sua venalidade."
+          }
+        ]
+      },
+      {
+        "word": "vendibility",
+        "phonetics": "/vˌɛndʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vendible",
+        "ptDefinition": "o estado ou qualidade de ser vendável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vendibility.",
+            "ptExample": "Todos notaram sua vendabilidade."
+          }
+        ]
+      },
+      {
+        "word": "venerability",
+        "phonetics": "/ˈvɛnərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of deserving veneration",
+        "ptDefinition": "a qualidade de merecer veneração",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venerability.",
+            "ptExample": "Todos notaram sua venerabilidade."
+          }
+        ]
+      },
+      {
+        "word": "venosity",
+        "phonetics": "/ˈvinəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being venous",
+        "ptDefinition": "o estado ou qualidade de ser venoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her venosity.",
+            "ptExample": "Todos notaram sua venosidade."
+          }
+        ]
+      },
+      {
+        "word": "veracity",
+        "phonetics": "/vəˈræ.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unwillingness to tell lies",
+        "ptDefinition": "falta de vontade de contar mentiras",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her veracity.",
+            "ptExample": "Todos notaram sua veracidade."
+          }
+        ]
+      },
+      {
+        "word": "verbosity",
+        "phonetics": "/vəˈbɒsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an expressive style that uses excessive or empty words",
+        "ptDefinition": "um estilo expressivo que usa palavras excessivas ou vazias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her verbosity.",
+            "ptExample": "Todos notaram sua verbosidade."
+          }
+        ]
+      },
+      {
+        "word": "veridicality",
+        "phonetics": "/vˌɛrɪdˈɪkɪtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being veridical",
+        "ptDefinition": "o estado ou qualidade de ser verídico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her veridicality.",
+            "ptExample": "Todos notaram sua veracidade."
+          }
+        ]
+      },
+      {
+        "word": "verifiability",
+        "phonetics": "/ˈvɛrəˌfaɪəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being verifiable",
+        "ptDefinition": "o estado ou qualidade de ser verificável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her verifiability.",
+            "ptExample": "Todos notaram sua verificabilidade."
+          }
+        ]
+      },
+      {
+        "word": "verity",
+        "phonetics": "/ˈvɛrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "conformity to reality or actuality",
+        "ptDefinition": "conformidade com a realidade ou atualidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her verity.",
+            "ptExample": "Todos notaram sua veracidade."
+          }
+        ]
+      },
+      {
+        "word": "versatility",
+        "phonetics": "/ˌvɜː.səˈtɪl.ɪ.tiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having a wide variety of skills",
+        "ptDefinition": "tendo uma grande variedade de habilidades",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her versatility.",
+            "ptExample": "Todos notaram sua versatilidade."
+          }
+        ]
+      },
+      {
+        "word": "verticality",
+        "phonetics": "/ˌvɜːtɪˈkalɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "position at right angles to the horizon",
+        "ptDefinition": "posição perpendicular ao horizonte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her verticality.",
+            "ptExample": "Todos notaram sua verticalidade."
+          }
+        ]
+      },
+      {
+        "word": "vesicularity",
+        "phonetics": "/vˌɛzʌkwʌlˈɪrɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vesicular",
+        "ptDefinition": "o estado ou qualidade de ser vesicular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vesicularity.",
+            "ptExample": "Todos notaram sua vesicularidade."
+          }
+        ]
+      },
+      {
+        "word": "viability",
+        "phonetics": "/ˌvaɪəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(of living things) capable of normal growth and development",
+        "ptDefinition": "(de coisas vivas) capazes de crescimento e desenvolvimento normais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viability.",
+            "ptExample": "Todos notaram sua viabilidade."
+          }
+        ]
+      },
+      {
+        "word": "vicinity",
+        "phonetics": "/vɪˈsɪnɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a surrounding or nearby region",
+        "ptDefinition": "uma região circundante ou próxima",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the vicinity.",
+            "ptExample": "Todo mundo falou sobre a vizinhança."
+          }
+        ]
+      },
+      {
+        "word": "viduity",
+        "phonetics": "/ˈvaɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vide",
+        "ptDefinition": "o estado ou qualidade de ser vide",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viduity.",
+            "ptExample": "Todos notaram sua viduidade."
+          }
+        ]
+      },
+      {
+        "word": "villosity",
+        "phonetics": "/vɪlˈɔsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being villous",
+        "ptDefinition": "o estado ou qualidade de ser vil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her villosity.",
+            "ptExample": "Todos notaram sua vilosidade."
+          }
+        ]
+      },
+      {
+        "word": "vinosity",
+        "phonetics": "/vɪnˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vinos",
+        "ptDefinition": "o estado ou qualidade de ser vinos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vinosity.",
+            "ptExample": "Todos notaram sua vinosidade."
+          }
+        ]
+      },
+      {
+        "word": "violability",
+        "phonetics": "/ˈvaɪələbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being violable",
+        "ptDefinition": "o estado ou qualidade de ser violável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her violability.",
+            "ptExample": "Todos notaram sua violabilidade."
+          }
+        ]
+      },
+      {
+        "word": "virginity",
+        "phonetics": "/və(r)ˈdʒɪnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition or quality of being a virgin",
+        "ptDefinition": "a condição ou qualidade de ser virgem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her virginity.",
+            "ptExample": "Todos notaram sua virgindade."
+          }
+        ]
+      },
+      {
+        "word": "viridity",
+        "phonetics": "/vɝˈɪdʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "green color or pigment; resembling the color of growing grass",
+        "ptDefinition": "cor ou pigmento verde; lembrando a cor da grama crescendo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viridity.",
+            "ptExample": "Todos notaram sua viridez."
+          }
+        ]
+      },
+      {
+        "word": "virility",
+        "phonetics": "/vəˈrɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the masculine property of being capable of copulation and procreation",
+        "ptDefinition": "a propriedade masculina de ser capaz de copular e procriar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her virility.",
+            "ptExample": "Todos notaram sua virilidade."
+          }
+        ]
+      },
+      {
+        "word": "virtuality",
+        "phonetics": "/ˈvɝː.tʃu.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being virtual",
+        "ptDefinition": "o estado ou qualidade de ser virtual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her virtuality.",
+            "ptExample": "Todos notaram sua virtualidade."
+          }
+        ]
+      },
+      {
+        "word": "virtuosity",
+        "phonetics": "/ˌvɜː(r)tjuˈɒsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "technical skill or fluency or style exhibited by a virtuoso",
+        "ptDefinition": "habilidade técnica ou fluência ou estilo exibido por um virtuoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her virtuosity.",
+            "ptExample": "Todos notaram seu virtuosismo."
+          }
+        ]
+      },
+      {
+        "word": "viscidity",
+        "phonetics": "/vɪˈsɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being cohesive and sticky",
+        "ptDefinition": "a propriedade de ser coeso e pegajoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viscidity.",
+            "ptExample": "Todos notaram sua viscosidade."
+          }
+        ]
+      },
+      {
+        "word": "viscoelasticity",
+        "phonetics": "/vˌiːskʌsʌlˈætɪkliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being viscoelastic",
+        "ptDefinition": "o estado ou qualidade de ser viscoelástico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viscoelasticity.",
+            "ptExample": "Todos notaram sua viscoelasticidade."
+          }
+        ]
+      },
+      {
+        "word": "viscosity",
+        "phonetics": "/vɪsˈkɑsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "resistance of a liquid to shear forces (and hence to flow)",
+        "ptDefinition": "resistência de um líquido às forças de cisalhamento (e, portanto, ao fluxo)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viscosity.",
+            "ptExample": "Todos notaram sua viscosidade."
+          }
+        ]
+      },
+      {
+        "word": "visibility",
+        "phonetics": "/ˌvɪz.əˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "quality or fact or degree of being visible; perceptible by the eye or obvious to the eye",
+        "ptDefinition": "qualidade ou fato ou grau de visibilidade; perceptível a olho nu ou óbvio a olho nu",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her visibility.",
+            "ptExample": "Todos notaram sua visibilidade."
+          }
+        ]
+      },
+      {
+        "word": "vitality",
+        "phonetics": "/vaɪˈtælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an energetic style",
+        "ptDefinition": "um estilo energético",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vitality.",
+            "ptExample": "Todos notaram sua vitalidade."
+          }
+        ]
+      },
+      {
+        "word": "vivacity",
+        "phonetics": "/vɪˈvæsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "characterized by high spirits and animation",
+        "ptDefinition": "caracterizado por alto astral e animação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vivacity.",
+            "ptExample": "Todos notaram sua vivacidade."
+          }
+        ]
+      },
+      {
+        "word": "viviparity",
+        "phonetics": "/vˌiːvʌpˈærɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being viviparous",
+        "ptDefinition": "a condição de ser vivíparo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her viviparity.",
+            "ptExample": "Todos notaram sua viviparidade."
+          }
+        ]
+      },
+      {
+        "word": "vocality",
+        "phonetics": "/ˈvoʊ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vocal",
+        "ptDefinition": "o estado ou qualidade de ser vocal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vocality.",
+            "ptExample": "Todos notaram sua vocalidade."
+          }
+        ]
+      },
+      {
+        "word": "volatility",
+        "phonetics": "/ˌvɒl.əˈtɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of changing readily from a solid or liquid to a vapor",
+        "ptDefinition": "a propriedade de mudar rapidamente de um sólido ou líquido para um vapor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her volatility.",
+            "ptExample": "Todos notaram sua volatilidade."
+          }
+        ]
+      },
+      {
+        "word": "volcanicity",
+        "phonetics": "/vɑlˈkænɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being volcanic",
+        "ptDefinition": "o estado ou qualidade de ser vulcânico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her volcanicity.",
+            "ptExample": "Todos notaram sua vulcanicidade."
+          }
+        ]
+      },
+      {
+        "word": "volubility",
+        "phonetics": "/ˈvɑljəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being facile in speech and writing",
+        "ptDefinition": "a qualidade de ser fácil na fala e na escrita",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her volubility.",
+            "ptExample": "Todos notaram sua volubilidade."
+          }
+        ]
+      },
+      {
+        "word": "voluminosity",
+        "phonetics": "/vəˈlumənəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "greatness of volume",
+        "ptDefinition": "grandeza do volume",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voluminosity.",
+            "ptExample": "Todos notaram sua volumetria."
+          }
+        ]
+      },
+      {
+        "word": "voracity",
+        "phonetics": "/vəˈræ.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive desire to eat",
+        "ptDefinition": "vontade excessiva de comer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her voracity.",
+            "ptExample": "Todos notaram sua voracidade."
+          }
+        ]
+      },
+      {
+        "word": "vorticity",
+        "phonetics": "/vˌɔrtˈɪstɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a property of a fluid flow related to local angular rotation; defined as the curl of the flow’s velocity field",
+        "ptDefinition": "uma propriedade de um fluxo de fluido relacionada à rotação angular local; definido como a curvatura do campo de velocidade do fluxo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vorticity.",
+            "ptExample": "Todos notaram sua vorticidade."
+          }
+        ]
+      },
+      {
+        "word": "vulcanicity",
+        "phonetics": "/vʌlkˌænsˈɪtɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being vulcanic",
+        "ptDefinition": "o estado ou qualidade de ser vulcânico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vulcanicity.",
+            "ptExample": "Todos notaram sua vulcanicidade."
+          }
+        ]
+      },
+      {
+        "word": "vulgarity",
+        "phonetics": "/vʌlˈɡɜrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking taste and refinement",
+        "ptDefinition": "a qualidade de falta de gosto e requinte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her vulgarity.",
+            "ptExample": "Todos notaram sua vulgaridade."
+          }
+        ]
       }
     ]
   },

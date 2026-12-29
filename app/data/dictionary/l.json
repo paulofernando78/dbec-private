@@ -1293,13 +1293,27 @@
       },
       {
         "word": "look like",
-        "enDefinition": "Have the appearance of.",
         "partOfSpeech": "phrasal verb",
-        "ptDefinition": "parecer; ter a aparência de",
-        "examples": [
+        "senses": [
           {
-            "enExample": "It looks like a simple problem.",
-            "ptExample": "Parece um problema simples."
+            "enDefinition": "Have the appearance of.",
+            "ptDefinition": "parecer; ter a aparência de",
+            "examples": [
+              {
+                "enExample": "It looks like a simple problem.",
+                "ptExample": "Parece um problema simples."
+              }
+            ]
+          },
+          {
+            "enDefinition": "It’s likely that.",
+            "ptDefinition": "parecer que",
+            "examples": [
+              {
+                "enExample": "It looks like it’s going to rain.",
+                "ptExample": "Parece que vai chover."
+              }
+            ]
           }
         ]
       },
@@ -5361,6 +5375,2235 @@
           {
             "enNote": "Long mulberries are also called Pakistan mulberries.",
             "ptNote": "As amoras-longas também são chamadas de amoras-paquistanesas."
+          }
+        ]
+      },
+      {
+        "word": "ladleful",
+        "phonetics": "/ˈleɪdəlfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fills a ladle",
+        "ptDefinition": "concha cheia",
+        "examples": [
+          {
+            "enExample": "The cook added a ladleful of soup to each bowl.",
+            "ptExample": "A cozinheira colocou uma concha cheia de sopa em cada tigela."
+          }
+        ]
+      },
+      {
+        "word": "lapful",
+        "phonetics": "/ˈlæpfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as someone’s lap can hold",
+        "ptDefinition": "colo cheio",
+        "examples": [
+          {
+            "enExample": "The child had a lapful of toys.",
+            "ptExample": "A criança tinha o colo cheio de brinquedos."
+          }
+        ]
+      },
+      {
+        "word": "lawful",
+        "phonetics": "/ˈlɔːfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "allowed or recognized by law",
+        "ptDefinition": "legal; lícito",
+        "examples": [
+          {
+            "enExample": "The court decided that the sale was lawful.",
+            "ptExample": "O tribunal decidiu que a venda era legal."
+          }
+        ]
+      },
+      {
+        "word": "lifeful",
+        "phonetics": "/ˈlaɪf.fʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of life; lively",
+        "ptDefinition": "cheio de vida; vivaz",
+        "examples": [
+          {
+            "enExample": "The lifeful music made the crowd dance.",
+            "ptExample": "A música cheia de vida fez a multidão dançar."
+          }
+        ]
+      },
+      {
+        "word": "lightful",
+        "phonetics": "/ˈlaɪtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of light; bright",
+        "ptDefinition": "luminoso; claro",
+        "examples": [
+          {
+            "enExample": "The lightful kitchen opened onto the garden.",
+            "ptExample": "A cozinha luminosa dava para o jardim."
+          }
+        ]
+      },
+      {
+        "word": "loathful",
+        "phonetics": "/ˈləʊθfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of loathing; hateful",
+        "ptDefinition": "repugnante; odioso",
+        "examples": [
+          {
+            "enExample": "He cast a loathful glance at the spoiled food.",
+            "ptExample": "Ele lançou um olhar repugnante à comida estragada."
+          }
+        ]
+      },
+      {
+        "word": "lungful",
+        "phonetics": "/ˈlʌŋ.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much air as the lungs can hold",
+        "ptDefinition": "golfada; pulmão cheio",
+        "examples": [
+          {
+            "enExample": "She took a lungful of fresh mountain air.",
+            "ptExample": "Ela deu uma golfada de ar fresco da montanha."
+          }
+        ]
+      },
+      {
+        "word": "lustful",
+        "phonetics": "/ˈlʌst.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of lust; driven by strong desire",
+        "ptDefinition": "lascivo; libidinoso",
+        "examples": [
+          {
+            "enExample": "The novel describes a lustful king.",
+            "ptExample": "O romance descreve um rei libidinoso."
+          }
+        ]
+      },
+      {
+        "word": "laboriousness",
+        "phonetics": "/ləˈbɔriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of requiring extended effort",
+        "ptDefinition": "a qualidade de exigir esforço prolongado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laboriousness.",
+            "ptExample": "Todos notaram sua laboriosidade"
+          }
+        ]
+      },
+      {
+        "word": "laciness",
+        "phonetics": "/ˈleɪsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lacy",
+        "ptDefinition": "o estado ou qualidade de ser rendado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laciness.",
+            "ptExample": "Todos notaram sua lacidez"
+          }
+        ]
+      },
+      {
+        "word": "laggardness",
+        "phonetics": "/ˈlægərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being laggard",
+        "ptDefinition": "o estado ou qualidade de ser retardatário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laggardness.",
+            "ptExample": "Todos notaram sua lentidão"
+          }
+        ]
+      },
+      {
+        "word": "lameness",
+        "phonetics": "/ˈleɪmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "disability of walking due to crippling of the legs or feet",
+        "ptDefinition": "incapacidade de andar devido a paralisação das pernas ou pés",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lameness.",
+            "ptExample": "Todos notaram sua claudicação"
+          }
+        ]
+      },
+      {
+        "word": "lamentableness",
+        "phonetics": "/ləˈmɛntəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lamentable",
+        "ptDefinition": "estado ou qualidade do que é lamentável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lamentableness.",
+            "ptExample": "Todos notaram sua lamentabilidade"
+          }
+        ]
+      },
+      {
+        "word": "landlessness",
+        "phonetics": "/ˈlændlɛsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being landless",
+        "ptDefinition": "o estado ou qualidade de ser sem terra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her landlessness.",
+            "ptExample": "Todos notaram sua falta de terra"
+          }
+        ]
+      },
+      {
+        "word": "languidness",
+        "phonetics": "/ˈlæŋgwədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being languid",
+        "ptDefinition": "o estado ou qualidade de ser lânguido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her languidness.",
+            "ptExample": "Todos notaram sua lânguida"
+          }
+        ]
+      },
+      {
+        "word": "lankiness",
+        "phonetics": "/ˈlæŋkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a tall and thin physique",
+        "ptDefinition": "um físico alto e magro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lankiness.",
+            "ptExample": "Todos notaram sua magreza"
+          }
+        ]
+      },
+      {
+        "word": "lankness",
+        "phonetics": "/ˈlæŋknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lank",
+        "ptDefinition": "o estado ou qualidade de ser magro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lankness.",
+            "ptExample": "Todos notaram sua magreza"
+          }
+        ]
+      },
+      {
+        "word": "largeness",
+        "phonetics": "/ˈlɑːrdʒnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the capacity to understand a broad range of topics",
+        "ptDefinition": "a capacidade de compreender uma ampla gama de tópicos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her largeness.",
+            "ptExample": "Todos notaram sua grandeza"
+          }
+        ]
+      },
+      {
+        "word": "larkiness",
+        "phonetics": "/lˈɑrkʌnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being larky",
+        "ptDefinition": "o estado ou qualidade de ser brincalhão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her larkiness.",
+            "ptExample": "Todos notaram sua brincadeira"
+          }
+        ]
+      },
+      {
+        "word": "lasciviousness",
+        "phonetics": "/ləˈsɪviəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling morbid sexual desire or a propensity to lewdness",
+        "ptDefinition": "sentir desejo sexual mórbido ou propensão à lascívia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lasciviousness.",
+            "ptExample": "Todos notaram sua lascívia"
+          }
+        ]
+      },
+      {
+        "word": "lastingness",
+        "phonetics": "/ˈlæstɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "permanence by virtue of the power to resist stress or force",
+        "ptDefinition": "permanência em virtude do poder de resistir ao estresse ou à força",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lastingness.",
+            "ptExample": "Todos notaram sua durabilidade"
+          }
+        ]
+      },
+      {
+        "word": "lateness",
+        "phonetics": "/ˈleɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "quality of coming late or later in time",
+        "ptDefinition": "qualidade de chegar atrasado ou atrasado no tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lateness.",
+            "ptExample": "Todos notaram seu atraso"
+          }
+        ]
+      },
+      {
+        "word": "laudableness",
+        "phonetics": "/ˈlɔdəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being worthy of praise",
+        "ptDefinition": "qualidade do que é digno de elogio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laudableness.",
+            "ptExample": "Todos notaram sua louvabilidade"
+          }
+        ]
+      },
+      {
+        "word": "laughableness",
+        "phonetics": "/ˈlæfəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being laughable",
+        "ptDefinition": "o estado ou qualidade de ser risível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laughableness.",
+            "ptExample": "Todos notaram sua risada"
+          }
+        ]
+      },
+      {
+        "word": "lavishness",
+        "phonetics": "/ˈlævɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality possessed by something that is excessively expensive",
+        "ptDefinition": "a qualidade possuída por algo que é excessivamente caro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lavishness.",
+            "ptExample": "Todos notaram sua prodigalidade"
+          }
+        ]
+      },
+      {
+        "word": "lawfulness",
+        "phonetics": "/ˈlɔːfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of conforming to law",
+        "ptDefinition": "a qualidade de estar em conformidade com a lei",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lawfulness.",
+            "ptExample": "Todos notaram sua legalidade"
+          }
+        ]
+      },
+      {
+        "word": "lawlessness",
+        "phonetics": "/ˈlɔləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of lawlessness and disorder (usually resulting from a failure of government)",
+        "ptDefinition": "um estado de ilegalidade e desordem (geralmente resultante de uma falha do governo)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lawlessness.",
+            "ptExample": "Todos notaram sua ilegalidade"
+          }
+        ]
+      },
+      {
+        "word": "laxness",
+        "phonetics": "/ˈlæksnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being lax and neglectful",
+        "ptDefinition": "qualidade de ser negligente e negligente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laxness.",
+            "ptExample": "Todos notaram sua negligência"
+          }
+        ]
+      },
+      {
+        "word": "laziness",
+        "phonetics": "/ˈleɪ.zinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inactivity resulting from a dislike of work",
+        "ptDefinition": "inatividade resultante de uma aversão ao trabalho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laziness.",
+            "ptExample": "Todos notaram sua preguiça"
+          }
+        ]
+      },
+      {
+        "word": "leadenness",
+        "phonetics": "/ˈlɛdənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being leaden",
+        "ptDefinition": "o estado ou qualidade de ser chumbo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her leadenness.",
+            "ptExample": "Todos notaram sua liderança"
+          }
+        ]
+      },
+      {
+        "word": "leakiness",
+        "phonetics": "/ˈlikinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of permitting leaks or leakage",
+        "ptDefinition": "a condição de permitir vazamentos ou vazamentos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her leakiness.",
+            "ptExample": "Todos notaram seu vazamento"
+          }
+        ]
+      },
+      {
+        "word": "leanness",
+        "phonetics": "/ˈliːnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being meager; -George Eliot",
+        "ptDefinition": "a qualidade de ser escasso; -George Eliot",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her leanness.",
+            "ptExample": "Todos notaram sua magreza"
+          }
+        ]
+      },
+      {
+        "word": "learnedness",
+        "phonetics": "/ˈlərnɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "profound scholarly knowledge",
+        "ptDefinition": "profundo conhecimento acadêmico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her learnedness.",
+            "ptExample": "Todos notaram seu aprendizado"
+          }
+        ]
+      },
+      {
+        "word": "lecherousness",
+        "phonetics": "/ˈlɛtʃərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a strong sexual desire",
+        "ptDefinition": "um forte desejo sexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lecherousness.",
+            "ptExample": "Todos notaram sua lascívia"
+          }
+        ]
+      },
+      {
+        "word": "legginess",
+        "phonetics": "/ˈlɛginəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being leggy",
+        "ptDefinition": "o estado ou qualidade de ser pernalta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her legginess.",
+            "ptExample": "Todos notaram sua legging"
+          }
+        ]
+      },
+      {
+        "word": "leisureliness",
+        "phonetics": "/ˈlizərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "slowness by virtue of being leisurely",
+        "ptDefinition": "lentidão em virtude de ser vagaroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her leisureliness.",
+            "ptExample": "Todos notaram seu lazer"
+          }
+        ]
+      },
+      {
+        "word": "lengthiness",
+        "phonetics": "/ˈleŋ.θinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "amount or degree or range to which something extends",
+        "ptDefinition": "quantidade ou grau ou faixa a que algo se estende",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lengthiness.",
+            "ptExample": "Todos notaram sua demora"
+          }
+        ]
+      },
+      {
+        "word": "levelheadedness",
+        "phonetics": "/lˌɛvʌlhˈɛdʌnʌsliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being levelheaded",
+        "ptDefinition": "o estado ou qualidade de ser sensato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her levelheadedness.",
+            "ptExample": "Todos notaram seu equilíbrio"
+          }
+        ]
+      },
+      {
+        "word": "levelness",
+        "phonetics": "/ˈlev.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being level",
+        "ptDefinition": "o estado ou qualidade de estar nivelado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her levelness.",
+            "ptExample": "Todos notaram seu nivelamento"
+          }
+        ]
+      },
+      {
+        "word": "lewdness",
+        "phonetics": "/ˈludnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of behaving in an obscene manner",
+        "ptDefinition": "a característica de se comportar de maneira obscena",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lewdness.",
+            "ptExample": "Todos notaram sua lascívia"
+          }
+        ]
+      },
+      {
+        "word": "liberalness",
+        "phonetics": "/ˈlɪb.ɚ.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an inclination to favor progress and individual freedom",
+        "ptDefinition": "uma inclinação para favorecer o progresso e a liberdade individual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liberalness.",
+            "ptExample": "Todos notaram sua liberalidade"
+          }
+        ]
+      },
+      {
+        "word": "libidinousness",
+        "phonetics": "/lˈɪbɪdʌnʌsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being libidinous",
+        "ptDefinition": "o estado ou qualidade de ser libidinoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her libidinousness.",
+            "ptExample": "Todos notaram sua libido"
+          }
+        ]
+      },
+      {
+        "word": "licentiousness",
+        "phonetics": "/laɪˈsɛntʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being lewd and lascivious",
+        "ptDefinition": "qualidade do que é obsceno e lascivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her licentiousness.",
+            "ptExample": "Todos notaram sua licenciosidade"
+          }
+        ]
+      },
+      {
+        "word": "lickerishness",
+        "phonetics": "/lˈɪkɝɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lickerish",
+        "ptDefinition": "o estado ou qualidade de ser mal-humorado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lickerishness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "lifelessness",
+        "phonetics": "/ˈlaɪfləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of no motion or movement",
+        "ptDefinition": "um estado de nenhum movimento ou movimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lifelessness.",
+            "ptExample": "Todos notaram sua falta de vida"
+          }
+        ]
+      },
+      {
+        "word": "lifelikeness",
+        "phonetics": "/ˈlaɪˌflaɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lifelike",
+        "ptDefinition": "o estado ou qualidade de ser semelhante à vida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lifelikeness.",
+            "ptExample": "Todos notaram sua semelhança com a vida"
+          }
+        ]
+      },
+      {
+        "word": "lightfastness",
+        "phonetics": "/ˈlaɪtˌfæstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lightfast",
+        "ptDefinition": "o estado ou qualidade de ser resistente à luz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lightfastness.",
+            "ptExample": "Todos notaram sua resistência à luz"
+          }
+        ]
+      },
+      {
+        "word": "lightness",
+        "phonetics": "/ˈlaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of joy and pride",
+        "ptDefinition": "um sentimento de alegria e orgulho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lightness.",
+            "ptExample": "Todos notaram sua leveza"
+          }
+        ]
+      },
+      {
+        "word": "lightsomeness",
+        "phonetics": "/lˈaɪtsʌmʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the cheerful feeling you have when nothing is troubling you",
+        "ptDefinition": "a sensação alegre que você tem quando nada está incomodando você",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lightsomeness.",
+            "ptExample": "Todos notaram sua leveza"
+          }
+        ]
+      },
+      {
+        "word": "likableness",
+        "phonetics": "/ˈlaɪkəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being likable",
+        "ptDefinition": "o estado ou qualidade de ser simpático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her likableness.",
+            "ptExample": "Todos notaram sua simpatia"
+          }
+        ]
+      },
+      {
+        "word": "likeness",
+        "phonetics": "/ˈlaɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "similarity in appearance or character or nature between persons or things",
+        "ptDefinition": "semelhança na aparência, caráter ou natureza entre pessoas ou coisas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her likeness.",
+            "ptExample": "Todos notaram sua semelhança"
+          }
+        ]
+      },
+      {
+        "word": "liltingness",
+        "phonetics": "/lˈɪltɪndʒɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lilting",
+        "ptDefinition": "o estado ou qualidade de ser cadenciado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liltingness.",
+            "ptExample": "Todos notaram sua cadencia"
+          }
+        ]
+      },
+      {
+        "word": "limberness",
+        "phonetics": "/ˈlɪmbərnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being limber",
+        "ptDefinition": "o estado ou qualidade de ser flexível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her limberness.",
+            "ptExample": "Todos notaram sua flexibilidade"
+          }
+        ]
+      },
+      {
+        "word": "liminess",
+        "phonetics": "/lˈɪmʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being limy",
+        "ptDefinition": "o estado ou qualidade de ser calcário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liminess.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "limitedness",
+        "phonetics": "/ˈlɪm.ɪ.t̬ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being limited",
+        "ptDefinition": "o estado ou qualidade de ser limitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her limitedness.",
+            "ptExample": "Todos notaram sua limitação"
+          }
+        ]
+      },
+      {
+        "word": "limitlessness",
+        "phonetics": "/ˈlɪmətləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being infinite; without bound or limit",
+        "ptDefinition": "a qualidade de ser infinito; sem limite ou limite",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her limitlessness.",
+            "ptExample": "Todos notaram sua ilimitação"
+          }
+        ]
+      },
+      {
+        "word": "limpidness",
+        "phonetics": "/lˈɪmpɪdnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being limpid",
+        "ptDefinition": "o estado ou qualidade de ser límpido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her limpidness.",
+            "ptExample": "Todos notaram sua limpidez"
+          }
+        ]
+      },
+      {
+        "word": "limpness",
+        "phonetics": "/ˈlɪmpnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a flabby softness",
+        "ptDefinition": "uma suavidade flácida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her limpness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "lioness",
+        "phonetics": "/ˈlaɪ.ə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a female lion",
+        "ptDefinition": "leoa",
+        "examples": [
+          {
+            "enExample": "The lioness guarded her cubs.",
+            "ptExample": "A leoa protegia seus filhotes."
+          }
+        ]
+      },
+      {
+        "word": "liquidness",
+        "phonetics": "/ˈlɪk.wɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state in which a substance exhibits a characteristic readiness to flow with little or no tendency to disperse and relatively high incompressibility",
+        "ptDefinition": "o estado em que uma substância exibe uma prontidão característica para fluir com pouca ou nenhuma tendência para se dispersar e incompressibilidade relativamente alta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liquidness.",
+            "ptExample": "Todos notaram sua liquidez"
+          }
+        ]
+      },
+      {
+        "word": "lissomeness",
+        "phonetics": "/lˈɪsmʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the gracefulness of a person or animal that is flexible and supple",
+        "ptDefinition": "a graciosidade de uma pessoa ou animal que é flexível e flexível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lissomeness.",
+            "ptExample": "Todos notaram sua agilidade"
+          }
+        ]
+      },
+      {
+        "word": "listlessness",
+        "phonetics": "/ˈlɪstləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of lack of interest or energy",
+        "ptDefinition": "uma sensação de falta de interesse ou energia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her listlessness.",
+            "ptExample": "Todos notaram sua indiferença"
+          }
+        ]
+      },
+      {
+        "word": "literalness",
+        "phonetics": "/ˈlɪtərəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "adhereing to the concrete construal of something",
+        "ptDefinition": "aderir à interpretação concreta de algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her literalness.",
+            "ptExample": "Todos notaram sua literalidade"
+          }
+        ]
+      },
+      {
+        "word": "literariness",
+        "phonetics": "/ˈlɪt.ə.rer.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being literary",
+        "ptDefinition": "o estado ou qualidade de ser literário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her literariness.",
+            "ptExample": "Todos notaram sua literariedade"
+          }
+        ]
+      },
+      {
+        "word": "literateness",
+        "phonetics": "/ˈlɪtərətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being literate",
+        "ptDefinition": "o estado ou qualidade de ser alfabetizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her literateness.",
+            "ptExample": "Todos notaram sua alfabetização"
+          }
+        ]
+      },
+      {
+        "word": "litheness",
+        "phonetics": "/ˈlaɪðnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the gracefulness of a person or animal that is flexible and supple",
+        "ptDefinition": "a graciosidade de uma pessoa ou animal que é flexível e flexível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her litheness.",
+            "ptExample": "Todos notaram sua flexibilidade"
+          }
+        ]
+      },
+      {
+        "word": "litigiousness",
+        "phonetics": "/ˈlɪtɪdʒəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quarrelsome disposition to engage in or carry on lawsuits",
+        "ptDefinition": "uma disposição briguenta para se envolver ou prosseguir em ações judiciais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her litigiousness.",
+            "ptExample": "Todos notaram sua litigância"
+          }
+        ]
+      },
+      {
+        "word": "littleness",
+        "phonetics": "/ˈlɪt̬.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having a relatively small size",
+        "ptDefinition": "a propriedade de ter um tamanho relativamente pequeno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her littleness.",
+            "ptExample": "Todos notaram sua pequenez"
+          }
+        ]
+      },
+      {
+        "word": "livableness",
+        "phonetics": "/ˈlɪvəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being livable",
+        "ptDefinition": "o estado ou qualidade de ser habitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her livableness.",
+            "ptExample": "Todos notaram sua habitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "liveliness",
+        "phonetics": "/ˈlaɪv.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "general activity and motion",
+        "ptDefinition": "atividade geral e movimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liveliness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "liveness",
+        "phonetics": "/ˈlɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being animated; having animal life as distinguished from plant life",
+        "ptDefinition": "a propriedade de ser animado; tendo vida animal distinta da vida vegetal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liveness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "liverishness",
+        "phonetics": "/lˈɪvɝɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being liverish",
+        "ptDefinition": "o estado ou qualidade de ser fígado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liverishness.",
+            "ptExample": "Todos notaram seu fígado"
+          }
+        ]
+      },
+      {
+        "word": "lividness",
+        "phonetics": "/ˈlɪvɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unnatural lack of color in the skin (as from bruising or sickness or emotional distress)",
+        "ptDefinition": "falta de cor não natural na pele (como resultado de hematomas, doença ou sofrimento emocional)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lividness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "livingness",
+        "phonetics": "/ˈlɪv.ɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being living",
+        "ptDefinition": "o estado ou qualidade de estar vivendo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her livingness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "loathness",
+        "phonetics": "/ˈloʊθnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being loath",
+        "ptDefinition": "o estado ou qualidade de ser repulsivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loathness.",
+            "ptExample": "Todos notaram sua repulsa"
+          }
+        ]
+      },
+      {
+        "word": "loathsomeness",
+        "phonetics": "/ˈloʊθsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being disgusting to the senses or emotions",
+        "ptDefinition": "a qualidade de ser repugnante para os sentidos ou emoções",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loathsomeness.",
+            "ptExample": "Todos notaram sua repulsa"
+          }
+        ]
+      },
+      {
+        "word": "loftiness",
+        "phonetics": "/ˈlɔftinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being high or lofty",
+        "ptDefinition": "qualidade do que é alto ou elevado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loftiness.",
+            "ptExample": "Todos notaram sua altivez"
+          }
+        ]
+      },
+      {
+        "word": "logicalness",
+        "phonetics": "/ˈlɑː.dʒɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "correct and valid reasoning",
+        "ptDefinition": "raciocínio correto e válido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her logicalness.",
+            "ptExample": "Todos notaram sua lógica"
+          }
+        ]
+      },
+      {
+        "word": "loginess",
+        "phonetics": "/lˈɑdʒʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a dull and listless state resulting from weariness",
+        "ptDefinition": "um estado monótono e apático resultante do cansaço",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loginess.",
+            "ptExample": "Todos notaram sua lógica"
+          }
+        ]
+      },
+      {
+        "word": "loneliness",
+        "phonetics": "/ˈloʊn.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being alone in solitary isolation",
+        "ptDefinition": "o estado de estar sozinho em isolamento solitário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loneliness.",
+            "ptExample": "Todos notaram sua solidão"
+          }
+        ]
+      },
+      {
+        "word": "loneness",
+        "phonetics": "/ˈloʊnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lone",
+        "ptDefinition": "o estado ou qualidade de estar sozinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loneness.",
+            "ptExample": "Todos notaram sua solidão"
+          }
+        ]
+      },
+      {
+        "word": "lonesomeness",
+        "phonetics": "/ˈloʊnsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition toward being alone",
+        "ptDefinition": "uma disposição para ficar sozinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lonesomeness.",
+            "ptExample": "Todos notaram sua solidão"
+          }
+        ]
+      },
+      {
+        "word": "longheadedness",
+        "phonetics": "/lˈɔŋhiːdˌɛnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being longheaded",
+        "ptDefinition": "o estado ou qualidade de ser obstinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her longheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "longness",
+        "phonetics": "/ˈlɑːŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being of long spatial extent",
+        "ptDefinition": "a propriedade de ser de longa extensão espacial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her longness.",
+            "ptExample": "Todos notaram sua longevidade"
+          }
+        ]
+      },
+      {
+        "word": "longsightedness",
+        "phonetics": "/lˈɔŋstˌaɪdʌstʌnts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "abnormal condition in which vision for distant objects is better than for near objects",
+        "ptDefinition": "condição anormal em que a visão para objetos distantes é melhor do que para objetos próximos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her longsightedness.",
+            "ptExample": "Todos notaram sua clarividência"
+          }
+        ]
+      },
+      {
+        "word": "longsomeness",
+        "phonetics": "/lˈɔŋsʌmʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being longsome",
+        "ptDefinition": "o estado ou qualidade de ser duradouro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her longsomeness.",
+            "ptExample": "Todos notaram sua longevidade"
+          }
+        ]
+      },
+      {
+        "word": "looniness",
+        "phonetics": "/ˈluninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being loony",
+        "ptDefinition": "o estado ou qualidade de ser maluco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her looniness.",
+            "ptExample": "Todos notaram sua loucura"
+          }
+        ]
+      },
+      {
+        "word": "looseness",
+        "phonetics": "/ˈluːsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "frequent and watery bowel movements; can be a symptom of infection or food poisoning or colitis or a gastrointestinal tumor",
+        "ptDefinition": "evacuações frequentes e aquosas; pode ser um sintoma de infecção ou intoxicação alimentar ou colite ou tumor gastrointestinal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her looseness.",
+            "ptExample": "Todos notaram sua frouxidão"
+          }
+        ]
+      },
+      {
+        "word": "lopsidedness",
+        "phonetics": "/ˈlɑpˈsaɪdɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an oblique or slanting asymmetry",
+        "ptDefinition": "uma assimetria oblíqua ou inclinada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lopsidedness.",
+            "ptExample": "Todos notaram seu desequilíbrio"
+          }
+        ]
+      },
+      {
+        "word": "loquaciousness",
+        "phonetics": "/loʊkˈweɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being wordy and talkative",
+        "ptDefinition": "qualidade de ser prolixo e falante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loquaciousness.",
+            "ptExample": "Todos notaram sua loquacidade"
+          }
+        ]
+      },
+      {
+        "word": "lordliness",
+        "phonetics": "/ˈlɔrˌdlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "formality in bearing and appearance",
+        "ptDefinition": "formalidade no porte e na aparência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lordliness.",
+            "ptExample": "Todos notaram sua senhoria"
+          }
+        ]
+      },
+      {
+        "word": "lornness",
+        "phonetics": "/lˈɔrnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lorn",
+        "ptDefinition": "o estado ou qualidade de estar abandonado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lornness.",
+            "ptExample": "Todos notaram sua solidão"
+          }
+        ]
+      },
+      {
+        "word": "losableness",
+        "phonetics": "/lˈoʊsʌblʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being losable",
+        "ptDefinition": "o estado ou qualidade de ser perdível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her losableness.",
+            "ptExample": "Todos notaram sua perdibilidade"
+          }
+        ]
+      },
+      {
+        "word": "lostness",
+        "phonetics": "/ˈlɔːstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lost",
+        "ptDefinition": "o estado ou qualidade de estar perdido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lostness.",
+            "ptExample": "Todos notaram sua perda"
+          }
+        ]
+      },
+      {
+        "word": "loudness",
+        "phonetics": "/ˈlaʊdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the magnitude of sound (usually in a specified direction)",
+        "ptDefinition": "a magnitude do som (geralmente em uma direção especificada)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loudness.",
+            "ptExample": "Todos notaram seu volume"
+          }
+        ]
+      },
+      {
+        "word": "lousiness",
+        "phonetics": "/ˈlaʊzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "infestation with lice (Pediculus humanus) resulting in severe itching",
+        "ptDefinition": "infestação por piolhos (Pediculus humanus) resultando em coceira intensa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lousiness.",
+            "ptExample": "Todos notaram sua péssima situação"
+          }
+        ]
+      },
+      {
+        "word": "loutishness",
+        "phonetics": "/lˈaʊtɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being loutish",
+        "ptDefinition": "o estado ou qualidade de ser grosseiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loutishness.",
+            "ptExample": "Todos notaram sua grosseria"
+          }
+        ]
+      },
+      {
+        "word": "lovableness",
+        "phonetics": "/ˈləvəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lovable",
+        "ptDefinition": "o estado ou qualidade de ser adorável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lovableness.",
+            "ptExample": "Todos notaram sua amabilidade"
+          }
+        ]
+      },
+      {
+        "word": "lovelessness",
+        "phonetics": "/ˈləvləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being loveless",
+        "ptDefinition": "o estado ou qualidade de não ter amor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lovelessness.",
+            "ptExample": "Todos notaram sua falta de amor"
+          }
+        ]
+      },
+      {
+        "word": "loveliness",
+        "phonetics": "/ˈlʌv.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being good looking and attractive",
+        "ptDefinition": "a qualidade de ser bonito e atraente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loveliness.",
+            "ptExample": "Todos notaram sua beleza"
+          }
+        ]
+      },
+      {
+        "word": "lovelornness",
+        "phonetics": "/lˈʌvlɝnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lovelorn",
+        "ptDefinition": "o estado ou qualidade de estar apaixonado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lovelornness.",
+            "ptExample": "Todos notaram seu amor"
+          }
+        ]
+      },
+      {
+        "word": "lovesickness",
+        "phonetics": "/lˈʌvsɪnsɪks/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a pining for a loved one",
+        "ptDefinition": "saudade de um ente querido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lovesickness.",
+            "ptExample": "Todos notaram sua saudade de amor"
+          }
+        ]
+      },
+      {
+        "word": "lovingness",
+        "phonetics": "/ˈləvɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a loving feeling",
+        "ptDefinition": "um sentimento amoroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lovingness.",
+            "ptExample": "Todos notaram seu carinho"
+          }
+        ]
+      },
+      {
+        "word": "lowliness",
+        "phonetics": "/ˈloʊlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being humble and unimportant",
+        "ptDefinition": "o estado de ser humilde e sem importância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lowliness.",
+            "ptExample": "Todos notaram sua humildade"
+          }
+        ]
+      },
+      {
+        "word": "lowness",
+        "phonetics": "/ˈloʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a position of inferior status; low in station or rank or fortune or estimation",
+        "ptDefinition": "uma posição de status inferior; baixa posição ou posição ou fortuna ou estimativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lowness.",
+            "ptExample": "Todos notaram sua baixeza"
+          }
+        ]
+      },
+      {
+        "word": "lubberliness",
+        "phonetics": "/lˈʌblɝˌiːns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lubberly",
+        "ptDefinition": "o estado ou qualidade de ser desajeitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lubberliness.",
+            "ptExample": "Todos notaram sua falta de jeito"
+          }
+        ]
+      },
+      {
+        "word": "lucidness",
+        "phonetics": "/ˈlusɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "free from obscurity and easy to understand; the comprehensibility of clear expression",
+        "ptDefinition": "livre de obscuridade e fácil de entender; a compreensibilidade da expressão clara",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lucidness.",
+            "ptExample": "Todos notaram sua lucidez"
+          }
+        ]
+      },
+      {
+        "word": "luckiness",
+        "phonetics": "/ˈlʌk.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an auspicious state resulting from favorable outcomes",
+        "ptDefinition": "um estado auspicioso resultante de resultados favoráveis",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her luckiness.",
+            "ptExample": "Todos notaram sua sorte"
+          }
+        ]
+      },
+      {
+        "word": "lucrativeness",
+        "phonetics": "/ˈlukrətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of affording gain or benefit or profit",
+        "ptDefinition": "a qualidade de proporcionar ganho ou benefício ou lucro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lucrativeness.",
+            "ptExample": "Todos notaram sua lucratividade"
+          }
+        ]
+      },
+      {
+        "word": "ludicrousness",
+        "phonetics": "/ˈludəkrəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ludicrous",
+        "ptDefinition": "o estado ou qualidade de ser ridículo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ludicrousness.",
+            "ptExample": "Todos notaram seu ridículo"
+          }
+        ]
+      },
+      {
+        "word": "lugubriousness",
+        "phonetics": "/luˈgjubriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of excessive mournfulness and uncheerfulness",
+        "ptDefinition": "a qualidade de pesar excessivo e desânimo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lugubriousness.",
+            "ptExample": "Todos notaram sua lúgubreza"
+          }
+        ]
+      },
+      {
+        "word": "lukewarmness",
+        "phonetics": "/ˈlukˈwɔrmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a warmness resembling the temperature of the skin",
+        "ptDefinition": "um calor semelhante à temperatura da pele",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lukewarmness.",
+            "ptExample": "Todos notaram sua tibieza"
+          }
+        ]
+      },
+      {
+        "word": "luminousness",
+        "phonetics": "/ˈlumənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being luminous; emitting or reflecting light",
+        "ptDefinition": "a qualidade de ser luminoso; emitindo ou refletindo luz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her luminousness.",
+            "ptExample": "Todos notaram sua luminosidade"
+          }
+        ]
+      },
+      {
+        "word": "lumpiness",
+        "phonetics": "/ˈləmpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lumpy",
+        "ptDefinition": "o estado ou qualidade de ser irregular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lumpiness.",
+            "ptExample": "Todos notaram sua protuberância"
+          }
+        ]
+      },
+      {
+        "word": "lumpishness",
+        "phonetics": "/lˈʌmpʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lumpish",
+        "ptDefinition": "o estado ou qualidade de ser grosseiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lumpishness.",
+            "ptExample": "Todos notaram sua grosseria"
+          }
+        ]
+      },
+      {
+        "word": "luridness",
+        "phonetics": "/ˈlʊrədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the journalistic use of subject matter that appeals to vulgar tastes",
+        "ptDefinition": "o uso jornalístico de assuntos que apelam ao gosto vulgar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her luridness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "lusciousness",
+        "phonetics": "/ˈləʃɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme appetizingness",
+        "ptDefinition": "apetitoso extremo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lusciousness.",
+            "ptExample": "Todos notaram sua delícia"
+          }
+        ]
+      },
+      {
+        "word": "lushness",
+        "phonetics": "/ˈləʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being lush and abundant and a pleasure to the senses",
+        "ptDefinition": "a propriedade de ser exuberante e abundante e um prazer para os sentidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lushness.",
+            "ptExample": "Todos notaram sua exuberância"
+          }
+        ]
+      },
+      {
+        "word": "lustfulness",
+        "phonetics": "/ˈlʌst.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a strong sexual desire",
+        "ptDefinition": "um forte desejo sexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lustfulness.",
+            "ptExample": "Todos notaram sua luxúria"
+          }
+        ]
+      },
+      {
+        "word": "lustiness",
+        "phonetics": "/ˈləstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being strong and healthy in constitution",
+        "ptDefinition": "a propriedade de ser forte e saudável em constituição",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lustiness.",
+            "ptExample": "Todos notaram sua luxúria"
+          }
+        ]
+      },
+      {
+        "word": "lustrousness",
+        "phonetics": "/ˈləstrəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lustrous",
+        "ptDefinition": "o estado ou qualidade de ser brilhante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lustrousness.",
+            "ptExample": "Todos notaram seu brilho"
+          }
+        ]
+      },
+      {
+        "word": "luxuriousness",
+        "phonetics": "/ləgˈʒəriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "wealth as evidenced by sumptuous living",
+        "ptDefinition": "riqueza evidenciada por uma vida suntuosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her luxuriousness.",
+            "ptExample": "Todos notaram seu luxo"
+          }
+        ]
+      },
+      {
+        "word": "lyricalness",
+        "phonetics": "/ˈlɪrɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lyrical",
+        "ptDefinition": "o estado ou qualidade de ser lírico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lyricalness.",
+            "ptExample": "Todos notaram seu lirismo"
+          }
+        ]
+      },
+      {
+        "word": "lability",
+        "phonetics": "/ləˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being labil",
+        "ptDefinition": "o estado ou qualidade de ser lábil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lability.",
+            "ptExample": "Todos notaram sua labilidade."
+          }
+        ]
+      },
+      {
+        "word": "lachrymosity",
+        "phonetics": "/lˌækriːmˈeɪʃʌmiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lachrymose",
+        "ptDefinition": "o estado ou qualidade de ser lacrimoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lachrymosity.",
+            "ptExample": "Todos notaram sua lacrimosidade."
+          }
+        ]
+      },
+      {
+        "word": "laity",
+        "phonetics": "/ˈleɪ.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "in Christianity, members of a religious community that do not have the priestly responsibilities of ordained clergy",
+        "ptDefinition": "no Cristianismo, membros de uma comunidade religiosa que não têm as responsabilidades sacerdotais do clero ordenado",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the laity.",
+            "ptExample": "Todos falavam dos leigos."
+          }
+        ]
+      },
+      {
+        "word": "lanosity",
+        "phonetics": "/lʌnˈɔsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lanose",
+        "ptDefinition": "o estado ou qualidade de ser lanoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lanosity.",
+            "ptExample": "Todos notaram sua lanosidade."
+          }
+        ]
+      },
+      {
+        "word": "latinity",
+        "phonetics": "/lʌtˈɪnʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "latin quality or character; Latin language or culture",
+        "ptDefinition": "latinidade",
+        "examples": [
+          {
+            "enExample": "The latinity of the old inscription suggested a Roman origin.",
+            "ptExample": "A latinidade da antiga inscrição sugeria origem romana."
+          }
+        ]
+      },
+      {
+        "word": "laxity",
+        "phonetics": "/ˈlaksɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being physiologically lax",
+        "ptDefinition": "a condição de ser fisiologicamente relaxado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her laxity.",
+            "ptExample": "Todos notaram sua frouxidão."
+          }
+        ]
+      },
+      {
+        "word": "leachability",
+        "phonetics": "/lˌiːʌkʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being leachable",
+        "ptDefinition": "o estado ou qualidade de ser lixiviável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her leachability.",
+            "ptExample": "Todos notaram sua lixiviabilidade."
+          }
+        ]
+      },
+      {
+        "word": "legality",
+        "phonetics": "/liˈɡælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lawfulness by virtue of conformity to a legal statute",
+        "ptDefinition": "legalidade em virtude da conformidade com uma lei legal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her legality.",
+            "ptExample": "Todos notaram sua legalidade."
+          }
+        ]
+      },
+      {
+        "word": "legerity",
+        "phonetics": "/lɪˈdʒɛrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the gracefulness of a person or animal that is quick and nimble",
+        "ptDefinition": "a graciosidade de uma pessoa ou animal que é rápida e ágil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her legerity.",
+            "ptExample": "Todos notaram sua legeridade."
+          }
+        ]
+      },
+      {
+        "word": "legibility",
+        "phonetics": "/lɛdʒ.ɪˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "distinctness that makes perception easy",
+        "ptDefinition": "distinção que facilita a percepção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her legibility.",
+            "ptExample": "Todos notaram sua legibilidade."
+          }
+        ]
+      },
+      {
+        "word": "lenity",
+        "phonetics": "/ˈlɛnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "mercifulness as a consequence of being lenient or tolerant",
+        "ptDefinition": "misericórdia como consequência de ser leniente ou tolerante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lenity.",
+            "ptExample": "Todos notaram sua clemência."
+          }
+        ]
+      },
+      {
+        "word": "lethality",
+        "phonetics": "/liˈθælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being deadly",
+        "ptDefinition": "qualidade do que é mortal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lethality.",
+            "ptExample": "Todos notaram sua letalidade."
+          }
+        ]
+      },
+      {
+        "word": "levity",
+        "phonetics": "/ˈlɛ.vɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling an inappropriate lack of seriousness",
+        "ptDefinition": "sentindo uma falta inadequada de seriedade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her levity.",
+            "ptExample": "Todos notaram sua leveza."
+          }
+        ]
+      },
+      {
+        "word": "lexicality",
+        "phonetics": "/ˈlɛksɪkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lexical",
+        "ptDefinition": "o estado ou qualidade de ser lexical",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lexicality.",
+            "ptExample": "Todos notaram sua lexicalidade."
+          }
+        ]
+      },
+      {
+        "word": "liability",
+        "phonetics": "/laɪəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being legally obliged and responsible",
+        "ptDefinition": "o estado de ser legalmente obrigado e responsável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liability.",
+            "ptExample": "Todos notaram sua responsabilidade."
+          }
+        ]
+      },
+      {
+        "word": "liberality",
+        "phonetics": "/ˌlɪbəˈrælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an inclination to favor progress and individual freedom",
+        "ptDefinition": "uma inclinação para favorecer o progresso e a liberdade individual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liberality.",
+            "ptExample": "Todos notaram sua liberalidade."
+          }
+        ]
+      },
+      {
+        "word": "likability",
+        "phonetics": "/ˈlaɪkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being likable",
+        "ptDefinition": "o estado ou qualidade de ser simpático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her likability.",
+            "ptExample": "Todos notaram sua simpatia."
+          }
+        ]
+      },
+      {
+        "word": "limpidity",
+        "phonetics": "/lɪmpˈɪdʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "free from obscurity and easy to understand; the comprehensibility of clear expression",
+        "ptDefinition": "livre de obscuridade e fácil de entender; a compreensibilidade da expressão clara",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her limpidity.",
+            "ptExample": "Todos notaram sua limpidez."
+          }
+        ]
+      },
+      {
+        "word": "lineality",
+        "phonetics": "/ˈlɪniələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lineal",
+        "ptDefinition": "o estado ou qualidade de ser linear",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lineality.",
+            "ptExample": "Todos notaram sua linearidade."
+          }
+        ]
+      },
+      {
+        "word": "linearity",
+        "phonetics": "/ˌlɪniˈærəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having one dimension",
+        "ptDefinition": "a propriedade de ter uma dimensão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her linearity.",
+            "ptExample": "Todos notaram sua linearidade."
+          }
+        ]
+      },
+      {
+        "word": "liquidity",
+        "phonetics": "/lɪkˈwɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state in which a substance exhibits a characteristic readiness to flow with little or no tendency to disperse and relatively high incompressibility",
+        "ptDefinition": "o estado em que uma substância exibe uma prontidão característica para fluir com pouca ou nenhuma tendência para se dispersar e incompressibilidade relativamente alta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liquidity.",
+            "ptExample": "Todos notaram sua liquidez."
+          }
+        ]
+      },
+      {
+        "word": "literality",
+        "phonetics": "/ˈlɪtərələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being literal",
+        "ptDefinition": "o estado ou qualidade de ser literal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her literality.",
+            "ptExample": "Todos notaram sua literalidade."
+          }
+        ]
+      },
+      {
+        "word": "livability",
+        "phonetics": "/ˈlɪvəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being livable",
+        "ptDefinition": "o estado ou qualidade de ser habitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her livability.",
+            "ptExample": "Todos notaram sua habitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "liveability",
+        "phonetics": "/lˌaɪviːʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being liveable",
+        "ptDefinition": "o estado ou qualidade de ser habitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her liveability.",
+            "ptExample": "Todos notaram sua habitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "lividity",
+        "phonetics": "/lɪˈvɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of fury so great the face becomes discolored",
+        "ptDefinition": "um estado de fúria tão grande que o rosto fica descolorido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lividity.",
+            "ptExample": "Todos notaram sua lividez."
+          }
+        ]
+      },
+      {
+        "word": "locality",
+        "phonetics": "/loʊˈkæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a surrounding or nearby region",
+        "ptDefinition": "uma região circundante ou próxima",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the locality.",
+            "ptExample": "Todos falaram sobre a localidade."
+          }
+        ]
+      },
+      {
+        "word": "localizability",
+        "phonetics": "/lˌoʊkʌlʌzˈɔbʌlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being localizable",
+        "ptDefinition": "o estado ou qualidade de ser localizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her localizability.",
+            "ptExample": "Todos notaram sua localizabilidade."
+          }
+        ]
+      },
+      {
+        "word": "logicality",
+        "phonetics": "/ˈlɑː.dʒɪ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "correct and valid reasoning",
+        "ptDefinition": "raciocínio correto e válido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her logicality.",
+            "ptExample": "Todos notaram sua lógica."
+          }
+        ]
+      },
+      {
+        "word": "lognormality",
+        "phonetics": "/lˌɑɡnɝmˈeɪliːt/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lognormal",
+        "ptDefinition": "o estado ou qualidade de ser lognormal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lognormality.",
+            "ptExample": "Todos notaram sua lognormalidade."
+          }
+        ]
+      },
+      {
+        "word": "longanimity",
+        "phonetics": "/lɒŋɡəˈnɪmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "good-natured tolerance of delay or incompetence",
+        "ptDefinition": "tolerância bem-humorada de atraso ou incompetência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her longanimity.",
+            "ptExample": "Todos notaram sua longanimidade."
+          }
+        ]
+      },
+      {
+        "word": "longevity",
+        "phonetics": "/lɒnˈdʒɛv.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "duration of service",
+        "ptDefinition": "duração do serviço",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her longevity.",
+            "ptExample": "Todos notaram sua longevidade."
+          }
+        ]
+      },
+      {
+        "word": "loquacity",
+        "phonetics": "/loʊˈkwæsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being wordy and talkative",
+        "ptDefinition": "qualidade de ser prolixo e falante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her loquacity.",
+            "ptExample": "Todos notaram sua loquacidade."
+          }
+        ]
+      },
+      {
+        "word": "lovability",
+        "phonetics": "/ˈləvəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being lovable",
+        "ptDefinition": "o estado ou qualidade de ser adorável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lovability.",
+            "ptExample": "Todos notaram sua amabilidade."
+          }
+        ]
+      },
+      {
+        "word": "lubricity",
+        "phonetics": "/luːˈbrɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling morbid sexual desire or a propensity to lewdness",
+        "ptDefinition": "sentir desejo sexual mórbido ou propensão à lascívia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lubricity.",
+            "ptExample": "Todos notaram sua lubrificação."
+          }
+        ]
+      },
+      {
+        "word": "lucidity",
+        "phonetics": "/l(j)uːˈsɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "free from obscurity and easy to understand; the comprehensibility of clear expression",
+        "ptDefinition": "livre de obscuridade e fácil de entender; a compreensibilidade da expressão clara",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lucidity.",
+            "ptExample": "Todos notaram sua lucidez."
+          }
+        ]
+      },
+      {
+        "word": "luminosity",
+        "phonetics": "/ˈlumənəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being luminous; emitting or reflecting light",
+        "ptDefinition": "a qualidade de ser luminoso; emitindo ou refletindo luz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her luminosity.",
+            "ptExample": "Todos notaram sua luminosidade."
+          }
+        ]
+      },
+      {
+        "word": "lysogenicity",
+        "phonetics": "/lˌaɪsʌdʒʌnˈɪstɪk/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of a host bacterium that has incorporated a phage into its own genetic material",
+        "ptDefinition": "a condição de uma bactéria hospedeira que incorporou um fago em seu próprio material genético",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her lysogenicity.",
+            "ptExample": "Todos notaram sua lisogenicidade."
           }
         ]
       }

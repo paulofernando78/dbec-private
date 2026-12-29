@@ -6213,7 +6213,1817 @@
           "ptNote": "Também aparece como “get blood out of a stone”."
         }
       ]
-    }
+    },
+      {
+        "word": "gainful",
+        "phonetics": "/ˈgeɪnfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "profitable; producing gain",
+        "ptDefinition": "lucrativo; rentável",
+        "examples": [
+          {
+            "enExample": "She found gainful work at a local bakery.",
+            "ptExample": "Ela encontrou trabalho rentável numa padaria local."
+          }
+        ]
+      },
+      {
+        "word": "gardenful",
+        "phonetics": "/ˈgɑrdənfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an amount sufficient to fill a garden",
+        "ptDefinition": "quantidade que enche um jardim",
+        "examples": [
+          {
+            "enExample": "They planted a gardenful of vegetables.",
+            "ptExample": "Eles plantaram um jardim inteiro de legumes."
+          }
+        ]
+      },
+      {
+        "word": "ghastful",
+        "phonetics": "/ˈɡæst.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "frightening or terrified",
+        "ptDefinition": "pavoroso; apavorado",
+        "examples": [
+          {
+            "enExample": "The ghastful tale kept the children awake.",
+            "ptExample": "O conto pavoroso manteve as crianças acordadas."
+          }
+        ]
+      },
+      {
+        "word": "glassful",
+        "phonetics": "/ˈɡlæsfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a glass can hold",
+        "ptDefinition": "copo cheio",
+        "examples": [
+          {
+            "enExample": "He drank a glassful of cold water.",
+            "ptExample": "Ele bebeu um copo cheio de água gelada."
+          }
+        ]
+      },
+      {
+        "word": "gleeful",
+        "phonetics": "/ˈɡliːfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very happy and excited",
+        "ptDefinition": "alegre; exultante",
+        "examples": [
+          {
+            "enExample": "The children gave a gleeful shout when the snow began.",
+            "ptExample": "As crianças deram um grito de alegria quando a neve começou."
+          }
+        ]
+      },
+      {
+        "word": "gloomful",
+        "phonetics": "/ˈɡluːm.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of gloom; sad",
+        "ptDefinition": "sombrio; triste",
+        "examples": [
+          {
+            "enExample": "The gloomful room needed brighter curtains.",
+            "ptExample": "O quarto sombrio precisava de cortinas mais claras."
+          }
+        ]
+      },
+      {
+        "word": "graceful",
+        "phonetics": "/ˈɡreɪsfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "moving or shaped in a lovely, elegant way",
+        "ptDefinition": "gracioso; elegante",
+        "examples": [
+          {
+            "enExample": "The dancer made a graceful turn across the stage.",
+            "ptExample": "A dançarina fez um giro gracioso pelo palco."
+          }
+        ]
+      },
+      {
+        "word": "guileful",
+        "phonetics": "/ˈgaɪlfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of guile; cunning",
+        "ptDefinition": "astuto; traiçoeiro",
+        "examples": [
+          {
+            "enExample": "The guileful salesman tricked the elderly couple.",
+            "ptExample": "O vendedor traiçoeiro enganou o casal idoso."
+          }
+        ]
+      },
+      {
+        "word": "gainfulness",
+        "phonetics": "/ˈgeɪnfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of affording gain or benefit or profit",
+        "ptDefinition": "a qualidade de proporcionar ganho ou benefício ou lucro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gainfulness.",
+            "ptExample": "Todos notaram sua lucratividade"
+          }
+        ]
+      },
+      {
+        "word": "gameness",
+        "phonetics": "/ˈɡeɪmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "disability of walking due to crippling of the legs or feet",
+        "ptDefinition": "incapacidade de andar devido a paralisação das pernas ou pés",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gameness.",
+            "ptExample": "Todos notaram sua jogabilidade"
+          }
+        ]
+      },
+      {
+        "word": "gamesomeness",
+        "phonetics": "/ɡˈeɪmsʌmʌnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gamesome",
+        "ptDefinition": "o estado ou qualidade de ser brincalhão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gamesomeness.",
+            "ptExample": "Todos notaram sua brincadeira"
+          }
+        ]
+      },
+      {
+        "word": "gaminess",
+        "phonetics": "/ˈɡeɪ.minəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "behavior or language bordering on indelicacy",
+        "ptDefinition": "comportamento ou linguagem beirando a indelicadeza",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gaminess.",
+            "ptExample": "Todos notaram sua jogabilidade"
+          }
+        ]
+      },
+      {
+        "word": "garishness",
+        "phonetics": "/ˈgɛrɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tasteless showiness",
+        "ptDefinition": "ostentação de mau gosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her garishness.",
+            "ptExample": "Todos notaram sua extravagância"
+          }
+        ]
+      },
+      {
+        "word": "garrulousness",
+        "phonetics": "/ˈgɛrələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being wordy and talkative",
+        "ptDefinition": "qualidade de ser prolixo e falante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her garrulousness.",
+            "ptExample": "Todos notaram sua tagarelice"
+          }
+        ]
+      },
+      {
+        "word": "gaseousness",
+        "phonetics": "/ˈgæsiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having the consistency of a gas",
+        "ptDefinition": "tendo a consistência de um gás",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gaseousness.",
+            "ptExample": "Todos notaram sua gasosidade"
+          }
+        ]
+      },
+      {
+        "word": "gassiness",
+        "phonetics": "/ɡˈæsʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gassy",
+        "ptDefinition": "o estado ou qualidade de ser gasoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gassiness.",
+            "ptExample": "Todos notaram seus gases"
+          }
+        ]
+      },
+      {
+        "word": "gastightness",
+        "phonetics": "/ɡˈæstʌtnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gastight",
+        "ptDefinition": "o estado ou qualidade de ser estanque a gases",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gastightness.",
+            "ptExample": "Todos notaram sua estanqueidade aos gases"
+          }
+        ]
+      },
+      {
+        "word": "gastness",
+        "phonetics": "/ˈgæstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gast",
+        "ptDefinition": "o estado ou qualidade de ser gasoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gastness.",
+            "ptExample": "Todos notaram sua gastness"
+          }
+        ]
+      },
+      {
+        "word": "gaucheness",
+        "phonetics": "/ˈgoʊʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an impolite manner that is vulgar and lacking tact or refinement",
+        "ptDefinition": "uma maneira indelicada que é vulgar e sem tato ou refinamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gaucheness.",
+            "ptExample": "Todos notaram sua atrevimento"
+          }
+        ]
+      },
+      {
+        "word": "gaudiness",
+        "phonetics": "/ˈgɔdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tasteless showiness",
+        "ptDefinition": "ostentação de mau gosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gaudiness.",
+            "ptExample": "Todos notaram sua ostentação"
+          }
+        ]
+      },
+      {
+        "word": "gauntness",
+        "phonetics": "/ˈgɔntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme leanness (usually caused by starvation or disease)",
+        "ptDefinition": "magreza extrema (geralmente causada por fome ou doença)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gauntness.",
+            "ptExample": "Todos notaram sua magreza"
+          }
+        ]
+      },
+      {
+        "word": "gawkiness",
+        "phonetics": "/ˈgɔkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the carriage of someone whose movements and posture are extremely ungainly and inelegant",
+        "ptDefinition": "a postura de alguém cujos movimentos e postura são extremamente desajeitados e deselegantes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gawkiness.",
+            "ptExample": "Todos notaram sua deselegância"
+          }
+        ]
+      },
+      {
+        "word": "gawkishness",
+        "phonetics": "/ɡˈɔkwˈɪnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gawkish",
+        "ptDefinition": "o estado ou qualidade de ser desajeitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gawkishness.",
+            "ptExample": "Todos notaram sua estupidez"
+          }
+        ]
+      },
+      {
+        "word": "gayness",
+        "phonetics": "/ˈɡeɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sexual attraction to (or sexual relations with) persons of the same sex",
+        "ptDefinition": "uma atração sexual por (ou relações sexuais com) pessoas do mesmo sexo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gayness.",
+            "ptExample": "Todos notaram sua homossexualidade"
+          }
+        ]
+      },
+      {
+        "word": "gelatinousness",
+        "phonetics": "/dʒəˈlætənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having a viscosity like jelly",
+        "ptDefinition": "a propriedade de ter uma viscosidade como gelatina",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gelatinousness.",
+            "ptExample": "Todos notaram sua gelatinosidade"
+          }
+        ]
+      },
+      {
+        "word": "genericness",
+        "phonetics": "/dʒəˈner.ɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being generic",
+        "ptDefinition": "o estado ou qualidade de ser genérico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her genericness.",
+            "ptExample": "Todos notaram sua genericidade"
+          }
+        ]
+      },
+      {
+        "word": "generousness",
+        "phonetics": "/ˈdʒen.ɚ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being willing to give your money or time",
+        "ptDefinition": "a característica de estar disposto a dar seu dinheiro ou tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her generousness.",
+            "ptExample": "Todos notaram sua generosidade"
+          }
+        ]
+      },
+      {
+        "word": "genteelness",
+        "phonetics": "/dʒɛnˈtilnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "elegance by virtue of fineness of manner and expression",
+        "ptDefinition": "elegância em virtude da delicadeza de maneiras e expressão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her genteelness.",
+            "ptExample": "Todos notaram sua gentileza"
+          }
+        ]
+      },
+      {
+        "word": "gentlemanliness",
+        "phonetics": "/ˈdʒɛnəlmənlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gentlemanly",
+        "ptDefinition": "o estado ou qualidade de ser cavalheiresco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gentlemanliness.",
+            "ptExample": "Todos notaram sua cavalheirismo"
+          }
+        ]
+      },
+      {
+        "word": "gentleness",
+        "phonetics": "/ˈdʒen.t̬əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by a slope that is very gradual",
+        "ptDefinition": "a propriedade possui uma inclinação muito gradual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gentleness.",
+            "ptExample": "Todos notaram sua gentileza"
+          }
+        ]
+      },
+      {
+        "word": "genuineness",
+        "phonetics": "/ˈdʒen.ju.ɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being genuine",
+        "ptDefinition": "o estado de ser genuíno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her genuineness.",
+            "ptExample": "Todos notaram sua genuinidade"
+          }
+        ]
+      },
+      {
+        "word": "ghastliness",
+        "phonetics": "/ˈgæstlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ghastly",
+        "ptDefinition": "qualidade do que é horrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ghastliness.",
+            "ptExample": "Todos notaram sua horribilidade"
+          }
+        ]
+      },
+      {
+        "word": "ghostliness",
+        "phonetics": "/ˈgoʊstlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strangeness by virtue of being mysterious and inspiring fear",
+        "ptDefinition": "estranheza em virtude de ser misterioso e inspirar medo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ghostliness.",
+            "ptExample": "Todos notaram sua fantasmagórica"
+          }
+        ]
+      },
+      {
+        "word": "ghoulishness",
+        "phonetics": "/ˈgulɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ghoulish",
+        "ptDefinition": "o estado ou qualidade de ser macabro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ghoulishness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "giddiness",
+        "phonetics": "/ˈgɪdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an impulsive scatterbrained manner",
+        "ptDefinition": "uma maneira impulsiva e desmiolada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her giddiness.",
+            "ptExample": "Todos notaram sua vertigem"
+          }
+        ]
+      },
+      {
+        "word": "giftedness",
+        "phonetics": "/ˈgɪftɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gifted",
+        "ptDefinition": "o estado ou qualidade de ser superdotado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her giftedness.",
+            "ptExample": "Todos notaram seu talento"
+          }
+        ]
+      },
+      {
+        "word": "gingerliness",
+        "phonetics": "/ˈdʒɪndʒərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gingerly",
+        "ptDefinition": "o estado ou qualidade de ser cauteloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gingerliness.",
+            "ptExample": "Todos notaram sua cautela"
+          }
+        ]
+      },
+      {
+        "word": "girlishness",
+        "phonetics": "/ˈgərlɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being characteristic of a girl",
+        "ptDefinition": "sendo característico de uma garota",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her girlishness.",
+            "ptExample": "Todos notaram sua feminilidade"
+          }
+        ]
+      },
+      {
+        "word": "gladness",
+        "phonetics": "/ˈɡlædnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "experiencing joy and pleasure",
+        "ptDefinition": "experimentando alegria e prazer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gladness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "gladsomeness",
+        "phonetics": "/ɡlˈædsʌmnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "experiencing joy and pleasure",
+        "ptDefinition": "experimentando alegria e prazer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gladsomeness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "glamorousness",
+        "phonetics": "/ˈglæmərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being glamorous",
+        "ptDefinition": "o estado ou qualidade de ser glamoroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glamorousness.",
+            "ptExample": "Todos notaram seu glamour"
+          }
+        ]
+      },
+      {
+        "word": "glaringness",
+        "phonetics": "/ˈglɛrɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being glaring",
+        "ptDefinition": "o estado ou qualidade de ser gritante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glaringness.",
+            "ptExample": "Todos notaram seu brilho"
+          }
+        ]
+      },
+      {
+        "word": "glassiness",
+        "phonetics": "/ˈglæsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being glassy",
+        "ptDefinition": "o estado ou qualidade de ser vítreo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glassiness.",
+            "ptExample": "Todos notaram sua aparência vítrea"
+          }
+        ]
+      },
+      {
+        "word": "glaucousness",
+        "phonetics": "/ɡlˈɔkʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being glaucous",
+        "ptDefinition": "o estado ou qualidade de ser glauco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glaucousness.",
+            "ptExample": "Todos notaram sua glamouridade"
+          }
+        ]
+      },
+      {
+        "word": "gleefulness",
+        "phonetics": "/ˈɡliːfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "great merriment",
+        "ptDefinition": "grande alegria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gleefulness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "glegness",
+        "phonetics": "/ɡlˈɛɡnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gleg",
+        "ptDefinition": "o estado ou qualidade de ser gleg",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glegness.",
+            "ptExample": "Todos notaram sua glegness"
+          }
+        ]
+      },
+      {
+        "word": "glibness",
+        "phonetics": "/ˈglɪbnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a kind of fluent easy superficiality",
+        "ptDefinition": "uma espécie de superficialidade fluente e fácil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glibness.",
+            "ptExample": "Todos notaram sua loquacidade"
+          }
+        ]
+      },
+      {
+        "word": "gloominess",
+        "phonetics": "/ˈgluminəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an atmosphere of depression and melancholy",
+        "ptDefinition": "uma atmosfera de depressão e melancolia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gloominess.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "gloriousness",
+        "phonetics": "/ˈɡlɔːr.i.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being glorious",
+        "ptDefinition": "o estado ou qualidade de ser glorioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gloriousness.",
+            "ptExample": "Todos notaram sua glória"
+          }
+        ]
+      },
+      {
+        "word": "glossiness",
+        "phonetics": "/ˈglɔsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being smooth and shiny",
+        "ptDefinition": "a propriedade de ser liso e brilhante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glossiness.",
+            "ptExample": "Todos notaram seu brilho"
+          }
+        ]
+      },
+      {
+        "word": "glumness",
+        "phonetics": "/ˈgləmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an atmosphere of depression and melancholy",
+        "ptDefinition": "uma atmosfera de depressão e melancolia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her glumness.",
+            "ptExample": "Todos notaram sua melancolia"
+          }
+        ]
+      },
+      {
+        "word": "gluttonousness",
+        "phonetics": "/ˈglətənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gluttonous",
+        "ptDefinition": "estado ou qualidade de ser guloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gluttonousness.",
+            "ptExample": "Todos notaram sua gula"
+          }
+        ]
+      },
+      {
+        "word": "godlessness",
+        "phonetics": "/ˈgɑdləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the doctrine or belief that there is no God",
+        "ptDefinition": "a doutrina ou crença de que Deus não existe",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her godlessness.",
+            "ptExample": "Todos notaram sua impiedade"
+          }
+        ]
+      },
+      {
+        "word": "godlikeness",
+        "phonetics": "/ɡˈɑdlʌkʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being godlike",
+        "ptDefinition": "o estado ou qualidade de ser semelhante a Deus",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her godlikeness.",
+            "ptExample": "Todos notaram sua semelhança com Deus"
+          }
+        ]
+      },
+      {
+        "word": "godliness",
+        "phonetics": "/ˈgɑdlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "piety by virtue of being a godly person",
+        "ptDefinition": "piedade em virtude de ser uma pessoa piedosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her godliness.",
+            "ptExample": "Todos notaram sua piedade"
+          }
+        ]
+      },
+      {
+        "word": "goldenness",
+        "phonetics": "/ˈɡoʊl.dənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being golden",
+        "ptDefinition": "o estado ou qualidade de ser dourado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her goldenness.",
+            "ptExample": "Todos notaram sua douradura"
+          }
+        ]
+      },
+      {
+        "word": "goneness",
+        "phonetics": "/ˈgɔnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gone",
+        "ptDefinition": "o estado ou qualidade de ter desaparecido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her goneness.",
+            "ptExample": "Todos notaram seu desaparecimento"
+          }
+        ]
+      },
+      {
+        "word": "gooeyness",
+        "phonetics": "/ˈguinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gooey",
+        "ptDefinition": "o estado ou qualidade de ser pegajoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gooeyness.",
+            "ptExample": "Todos notaram sua pegajosidade"
+          }
+        ]
+      },
+      {
+        "word": "goofiness",
+        "phonetics": "/ˈɡuː.finəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being goofy",
+        "ptDefinition": "o estado ou qualidade de ser pateta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her goofiness.",
+            "ptExample": "Todos notaram sua bobagem"
+          }
+        ]
+      },
+      {
+        "word": "gorgeousness",
+        "phonetics": "/ˈɡɔːr.dʒəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gorgeous",
+        "ptDefinition": "o estado ou qualidade de ser lindo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gorgeousness.",
+            "ptExample": "Todos notaram sua beleza"
+          }
+        ]
+      },
+      {
+        "word": "goriness",
+        "phonetics": "/ˈgɔrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gory",
+        "ptDefinition": "o estado ou qualidade de ser sangrento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her goriness.",
+            "ptExample": "Todos notaram sua sangrência"
+          }
+        ]
+      },
+      {
+        "word": "governess",
+        "phonetics": "/ˈɡʌv.ə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman employed to teach children in a private household",
+        "ptDefinition": "preceptora",
+        "examples": [
+          {
+            "enExample": "The governess taught the children at home.",
+            "ptExample": "A preceptora ensinava as crianças em casa."
+          }
+        ]
+      },
+      {
+        "word": "gracefulness",
+        "phonetics": "/ˈɡreɪsfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "beautiful carriage",
+        "ptDefinition": "linda carruagem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gracefulness.",
+            "ptExample": "Todos notaram sua graciosidade"
+          }
+        ]
+      },
+      {
+        "word": "gracelessness",
+        "phonetics": "/ˈgreɪsləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an unpleasant lack of grace in carriage or form or movement or expression",
+        "ptDefinition": "uma desagradável falta de graça no porte, na forma, no movimento ou na expressão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gracelessness.",
+            "ptExample": "Todos notaram sua falta de graça"
+          }
+        ]
+      },
+      {
+        "word": "gracileness",
+        "phonetics": "/ˈgræsəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gracile",
+        "ptDefinition": "o estado ou qualidade de ser gracioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gracileness.",
+            "ptExample": "Todos notaram sua graciosidade"
+          }
+        ]
+      },
+      {
+        "word": "graciousness",
+        "phonetics": "/ˈgreɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excellence of manners or social conduct",
+        "ptDefinition": "excelência de boas maneiras ou conduta social",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her graciousness.",
+            "ptExample": "Todos notaram sua graciosidade"
+          }
+        ]
+      },
+      {
+        "word": "gradualness",
+        "phonetics": "/ˈɡrædʒ.u.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by a slope that is very gradual",
+        "ptDefinition": "a propriedade possui uma inclinação muito gradual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gradualness.",
+            "ptExample": "Todos notaram sua gradualidade"
+          }
+        ]
+      },
+      {
+        "word": "graininess",
+        "phonetics": "/ˈgreɪninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being composed of relatively large particles",
+        "ptDefinition": "a qualidade de ser composto de partículas relativamente grandes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her graininess.",
+            "ptExample": "Todos notaram sua granulação"
+          }
+        ]
+      },
+      {
+        "word": "grammaticalness",
+        "phonetics": "/grəˈmætɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grammatical",
+        "ptDefinition": "o estado ou qualidade de ser gramatical",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grammaticalness.",
+            "ptExample": "Todos notaram sua gramaticalidade"
+          }
+        ]
+      },
+      {
+        "word": "grandioseness",
+        "phonetics": "/ˌgrændiˈoʊsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grandiose",
+        "ptDefinition": "o estado ou qualidade de ser grandioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grandioseness.",
+            "ptExample": "Todos notaram sua grandiosidade"
+          }
+        ]
+      },
+      {
+        "word": "grandness",
+        "phonetics": "/ˈɡrændnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a prominent status",
+        "ptDefinition": "um status de destaque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grandness.",
+            "ptExample": "Todos notaram sua grandeza"
+          }
+        ]
+      },
+      {
+        "word": "graphicness",
+        "phonetics": "/ˈɡræf.ɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being graphic",
+        "ptDefinition": "o estado ou qualidade de ser gráfico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her graphicness.",
+            "ptExample": "Todos notaram sua grafismo"
+          }
+        ]
+      },
+      {
+        "word": "grapiness",
+        "phonetics": "/ɡrˈeɪpiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grapy",
+        "ptDefinition": "o estado ou qualidade de ser grapy",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grapiness.",
+            "ptExample": "Todos notaram sua granulação"
+          }
+        ]
+      },
+      {
+        "word": "graspingness",
+        "phonetics": "/ˈgræspɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grasping",
+        "ptDefinition": "o estado ou qualidade de ser apegado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her graspingness.",
+            "ptExample": "Todos notaram sua avareza"
+          }
+        ]
+      },
+      {
+        "word": "gratefulness",
+        "phonetics": "/ˈɡreɪt.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "warm friendly feelings of gratitude",
+        "ptDefinition": "sentimentos calorosos e amigáveis de gratidão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gratefulness.",
+            "ptExample": "Todos notaram sua gratidão"
+          }
+        ]
+      },
+      {
+        "word": "gratuitousness",
+        "phonetics": "/grəˈtuətəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gratuitous",
+        "ptDefinition": "o estado ou qualidade de ser gratuito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gratuitousness.",
+            "ptExample": "Todos notaram sua gratuidade"
+          }
+        ]
+      },
+      {
+        "word": "graveness",
+        "phonetics": "/ˈɡreɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a manner that is serious and solemn",
+        "ptDefinition": "uma maneira séria e solene",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her graveness.",
+            "ptExample": "Todos notaram sua gravidade"
+          }
+        ]
+      },
+      {
+        "word": "grayness",
+        "phonetics": "/ˈgreɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a neutral achromatic color midway between white and black",
+        "ptDefinition": "uma cor acromática neutra a meio caminho entre o branco e o preto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grayness.",
+            "ptExample": "Todos notaram seu tom acinzentado"
+          }
+        ]
+      },
+      {
+        "word": "greasiness",
+        "phonetics": "/ˈgrisinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "consisting of or covered with oil",
+        "ptDefinition": "consistindo ou coberto com óleo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her greasiness.",
+            "ptExample": "Todos notaram sua oleosidade"
+          }
+        ]
+      },
+      {
+        "word": "greatness",
+        "phonetics": "/ˈɡreɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by something or someone of outstanding importance or eminence",
+        "ptDefinition": "a propriedade possuída por algo ou alguém de notável importância ou eminência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her greatness.",
+            "ptExample": "Todos notaram sua grandeza"
+          }
+        ]
+      },
+      {
+        "word": "greediness",
+        "phonetics": "/ˈɡriːdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an excessive desire for food",
+        "ptDefinition": "um desejo excessivo por comida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her greediness.",
+            "ptExample": "Todos notaram sua ganância"
+          }
+        ]
+      },
+      {
+        "word": "greenishness",
+        "phonetics": "/ˈgrinɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being somewhat green",
+        "ptDefinition": "a propriedade de ser um pouco verde",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her greenishness.",
+            "ptExample": "Todos notaram seu esverdeamento"
+          }
+        ]
+      },
+      {
+        "word": "greenness",
+        "phonetics": "/ˈɡriːnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the lush appearance of flourishing vegetation",
+        "ptDefinition": "a aparência exuberante da vegetação florescente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her greenness.",
+            "ptExample": "Todos notaram seu verde"
+          }
+        ]
+      },
+      {
+        "word": "greensickness",
+        "phonetics": "/ɡrˈiːnskˌænsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "iron deficiency anemia in young women; characterized by weakness and menstrual disturbances and a green color to the skin",
+        "ptDefinition": "anemia por deficiência de ferro em mulheres jovens; caracterizada por fraqueza e distúrbios menstruais e uma cor verde na pele",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her greensickness.",
+            "ptExample": "Todos notaram sua doença verde"
+          }
+        ]
+      },
+      {
+        "word": "gregariousness",
+        "phonetics": "/grəˈgɛriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being gregarious--having a dislike of being alone",
+        "ptDefinition": "a qualidade de ser gregário - não gostar de ficar sozinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gregariousness.",
+            "ptExample": "Todos notaram seu gregário"
+          }
+        ]
+      },
+      {
+        "word": "greyness",
+        "phonetics": "/ˈɡreɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a neutral achromatic color midway between white and black",
+        "ptDefinition": "uma cor acromática neutra a meio caminho entre o branco e o preto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her greyness.",
+            "ptExample": "Todos notaram seu tom acinzentado"
+          }
+        ]
+      },
+      {
+        "word": "grievousness",
+        "phonetics": "/ˈgrivəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grievous",
+        "ptDefinition": "o estado ou qualidade de ser doloroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grievousness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "griminess",
+        "phonetics": "/ˈgraɪminəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being grimy",
+        "ptDefinition": "o estado de estar sujo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her griminess.",
+            "ptExample": "Todos notaram sua sujeira"
+          }
+        ]
+      },
+      {
+        "word": "grimness",
+        "phonetics": "/ˈgrɪmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ghastly",
+        "ptDefinition": "qualidade do que é horrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grimness.",
+            "ptExample": "Todos notaram sua severidade"
+          }
+        ]
+      },
+      {
+        "word": "grisliness",
+        "phonetics": "/ˈgrɪzlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grisly",
+        "ptDefinition": "o estado ou qualidade de ser horrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grisliness.",
+            "ptExample": "Todos notaram sua horrível"
+          }
+        ]
+      },
+      {
+        "word": "gristliness",
+        "phonetics": "/ɡrˈɪstlˌaɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gristly",
+        "ptDefinition": "o estado ou qualidade de ser cartilaginoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gristliness.",
+            "ptExample": "Todos notaram sua coragem"
+          }
+        ]
+      },
+      {
+        "word": "grittiness",
+        "phonetics": "/ˈgrɪtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gritty",
+        "ptDefinition": "o estado ou qualidade de ser corajoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grittiness.",
+            "ptExample": "Todos notaram sua coragem"
+          }
+        ]
+      },
+      {
+        "word": "grogginess",
+        "phonetics": "/ˈgrɑginəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a dazed and staggering state caused by alcohol",
+        "ptDefinition": "um estado atordoado e surpreendente causado pelo álcool",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grogginess.",
+            "ptExample": "Todos notaram seu torpor"
+          }
+        ]
+      },
+      {
+        "word": "grossness",
+        "phonetics": "/ˈɡroʊsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking taste and refinement",
+        "ptDefinition": "a qualidade de falta de gosto e requinte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grossness.",
+            "ptExample": "Todos notaram sua grosseria"
+          }
+        ]
+      },
+      {
+        "word": "grotesqueness",
+        "phonetics": "/groʊˈtɛsknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "ludicrous or incongruous unnaturalness or distortion",
+        "ptDefinition": "antinaturalidade ou distorção ridícula ou incongruente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grotesqueness.",
+            "ptExample": "Todos notaram seu grotesco"
+          }
+        ]
+      },
+      {
+        "word": "grouchiness",
+        "phonetics": "/ˈgraʊtʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grouchy",
+        "ptDefinition": "o estado ou qualidade de ser rabugento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grouchiness.",
+            "ptExample": "Todos notaram seu mau humor"
+          }
+        ]
+      },
+      {
+        "word": "groundlessness",
+        "phonetics": "/ˈgraʊndləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking substance or value",
+        "ptDefinition": "a qualidade de falta de substância ou valor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her groundlessness.",
+            "ptExample": "Todos notaram sua falta de fundamento"
+          }
+        ]
+      },
+      {
+        "word": "growliness",
+        "phonetics": "/ɡrˈaʊlˌaɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being growly",
+        "ptDefinition": "o estado ou qualidade de ser crescente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her growliness.",
+            "ptExample": "Todos notaram seu rosnado"
+          }
+        ]
+      },
+      {
+        "word": "growthiness",
+        "phonetics": "/ɡrˈaʊθiːnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being growthy",
+        "ptDefinition": "o estado ou qualidade de ser crescido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her growthiness.",
+            "ptExample": "Todos notaram seu crescimento"
+          }
+        ]
+      },
+      {
+        "word": "grubbiness",
+        "phonetics": "/ˈgrəbinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being grimy",
+        "ptDefinition": "o estado de estar sujo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grubbiness.",
+            "ptExample": "Todos notaram sua sujeira"
+          }
+        ]
+      },
+      {
+        "word": "gruesomeness",
+        "phonetics": "/ˈgrusəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ghastly",
+        "ptDefinition": "qualidade do que é horrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gruesomeness.",
+            "ptExample": "Todos notaram sua horribilidade"
+          }
+        ]
+      },
+      {
+        "word": "gruffness",
+        "phonetics": "/ˈgrəfnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a throaty harshness",
+        "ptDefinition": "uma aspereza gutural",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gruffness.",
+            "ptExample": "Todos notaram sua aspereza"
+          }
+        ]
+      },
+      {
+        "word": "grumpiness",
+        "phonetics": "/ˈgrəmpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a fussy and eccentric disposition",
+        "ptDefinition": "uma disposição exigente e excêntrica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grumpiness.",
+            "ptExample": "Todos notaram seu mau humor"
+          }
+        ]
+      },
+      {
+        "word": "guardedness",
+        "phonetics": "/ˈgɑrdɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being guarded",
+        "ptDefinition": "o estado ou qualidade de ser guardado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her guardedness.",
+            "ptExample": "Todos notaram sua cautela"
+          }
+        ]
+      },
+      {
+        "word": "guilefulness",
+        "phonetics": "/ˈgaɪlfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being guileful",
+        "ptDefinition": "o estado ou qualidade de ser astuto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her guilefulness.",
+            "ptExample": "Todos notaram sua malícia"
+          }
+        ]
+      },
+      {
+        "word": "guilelessness",
+        "phonetics": "/ˈgaɪlləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being guileless",
+        "ptDefinition": "o estado ou qualidade de ser inocente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her guilelessness.",
+            "ptExample": "Todos notaram sua ingenuidade"
+          }
+        ]
+      },
+      {
+        "word": "guiltiness",
+        "phonetics": "/ˈɡɪl.tinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of having committed an offense",
+        "ptDefinition": "o estado de ter cometido um delito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her guiltiness.",
+            "ptExample": "Todos notaram sua culpa"
+          }
+        ]
+      },
+      {
+        "word": "guiltlessness",
+        "phonetics": "/ˈgɪltlɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of innocence",
+        "ptDefinition": "um estado de inocência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her guiltlessness.",
+            "ptExample": "Todos notaram sua inculpabilidade"
+          }
+        ]
+      },
+      {
+        "word": "gumminess",
+        "phonetics": "/ˈgəminəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being cohesive and sticky",
+        "ptDefinition": "a propriedade de ser coeso e pegajoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gumminess.",
+            "ptExample": "Todos notaram sua pegajosidade"
+          }
+        ]
+      },
+      {
+        "word": "gushiness",
+        "phonetics": "/ɡˈʌʃʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gushy",
+        "ptDefinition": "o estado ou qualidade de ser jovial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gushiness.",
+            "ptExample": "Todos notaram seu entusiasmo"
+          }
+        ]
+      },
+      {
+        "word": "gustiness",
+        "phonetics": "/ˈgəstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being gusty",
+        "ptDefinition": "o estado ou qualidade de ser tempestuoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gustiness.",
+            "ptExample": "Todos notaram sua rajada"
+          }
+        ]
+      },
+      {
+        "word": "gutlessness",
+        "phonetics": "/ˈgətlɛsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of lacking courage and determination; fearful of loss or injury",
+        "ptDefinition": "a característica da falta de coragem e determinação; medo de perda ou lesão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gutlessness.",
+            "ptExample": "Todos notaram sua covardia"
+          }
+        ]
+      },
+      {
+        "word": "gutsiness",
+        "phonetics": "/ˈgətˈsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of showing courage and determination in spite of possible loss or injury",
+        "ptDefinition": "a característica de mostrar coragem e determinação apesar de uma possível perda ou lesão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gutsiness.",
+            "ptExample": "Todos notaram sua coragem"
+          }
+        ]
+      },
+      {
+        "word": "garrulity",
+        "phonetics": "/ɡəˈruː.lɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being wordy and talkative",
+        "ptDefinition": "qualidade de ser prolixo e falante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her garrulity.",
+            "ptExample": "Todos notaram sua tagarelice."
+          }
+        ]
+      },
+      {
+        "word": "gelidity",
+        "phonetics": "/dʒʌlˈɪdʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "coldness due to a cold environment",
+        "ptDefinition": "frieza devido a um ambiente frio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gelidity.",
+            "ptExample": "Todos notaram sua gelidez."
+          }
+        ]
+      },
+      {
+        "word": "generality",
+        "phonetics": "/ˌdʒɛn.əˈræl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an idea or conclusion having general application",
+        "ptDefinition": "uma ideia ou conclusão de aplicação geral",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her generality.",
+            "ptExample": "Todos notaram sua generalidade."
+          }
+        ]
+      },
+      {
+        "word": "generosity",
+        "phonetics": "/ˌdʒɛn.ɪˈrɒs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being willing to give your money or time",
+        "ptDefinition": "a característica de estar disposto a dar seu dinheiro ou tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her generosity.",
+            "ptExample": "Todos notaram sua generosidade."
+          }
+        ]
+      },
+      {
+        "word": "geniality",
+        "phonetics": "/ˌdʒiniˈæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to be friendly and approachable (easy to talk to)",
+        "ptDefinition": "disposição para ser amigável e acessível (fácil de conversar)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her geniality.",
+            "ptExample": "Todos notaram sua genialidade."
+          }
+        ]
+      },
+      {
+        "word": "gentility",
+        "phonetics": "/ˌdʒɛnˈtɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "elegance by virtue of fineness of manner and expression",
+        "ptDefinition": "elegância em virtude da delicadeza de maneiras e expressão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gentility.",
+            "ptExample": "Todos notaram sua gentileza."
+          }
+        ]
+      },
+      {
+        "word": "germinability",
+        "phonetics": "/dʒɝmʌnˈæbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "ability to germinate",
+        "ptDefinition": "capacidade de germinar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her germinability.",
+            "ptExample": "Todos notaram sua germinabilidade."
+          }
+        ]
+      },
+      {
+        "word": "gibbosity",
+        "phonetics": "/ɡɪbˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "something that bulges out or is protuberant or projects from its surroundings",
+        "ptDefinition": "algo que se projeta ou é protuberante ou se projeta do seu entorno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gibbosity.",
+            "ptExample": "Todos notaram sua gibosidade."
+          }
+        ]
+      },
+      {
+        "word": "goitrogenicity",
+        "phonetics": "/ɡˌɔɪtrʌdʒɪntˈæfɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being goitrogenic",
+        "ptDefinition": "o estado ou qualidade de ser bócio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her goitrogenicity.",
+            "ptExample": "Todos notaram sua bócio."
+          }
+        ]
+      },
+      {
+        "word": "gracility",
+        "phonetics": "/ɡrʌsˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "elegance and beauty of movement or expression",
+        "ptDefinition": "elegância e beleza de movimento ou expressão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gracility.",
+            "ptExample": "Todos notaram sua graciosidade."
+          }
+        ]
+      },
+      {
+        "word": "grammaticality",
+        "phonetics": "/ɡrəˌmæt.ɪˈkæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being grammatical",
+        "ptDefinition": "o estado ou qualidade de ser gramatical",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grammaticality.",
+            "ptExample": "Todos notaram sua gramaticalidade."
+          }
+        ]
+      },
+      {
+        "word": "grandiosity",
+        "phonetics": "/ˌgrændiˈoʊsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "high-flown style; excessive use of verbal ornamentation",
+        "ptDefinition": "estilo alto; uso excessivo de ornamentação verbal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her grandiosity.",
+            "ptExample": "Todos notaram sua grandiosidade."
+          }
+        ]
+      },
+      {
+        "word": "granularity",
+        "phonetics": "/ˌɡræn.jəˈlær.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being composed of relatively large particles",
+        "ptDefinition": "a qualidade de ser composto de partículas relativamente grandes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her granularity.",
+            "ptExample": "Todos notaram sua granularidade."
+          }
+        ]
+      },
+      {
+        "word": "gratuity",
+        "phonetics": "/ɡrəˈtjuːətɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a relatively small amount of money given for services rendered (as by a waiter)",
+        "ptDefinition": "uma quantia relativamente pequena de dinheiro dada por serviços prestados (como por um garçom)",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the gratuity.",
+            "ptExample": "Todo mundo falou sobre a gorjeta."
+          }
+        ]
+      },
+      {
+        "word": "gravidity",
+        "phonetics": "/ɡrʌvˈɪdʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "technical terms for pregnancy",
+        "ptDefinition": "termos técnicos para gravidez",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gravidity.",
+            "ptExample": "Todos notaram sua gravidade."
+          }
+        ]
+      },
+      {
+        "word": "gullibility",
+        "phonetics": "/ɡʌlɪˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tendency to believe too readily and therefore to be easily deceived",
+        "ptDefinition": "tendência a acreditar muito prontamente e, portanto, ser facilmente enganado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gullibility.",
+            "ptExample": "Todos notaram sua credulidade."
+          }
+        ]
+      },
+      {
+        "word": "gulosity",
+        "phonetics": "/ɡʌlˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive appetite; greed, gluttony",
+        "ptDefinition": "apetite excessivo; ganância, gula",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her gulosity.",
+            "ptExample": "Todos notaram sua gulosidade."
+          }
+        ]
+      }
     ]
   },
   {

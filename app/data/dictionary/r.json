@@ -7272,6 +7272,3011 @@
             "ptNote": "Groselhas-vermelhas e groselhas-pretas são frutas diferentes, embora ambas cresçam em arbustos pequenos."
           }
         ]
+      },
+      {
+        "word": "rackful",
+        "phonetics": "/ˈrækfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "enough to fill a rack",
+        "ptDefinition": "prateleira cheia",
+        "examples": [
+          {
+            "enExample": "The baker loaded a rackful of fresh loaves.",
+            "ptExample": "O padeiro encheu uma prateleira de pães frescos."
+          }
+        ]
+      },
+      {
+        "word": "regardful",
+        "phonetics": "/rɪˈɡɑːdfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "respectful or watchful",
+        "ptDefinition": "atencioso; vigilante",
+        "examples": [
+          {
+            "enExample": "The regardful host remembered every guest’s name.",
+            "ptExample": "O anfitrião atencioso lembrou o nome de cada convidado."
+          }
+        ]
+      },
+      {
+        "word": "regretful",
+        "phonetics": "/rɪˈgrɛtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling or expressing regret",
+        "ptDefinition": "arrependido; pesaroso",
+        "examples": [
+          {
+            "enExample": "She wrote a regretful letter after the argument.",
+            "ptExample": "Ela escreveu uma carta de arrependimento depois da discussão."
+          }
+        ]
+      },
+      {
+        "word": "remindful",
+        "phonetics": "/rɪˈmʌɪndf(ə)l/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "serving to remind one of something",
+        "ptDefinition": "reminiscente; que lembra",
+        "examples": [
+          {
+            "enExample": "The old song was remindful of his childhood.",
+            "ptExample": "A velha canção lembrava a infância dele."
+          }
+        ]
+      },
+      {
+        "word": "remorseful",
+        "phonetics": "/rɪˈmɔː(r)sfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling or expressing remorse",
+        "ptDefinition": "arrependido; cheio de remorso",
+        "examples": [
+          {
+            "enExample": "The remorseful student apologized to the teacher.",
+            "ptExample": "O aluno arrependido pediu desculpas à professora."
+          }
+        ]
+      },
+      {
+        "word": "reposeful",
+        "phonetics": "/riˈpoʊzfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "restful or peaceful",
+        "ptDefinition": "repousante; tranquilo",
+        "examples": [
+          {
+            "enExample": "The reposeful garden was perfect for reading.",
+            "ptExample": "O jardim tranquilo era perfeito para ler."
+          }
+        ]
+      },
+      {
+        "word": "reproachful",
+        "phonetics": "/riˈproʊtʃfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "expressing or containing reproach",
+        "ptDefinition": "reprovador; censurador",
+        "examples": [
+          {
+            "enExample": "She gave him a reproachful look when he was late.",
+            "ptExample": "Ela lançou a ele um olhar reprovador quando ele se atrasou."
+          }
+        ]
+      },
+      {
+        "word": "resentful",
+        "phonetics": "/rɪˈzɛntfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of resentment",
+        "ptDefinition": "ressentido; amargo",
+        "examples": [
+          {
+            "enExample": "He remained resentful after the unfair decision.",
+            "ptExample": "Ele continuou ressentido depois da decisão injusta."
+          }
+        ]
+      },
+      {
+        "word": "resourceful",
+        "phonetics": "/riˈsɔrsfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "able to find clever solutions",
+        "ptDefinition": "engenhoso; criativo",
+        "examples": [
+          {
+            "enExample": "The resourceful mechanic fixed the car with spare parts.",
+            "ptExample": "O mecânico engenhoso consertou o carro com peças sobressalentes."
+          }
+        ]
+      },
+      {
+        "word": "respectful",
+        "phonetics": "/rɪˈspɛkt.fl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing respect",
+        "ptDefinition": "respeitoso",
+        "examples": [
+          {
+            "enExample": "Please be respectful to the elderly passengers.",
+            "ptExample": "Por favor, seja respeitoso com os passageiros idosos."
+          }
+        ]
+      },
+      {
+        "word": "restful",
+        "phonetics": "/ˈrɛs(t)fʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "peaceful and relaxing",
+        "ptDefinition": "relaxante; repousante",
+        "examples": [
+          {
+            "enExample": "They spent a restful weekend in the countryside.",
+            "ptExample": "Eles passaram um fim de semana relaxante no campo."
+          }
+        ]
+      },
+      {
+        "word": "resultful",
+        "phonetics": "/rɪˈzəltfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "producing results",
+        "ptDefinition": "eficaz; produtivo",
+        "examples": [
+          {
+            "enExample": "The resultful campaign increased sales quickly.",
+            "ptExample": "A campanha eficaz aumentou as vendas rapidamente."
+          }
+        ]
+      },
+      {
+        "word": "revengeful",
+        "phonetics": "/rɪˈvɛndʒfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "wanting revenge",
+        "ptDefinition": "vingativo",
+        "examples": [
+          {
+            "enExample": "The revengeful captain planned to sink the ship.",
+            "ptExample": "O capitão vingativo planejou afundar o navio."
+          }
+        ]
+      },
+      {
+        "word": "rightful",
+        "phonetics": "/ˈraɪtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a valid claim; proper",
+        "ptDefinition": "legítimo; justo",
+        "examples": [
+          {
+            "enExample": "She is the rightful owner of the land.",
+            "ptExample": "Ela é a legítima proprietária da terra."
+          }
+        ]
+      },
+      {
+        "word": "roomful",
+        "phonetics": "/ˈrumˌfʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as many as can fill a room",
+        "ptDefinition": "sala cheia",
+        "examples": [
+          {
+            "enExample": "A roomful of students waited for the speaker.",
+            "ptExample": "Uma sala cheia de alunos esperava o palestrante."
+          }
+        ]
+      },
+      {
+        "word": "rueful",
+        "phonetics": "/ˈruːfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling or showing regret or sorrow",
+        "ptDefinition": "arrependido; pesaroso",
+        "examples": [
+          {
+            "enExample": "He gave a rueful smile after missing the train.",
+            "ptExample": "Ele deu um sorriso de arrependimento depois de perder o trem."
+          }
+        ]
+      },
+      {
+        "word": "ruthful",
+        "phonetics": "/ˈruːθ.fʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of sorrow or pity",
+        "ptDefinition": "compadecido; pesaroso",
+        "examples": [
+          {
+            "enExample": "The ruthful old woman helped every stray cat.",
+            "ptExample": "A velha compadecida ajudava todo gato abandonado."
+          }
+        ]
+      },
+      {
+        "word": "rabidness",
+        "phonetics": "/ˈræbɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unrestrained excitement or enthusiasm",
+        "ptDefinition": "excitação ou entusiasmo desenfreado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rabidness.",
+            "ptExample": "Todos notaram sua raiva"
+          }
+        ]
+      },
+      {
+        "word": "raciness",
+        "phonetics": "/ˈreɪsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a strong odor or taste property",
+        "ptDefinition": "uma propriedade de odor ou sabor forte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raciness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "radicalness",
+        "phonetics": "/ˈræd.ɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being radical",
+        "ptDefinition": "o estado ou qualidade de ser radical",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her radicalness.",
+            "ptExample": "Todos notaram sua radicalidade"
+          }
+        ]
+      },
+      {
+        "word": "raffishness",
+        "phonetics": "/ˈræfɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being raffish",
+        "ptDefinition": "o estado ou qualidade de ser raffish",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raffishness.",
+            "ptExample": "Todos notaram sua arrogância"
+          }
+        ]
+      },
+      {
+        "word": "raggedness",
+        "phonetics": "/ˈrægədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a texture of a surface or edge that is not smooth but is irregular and uneven",
+        "ptDefinition": "uma textura de uma superfície ou borda que não é lisa, mas é irregular e desigual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raggedness.",
+            "ptExample": "Todos notaram sua aspereza"
+          }
+        ]
+      },
+      {
+        "word": "rakishness",
+        "phonetics": "/ˈreɪkɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of a rake",
+        "ptDefinition": "a qualidade de um ancinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rakishness.",
+            "ptExample": "Todos notaram sua libertinagem"
+          }
+        ]
+      },
+      {
+        "word": "rampageousness",
+        "phonetics": "/ræmpˈeɪdʒʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rampageous",
+        "ptDefinition": "o estado ou qualidade de ser violento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rampageousness.",
+            "ptExample": "Todos notaram sua violência"
+          }
+        ]
+      },
+      {
+        "word": "rancidness",
+        "phonetics": "/ˈrænsɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being rancid",
+        "ptDefinition": "a propriedade de ser rançoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rancidness.",
+            "ptExample": "Todos notaram seu ranço"
+          }
+        ]
+      },
+      {
+        "word": "randomness",
+        "phonetics": "/ˈræn.dəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(thermodynamics) a thermodynamic quantity representing the amount of energy in a system that is no longer available for doing mechanical work",
+        "ptDefinition": "(termodinâmica) uma quantidade termodinâmica que representa a quantidade de energia em um sistema que não está mais disponível para realizar trabalho mecânico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her randomness.",
+            "ptExample": "Todos notaram sua aleatoriedade"
+          }
+        ]
+      },
+      {
+        "word": "ranginess",
+        "phonetics": "/ˈreɪndʒinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rangy",
+        "ptDefinition": "o estado ou qualidade de ser esguio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ranginess.",
+            "ptExample": "Todos notaram seu alcance"
+          }
+        ]
+      },
+      {
+        "word": "rankness",
+        "phonetics": "/ˈræŋknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of producing abundantly and sustaining vigorous and luxuriant growth",
+        "ptDefinition": "a propriedade de produzir abundantemente e sustentar um crescimento vigoroso e exuberante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rankness.",
+            "ptExample": "Todos notaram sua classificação"
+          }
+        ]
+      },
+      {
+        "word": "rapaciousness",
+        "phonetics": "/rəˈpæʃɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme gluttony",
+        "ptDefinition": "gula extrema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rapaciousness.",
+            "ptExample": "Todos notaram sua avidez"
+          }
+        ]
+      },
+      {
+        "word": "rapidness",
+        "phonetics": "/ˈræp.ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a rate that is rapid",
+        "ptDefinition": "uma taxa que é rápida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rapidness.",
+            "ptExample": "Todos notaram sua rapidez"
+          }
+        ]
+      },
+      {
+        "word": "raptness",
+        "phonetics": "/ˈræptnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rapt",
+        "ptDefinition": "o estado ou qualidade de estar arrebatado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raptness.",
+            "ptExample": "Todos notaram seu êxtase"
+          }
+        ]
+      },
+      {
+        "word": "rapturousness",
+        "phonetics": "/ˈræptʃərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rapturous",
+        "ptDefinition": "o estado ou qualidade de ser arrebatador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rapturousness.",
+            "ptExample": "Todos notaram seu êxtase"
+          }
+        ]
+      },
+      {
+        "word": "rareness",
+        "phonetics": "/ˈrernəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "noteworthy scarcity",
+        "ptDefinition": "escassez notável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rareness.",
+            "ptExample": "Todos notaram sua raridade"
+          }
+        ]
+      },
+      {
+        "word": "rashness",
+        "phonetics": "/ˈræʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of acting rashly and without prudence",
+        "ptDefinition": "a característica de agir precipitadamente e sem prudência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rashness.",
+            "ptExample": "Todos notaram sua imprudência"
+          }
+        ]
+      },
+      {
+        "word": "rationalness",
+        "phonetics": "/ˈræʃ.ən.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being consistent with or based on logic",
+        "ptDefinition": "a qualidade de ser consistente ou baseado na lógica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rationalness.",
+            "ptExample": "Todos notaram sua racionalidade"
+          }
+        ]
+      },
+      {
+        "word": "raucousness",
+        "phonetics": "/ˈrɔkəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being raucous",
+        "ptDefinition": "o estado ou qualidade de ser estridente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raucousness.",
+            "ptExample": "Todos notaram sua aspereza"
+          }
+        ]
+      },
+      {
+        "word": "raunchiness",
+        "phonetics": "/ˈrɔntʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being raunchy",
+        "ptDefinition": "o estado ou qualidade de ser atrevido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raunchiness.",
+            "ptExample": "Todos notaram sua atrevimento"
+          }
+        ]
+      },
+      {
+        "word": "ravenousness",
+        "phonetics": "/ˈrævənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive desire to eat",
+        "ptDefinition": "vontade excessiva de comer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ravenousness.",
+            "ptExample": "Todos notaram sua voracidade"
+          }
+        ]
+      },
+      {
+        "word": "rawness",
+        "phonetics": "/ˈrɔːnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a chilly dampness",
+        "ptDefinition": "uma umidade fria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rawness.",
+            "ptExample": "Todos notaram sua crueza"
+          }
+        ]
+      },
+      {
+        "word": "raylessness",
+        "phonetics": "/ˈreɪləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rayless",
+        "ptDefinition": "o estado ou qualidade de ser sem raios",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raylessness.",
+            "ptExample": "Todos notaram sua falta de raios"
+          }
+        ]
+      },
+      {
+        "word": "reactiveness",
+        "phonetics": "/riˈæktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reactive",
+        "ptDefinition": "o estado ou qualidade de ser reativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reactiveness.",
+            "ptExample": "Todos notaram sua reatividade"
+          }
+        ]
+      },
+      {
+        "word": "readableness",
+        "phonetics": "/ˈridəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being readable",
+        "ptDefinition": "o estado ou qualidade de ser legível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her readableness.",
+            "ptExample": "Todos notaram sua legibilidade"
+          }
+        ]
+      },
+      {
+        "word": "readiness",
+        "phonetics": "/ˈred.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of having been made ready or prepared for use or action (especially military action)",
+        "ptDefinition": "o estado de ter sido preparado ou preparado para uso ou ação (especialmente ação militar)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her readiness.",
+            "ptExample": "Todos notaram sua prontidão"
+          }
+        ]
+      },
+      {
+        "word": "realness",
+        "phonetics": "/ˈriː.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being actual or real",
+        "ptDefinition": "o estado de ser real ou real",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her realness.",
+            "ptExample": "Todos notaram sua realidade"
+          }
+        ]
+      },
+      {
+        "word": "reasonableness",
+        "phonetics": "/ˈriː.zən.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of having good sense and sound judgment",
+        "ptDefinition": "o estado de ter bom senso e bom senso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reasonableness.",
+            "ptExample": "Todos notaram sua razoabilidade"
+          }
+        ]
+      },
+      {
+        "word": "rebelliousness",
+        "phonetics": "/rɪˈbɛljəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intentionally contemptuous behavior or attitude",
+        "ptDefinition": "comportamento ou atitude intencionalmente desdenhosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rebelliousness.",
+            "ptExample": "Todos notaram sua rebeldia"
+          }
+        ]
+      },
+      {
+        "word": "recentness",
+        "phonetics": "/ˈriː.səntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a time immediately before the present",
+        "ptDefinition": "um tempo imediatamente anterior ao presente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her recentness.",
+            "ptExample": "Todos notaram sua novidade"
+          }
+        ]
+      },
+      {
+        "word": "receptiveness",
+        "phonetics": "/rɪˈsɛptɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "willingness or readiness to receive (especially impressions or ideas)",
+        "ptDefinition": "disposição ou prontidão para receber (especialmente impressões ou ideias)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her receptiveness.",
+            "ptExample": "Todos notaram sua receptividade"
+          }
+        ]
+      },
+      {
+        "word": "recessiveness",
+        "phonetics": "/rəˈsɛsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being recessive",
+        "ptDefinition": "o estado ou qualidade de ser recessivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her recessiveness.",
+            "ptExample": "Todos notaram sua recessividade"
+          }
+        ]
+      },
+      {
+        "word": "recklessness",
+        "phonetics": "/ˈrɛkləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of giving little thought to danger",
+        "ptDefinition": "a característica de dar pouca atenção ao perigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her recklessness.",
+            "ptExample": "Todos notaram sua imprudência"
+          }
+        ]
+      },
+      {
+        "word": "reclusiveness",
+        "phonetics": "/rɪˈklusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to prefer seclusion or isolation",
+        "ptDefinition": "uma disposição para preferir reclusão ou isolamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reclusiveness.",
+            "ptExample": "Todos notaram sua reclusão"
+          }
+        ]
+      },
+      {
+        "word": "reconditeness",
+        "phonetics": "/ˈrɛkənˌdaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "wisdom that is recondite and abstruse and profound",
+        "ptDefinition": "sabedoria que é recôndita, abstrusa e profunda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reconditeness.",
+            "ptExample": "Todos notaram sua sinceridade"
+          }
+        ]
+      },
+      {
+        "word": "recursiveness",
+        "phonetics": "/rɪkˈʌrsɪvnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being recursive",
+        "ptDefinition": "o estado ou qualidade de ser recursivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her recursiveness.",
+            "ptExample": "Todos notaram sua recursividade"
+          }
+        ]
+      },
+      {
+        "word": "reddishness",
+        "phonetics": "/ˈrɛdɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reddish",
+        "ptDefinition": "o estado ou qualidade de ser avermelhado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reddishness.",
+            "ptExample": "Todos notaram sua vermelhidão"
+          }
+        ]
+      },
+      {
+        "word": "redness",
+        "phonetics": "/ˈrednəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a response of body tissues to injury or irritation; characterized by pain and swelling and redness and heat",
+        "ptDefinition": "uma resposta dos tecidos do corpo a lesões ou irritações; caracterizada por dor e inchaço e vermelhidão e calor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her redness.",
+            "ptExample": "Todos notaram sua vermelhidão"
+          }
+        ]
+      },
+      {
+        "word": "reductiveness",
+        "phonetics": "/rɪdˈʌktɪvnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reductive",
+        "ptDefinition": "o estado ou qualidade de ser redutivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reductiveness.",
+            "ptExample": "Todos notaram sua redutividade"
+          }
+        ]
+      },
+      {
+        "word": "reediness",
+        "phonetics": "/ˈridinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reedy",
+        "ptDefinition": "o estado ou qualidade de ser esbelto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reediness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "reflectiveness",
+        "phonetics": "/rɪˈflɛktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the capability of quiet thought or contemplation",
+        "ptDefinition": "a capacidade de pensamento silencioso ou contemplação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reflectiveness.",
+            "ptExample": "Todos notaram sua refletividade"
+          }
+        ]
+      },
+      {
+        "word": "reflexiveness",
+        "phonetics": "/rəˈflɛksɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the coreferential relation between a reflexive pronoun and its antecedent",
+        "ptDefinition": "a relação correferencial entre um pronome reflexivo e seu antecedente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reflexiveness.",
+            "ptExample": "Todos notaram sua reflexividade"
+          }
+        ]
+      },
+      {
+        "word": "refractiveness",
+        "phonetics": "/rəˈfræktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical property of a medium as determined by its index of refraction",
+        "ptDefinition": "a propriedade física de um meio determinada pelo seu índice de refração",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her refractiveness.",
+            "ptExample": "Todos notaram sua refração"
+          }
+        ]
+      },
+      {
+        "word": "refractoriness",
+        "phonetics": "/rəˈfræktərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being unmanageable",
+        "ptDefinition": "a característica de ser incontrolável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her refractoriness.",
+            "ptExample": "Todos notaram sua refratariedade"
+          }
+        ]
+      },
+      {
+        "word": "refrangibleness",
+        "phonetics": "/rɪfrˈændʒʌbʌlɪŋz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being refrangible",
+        "ptDefinition": "o estado ou qualidade de ser refrangeável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her refrangibleness.",
+            "ptExample": "Todos notaram sua refrangibilidade"
+          }
+        ]
+      },
+      {
+        "word": "regardfulness",
+        "phonetics": "/rɪˈɡɑːdfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being regardful",
+        "ptDefinition": "o estado ou qualidade de ser respeitoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regardfulness.",
+            "ptExample": "Todos notaram sua consideração"
+          }
+        ]
+      },
+      {
+        "word": "regardlessness",
+        "phonetics": "/rɪˈɡɑːrd.ləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being regardless",
+        "ptDefinition": "o estado ou qualidade de ser independentemente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regardlessness.",
+            "ptExample": "Todos notaram sua indiferença"
+          }
+        ]
+      },
+      {
+        "word": "regenerateness",
+        "phonetics": "/riˈdʒɛnərˌeɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being regenerate",
+        "ptDefinition": "o estado ou qualidade de ser regenerado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regenerateness.",
+            "ptExample": "Todos notaram sua regeneração"
+          }
+        ]
+      },
+      {
+        "word": "regressiveness",
+        "phonetics": "/rəˈgrɛsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being regressive",
+        "ptDefinition": "o estado ou qualidade de ser regressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regressiveness.",
+            "ptExample": "Todos notaram sua regressividade"
+          }
+        ]
+      },
+      {
+        "word": "regretfulness",
+        "phonetics": "/rɪˈgrɛtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being regretful",
+        "ptDefinition": "o estado ou qualidade de estar arrependido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regretfulness.",
+            "ptExample": "Todos notaram seu arrependimento"
+          }
+        ]
+      },
+      {
+        "word": "relatedness",
+        "phonetics": "/rɪˈleɪ.tɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a particular manner of connectedness",
+        "ptDefinition": "uma maneira particular de conexão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her relatedness.",
+            "ptExample": "Todos notaram seu parentesco"
+          }
+        ]
+      },
+      {
+        "word": "relaxedness",
+        "phonetics": "/rɪˈlækstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being relaxed",
+        "ptDefinition": "o estado ou qualidade de estar relaxado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her relaxedness.",
+            "ptExample": "Todos notaram seu relaxamento"
+          }
+        ]
+      },
+      {
+        "word": "relentlessness",
+        "phonetics": "/rɪˈlɛntlɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "mercilessness characterized by an unwillingness to relent or let up",
+        "ptDefinition": "impiedade caracterizada por uma relutância em ceder ou desistir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her relentlessness.",
+            "ptExample": "Todos notaram sua implacabilidade"
+          }
+        ]
+      },
+      {
+        "word": "reliableness",
+        "phonetics": "/rɪˈlaɪ.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being dependable or reliable",
+        "ptDefinition": "a qualidade de ser confiável ou confiável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reliableness.",
+            "ptExample": "Todos notaram sua confiabilidade"
+          }
+        ]
+      },
+      {
+        "word": "religiousness",
+        "phonetics": "/rɪˈlɪdʒ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "piety by virtue of being devout",
+        "ptDefinition": "piedade em virtude de ser devoto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her religiousness.",
+            "ptExample": "Todos notaram sua religiosidade"
+          }
+        ]
+      },
+      {
+        "word": "remarkableness",
+        "phonetics": "/rɪˈmɑːr.kə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being remarkable",
+        "ptDefinition": "o estado ou qualidade de ser notável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her remarkableness.",
+            "ptExample": "Todos notaram sua notabilidade"
+          }
+        ]
+      },
+      {
+        "word": "remissness",
+        "phonetics": "/riˈmɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being lax and neglectful",
+        "ptDefinition": "qualidade de ser negligente e negligente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her remissness.",
+            "ptExample": "Todos notaram sua negligência"
+          }
+        ]
+      },
+      {
+        "word": "remorsefulness",
+        "phonetics": "/rɪˈmɔː(r)sfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being remorseful",
+        "ptDefinition": "o estado ou qualidade de estar arrependido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her remorsefulness.",
+            "ptExample": "Todos notaram seu remorso"
+          }
+        ]
+      },
+      {
+        "word": "remorselessness",
+        "phonetics": "/rɪˈmɔrsləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being remorseless",
+        "ptDefinition": "o estado ou qualidade de ser implacável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her remorselessness.",
+            "ptExample": "Todos notaram sua falta de remorso"
+          }
+        ]
+      },
+      {
+        "word": "remoteness",
+        "phonetics": "/rɪˈmoʊtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being remote",
+        "ptDefinition": "a propriedade de ser remoto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her remoteness.",
+            "ptExample": "Todos notaram seu afastamento"
+          }
+        ]
+      },
+      {
+        "word": "removableness",
+        "phonetics": "/rɪˈmuvəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being removable",
+        "ptDefinition": "o estado ou qualidade de ser removível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her removableness.",
+            "ptExample": "Todos notaram sua capacidade de remoção"
+          }
+        ]
+      },
+      {
+        "word": "repetitiousness",
+        "phonetics": "/ˌrɛpəˈtɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "verboseness resulting from excessive repetitions",
+        "ptDefinition": "verbosidade resultante de repetições excessivas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repetitiousness.",
+            "ptExample": "Todos notaram sua repetitividade"
+          }
+        ]
+      },
+      {
+        "word": "repetitiveness",
+        "phonetics": "/rɪˈpɛtɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "verboseness resulting from excessive repetitions",
+        "ptDefinition": "verbosidade resultante de repetições excessivas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repetitiveness.",
+            "ptExample": "Todos notaram sua repetitividade"
+          }
+        ]
+      },
+      {
+        "word": "repleteness",
+        "phonetics": "/riˈplitnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being replete",
+        "ptDefinition": "o estado ou qualidade de estar repleto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repleteness.",
+            "ptExample": "Todos notaram sua plenitude"
+          }
+        ]
+      },
+      {
+        "word": "reposefulness",
+        "phonetics": "/riˈpoʊzfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reposeful",
+        "ptDefinition": "o estado ou qualidade de estar em repouso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reposefulness.",
+            "ptExample": "Todos notaram seu repouso"
+          }
+        ]
+      },
+      {
+        "word": "repressiveness",
+        "phonetics": "/riˈprɛsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being repressive",
+        "ptDefinition": "o estado ou qualidade de ser repressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repressiveness.",
+            "ptExample": "Todos notaram sua repressão"
+          }
+        ]
+      },
+      {
+        "word": "reproachfulness",
+        "phonetics": "/riˈproʊtʃfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reproachful",
+        "ptDefinition": "o estado ou qualidade de ser reprovador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reproachfulness.",
+            "ptExample": "Todos notaram sua reprovação"
+          }
+        ]
+      },
+      {
+        "word": "repulsiveness",
+        "phonetics": "/riˈpəlsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being disgusting to the senses or emotions",
+        "ptDefinition": "a qualidade de ser repugnante para os sentidos ou emoções",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repulsiveness.",
+            "ptExample": "Todos notaram sua repulsa"
+          }
+        ]
+      },
+      {
+        "word": "requisiteness",
+        "phonetics": "/ˈrɛkwəzətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being absolutely required",
+        "ptDefinition": "o estado de ser absolutamente necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her requisiteness.",
+            "ptExample": "Todos notaram sua exigência"
+          }
+        ]
+      },
+      {
+        "word": "resentfulness",
+        "phonetics": "/rɪˈzɛntfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being resentful",
+        "ptDefinition": "o estado ou qualidade de estar ressentido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resentfulness.",
+            "ptExample": "Todos notaram seu ressentimento"
+          }
+        ]
+      },
+      {
+        "word": "reservedness",
+        "phonetics": "/rɪˈzərvdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reserved",
+        "ptDefinition": "o estado ou qualidade de ser reservado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reservedness.",
+            "ptExample": "Todos notaram sua reserva"
+          }
+        ]
+      },
+      {
+        "word": "resignedness",
+        "phonetics": "/rɪˈzaɪndnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being resigned",
+        "ptDefinition": "o estado ou qualidade de ser demitido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resignedness.",
+            "ptExample": "Todos notaram sua resignação"
+          }
+        ]
+      },
+      {
+        "word": "resistiveness",
+        "phonetics": "/ˌrɪˈzɪˌstɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being resistive",
+        "ptDefinition": "o estado ou qualidade de ser resistivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resistiveness.",
+            "ptExample": "Todos notaram sua resistência"
+          }
+        ]
+      },
+      {
+        "word": "resistlessness",
+        "phonetics": "/rɪzˈɪstʌlʌsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being resistless",
+        "ptDefinition": "o estado ou qualidade de ser irresistível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resistlessness.",
+            "ptExample": "Todos notaram sua resistência"
+          }
+        ]
+      },
+      {
+        "word": "resoluteness",
+        "phonetics": "/ˈrɛzəˌlutnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being resolute",
+        "ptDefinition": "a característica de ser resoluto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resoluteness.",
+            "ptExample": "Todos notaram sua determinação"
+          }
+        ]
+      },
+      {
+        "word": "resourcefulness",
+        "phonetics": "/riˈsɔrsfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being able to cope with a difficult situation",
+        "ptDefinition": "a qualidade de ser capaz de lidar com uma situação difícil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resourcefulness.",
+            "ptExample": "Todos notaram sua desenvoltura"
+          }
+        ]
+      },
+      {
+        "word": "respectableness",
+        "phonetics": "/rɪˈspɛktəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being respectable",
+        "ptDefinition": "o estado ou qualidade de ser respeitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her respectableness.",
+            "ptExample": "Todos notaram sua respeitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "respectfulness",
+        "phonetics": "/rɪˈspɛkt.fl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "courteous regard for people’s feelings",
+        "ptDefinition": "consideração cortês pelos sentimentos das pessoas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her respectfulness.",
+            "ptExample": "Todos notaram seu respeito"
+          }
+        ]
+      },
+      {
+        "word": "respectiveness",
+        "phonetics": "/rɪˈspek.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being respective",
+        "ptDefinition": "o estado ou qualidade de ser respectivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her respectiveness.",
+            "ptExample": "Todos notaram sua respectiva propriedade"
+          }
+        ]
+      },
+      {
+        "word": "responsibleness",
+        "phonetics": "/rɪˈspɑːn.sə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a form of trustworthiness; the trait of being answerable to someone for something or being responsible for one’s conduct",
+        "ptDefinition": "uma forma de confiabilidade; a característica de ser responsável perante alguém por algo ou de ser responsável por sua conduta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her responsibleness.",
+            "ptExample": "Todos notaram sua responsabilidade"
+          }
+        ]
+      },
+      {
+        "word": "responsiveness",
+        "phonetics": "/rɪˈspɑnsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "responsive to stimulation",
+        "ptDefinition": "responsivo à estimulação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her responsiveness.",
+            "ptExample": "Todos notaram sua capacidade de resposta"
+          }
+        ]
+      },
+      {
+        "word": "restfulness",
+        "phonetics": "/ˈrɛs(t)fʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the attribute of being restful",
+        "ptDefinition": "o atributo de ser repousante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her restfulness.",
+            "ptExample": "Todos notaram sua tranquilidade"
+          }
+        ]
+      },
+      {
+        "word": "restiveness",
+        "phonetics": "/ˈrɛstɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the anxious feeling you have when you have the jitters",
+        "ptDefinition": "a sensação de ansiedade que você tem quando está nervoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her restiveness.",
+            "ptExample": "Todos notaram sua inquietação"
+          }
+        ]
+      },
+      {
+        "word": "restlessness",
+        "phonetics": "/ˈrɛstləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being ceaselessly moving or active",
+        "ptDefinition": "a qualidade de estar incessantemente em movimento ou ativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her restlessness.",
+            "ptExample": "Todos notaram sua inquietação"
+          }
+        ]
+      },
+      {
+        "word": "restrictiveness",
+        "phonetics": "/riˈstrɪktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a grammatical qualification that makes the meaning more specific (`red hat’ has a more specific meaning than `hat’)",
+        "ptDefinition": "uma qualificação gramatical que torna o significado mais específico (`red hat’ tem um significado mais específico do que `hat’)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her restrictiveness.",
+            "ptExample": "Todos notaram sua restritividade"
+          }
+        ]
+      },
+      {
+        "word": "retentiveness",
+        "phonetics": "/riːtˈɛntɪvnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power of retaining and recalling past experience",
+        "ptDefinition": "o poder de reter e relembrar experiências passadas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her retentiveness.",
+            "ptExample": "Todos notaram sua retenção"
+          }
+        ]
+      },
+      {
+        "word": "retiredness",
+        "phonetics": "/rɪˈtaɪ.ɚdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being retired",
+        "ptDefinition": "o estado ou qualidade de estar aposentado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her retiredness.",
+            "ptExample": "Todos notaram sua aposentadoria"
+          }
+        ]
+      },
+      {
+        "word": "retiringness",
+        "phonetics": "/rɪˈtaɪrɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being retiring",
+        "ptDefinition": "o estado ou qualidade de estar se aposentando",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her retiringness.",
+            "ptExample": "Todos notaram sua aposentadoria"
+          }
+        ]
+      },
+      {
+        "word": "revengefulness",
+        "phonetics": "/rɪˈvɛndʒfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being revengeful",
+        "ptDefinition": "o estado ou qualidade de ser vingativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her revengefulness.",
+            "ptExample": "Todos notaram sua vingança"
+          }
+        ]
+      },
+      {
+        "word": "richness",
+        "phonetics": "/ˈrɪtʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being extremely abundant",
+        "ptDefinition": "a propriedade de ser extremamente abundante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her richness.",
+            "ptExample": "Todos notaram sua riqueza"
+          }
+        ]
+      },
+      {
+        "word": "ridiculousness",
+        "phonetics": "/rɪˈdɪk.jə.ləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a message whose content is at variance with reason",
+        "ptDefinition": "uma mensagem cujo conteúdo está em desacordo com a razão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ridiculousness.",
+            "ptExample": "Todos notaram seu ridículo"
+          }
+        ]
+      },
+      {
+        "word": "rifeness",
+        "phonetics": "/ˈraɪfnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rife",
+        "ptDefinition": "o estado ou qualidade de ser abundante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rifeness.",
+            "ptExample": "Todos notaram sua riqueza"
+          }
+        ]
+      },
+      {
+        "word": "righteousness",
+        "phonetics": "/ˈraɪtʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "adhering to moral principles",
+        "ptDefinition": "aderindo a princípios morais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her righteousness.",
+            "ptExample": "Todos notaram sua retidão"
+          }
+        ]
+      },
+      {
+        "word": "rightfulness",
+        "phonetics": "/ˈraɪtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "anything in accord with principles of justice",
+        "ptDefinition": "qualquer coisa que esteja de acordo com os princípios da justiça",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rightfulness.",
+            "ptExample": "Todos notaram sua legitimidade"
+          }
+        ]
+      },
+      {
+        "word": "rightness",
+        "phonetics": "/ˈraɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "according with conscience or morality",
+        "ptDefinition": "de acordo com a consciência ou moralidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rightness.",
+            "ptExample": "Todos notaram que ela estava certa"
+          }
+        ]
+      },
+      {
+        "word": "rigidness",
+        "phonetics": "/ˈrɪdʒɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical property of being stiff and resisting bending",
+        "ptDefinition": "a propriedade física de ser rígido e resistir à flexão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rigidness.",
+            "ptExample": "Todos notaram sua rigidez"
+          }
+        ]
+      },
+      {
+        "word": "rigorousness",
+        "phonetics": "/ˈrɪgərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "something hard to endure",
+        "ptDefinition": "algo difícil de suportar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rigorousness.",
+            "ptExample": "Todos notaram seu rigor"
+          }
+        ]
+      },
+      {
+        "word": "riminess",
+        "phonetics": "/rˈɪmʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rimy",
+        "ptDefinition": "o estado ou qualidade de ser rimy",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her riminess.",
+            "ptExample": "Todos notaram sua rigidez"
+          }
+        ]
+      },
+      {
+        "word": "riotousness",
+        "phonetics": "/ˈraɪətəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being riotous",
+        "ptDefinition": "o estado ou qualidade de ser desenfreado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her riotousness.",
+            "ptExample": "Todos notaram sua desordem"
+          }
+        ]
+      },
+      {
+        "word": "ripeness",
+        "phonetics": "/ˈraɪpnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being ripe",
+        "ptDefinition": "o estado de estar maduro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ripeness.",
+            "ptExample": "Todos notaram sua maturidade"
+          }
+        ]
+      },
+      {
+        "word": "riskiness",
+        "phonetics": "/ˈrɪs.kinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of danger involving risk",
+        "ptDefinition": "um estado de perigo envolvendo risco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her riskiness.",
+            "ptExample": "Todos notaram seu risco"
+          }
+        ]
+      },
+      {
+        "word": "ritziness",
+        "phonetics": "/ˈrɪtsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ritzy",
+        "ptDefinition": "o estado ou qualidade de ser chique",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ritziness.",
+            "ptExample": "Todos notaram sua elegância"
+          }
+        ]
+      },
+      {
+        "word": "roadworthiness",
+        "phonetics": "/rˈoʊdwɝwˌɛnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(of motor vehicles) the quality of being fit to drive on the open road",
+        "ptDefinition": "(de veículos motorizados) a qualidade de estar apto para dirigir em estrada aberta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roadworthiness.",
+            "ptExample": "Todos notaram seu desempenho técnico"
+          }
+        ]
+      },
+      {
+        "word": "robustiousness",
+        "phonetics": "/roʊbˈʌstiːʌnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being robustious",
+        "ptDefinition": "o estado ou qualidade de ser robusto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her robustiousness.",
+            "ptExample": "Todos notaram sua robustez"
+          }
+        ]
+      },
+      {
+        "word": "robustness",
+        "phonetics": "/roʊˈbʌstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being strong and healthy in constitution",
+        "ptDefinition": "a propriedade de ser forte e saudável em constituição",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her robustness.",
+            "ptExample": "Todos notaram sua robustez"
+          }
+        ]
+      },
+      {
+        "word": "rockiness",
+        "phonetics": "/ˈrɑkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of abounding in rocks and stones",
+        "ptDefinition": "a qualidade de abundante em rochas e pedras",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rockiness.",
+            "ptExample": "Todos notaram sua robustez"
+          }
+        ]
+      },
+      {
+        "word": "roguishness",
+        "phonetics": "/rˈɑɡwɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of indulging in disreputable pranks",
+        "ptDefinition": "a característica de se entregar a pegadinhas de má reputação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roguishness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "roominess",
+        "phonetics": "/ˈruminəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intellectual breadth",
+        "ptDefinition": "amplitude intelectual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roominess.",
+            "ptExample": "Todos notaram sua amplitude"
+          }
+        ]
+      },
+      {
+        "word": "rootedness",
+        "phonetics": "/ˈrutɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rooted",
+        "ptDefinition": "o estado ou qualidade de estar enraizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rootedness.",
+            "ptExample": "Todos notaram seu enraizamento"
+          }
+        ]
+      },
+      {
+        "word": "rootlessness",
+        "phonetics": "/ˈrutləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rootless",
+        "ptDefinition": "o estado ou qualidade de ser sem raízes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rootlessness.",
+            "ptExample": "Todos notaram seu desenraizamento"
+          }
+        ]
+      },
+      {
+        "word": "ropiness",
+        "phonetics": "/rˈoʊpiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being cohesive and sticky",
+        "ptDefinition": "a propriedade de ser coeso e pegajoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ropiness.",
+            "ptExample": "Todos notaram sua rigidez"
+          }
+        ]
+      },
+      {
+        "word": "rosiness",
+        "phonetics": "/ˈroʊzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a rosy color (especially in the cheeks) taken as a sign of good health",
+        "ptDefinition": "uma cor rosada (especialmente nas bochechas) considerada um sinal de boa saúde",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rosiness.",
+            "ptExample": "Todos notaram seu tom rosado"
+          }
+        ]
+      },
+      {
+        "word": "rottenness",
+        "phonetics": "/ˈrɑtənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "in a state of progressive putrefaction",
+        "ptDefinition": "em estado de putrefação progressiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rottenness.",
+            "ptExample": "Todos notaram sua podridão"
+          }
+        ]
+      },
+      {
+        "word": "rotundness",
+        "phonetics": "/roʊˈtəndnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the roundness of a 3-dimensional object",
+        "ptDefinition": "a redondeza de um objeto tridimensional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rotundness.",
+            "ptExample": "Todos notaram sua rotundidade"
+          }
+        ]
+      },
+      {
+        "word": "roughness",
+        "phonetics": "/ˈrʌfnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a texture of a surface or edge that is not smooth but is irregular and uneven",
+        "ptDefinition": "uma textura de uma superfície ou borda que não é lisa, mas é irregular e desigual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roughness.",
+            "ptExample": "Todos notaram sua aspereza"
+          }
+        ]
+      },
+      {
+        "word": "roundaboutness",
+        "phonetics": "/ˈraʊndəˌbaʊtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being roundabout",
+        "ptDefinition": "o estado ou qualidade de ser rotunda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roundaboutness.",
+            "ptExample": "Todos notaram sua rotunda"
+          }
+        ]
+      },
+      {
+        "word": "roundedness",
+        "phonetics": "/ˈraʊn.dɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by a rounded convexity",
+        "ptDefinition": "a propriedade possuída por uma convexidade arredondada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roundedness.",
+            "ptExample": "Todos notaram sua redondeza"
+          }
+        ]
+      },
+      {
+        "word": "roundheadedness",
+        "phonetics": "/rˌuːdnhaɪdˈɛnʌst/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being roundheaded",
+        "ptDefinition": "o estado ou qualidade de ser de cabeça redonda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roundheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "roundness",
+        "phonetics": "/ˈraʊndnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the fullness of a tone of voice",
+        "ptDefinition": "a plenitude de um tom de voz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roundness.",
+            "ptExample": "Todos notaram sua redondeza"
+          }
+        ]
+      },
+      {
+        "word": "rowdiness",
+        "phonetics": "/ˈraʊdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "rowdy behavior",
+        "ptDefinition": "comportamento turbulento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rowdiness.",
+            "ptExample": "Todos notaram sua desordem"
+          }
+        ]
+      },
+      {
+        "word": "ruddiness",
+        "phonetics": "/ˈrədinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a healthy reddish complexion",
+        "ptDefinition": "uma tez avermelhada saudável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ruddiness.",
+            "ptExample": "Todos notaram sua vermelhidão"
+          }
+        ]
+      },
+      {
+        "word": "rudeness",
+        "phonetics": "/ˈruːdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a manner that is rude and insulting",
+        "ptDefinition": "uma maneira que é rude e insultuosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rudeness.",
+            "ptExample": "Todos notaram sua grosseria"
+          }
+        ]
+      },
+      {
+        "word": "rudimentariness",
+        "phonetics": "/ˌrudəˈmɛntərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rudimentary",
+        "ptDefinition": "o estado ou qualidade de ser rudimentar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rudimentariness.",
+            "ptExample": "Todos notaram sua rudimentaridade"
+          }
+        ]
+      },
+      {
+        "word": "ruefulness",
+        "phonetics": "/ˈruːfl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sadness associated with some wrong done or some disappointment",
+        "ptDefinition": "tristeza associada a algum erro cometido ou alguma decepção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ruefulness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "ruggedness",
+        "phonetics": "/ˈrəgədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being big and strong",
+        "ptDefinition": "a propriedade de ser grande e forte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ruggedness.",
+            "ptExample": "Todos notaram sua robustez"
+          }
+        ]
+      },
+      {
+        "word": "ruinousness",
+        "phonetics": "/ˈruənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ruinous",
+        "ptDefinition": "o estado ou qualidade de ser ruinoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ruinousness.",
+            "ptExample": "Todos notaram sua ruína"
+          }
+        ]
+      },
+      {
+        "word": "rumbustiousness",
+        "phonetics": "/rˈʌmbˌʌstʃˌiːns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rumbustious",
+        "ptDefinition": "o estado ou qualidade de ser barulhento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rumbustiousness.",
+            "ptExample": "Todos notaram sua agressividade"
+          }
+        ]
+      },
+      {
+        "word": "runtiness",
+        "phonetics": "/rˈʌntiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "smallness of stature",
+        "ptDefinition": "pequenez de estatura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her runtiness.",
+            "ptExample": "Todos notaram sua excentricidade"
+          }
+        ]
+      },
+      {
+        "word": "rustiness",
+        "phonetics": "/ˈrəstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being coated or clogged with rust",
+        "ptDefinition": "a condição de estar revestido ou entupido com ferrugem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rustiness.",
+            "ptExample": "Todos notaram sua ferrugem"
+          }
+        ]
+      },
+      {
+        "word": "ruthfulness",
+        "phonetics": "/ˈruːθ.fʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of gloomy sorrow",
+        "ptDefinition": "um estado de tristeza sombria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ruthfulness.",
+            "ptExample": "Todos notaram sua crueldade"
+          }
+        ]
+      },
+      {
+        "word": "ruthlessness",
+        "phonetics": "/ˈruθləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "mercilessness characterized by a lack of pity",
+        "ptDefinition": "impiedade caracterizada pela falta de piedade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ruthlessness.",
+            "ptExample": "Todos notaram sua crueldade"
+          }
+        ]
+      },
+      {
+        "word": "ruttishness",
+        "phonetics": "/rˈʌtɪnʃʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ruttish",
+        "ptDefinition": "o estado ou qualidade de ser rutish",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ruttishness.",
+            "ptExample": "Todos notaram sua grosseria"
+          }
+        ]
+      },
+      {
+        "word": "rabbity",
+        "phonetics": "/rˈæbʌtiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "similar to or characteristic of a rabbit; rabbit-like",
+        "ptDefinition": "coelhesco; como um coelho",
+        "examples": [
+          {
+            "enExample": "The small dog had a rabbity nose and fast legs.",
+            "ptExample": "O cachorro pequeno tinha focinho de coelho e pernas rápidas."
+          }
+        ]
+      },
+      {
+        "word": "rabidity",
+        "phonetics": "/ˈræbɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unrestrained excitement or enthusiasm",
+        "ptDefinition": "excitação ou entusiasmo desenfreado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rabidity.",
+            "ptExample": "Todos notaram sua raiva."
+          }
+        ]
+      },
+      {
+        "word": "radioactivity",
+        "phonetics": "/ˌreɪdɪəʊakˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the spontaneous emission of a stream of particles or electromagnetic rays in nuclear decay",
+        "ptDefinition": "a emissão espontânea de um fluxo de partículas ou raios eletromagnéticos na decadência nuclear",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her radioactivity.",
+            "ptExample": "Todos notaram sua radioatividade."
+          }
+        ]
+      },
+      {
+        "word": "ramosity",
+        "phonetics": "/rʌmˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ramous",
+        "ptDefinition": "o estado ou qualidade de ser ramificado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ramosity.",
+            "ptExample": "Todos notaram sua ramificação."
+          }
+        ]
+      },
+      {
+        "word": "rancidity",
+        "phonetics": "/rænˈsɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being rancid; having a rancid scent or flavor (as of old cooking oil)",
+        "ptDefinition": "o estado de ranço; tendo um cheiro ou sabor rançoso (como óleo de cozinha velho)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rancidity.",
+            "ptExample": "Todos notaram seu ranço."
+          }
+        ]
+      },
+      {
+        "word": "rapacity",
+        "phonetics": "/rəˈpæs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme gluttony",
+        "ptDefinition": "gula extrema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rapacity.",
+            "ptExample": "Todos notaram sua rapacidade."
+          }
+        ]
+      },
+      {
+        "word": "rapidity",
+        "phonetics": "/rəˈpɪd.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a rate that is rapid",
+        "ptDefinition": "uma taxa que é rápida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rapidity.",
+            "ptExample": "Todos notaram sua rapidez."
+          }
+        ]
+      },
+      {
+        "word": "rarity",
+        "phonetics": "/ˈrɛərəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "noteworthy scarcity",
+        "ptDefinition": "escassez notável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rarity.",
+            "ptExample": "Todos notaram sua raridade."
+          }
+        ]
+      },
+      {
+        "word": "rascality",
+        "phonetics": "/ˈræskələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of indulging in disreputable pranks",
+        "ptDefinition": "a característica de se entregar a pegadinhas de má reputação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rascality.",
+            "ptExample": "Todos notaram sua malandragem."
+          }
+        ]
+      },
+      {
+        "word": "rationality",
+        "phonetics": "/ˌraʃəˈnalɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of having good sense and sound judgment",
+        "ptDefinition": "o estado de ter bom senso e bom senso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rationality.",
+            "ptExample": "Todos notaram sua racionalidade."
+          }
+        ]
+      },
+      {
+        "word": "raucity",
+        "phonetics": "/roʊsˈaɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "harshness of sound; rough utterance",
+        "ptDefinition": "aspereza do som; expressão áspera",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her raucity.",
+            "ptExample": "Todos notaram sua ousadia."
+          }
+        ]
+      },
+      {
+        "word": "reactivity",
+        "phonetics": "/rɪˈakˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "responsive to stimulation",
+        "ptDefinition": "responsivo à estimulação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reactivity.",
+            "ptExample": "Todos notaram sua reatividade."
+          }
+        ]
+      },
+      {
+        "word": "readability",
+        "phonetics": "/ˌriːdəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of written language that makes it easy to read and understand",
+        "ptDefinition": "a qualidade da linguagem escrita que facilita a leitura e a compreensão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her readability.",
+            "ptExample": "Todos notaram sua legibilidade."
+          }
+        ]
+      },
+      {
+        "word": "reasonability",
+        "phonetics": "/ˈriː.zən.ə.bələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reasonable",
+        "ptDefinition": "o estado ou qualidade de ser razoável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reasonability.",
+            "ptExample": "Todos notaram sua razoabilidade."
+          }
+        ]
+      },
+      {
+        "word": "recallability",
+        "phonetics": "/rˌiːkˌælʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being recallable",
+        "ptDefinition": "o estado ou qualidade de ser recuperável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her recallability.",
+            "ptExample": "Todos notaram sua capacidade de recordação."
+          }
+        ]
+      },
+      {
+        "word": "receptivity",
+        "phonetics": "/ˈriˌsɛpˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "willingness or readiness to receive (especially impressions or ideas)",
+        "ptDefinition": "disposição ou prontidão para receber (especialmente impressões ou ideias)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her receptivity.",
+            "ptExample": "Todos notaram sua receptividade."
+          }
+        ]
+      },
+      {
+        "word": "reciprocity",
+        "phonetics": "/ˌrɛsəˈprɑsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a relation of mutual dependence or action or influence",
+        "ptDefinition": "uma relação de dependência mútua ou ação ou influência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reciprocity.",
+            "ptExample": "Todos notaram sua reciprocidade."
+          }
+        ]
+      },
+      {
+        "word": "recognizability",
+        "phonetics": "/ˌrɛkəgˈnaɪzəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being recognizable",
+        "ptDefinition": "o estado ou qualidade de ser reconhecível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her recognizability.",
+            "ptExample": "Todos notaram sua reconhecibilidade."
+          }
+        ]
+      },
+      {
+        "word": "reconcilability",
+        "phonetics": "/rɛkənsʌɪləˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reconcilable",
+        "ptDefinition": "o estado ou qualidade de ser reconciliável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reconcilability.",
+            "ptExample": "Todos notaram sua reconciliação."
+          }
+        ]
+      },
+      {
+        "word": "recoverability",
+        "phonetics": "/rɪˈkəvərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being recoverable",
+        "ptDefinition": "o estado ou qualidade de ser recuperável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her recoverability.",
+            "ptExample": "Todos notaram sua recuperabilidade."
+          }
+        ]
+      },
+      {
+        "word": "rectangularity",
+        "phonetics": "/rɛkˈtæŋgjələrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being shaped like a rectangle",
+        "ptDefinition": "a propriedade de ter a forma de um retângulo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rectangularity.",
+            "ptExample": "Todos notaram sua retangularidade."
+          }
+        ]
+      },
+      {
+        "word": "rectifiability",
+        "phonetics": "/rˌɛktʌfˈɪbʌtɪliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rectifiable",
+        "ptDefinition": "o estado ou qualidade de ser retificável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rectifiability.",
+            "ptExample": "Todos notaram sua retificabilidade."
+          }
+        ]
+      },
+      {
+        "word": "reducibility",
+        "phonetics": "/rɪˈdusəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reducible",
+        "ptDefinition": "o estado ou qualidade de ser redutível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reducibility.",
+            "ptExample": "Todos notaram sua redutibilidade."
+          }
+        ]
+      },
+      {
+        "word": "reeligibility",
+        "phonetics": "/rˌiːɪlɪdʒʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reeligible",
+        "ptDefinition": "o estado ou qualidade de ser reelegível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reeligibility.",
+            "ptExample": "Todos notaram sua reelegibilidade."
+          }
+        ]
+      },
+      {
+        "word": "referentiality",
+        "phonetics": "/rˌɛfɝʌnˈɛʃʌntliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being referential",
+        "ptDefinition": "o estado ou qualidade de ser referencial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her referentiality.",
+            "ptExample": "Todos notaram sua referencialidade."
+          }
+        ]
+      },
+      {
+        "word": "reflectivity",
+        "phonetics": "/rɪflˌɛktˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fraction of radiant energy that is reflected from a surface",
+        "ptDefinition": "a fração da energia radiante que é refletida de uma superfície",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the reflectivity.",
+            "ptExample": "Todos falaram sobre a refletividade."
+          }
+        ]
+      },
+      {
+        "word": "reflexivity",
+        "phonetics": "/ˌriˌflɛkˈsɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the coreferential relation between a reflexive pronoun and its antecedent",
+        "ptDefinition": "a relação correferencial entre um pronome reflexivo e seu antecedente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reflexivity.",
+            "ptExample": "Todos notaram sua reflexividade."
+          }
+        ]
+      },
+      {
+        "word": "reformability",
+        "phonetics": "/rˌiːfɝmˈæbʌlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reformable",
+        "ptDefinition": "o estado ou qualidade de ser reformável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reformability.",
+            "ptExample": "Todos notaram sua reformabilidade."
+          }
+        ]
+      },
+      {
+        "word": "refractivity",
+        "phonetics": "/rɪfrˈæktɪsɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical property of a medium as determined by its index of refraction",
+        "ptDefinition": "a propriedade física de um meio determinada pelo seu índice de refração",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her refractivity.",
+            "ptExample": "Todos notaram sua refratividade."
+          }
+        ]
+      },
+      {
+        "word": "refrangibility",
+        "phonetics": "/rɪˈfrændʒɪbəl/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being refrangible",
+        "ptDefinition": "o estado ou qualidade de ser refrangeável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her refrangibility.",
+            "ptExample": "Todos notaram sua refrangibilidade."
+          }
+        ]
+      },
+      {
+        "word": "refundability",
+        "phonetics": "/rɪˈfəndəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being refundable",
+        "ptDefinition": "o estado ou qualidade de ser reembolsável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her refundability.",
+            "ptExample": "Todos notaram sua reembolsabilidade."
+          }
+        ]
+      },
+      {
+        "word": "regality",
+        "phonetics": "/ˈrigələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being regal",
+        "ptDefinition": "o estado ou qualidade de ser real",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regality.",
+            "ptExample": "Todos notaram sua realeza."
+          }
+        ]
+      },
+      {
+        "word": "regressivity",
+        "phonetics": "/rˌɛɡrʌsˈɛtɪviː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being regressiv",
+        "ptDefinition": "o estado ou qualidade de ser regressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regressivity.",
+            "ptExample": "Todos notaram sua regressividade."
+          }
+        ]
+      },
+      {
+        "word": "regularity",
+        "phonetics": "/ˌrɛɡjuˈlærəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a property of polygons: the property of having equal sides and equal angles",
+        "ptDefinition": "uma propriedade dos polígonos: a propriedade de ter lados iguais e ângulos iguais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her regularity.",
+            "ptExample": "Todos notaram sua regularidade."
+          }
+        ]
+      },
+      {
+        "word": "relativity",
+        "phonetics": "/rɛl.əˈtɪv.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(physics) the theory that space and time are relative concepts rather than absolute concepts",
+        "ptDefinition": "(física) a teoria de que espaço e tempo são conceitos relativos em vez de conceitos absolutos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her relativity.",
+            "ptExample": "Todos notaram sua relatividade."
+          }
+        ]
+      },
+      {
+        "word": "religiosity",
+        "phonetics": "/rɪˌlɪdʒɪˈɒsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "exaggerated or affected piety and religious zeal",
+        "ptDefinition": "piedade exagerada ou afetada e zelo religioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her religiosity.",
+            "ptExample": "Todos notaram sua religiosidade."
+          }
+        ]
+      },
+      {
+        "word": "remediability",
+        "phonetics": "/rˌɛmiːdiːbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being remediable",
+        "ptDefinition": "o estado ou qualidade de ser remediável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her remediability.",
+            "ptExample": "Todos notaram sua remediabilidade."
+          }
+        ]
+      },
+      {
+        "word": "rememberability",
+        "phonetics": "/rˌɛmʌbrˈɛmʌtʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rememberable",
+        "ptDefinition": "o estado ou qualidade de ser lembrável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rememberability.",
+            "ptExample": "Todos notaram sua lembrabilidade."
+          }
+        ]
+      },
+      {
+        "word": "removability",
+        "phonetics": "/rɪˈmuvəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being removable",
+        "ptDefinition": "o estado ou qualidade de ser removível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her removability.",
+            "ptExample": "Todos notaram sua remoção."
+          }
+        ]
+      },
+      {
+        "word": "renewability",
+        "phonetics": "/riˈnuəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being renewable",
+        "ptDefinition": "o estado ou qualidade de ser renovável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her renewability.",
+            "ptExample": "Todos notaram sua renovabilidade."
+          }
+        ]
+      },
+      {
+        "word": "rentability",
+        "phonetics": "/ˈrɛntəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rentable",
+        "ptDefinition": "o estado ou qualidade de ser alugável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rentability.",
+            "ptExample": "Todos notaram sua rentabilidade."
+          }
+        ]
+      },
+      {
+        "word": "repairability",
+        "phonetics": "/rɪˈpɛrəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being repairable",
+        "ptDefinition": "o estado ou qualidade de ser reparável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repairability.",
+            "ptExample": "Todos notaram sua reparabilidade."
+          }
+        ]
+      },
+      {
+        "word": "repeatability",
+        "phonetics": "/rɪˈpitəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being repeatable",
+        "ptDefinition": "o estado ou qualidade de ser repetível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repeatability.",
+            "ptExample": "Todos notaram sua repetibilidade."
+          }
+        ]
+      },
+      {
+        "word": "replicability",
+        "phonetics": "/rˌɛplʌkʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being replicable",
+        "ptDefinition": "o estado ou qualidade de ser replicável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her replicability.",
+            "ptExample": "Todos notaram sua replicabilidade."
+          }
+        ]
+      },
+      {
+        "word": "repressibility",
+        "phonetics": "/rˌɛprʌzˈɪbɪtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being repressible",
+        "ptDefinition": "o estado ou qualidade de ser reprimível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her repressibility.",
+            "ptExample": "Todos notaram sua repressibilidade."
+          }
+        ]
+      },
+      {
+        "word": "reproducibility",
+        "phonetics": "/rˌiːprʌdʌsˈɪtʌslaɪt/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being reproducible",
+        "ptDefinition": "a qualidade do que é reproduzível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reproducibility.",
+            "ptExample": "Todos notaram sua reprodutibilidade."
+          }
+        ]
+      },
+      {
+        "word": "reputability",
+        "phonetics": "/ˈrɛpjətəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "honorableness by virtue of being respectable and having a good reputation",
+        "ptDefinition": "honrabilidade em virtude de ser respeitável e ter uma boa reputação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reputability.",
+            "ptExample": "Todos notaram sua reputação."
+          }
+        ]
+      },
+      {
+        "word": "resectability",
+        "phonetics": "/rˌɛzʌktʌbˈɪtɪtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being resectable",
+        "ptDefinition": "o estado ou qualidade de ser ressecável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resectability.",
+            "ptExample": "Todos notaram sua ressecabilidade."
+          }
+        ]
+      },
+      {
+        "word": "resistibility",
+        "phonetics": "/rˌɛzʌstʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being resistible",
+        "ptDefinition": "o estado ou qualidade de ser resistível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resistibility.",
+            "ptExample": "Todos notaram sua resistibilidade."
+          }
+        ]
+      },
+      {
+        "word": "resistivity",
+        "phonetics": "/rˌɛsɪstˈɪstɪviː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a material’s opposition to the flow of electric current; measured in ohms",
+        "ptDefinition": "a oposição de um material ao fluxo de corrente elétrica; medido em ohms",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her resistivity.",
+            "ptExample": "Todos notaram sua resistividade."
+          }
+        ]
+      },
+      {
+        "word": "respectability",
+        "phonetics": "/rɪˌspɛktəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "honorableness by virtue of being respectable and having a good reputation",
+        "ptDefinition": "honrabilidade em virtude de ser respeitável e ter uma boa reputação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her respectability.",
+            "ptExample": "Todos notaram sua respeitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "retentivity",
+        "phonetics": "/rˌɛtʌntˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power of retaining and recalling past experience",
+        "ptDefinition": "o poder de reter e relembrar experiências passadas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her retentivity.",
+            "ptExample": "Todos notaram sua retenção."
+          }
+        ]
+      },
+      {
+        "word": "retractility",
+        "phonetics": "/riːtrˈæktʌlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being retractil",
+        "ptDefinition": "o estado ou qualidade de ser retrátil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her retractility.",
+            "ptExample": "Todos notaram sua retratilidade."
+          }
+        ]
+      },
+      {
+        "word": "retrievability",
+        "phonetics": "/rˌɛtriːvˈæʃʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being retrievable",
+        "ptDefinition": "o estado ou qualidade de ser recuperável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her retrievability.",
+            "ptExample": "Todos notaram sua recuperabilidade."
+          }
+        ]
+      },
+      {
+        "word": "retroactivity",
+        "phonetics": "/ˌrɛtroʊækˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being retroactiv",
+        "ptDefinition": "o estado ou qualidade de ser retroativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her retroactivity.",
+            "ptExample": "Todos notaram sua retroatividade."
+          }
+        ]
+      },
+      {
+        "word": "reusability",
+        "phonetics": "/riˈuzəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being reusable",
+        "ptDefinition": "o estado ou qualidade de ser reutilizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reusability.",
+            "ptExample": "Todos notaram sua reutilização."
+          }
+        ]
+      },
+      {
+        "word": "reversibility",
+        "phonetics": "/rɪˈvərsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being reversible in either direction",
+        "ptDefinition": "a qualidade de ser reversível em qualquer direção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her reversibility.",
+            "ptExample": "Todos notaram sua reversibilidade."
+          }
+        ]
+      },
+      {
+        "word": "rhythmicity",
+        "phonetics": "/ˈrɪðmɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the rhythmic property imparted by the accents and relative durations of notes in a piece of music",
+        "ptDefinition": "a propriedade rítmica transmitida pelos acentos e durações relativas das notas em uma peça musical",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rhythmicity.",
+            "ptExample": "Todos notaram sua ritmicidade."
+          }
+        ]
+      },
+      {
+        "word": "rigidity",
+        "phonetics": "/rɪˈdʒɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical property of being stiff and resisting bending",
+        "ptDefinition": "a propriedade física de ser rígido e resistir à flexão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rigidity.",
+            "ptExample": "Todos notaram sua rigidez."
+          }
+        ]
+      },
+      {
+        "word": "rimosity",
+        "phonetics": "/rˌiːmoʊsˈɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rimous",
+        "ptDefinition": "o estado ou qualidade de ser rimado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rimosity.",
+            "ptExample": "Todos notaram sua rimosidade."
+          }
+        ]
+      },
+      {
+        "word": "risibility",
+        "phonetics": "/rˌɪsɪbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to laugh",
+        "ptDefinition": "disposição para rir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her risibility.",
+            "ptExample": "Todos notaram sua risibilidade."
+          }
+        ]
+      },
+      {
+        "word": "roadability",
+        "phonetics": "/rˌoʊdʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or degree of being roadable",
+        "ptDefinition": "a qualidade ou grau de ser transitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her roadability.",
+            "ptExample": "Todos notaram sua transitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "rotundity",
+        "phonetics": "/roʊˈtəndəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the roundness of a 3-dimensional object",
+        "ptDefinition": "a redondeza de um objeto tridimensional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rotundity.",
+            "ptExample": "Todos notaram sua rotundidade."
+          }
+        ]
+      },
+      {
+        "word": "rubicundity",
+        "phonetics": "/rˌʌbɪkʌndˈeɪtiːɪd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rubicund",
+        "ptDefinition": "o estado ou qualidade de ser rubicundo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rubicundity.",
+            "ptExample": "Todos notaram sua rubicundidade."
+          }
+        ]
+      },
+      {
+        "word": "rugosity",
+        "phonetics": "/ruːɡʌsˈɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being rugous",
+        "ptDefinition": "o estado ou qualidade de ser rugoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rugosity.",
+            "ptExample": "Todos notaram sua rugosidade."
+          }
+        ]
+      },
+      {
+        "word": "rurality",
+        "phonetics": "/ˈrʊr.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a rural characteristic or trait",
+        "ptDefinition": "uma característica ou traço rural",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rurality.",
+            "ptExample": "Todos notaram sua ruralidade."
+          }
+        ]
+      },
+      {
+        "word": "rusticity",
+        "phonetics": "/ˈrəstɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being rustic or gauche",
+        "ptDefinition": "qualidade do que é rústico ou desajeitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her rusticity.",
+            "ptExample": "Todos notaram sua rusticidade."
+          }
+        ]
       }
     ]
   },

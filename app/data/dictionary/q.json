@@ -801,6 +801,214 @@
           "bed",
           "pillow"
         ]
+      },
+      {
+        "word": "quaintness",
+        "phonetics": "/ˈkweɪntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being quaint and old-fashioned",
+        "ptDefinition": "qualidade do que é singular e antiquado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quaintness.",
+            "ptExample": "Todos notaram sua singularidade"
+          }
+        ]
+      },
+      {
+        "word": "qualmishness",
+        "phonetics": "/kwˈɔlmɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being qualmish",
+        "ptDefinition": "o estado ou qualidade de ser renitente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her qualmishness.",
+            "ptExample": "Todos notaram seu escrúpulo"
+          }
+        ]
+      },
+      {
+        "word": "quarrelsomeness",
+        "phonetics": "/kˈwɔrəlsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an inclination to be quarrelsome and contentious",
+        "ptDefinition": "uma inclinação para ser briguento e contencioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quarrelsomeness.",
+            "ptExample": "Todos notaram sua briga"
+          }
+        ]
+      },
+      {
+        "word": "queasiness",
+        "phonetics": "/kˈwizinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a mild state of nausea",
+        "ptDefinition": "um leve estado de náusea",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her queasiness.",
+            "ptExample": "Todos notaram seu enjôo"
+          }
+        ]
+      },
+      {
+        "word": "queenliness",
+        "phonetics": "/kwˈiːnʌlʌnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being queenly",
+        "ptDefinition": "o estado ou qualidade de ser real",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her queenliness.",
+            "ptExample": "Todos notaram sua realeza"
+          }
+        ]
+      },
+      {
+        "word": "queerness",
+        "phonetics": "/ˈkwɪrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a strange attitude or habit",
+        "ptDefinition": "uma atitude ou hábito estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her queerness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "querulousness",
+        "phonetics": "/kˈwɛrələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being given to complaining",
+        "ptDefinition": "qualidade do que é dado a reclamar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her querulousness.",
+            "ptExample": "Todos notaram sua queixosa"
+          }
+        ]
+      },
+      {
+        "word": "quickness",
+        "phonetics": "/ˈkwɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "skillful performance or ability without difficulty",
+        "ptDefinition": "desempenho habilidoso ou habilidade sem dificuldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quickness.",
+            "ptExample": "Todos notaram sua rapidez"
+          }
+        ]
+      },
+      {
+        "word": "quietness",
+        "phonetics": "/ˈkwaɪ.ətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of making no sound",
+        "ptDefinition": "a propriedade de não emitir som",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quietness.",
+            "ptExample": "Todos notaram sua quietude"
+          }
+        ]
+      },
+      {
+        "word": "quirkiness",
+        "phonetics": "/kˈwərkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a strange attitude or habit",
+        "ptDefinition": "uma atitude ou hábito estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quirkiness.",
+            "ptExample": "Todos notaram sua peculiaridade"
+          }
+        ]
+      },
+      {
+        "word": "quadruplicity",
+        "phonetics": "/kwˌɑrdʌplˈɪsɪtiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a group of four things",
+        "ptDefinition": "um grupo de quatro coisas",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the quadruplicity.",
+            "ptExample": "Todo mundo falou sobre a quadruplicidade."
+          }
+        ]
+      },
+      {
+        "word": "quaternity",
+        "phonetics": "/kwəˈtɜːnɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the cardinal number that is the sum of three and one",
+        "ptDefinition": "o número cardinal que é a soma de três e um",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the quaternity.",
+            "ptExample": "Todo mundo falou sobre a quaternidade."
+          }
+        ]
+      },
+      {
+        "word": "quiddity",
+        "phonetics": "/ˈkwɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an evasion of the point of an argument by raising irrelevant distinctions or objections",
+        "ptDefinition": "uma evasão do ponto de um argumento, levantando distinções ou objeções irrelevantes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quiddity.",
+            "ptExample": "Todos notaram sua quididade."
+          }
+        ]
+      },
+      {
+        "word": "quizzicality",
+        "phonetics": "/kˈwɪzəkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being quizzical",
+        "ptDefinition": "o estado ou qualidade de ser interrogativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quizzicality.",
+            "ptExample": "Todos notaram sua curiosidade."
+          }
+        ]
+      },
+      {
+        "word": "quotability",
+        "phonetics": "/kˈwoʊtəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being worthy of being quoted",
+        "ptDefinition": "qualidade do que é digno de ser citado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her quotability.",
+            "ptExample": "Todos notaram sua citabilidade."
+          }
+        ]
       }
     ]
   },

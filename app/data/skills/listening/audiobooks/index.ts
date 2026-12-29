@@ -57,9 +57,9 @@ export type AudiobookSentence = {
   text: string;
   /** Tradução em português exibida abaixo dos segmentos, quando houver. */
   translation?: string;
-  /** Versão rápida (coelho) em `{section}/sentence-by-sentence/fast/`. */
+  /** Versão rápida (coelho e fala corrida da página) na raiz da seção. */
   audio: string;
-  /** Versão lenta (tartaruga) em `{section}/sentence-by-sentence/slow/`. */
+  /** Versão lenta (tartaruga) em `{section}/sentence-by-sentence/`. */
   slowAudio?: string;
   /** Segmentos manuais para destacar palavras e linking sounds. */
   segments?: readonly AudiobookSentenceSegment[];
@@ -153,21 +153,26 @@ const withSectionAudioPaths = <
   ...audiobook,
   mediaFolder: `skills/listening/audiobooks/${level}/${audiobook.slug}`,
   sections: audiobook.sections.map((section) => {
-    // A fala corrida da página usa um MP3 próprio. Nas seções com frases
-    // (player “Sentence by sentence”), ele fica em `{section}/prose.mp3`,
-    // separado dos clipes `sentence-N.mp3`; nas demais, na raiz do livro.
+    // Seções com frases não têm um MP3 único de fala corrida: ela é montada
+    // com os clipes `sentence-N.mp3` na raiz da seção (os mesmos do coelho),
+    // enquanto a tartaruga fica em `{section}/sentence-by-sentence/`. Só as
+    // seções sem frases (por exemplo Summary) têm um MP3 próprio na raiz do livro.
     const hasSentences =
       Array.isArray(section.sentences) && section.sentences.length > 0;
     const audioKey = hasSentences
-      ? `skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}/prose.mp3`
+      ? undefined
       : `skills/listening/audiobooks/${level}/${audiobook.slug}/${section.id}.mp3`;
 
     return {
       ...section,
-      localAudio: section.localAudio ?? `local-media/audio/${audioKey}`,
+      localAudio:
+        section.localAudio ??
+        (audioKey ? `local-media/audio/${audioKey}` : undefined),
       r2Audio:
         section.r2Audio ??
-        `/media/audio/${audioKey}${audioVersion ? `?v=${audioVersion}` : ""}`,
+        (audioKey
+          ? `/media/audio/${audioKey}${audioVersion ? `?v=${audioVersion}` : ""}`
+          : undefined),
     };
   }),
 });

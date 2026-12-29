@@ -1471,6 +1471,173 @@
           "curb",
           "kick"
         ]
+      },
+      {
+        "word": "kistful",
+        "phonetics": "/ˈkɪstfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a chestful (rare)",
+        "ptDefinition": "baú cheio",
+        "examples": [
+          {
+            "enExample": "They found a kistful of old tools in the attic.",
+            "ptExample": "Eles encontraram um baú cheio de ferramentas antigas no sótão."
+          }
+        ]
+      },
+      {
+        "word": "keenness",
+        "phonetics": "/ˈkiːnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quick and penetrating intelligence",
+        "ptDefinition": "uma inteligência rápida e penetrante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her keenness.",
+            "ptExample": "Todos notaram seu entusiasmo"
+          }
+        ]
+      },
+      {
+        "word": "kindheartedness",
+        "phonetics": "/kˈɪndhˌɛdrʌts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sympathy arising from a kind heart",
+        "ptDefinition": "simpatia decorrente de um coração bondoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her kindheartedness.",
+            "ptExample": "Todos notaram sua bondade"
+          }
+        ]
+      },
+      {
+        "word": "kindliness",
+        "phonetics": "/ˈkaɪnd.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "friendliness evidence by a kindly and helpful disposition",
+        "ptDefinition": "evidência de simpatia por uma disposição gentil e prestativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her kindliness.",
+            "ptExample": "Todos notaram sua gentileza"
+          }
+        ]
+      },
+      {
+        "word": "kingliness",
+        "phonetics": "/ˈkɪŋlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being kingly",
+        "ptDefinition": "o estado ou qualidade de ser real",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her kingliness.",
+            "ptExample": "Todos notaram sua realeza"
+          }
+        ]
+      },
+      {
+        "word": "kinkiness",
+        "phonetics": "/ˈkɪŋkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being kinky",
+        "ptDefinition": "o estado ou qualidade de ser excêntrico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her kinkiness.",
+            "ptExample": "Todos notaram sua perversidade"
+          }
+        ]
+      },
+      {
+        "word": "kittenishness",
+        "phonetics": "/kˈɪtɪnhɪnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being kittenish",
+        "ptDefinition": "o estado ou qualidade de ser gatinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her kittenishness.",
+            "ptExample": "Todos notaram sua gatinha"
+          }
+        ]
+      },
+      {
+        "word": "klutziness",
+        "phonetics": "/klˈʌtsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being klutzy",
+        "ptDefinition": "o estado ou qualidade de ser desajeitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her klutziness.",
+            "ptExample": "Todos notaram sua falta de jeito"
+          }
+        ]
+      },
+      {
+        "word": "knightliness",
+        "phonetics": "/ˈnaɪtlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the medieval principles governing knighthood and knightly conduct",
+        "ptDefinition": "os princípios medievais que regem a cavalaria e a conduta cavalheiresca",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her knightliness.",
+            "ptExample": "Todos notaram sua cavalheirismo"
+          }
+        ]
+      },
+      {
+        "word": "knottiness",
+        "phonetics": "/ˈnɑtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "puzzling complexity",
+        "ptDefinition": "complexidade intrigante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her knottiness.",
+            "ptExample": "Todos notaram sua complexidade"
+          }
+        ]
+      },
+      {
+        "word": "knowingness",
+        "phonetics": "/ˈnoʊɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having knowledge of",
+        "ptDefinition": "tendo conhecimento de",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her knowingness.",
+            "ptExample": "Todos notaram seu conhecimento"
+          }
+        ]
+      },
+      {
+        "word": "kookiness",
+        "phonetics": "/ˈkukinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being kooky",
+        "ptDefinition": "o estado ou qualidade de ser excêntrico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her kookiness.",
+            "ptExample": "Todos notaram sua excentricidade"
+          }
+        ]
       }
     ]
   },

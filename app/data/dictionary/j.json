@@ -1383,6 +1383,464 @@
             "ptNote": "A jostaberry é um híbrido criado a partir de groselha-preta e groselha-verde."
           }
         ]
+      },
+      {
+        "word": "jarful",
+        "phonetics": "/ˈdʒɑrfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a jar holds",
+        "ptDefinition": "pote cheio",
+        "examples": [
+          {
+            "enExample": "She kept a jarful of cookies on the counter.",
+            "ptExample": "Ela guardava um pote cheio de biscoitos no balcão."
+          }
+        ]
+      },
+      {
+        "word": "jestful",
+        "phonetics": "/ˈdʒɛstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "given to joking; playful",
+        "ptDefinition": "brincalhão; jocoso",
+        "examples": [
+          {
+            "enExample": "His jestful remark made everyone laugh.",
+            "ptExample": "O comentário jocoso dele fez todos rirem."
+          }
+        ]
+      },
+      {
+        "word": "joyful",
+        "phonetics": "/ˈdʒɔɪfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling or causing joy",
+        "ptDefinition": "alegre; muito feliz",
+        "examples": [
+          {
+            "enExample": "The joyful news made everyone cheer.",
+            "ptExample": "A notícia alegre fez todos comemorarem."
+          }
+        ]
+      },
+      {
+        "word": "jugful",
+        "phonetics": "/ˈdʒʌɡ.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a jug holds",
+        "ptDefinition": "jarro cheio",
+        "examples": [
+          {
+            "enExample": "He brought a jugful of lemonade to the picnic.",
+            "ptExample": "Ele levou um jarro cheio de limonada para o piquenique."
+          }
+        ]
+      },
+      {
+        "word": "jadedness",
+        "phonetics": "/ˈdʒeɪdɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being jaded",
+        "ptDefinition": "o estado ou qualidade de estar cansado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jadedness.",
+            "ptExample": "Todos notaram seu cansaço"
+          }
+        ]
+      },
+      {
+        "word": "jaggedness",
+        "phonetics": "/ˈdʒægdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "something irregular like a bump or crack in a smooth surface",
+        "ptDefinition": "algo irregular como uma colisão ou rachadura em uma superfície lisa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jaggedness.",
+            "ptExample": "Todos notaram sua irregularidade"
+          }
+        ]
+      },
+      {
+        "word": "jauntiness",
+        "phonetics": "/ˈdʒɔntinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "stylishness as evidenced by a smart appearance",
+        "ptDefinition": "estilo evidenciado por uma aparência inteligente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jauntiness.",
+            "ptExample": "Todos notaram sua desenvoltura"
+          }
+        ]
+      },
+      {
+        "word": "jazziness",
+        "phonetics": "/ˈdʒæzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being jazzy",
+        "ptDefinition": "o estado ou qualidade de ser jazzístico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jazziness.",
+            "ptExample": "Todos notaram seu jazz"
+          }
+        ]
+      },
+      {
+        "word": "jealousness",
+        "phonetics": "/ˈdʒel.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being jealous",
+        "ptDefinition": "o estado ou qualidade de estar com ciúmes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jealousness.",
+            "ptExample": "Todos notaram seu ciúme"
+          }
+        ]
+      },
+      {
+        "word": "jejuneness",
+        "phonetics": "/dʒˈɛdʒʌnʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lacking and evidencing lack of experience of life",
+        "ptDefinition": "faltando e evidenciando falta de experiência de vida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jejuneness.",
+            "ptExample": "Todos notaram sua jejunidade"
+          }
+        ]
+      },
+      {
+        "word": "jerkiness",
+        "phonetics": "/ˈdʒərkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being spasmodic and irregular",
+        "ptDefinition": "qualidade do que é espasmódico e irregular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jerkiness.",
+            "ptExample": "Todos notaram sua agitação"
+          }
+        ]
+      },
+      {
+        "word": "jitteriness",
+        "phonetics": "/ˈdʒɪtərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the anxious feeling you have when you have the jitters",
+        "ptDefinition": "a sensação de ansiedade que você tem quando está nervoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jitteriness.",
+            "ptExample": "Todos notaram seu nervosismo"
+          }
+        ]
+      },
+      {
+        "word": "joblessness",
+        "phonetics": "/ˈdʒɑbləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being jobless",
+        "ptDefinition": "o estado ou qualidade de estar desempregado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her joblessness.",
+            "ptExample": "Todos notaram seu desemprego"
+          }
+        ]
+      },
+      {
+        "word": "jocoseness",
+        "phonetics": "/dʒˈoʊkʌsˌiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of merry joking",
+        "ptDefinition": "a característica da brincadeira alegre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jocoseness.",
+            "ptExample": "Todos notaram sua jocosidade"
+          }
+        ]
+      },
+      {
+        "word": "jointedness",
+        "phonetics": "/ˈdʒɔɪnɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being jointed",
+        "ptDefinition": "o estado ou qualidade de ser articulado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jointedness.",
+            "ptExample": "Todos notaram sua articulação"
+          }
+        ]
+      },
+      {
+        "word": "jokiness",
+        "phonetics": "/dʒˈɑkʌnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being joky",
+        "ptDefinition": "o estado ou qualidade de ser brincalhão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jokiness.",
+            "ptExample": "Todos notaram sua brincadeira"
+          }
+        ]
+      },
+      {
+        "word": "jolliness",
+        "phonetics": "/ˈdʒɑlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling jolly and jovial and full of good humor",
+        "ptDefinition": "sentindo-se alegre e jovial e cheio de bom humor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jolliness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "joyfulness",
+        "phonetics": "/ˈdʒɔɪfl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the emotion of great happiness",
+        "ptDefinition": "a emoção de uma grande felicidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her joyfulness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "joylessness",
+        "phonetics": "/dʒˈɔɪlsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of dismal cheerlessness",
+        "ptDefinition": "uma sensação de tristeza sombria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her joylessness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "joyousness",
+        "phonetics": "/ˈdʒɔɪəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the emotion of great happiness",
+        "ptDefinition": "a emoção de uma grande felicidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her joyousness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "judiciousness",
+        "phonetics": "/dʒuˈdɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "good judgment",
+        "ptDefinition": "bom senso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her judiciousness.",
+            "ptExample": "Todos notaram sua prudência"
+          }
+        ]
+      },
+      {
+        "word": "juiciness",
+        "phonetics": "/ˈdʒusinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a juicy appetizingness",
+        "ptDefinition": "um suculento apetitoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her juiciness.",
+            "ptExample": "Todos notaram sua suculência"
+          }
+        ]
+      },
+      {
+        "word": "jumpiness",
+        "phonetics": "/ˈdʒəmpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the anxious feeling you have when you have the jitters",
+        "ptDefinition": "a sensação de ansiedade que você tem quando está nervoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jumpiness.",
+            "ptExample": "Todos notaram seu nervosismo"
+          }
+        ]
+      },
+      {
+        "word": "justness",
+        "phonetics": "/ˈdʒʌstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "conformity with some esthetic standard of correctness or propriety",
+        "ptDefinition": "conformidade com algum padrão estético de correção ou propriedade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her justness.",
+            "ptExample": "Todos notaram sua justiça"
+          }
+        ]
+      },
+      {
+        "word": "jejunity",
+        "phonetics": "/dʒʌdʒˈuːnʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being vapid and unsophisticated",
+        "ptDefinition": "qualidade do que é insípido e pouco sofisticado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jejunity.",
+            "ptExample": "Todos notaram sua jejunidade."
+          }
+        ]
+      },
+      {
+        "word": "jocosity",
+        "phonetics": "/dʒəˈkɒ.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fun characterized by humor",
+        "ptDefinition": "diversão caracterizada pelo humor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jocosity.",
+            "ptExample": "Todos notaram sua jocosidade."
+          }
+        ]
+      },
+      {
+        "word": "jocularity",
+        "phonetics": "/ˌdʒɑkjəˈlɛrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling facetious merriment",
+        "ptDefinition": "um sentimento de alegria jocosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jocularity.",
+            "ptExample": "Todos notaram sua jocosidade."
+          }
+        ]
+      },
+      {
+        "word": "jocundity",
+        "phonetics": "/dʒəˈkʌn.dɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling facetious merriment",
+        "ptDefinition": "um sentimento de alegria jocosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jocundity.",
+            "ptExample": "Todos notaram sua jocundidade."
+          }
+        ]
+      },
+      {
+        "word": "jollity",
+        "phonetics": "/ˈdʒɒlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling jolly and jovial and full of good humor",
+        "ptDefinition": "sentindo-se alegre e jovial e cheio de bom humor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her jollity.",
+            "ptExample": "Todos notaram sua alegria."
+          }
+        ]
+      },
+      {
+        "word": "joviality",
+        "phonetics": "/dʒoʊviˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling jolly and jovial and full of good humor",
+        "ptDefinition": "sentindo-se alegre e jovial e cheio de bom humor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her joviality.",
+            "ptExample": "Todos notaram sua jovialidade."
+          }
+        ]
+      },
+      {
+        "word": "justiciability",
+        "phonetics": "/dʒˌʌstʌbˈɪsʌtʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being justiciable",
+        "ptDefinition": "o estado ou qualidade de ser justiciável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her justiciability.",
+            "ptExample": "Todos notaram sua justiciabilidade."
+          }
+        ]
+      },
+      {
+        "word": "justifiability",
+        "phonetics": "/ˌdʒʌstɪfaɪəˈbɪlɪtɪ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being justifiable",
+        "ptDefinition": "o estado ou qualidade de ser justificável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her justifiability.",
+            "ptExample": "Todos notaram sua justificativa."
+          }
+        ]
+      },
+      {
+        "word": "juvenility",
+        "phonetics": "/dʒuvəˈnɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lacking and evidencing lack of experience of life",
+        "ptDefinition": "faltando e evidenciando falta de experiência de vida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her juvenility.",
+            "ptExample": "Todos notaram sua juvenilidade."
+          }
+        ]
       }
     ]
   },

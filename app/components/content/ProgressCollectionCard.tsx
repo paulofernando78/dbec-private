@@ -141,7 +141,9 @@ export function ProgressCollectionCard({
                     <span className="h-px flex-1 bg-gray-300 dark:bg-gray-600" />
                   </div>
                 )}
-                <div className="mb-4 rounded-xl bg-(--white) p-4">
+                <div
+                  className={`${itemGroups.length > 1 ? "mb-4 " : ""}rounded-xl bg-(--white) p-4`}
+                >
                   {group.map((item, index) => (
                     <Fragment key={item.id}>
                       <div

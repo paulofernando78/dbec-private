@@ -19,7 +19,7 @@ type SentenceInput =
  * forem regravados: a URL muda e o navegador e o CDN baixam o novo em vez de
  * continuar servindo o antigo.
  */
-const sentenceAudioVersion = 3;
+const sentenceAudioVersion = 4;
 
 const isSegmentList = (
   sentence: SentenceInput,
@@ -44,9 +44,10 @@ export const createSentenceTracks =
     sentences: readonly SentenceInput[],
   ): AudiobookSentenceTrack[] =>
     sentences.map((sentence, index) => {
-      const base = `${audioBase}/${sectionId}/sentence-by-sentence`;
-      const audio = `${base}/fast/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
-      const slowAudio = `${base}/slow/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
+      // O áudio rápido (fala corrida da página e coelho) fica na raiz da
+      // seção; a versão lenta (tartaruga) fica em `sentence-by-sentence/`.
+      const audio = `${audioBase}/${sectionId}/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
+      const slowAudio = `${audioBase}/${sectionId}/sentence-by-sentence/sentence-${index + 1}.mp3?v=${sentenceAudioVersion}`;
 
       if (typeof sentence === "string") {
         return {

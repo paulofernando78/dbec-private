@@ -5715,6 +5715,2051 @@
             "ptNote": "Os huckleberries parecem mirtilos, mas crescem silvestres e são mais difíceis de encontrar."
           }
         ]
+      },
+      {
+        "word": "harborful",
+        "phonetics": "/ˈhɑr.bɚ.fəl/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "harbourful",
+          "phonetics": "/ˈhɑː.bə.fəl/"
+        },
+        "enDefinition": "enough to fill a harbor",
+        "ptDefinition": "grande quantidade; porto cheio",
+        "examples": [
+          {
+            "enExample": "A harborful of fishing boats returned at dusk.",
+            "ptExample": "Um porto cheio de barcos de pesca voltou ao anoitecer."
+          }
+        ]
+      },
+      {
+        "word": "hasteful",
+        "phonetics": "/ˈheɪstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "hasty or quick",
+        "ptDefinition": "apressado; veloz",
+        "examples": [
+          {
+            "enExample": "The hasteful decision caused several mistakes.",
+            "ptExample": "A decisão apressada causou vários erros."
+          }
+        ]
+      },
+      {
+        "word": "hateful",
+        "phonetics": "/ˈheɪtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of hatred or very unpleasant",
+        "ptDefinition": "odioso; detestável",
+        "examples": [
+          {
+            "enExample": "The hateful comment was removed from the website.",
+            "ptExample": "O comentário odioso foi removido do site."
+          }
+        ]
+      },
+      {
+        "word": "hatful",
+        "phonetics": "/ˈhætfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fits in a hat; a lot",
+        "ptDefinition": "chapéu cheio; grande quantidade",
+        "examples": [
+          {
+            "enExample": "She picked a hatful of berries.",
+            "ptExample": "Ela colheu um chapéu cheio de frutas silvestres."
+          }
+        ]
+      },
+      {
+        "word": "healthful",
+        "phonetics": "/ˈhɛlθfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "good for your health",
+        "ptDefinition": "saudável; benéfico à saúde",
+        "examples": [
+          {
+            "enExample": "They prefer healthful meals with fresh vegetables.",
+            "ptExample": "Eles preferem refeições saudáveis com legumes frescos."
+          }
+        ]
+      },
+      {
+        "word": "heedful",
+        "phonetics": "/ˈhidfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "paying careful attention",
+        "ptDefinition": "atento; cuidadoso",
+        "examples": [
+          {
+            "enExample": "The heedful driver slowed down near the school.",
+            "ptExample": "O motorista atento reduziu a velocidade perto da escola."
+          }
+        ]
+      },
+      {
+        "word": "honeyful",
+        "phonetics": "/ˈhʌn.i.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of honey; sweet",
+        "ptDefinition": "meloso; cheio de mel",
+        "examples": [
+          {
+            "enExample": "The honeyful pastry was rich and sweet.",
+            "ptExample": "O doce meloso era rico e adocicado."
+          }
+        ]
+      },
+      {
+        "word": "houseful",
+        "phonetics": "/ˈhaʊsfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as many as a house can hold",
+        "ptDefinition": "casa cheia",
+        "examples": [
+          {
+            "enExample": "A houseful of relatives arrived for the wedding.",
+            "ptExample": "Uma casa cheia de parentes chegou para o casamento."
+          }
+        ]
+      },
+      {
+        "word": "humorful",
+        "phonetics": "/ˈhju.mɚ.fəl/",
+        "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "humourful",
+          "phonetics": "/ˈhjuː.mə.fəl/"
+        },
+        "enDefinition": "humorous or funny",
+        "ptDefinition": "engraçado; divertido",
+        "examples": [
+          {
+            "enExample": "He told a humorful story at dinner.",
+            "ptExample": "Ele contou uma história engraçada no jantar."
+          }
+        ]
+      },
+      {
+        "word": "hurtful",
+        "phonetics": "/ˈhɜːtfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing pain or emotional harm",
+        "ptDefinition": "doloroso; ofensivo",
+        "examples": [
+          {
+            "enExample": "Her hurtful words stayed with him for years.",
+            "ptExample": "As palavras ofensivas dela ficaram com ele por anos."
+          }
+        ]
+      },
+      {
+        "word": "hushful",
+        "phonetics": "/ˈhʌʃ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "still and silent",
+        "ptDefinition": "silencioso; calmo",
+        "examples": [
+          {
+            "enExample": "The hushful library felt peaceful.",
+            "ptExample": "A biblioteca silenciosa parecia tranquila."
+          }
+        ]
+      },
+      {
+        "word": "habitableness",
+        "phonetics": "/ˈhæbətəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "suitability for living in or on",
+        "ptDefinition": "aptidão para viver dentro ou fora",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her habitableness.",
+            "ptExample": "Todos notaram sua habitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "habitualness",
+        "phonetics": "/həˈbɪtʃuəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being habitual",
+        "ptDefinition": "o estado ou qualidade de ser habitual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her habitualness.",
+            "ptExample": "Todos notaram sua habitualidade"
+          }
+        ]
+      },
+      {
+        "word": "haggardness",
+        "phonetics": "/ˈhægərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being haggard",
+        "ptDefinition": "o estado ou qualidade de estar abatido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her haggardness.",
+            "ptExample": "Todos notaram seu abatimento"
+          }
+        ]
+      },
+      {
+        "word": "hairiness",
+        "phonetics": "/ˈhɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of having hair",
+        "ptDefinition": "a qualidade de ter cabelo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hairiness.",
+            "ptExample": "Todos notaram sua pilosidade"
+          }
+        ]
+      },
+      {
+        "word": "hairlessness",
+        "phonetics": "/ˈhɛrləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being void of hair",
+        "ptDefinition": "a condição de estar sem cabelo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hairlessness.",
+            "ptExample": "Todos notaram sua falta de pelos"
+          }
+        ]
+      },
+      {
+        "word": "haleness",
+        "phonetics": "/ˈheɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of robust good health",
+        "ptDefinition": "um estado de boa saúde robusta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her haleness.",
+            "ptExample": "Todos notaram sua saúde"
+          }
+        ]
+      },
+      {
+        "word": "halfheartedness",
+        "phonetics": "/ˈhæfˌhɑrtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being halfhearted",
+        "ptDefinition": "o estado ou qualidade de ser indiferente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her halfheartedness.",
+            "ptExample": "Todos notaram sua indiferença"
+          }
+        ]
+      },
+      {
+        "word": "halfness",
+        "phonetics": "/ˈhæfnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being half",
+        "ptDefinition": "o estado ou qualidade de ser metade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her halfness.",
+            "ptExample": "Todos notaram sua meia-idade"
+          }
+        ]
+      },
+      {
+        "word": "hamminess",
+        "phonetics": "/hˈæmʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hammy",
+        "ptDefinition": "o estado ou qualidade de ser hammy",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hamminess.",
+            "ptExample": "Todos notaram sua personalidade"
+          }
+        ]
+      },
+      {
+        "word": "handedness",
+        "phonetics": "/ˈhændɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of using one hand more than the other",
+        "ptDefinition": "a propriedade de usar uma mão mais que a outra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her handedness.",
+            "ptExample": "Todos notaram sua lateralidade"
+          }
+        ]
+      },
+      {
+        "word": "handiness",
+        "phonetics": "/ˈhæn.dinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "skillfulness with the hands",
+        "ptDefinition": "habilidade com as mãos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her handiness.",
+            "ptExample": "Todos notaram sua habilidade"
+          }
+        ]
+      },
+      {
+        "word": "handsomeness",
+        "phonetics": "/ˈhænsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of having regular well-defined features (especially of a man)",
+        "ptDefinition": "a qualidade de ter características regulares e bem definidas (especialmente de um homem)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her handsomeness.",
+            "ptExample": "Todos notaram sua beleza"
+          }
+        ]
+      },
+      {
+        "word": "haphazardness",
+        "phonetics": "/hæˈphæzərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking any predictable order or plan",
+        "ptDefinition": "a qualidade de falta de qualquer ordem ou plano previsível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her haphazardness.",
+            "ptExample": "Todos notaram sua casualidade"
+          }
+        ]
+      },
+      {
+        "word": "haplessness",
+        "phonetics": "/ˈhæpləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hapless",
+        "ptDefinition": "o estado ou qualidade de ser infeliz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her haplessness.",
+            "ptExample": "Todos notaram sua infelicidade"
+          }
+        ]
+      },
+      {
+        "word": "hardhandedness",
+        "phonetics": "/hˈɑrdhˌændʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hardhanded",
+        "ptDefinition": "o estado ou qualidade de ser duro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hardhandedness.",
+            "ptExample": "Todos notaram sua dureza"
+          }
+        ]
+      },
+      {
+        "word": "hardheadedness",
+        "phonetics": "/ˈhɑrˌdhɛdɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hardheaded",
+        "ptDefinition": "o estado ou qualidade de ser teimoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hardheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "hardheartedness",
+        "phonetics": "/hˈɑrdhˌɑtrˌɛdsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an absence of concern for the welfare of others",
+        "ptDefinition": "ausência de preocupação com o bem-estar dos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hardheartedness.",
+            "ptExample": "Todos notaram sua dureza de coração"
+          }
+        ]
+      },
+      {
+        "word": "hardiness",
+        "phonetics": "/ˈhɑrdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being strong and healthy in constitution",
+        "ptDefinition": "a propriedade de ser forte e saudável em constituição",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hardiness.",
+            "ptExample": "Todos notaram sua resistência"
+          }
+        ]
+      },
+      {
+        "word": "hardness",
+        "phonetics": "/ˈhɑːrdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being rigid and resistant to pressure; not easily scratched; measured on Mohs scale",
+        "ptDefinition": "a propriedade de ser rígido e resistente à pressão; não é facilmente arranhado; medido na escala de Mohs",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hardness.",
+            "ptExample": "Todos notaram sua dureza"
+          }
+        ]
+      },
+      {
+        "word": "harmfulness",
+        "phonetics": "/ˈhɑːrm.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "destructiveness that causes harm or injury",
+        "ptDefinition": "destrutividade que causa dano ou lesão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her harmfulness.",
+            "ptExample": "Todos notaram sua nocividade"
+          }
+        ]
+      },
+      {
+        "word": "harmlessness",
+        "phonetics": "/ˈhɑːrm.ləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being harmless",
+        "ptDefinition": "o estado ou qualidade de ser inofensivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her harmlessness.",
+            "ptExample": "Todos notaram sua inofensividade"
+          }
+        ]
+      },
+      {
+        "word": "harmoniousness",
+        "phonetics": "/hɑrˈmoʊniəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of sounding harmonious",
+        "ptDefinition": "a propriedade de soar harmonioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her harmoniousness.",
+            "ptExample": "Todos notaram sua harmonia"
+          }
+        ]
+      },
+      {
+        "word": "harness",
+        "phonetics": "/ˈhɑr.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a set of straps used to control a horse or dog",
+        "ptDefinition": "arreio",
+        "examples": [
+          {
+            "enExample": "The farmer put the harness on the horse.",
+            "ptExample": "O fazendeiro colocou o arreio no cavalo."
+          }
+        ]
+      },
+      {
+        "word": "harness",
+        "phonetics": "/ˈhɑr.nəs/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to control or use something for a purpose; to put a harness on an animal",
+        "ptDefinition": "aproveitar; atrelar",
+        "examples": [
+          {
+            "enExample": "The company harnessed solar energy to power the factory.",
+            "ptExample": "A empresa aproveitou a energia solar para abastecer a fábrica."
+          }
+        ]
+      },
+      {
+        "word": "harshness",
+        "phonetics": "/ˈhɑːrʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the roughness of a substance that causes abrasions",
+        "ptDefinition": "a rugosidade de uma substância que causa abrasões",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her harshness.",
+            "ptExample": "Todos notaram sua aspereza"
+          }
+        ]
+      },
+      {
+        "word": "hastiness",
+        "phonetics": "/ˈheɪstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "overly eager speed (and possible carelessness)",
+        "ptDefinition": "velocidade excessivamente ansiosa (e possível descuido)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hastiness.",
+            "ptExample": "Todos notaram sua pressa"
+          }
+        ]
+      },
+      {
+        "word": "hatefulness",
+        "phonetics": "/ˈheɪtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being hateful",
+        "ptDefinition": "qualidade do que é odioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hatefulness.",
+            "ptExample": "Todos notaram seu ódio"
+          }
+        ]
+      },
+      {
+        "word": "haughtiness",
+        "phonetics": "/ˈhɔtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "overbearing pride evidenced by a superior manner toward inferiors",
+        "ptDefinition": "orgulho arrogante evidenciado por uma atitude superior em relação aos inferiores",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her haughtiness.",
+            "ptExample": "Todos notaram sua arrogância"
+          }
+        ]
+      },
+      {
+        "word": "hawkishness",
+        "phonetics": "/ˈhɔkɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "any political orientation favoring aggressive policies",
+        "ptDefinition": "qualquer orientação política que favoreça políticas agressivas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hawkishness.",
+            "ptExample": "Todos notaram sua atitude agressiva"
+          }
+        ]
+      },
+      {
+        "word": "hazardousness",
+        "phonetics": "/ˈhæzərdəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being dangerous",
+        "ptDefinition": "o estado de ser perigoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hazardousness.",
+            "ptExample": "Todos notaram sua periculosidade"
+          }
+        ]
+      },
+      {
+        "word": "haziness",
+        "phonetics": "/ˈheɪzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "vagueness attributable to being not clearly defined",
+        "ptDefinition": "imprecisão atribuível a não estar claramente definido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her haziness.",
+            "ptExample": "Todos notaram sua nebulosidade"
+          }
+        ]
+      },
+      {
+        "word": "headiness",
+        "phonetics": "/ˈhɛdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being heady",
+        "ptDefinition": "o estado ou qualidade de ser inebriante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her headiness.",
+            "ptExample": "Todos notaram sua inebriação"
+          }
+        ]
+      },
+      {
+        "word": "headlessness",
+        "phonetics": "/ˈhɛdləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being headless",
+        "ptDefinition": "o estado ou qualidade de estar sem cabeça",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her headlessness.",
+            "ptExample": "Todos notaram sua falta de cabeça"
+          }
+        ]
+      },
+      {
+        "word": "healthfulness",
+        "phonetics": "/ˈhɛlθfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of promoting good health",
+        "ptDefinition": "a qualidade da promoção da boa saúde",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her healthfulness.",
+            "ptExample": "Todos notaram sua salubridade"
+          }
+        ]
+      },
+      {
+        "word": "healthiness",
+        "phonetics": "/ˈhel.θinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being vigorous and free from bodily or mental disease",
+        "ptDefinition": "o estado de ser vigoroso e livre de doenças físicas ou mentais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her healthiness.",
+            "ptExample": "Todos notaram sua salubridade"
+          }
+        ]
+      },
+      {
+        "word": "heartiness",
+        "phonetics": "/ˈhɑrtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "active strength of body or mind",
+        "ptDefinition": "força ativa do corpo ou da mente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heartiness.",
+            "ptExample": "Todos notaram sua cordialidade"
+          }
+        ]
+      },
+      {
+        "word": "heartlessness",
+        "phonetics": "/ˈhɑrtləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an absence of concern for the welfare of others",
+        "ptDefinition": "ausência de preocupação com o bem-estar dos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heartlessness.",
+            "ptExample": "Todos notaram sua crueldade"
+          }
+        ]
+      },
+      {
+        "word": "heartsickness",
+        "phonetics": "/hˈɑrtskʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling downcast and disheartened and hopeless",
+        "ptDefinition": "sentindo-se abatido, desanimado e sem esperança",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heartsickness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "heavenliness",
+        "phonetics": "/ˈhɛvənlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being heavenly",
+        "ptDefinition": "o estado ou qualidade de ser celestial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heavenliness.",
+            "ptExample": "Todos notaram sua celestialidade"
+          }
+        ]
+      },
+      {
+        "word": "heaviness",
+        "phonetics": "/ˈhev.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being comparatively great in weight",
+        "ptDefinition": "a propriedade de ser comparativamente grande em peso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heaviness.",
+            "ptExample": "Todos notaram seu peso"
+          }
+        ]
+      },
+      {
+        "word": "heedfulness",
+        "phonetics": "/ˈhidfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of staying aware of (paying close attention to) your responsibilities",
+        "ptDefinition": "a característica de estar ciente (prestando muita atenção) às suas responsabilidades",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heedfulness.",
+            "ptExample": "Todos notaram sua diligência"
+          }
+        ]
+      },
+      {
+        "word": "heedlessness",
+        "phonetics": "/ˈhiːd.ləs.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of attentiveness (as to children or helpless people)",
+        "ptDefinition": "falta de atenção (em relação a crianças ou pessoas indefesas)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heedlessness.",
+            "ptExample": "Todos notaram sua negligência"
+          }
+        ]
+      },
+      {
+        "word": "heftiness",
+        "phonetics": "/ˈhɛftinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "possessing muscular strength",
+        "ptDefinition": "possuindo força muscular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heftiness.",
+            "ptExample": "Todos notaram sua robustez"
+          }
+        ]
+      },
+      {
+        "word": "heinousness",
+        "phonetics": "/ˈheɪnəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being shockingly cruel and inhumane",
+        "ptDefinition": "a qualidade de ser chocantemente cruel e desumano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heinousness.",
+            "ptExample": "Todos notaram sua hediondez"
+          }
+        ]
+      },
+      {
+        "word": "hellishness",
+        "phonetics": "/ˈhɛlɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hellish",
+        "ptDefinition": "o estado ou qualidade de ser infernal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hellishness.",
+            "ptExample": "Todos notaram seu inferno"
+          }
+        ]
+      },
+      {
+        "word": "helpfulness",
+        "phonetics": "/ˈhelp.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of providing useful assistance",
+        "ptDefinition": "a propriedade de fornecer assistência útil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her helpfulness.",
+            "ptExample": "Todos notaram sua ajuda"
+          }
+        ]
+      },
+      {
+        "word": "helplessness",
+        "phonetics": "/ˈhɛlpləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "powerlessness revealed by an inability to act",
+        "ptDefinition": "impotência revelada por uma incapacidade de agir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her helplessness.",
+            "ptExample": "Todos notaram seu desamparo"
+          }
+        ]
+      },
+      {
+        "word": "hiddenness",
+        "phonetics": "/ˈhɪd.ənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being covert and hidden",
+        "ptDefinition": "o estado de ser secreto e oculto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hiddenness.",
+            "ptExample": "Todos notaram sua ocultação"
+          }
+        ]
+      },
+      {
+        "word": "hideousness",
+        "phonetics": "/ˈhɪdiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "dreadful ugliness; horrible repulsiveness",
+        "ptDefinition": "feiúra terrível; repulsividade horrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hideousness.",
+            "ptExample": "Todos notaram sua hediondez"
+          }
+        ]
+      },
+      {
+        "word": "highhandedness",
+        "phonetics": "/hˈaɪʌɡndʌnds/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being highhanded",
+        "ptDefinition": "o estado ou qualidade de ser arrogante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her highhandedness.",
+            "ptExample": "Todos notaram sua arrogância"
+          }
+        ]
+      },
+      {
+        "word": "highness",
+        "phonetics": "/ˈhaɪ.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being high; (capitalized) a title used for a royal person",
+        "ptDefinition": "altura; alteza",
+        "examples": [
+          {
+            "enExample": "The prince was addressed as His Highness.",
+            "ptExample": "O príncipe era tratado como Sua Alteza."
+          }
+        ]
+      },
+      {
+        "word": "hilariousness",
+        "phonetics": "/hɪˈler.i.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hilarious",
+        "ptDefinition": "o estado ou qualidade de ser hilário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hilariousness.",
+            "ptExample": "Todos notaram sua hilariante"
+          }
+        ]
+      },
+      {
+        "word": "hipness",
+        "phonetics": "/ˈhɪpnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hip",
+        "ptDefinition": "o estado ou qualidade de estar na moda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hipness.",
+            "ptExample": "Todos notaram sua modernidade"
+          }
+        ]
+      },
+      {
+        "word": "hippieness",
+        "phonetics": "/ˈhɪpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hippie",
+        "ptDefinition": "o estado ou qualidade de ser hippie",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hippieness.",
+            "ptExample": "Todos notaram sua hippie"
+          }
+        ]
+      },
+      {
+        "word": "hippiness",
+        "phonetics": "/hˈɪpiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hippy",
+        "ptDefinition": "o estado ou qualidade de ser hippie",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hippiness.",
+            "ptExample": "Todos notaram sua atitude hippie"
+          }
+        ]
+      },
+      {
+        "word": "hirsuteness",
+        "phonetics": "/hərˈsutnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive hairiness",
+        "ptDefinition": "pilosidade excessiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hirsuteness.",
+            "ptExample": "Todos notaram sua hirsutismo"
+          }
+        ]
+      },
+      {
+        "word": "historicalness",
+        "phonetics": "/hɪˈstɔːr.ɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of having in fact existed in the past",
+        "ptDefinition": "o estado de ter de fato existido no passado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her historicalness.",
+            "ptExample": "Todos notaram sua historicidade"
+          }
+        ]
+      },
+      {
+        "word": "hoariness",
+        "phonetics": "/ˈhɔrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a silvery-white color",
+        "ptDefinition": "uma cor branco prateado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hoariness.",
+            "ptExample": "Todos notaram sua rouquidão"
+          }
+        ]
+      },
+      {
+        "word": "hoarseness",
+        "phonetics": "/ˈhɔrsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a throaty harshness",
+        "ptDefinition": "uma aspereza gutural",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hoarseness.",
+            "ptExample": "Todos notaram sua rouquidão"
+          }
+        ]
+      },
+      {
+        "word": "hoggishness",
+        "phonetics": "/hˈɑɡɪʃnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an excessive desire for food",
+        "ptDefinition": "um desejo excessivo por comida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hoggishness.",
+            "ptExample": "Todos notaram sua porcaria"
+          }
+        ]
+      },
+      {
+        "word": "hokeyness",
+        "phonetics": "/ˈhoʊkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hokey",
+        "ptDefinition": "o estado ou qualidade de ser piegas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hokeyness.",
+            "ptExample": "Todos notaram sua atitude piegas"
+          }
+        ]
+      },
+      {
+        "word": "hokiness",
+        "phonetics": "/ˈhoʊkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hokey",
+        "ptDefinition": "o estado ou qualidade de ser piegas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hokiness.",
+            "ptExample": "Todos notaram sua grosseria"
+          }
+        ]
+      },
+      {
+        "word": "holiness",
+        "phonetics": "/ˈhoʊ.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being holy",
+        "ptDefinition": "a qualidade de ser santo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her holiness.",
+            "ptExample": "Todos notaram sua santidade"
+          }
+        ]
+      },
+      {
+        "word": "hollowness",
+        "phonetics": "/ˈhɑː.loʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being hollow: having an empty space within",
+        "ptDefinition": "o estado de ser oco: ter um espaço vazio dentro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hollowness.",
+            "ptExample": "Todos notaram seu vazio"
+          }
+        ]
+      },
+      {
+        "word": "homelessness",
+        "phonetics": "/ˈhoʊm.ləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or condition of having no home (especially the state of living in the streets)",
+        "ptDefinition": "o estado ou condição de não ter casa (especialmente o estado de viver nas ruas)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homelessness.",
+            "ptExample": "Todos notaram sua falta de moradia"
+          }
+        ]
+      },
+      {
+        "word": "homeliness",
+        "phonetics": "/ˈhoʊmlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having a drab or dowdy quality; lacking stylishness or elegance",
+        "ptDefinition": "ter uma qualidade monótona ou deselegante; sem estilo ou elegância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homeliness.",
+            "ptExample": "Todos notaram sua simplicidade"
+          }
+        ]
+      },
+      {
+        "word": "homesickness",
+        "phonetics": "/ˈhoʊmˌsɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a longing to return home",
+        "ptDefinition": "uma saudade de voltar para casa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homesickness.",
+            "ptExample": "Todos notaram sua saudade de casa"
+          }
+        ]
+      },
+      {
+        "word": "homeyness",
+        "phonetics": "/ˈhoʊminəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being homey",
+        "ptDefinition": "o estado ou qualidade de ser caseiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homeyness.",
+            "ptExample": "Todos notaram sua simplicidade"
+          }
+        ]
+      },
+      {
+        "word": "hominess",
+        "phonetics": "/hˈoʊmiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being homy",
+        "ptDefinition": "o estado ou qualidade de ser caseiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hominess.",
+            "ptExample": "Todos notaram sua simplicidade"
+          }
+        ]
+      },
+      {
+        "word": "homogeneousness",
+        "phonetics": "/ˌhoʊməˈdʒiniəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being similar or comparable in kind or nature",
+        "ptDefinition": "a qualidade de ser semelhante ou comparável em espécie ou natureza",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homogeneousness.",
+            "ptExample": "Todos notaram sua homogeneidade"
+          }
+        ]
+      },
+      {
+        "word": "honorableness",
+        "phonetics": "/ˈɑnərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "honourableness"
+        },
+        "uncountable": true,
+        "enDefinition": "the quality of deserving honor or respect; characterized by honor",
+        "ptDefinition": "a qualidade de merecer honra ou respeito; caracterizado pela honra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her honorableness.",
+            "ptExample": "Todos notaram sua honradez"
+          }
+        ]
+      },
+      {
+        "word": "hoodedness",
+        "phonetics": "/ˈhʊdɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hooded",
+        "ptDefinition": "o estado ou qualidade de estar encapuzado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hoodedness.",
+            "ptExample": "Todos notaram seu encapuzamento"
+          }
+        ]
+      },
+      {
+        "word": "hopefulness",
+        "phonetics": "/ˈhoʊp.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "full of hope",
+        "ptDefinition": "cheio de esperança",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hopefulness.",
+            "ptExample": "Todos notaram sua esperança"
+          }
+        ]
+      },
+      {
+        "word": "hopelessness",
+        "phonetics": "/ˈhoʊpləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the despair you feel when you have abandoned hope of comfort or success",
+        "ptDefinition": "o desespero que você sente quando abandona a esperança de conforto ou sucesso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hopelessness.",
+            "ptExample": "Todos notaram sua desesperança"
+          }
+        ]
+      },
+      {
+        "word": "hornedness",
+        "phonetics": "/ˈhɔrndnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being horned",
+        "ptDefinition": "o estado ou qualidade de ter chifres",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hornedness.",
+            "ptExample": "Todos notaram seu chifre"
+          }
+        ]
+      },
+      {
+        "word": "horniness",
+        "phonetics": "/ˈhɔrninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of sexual arousal",
+        "ptDefinition": "um estado de excitação sexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her horniness.",
+            "ptExample": "Todos notaram seu tesão"
+          }
+        ]
+      },
+      {
+        "word": "hornlessness",
+        "phonetics": "/ˈhɔrnləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hornless",
+        "ptDefinition": "o estado ou qualidade de não ter chifres",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hornlessness.",
+            "ptExample": "Todos notaram sua ausência de chifres"
+          }
+        ]
+      },
+      {
+        "word": "horribleness",
+        "phonetics": "/ˈhɔːr.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being horrible",
+        "ptDefinition": "o estado ou qualidade de ser horrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her horribleness.",
+            "ptExample": "Todos notaram sua horribilidade"
+          }
+        ]
+      },
+      {
+        "word": "horridness",
+        "phonetics": "/ˈhɔrədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quality of extreme unpleasantness",
+        "ptDefinition": "uma qualidade de extremo desagrado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her horridness.",
+            "ptExample": "Todos notaram seu horror"
+          }
+        ]
+      },
+      {
+        "word": "horsiness",
+        "phonetics": "/hɔːsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being horsy",
+        "ptDefinition": "o estado ou qualidade de ser cavalo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her horsiness.",
+            "ptExample": "Todos notaram sua cavaleira"
+          }
+        ]
+      },
+      {
+        "word": "hotheadedness",
+        "phonetics": "/hˌɑθɪdˈɛdnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hotheaded",
+        "ptDefinition": "o estado ou qualidade de ser impetuoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hotheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "hotness",
+        "phonetics": "/ˈhɑːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the presence of heat",
+        "ptDefinition": "a presença de calor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hotness.",
+            "ptExample": "Todos notaram sua gostosura"
+          }
+        ]
+      },
+      {
+        "word": "houselessness",
+        "phonetics": "/hˈaʊslʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being houseless",
+        "ptDefinition": "o estado ou qualidade de estar sem casa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her houselessness.",
+            "ptExample": "Todos notaram sua falta de moradia"
+          }
+        ]
+      },
+      {
+        "word": "housewifeliness",
+        "phonetics": "/hˈaʊswˌaɪʌnʃaɪpsɪlz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being housewifely",
+        "ptDefinition": "o estado ou qualidade de ser dona de casa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her housewifeliness.",
+            "ptExample": "Todos notaram sua dona de casa"
+          }
+        ]
+      },
+      {
+        "word": "huffiness",
+        "phonetics": "/ˈhəfinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a passing state of anger and resentment",
+        "ptDefinition": "um estado passageiro de raiva e ressentimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her huffiness.",
+            "ptExample": "Todos notaram sua raiva"
+          }
+        ]
+      },
+      {
+        "word": "hugeness",
+        "phonetics": "/ˈhjuːdʒnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being huge",
+        "ptDefinition": "o estado ou qualidade de ser enorme",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hugeness.",
+            "ptExample": "Todos notaram sua imensidão"
+          }
+        ]
+      },
+      {
+        "word": "humaneness",
+        "phonetics": "/hjuˈmeɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of compassion or consideration for others (people or animals)",
+        "ptDefinition": "a qualidade da compaixão ou consideração pelos outros (pessoas ou animais)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her humaneness.",
+            "ptExample": "Todos notaram sua humanidade"
+          }
+        ]
+      },
+      {
+        "word": "humanness",
+        "phonetics": "/ˈhjuː.mənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being human",
+        "ptDefinition": "a qualidade de ser humano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her humanness.",
+            "ptExample": "Todos notaram sua humanidade"
+          }
+        ]
+      },
+      {
+        "word": "humbleness",
+        "phonetics": "/ˈhʌm.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being humble and unimportant",
+        "ptDefinition": "o estado de ser humilde e sem importância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her humbleness.",
+            "ptExample": "Todos notaram sua humildade"
+          }
+        ]
+      },
+      {
+        "word": "humorlessness",
+        "phonetics": "/ˈhjumərləsnəs/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "humourlessness"
+        },
+        "uncountable": true,
+        "enDefinition": "the state or quality of being humorless",
+        "ptDefinition": "o estado ou qualidade de ser sem humor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her humorlessness.",
+            "ptExample": "Todos notaram sua falta de humor"
+          }
+        ]
+      },
+      {
+        "word": "humorousness",
+        "phonetics": "/ˈhjuː.mɚ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of merry joking",
+        "ptDefinition": "a característica da brincadeira alegre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her humorousness.",
+            "ptExample": "Todos notaram seu humor"
+          }
+        ]
+      },
+      {
+        "word": "hungriness",
+        "phonetics": "/ˈhʌŋ.ɡrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a physiological need for food; the consequence of food deprivation",
+        "ptDefinition": "uma necessidade fisiológica de alimentação; a consequência da privação alimentar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hungriness.",
+            "ptExample": "Todos notaram sua fome"
+          }
+        ]
+      },
+      {
+        "word": "hurriedness",
+        "phonetics": "/ˈhəridnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "overly eager speed (and possible carelessness)",
+        "ptDefinition": "velocidade excessivamente ansiosa (e possível descuido)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hurriedness.",
+            "ptExample": "Todos notaram sua pressa"
+          }
+        ]
+      },
+      {
+        "word": "hurtfulness",
+        "phonetics": "/ˈhɜːtfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hurtful",
+        "ptDefinition": "o estado ou qualidade de ser prejudicial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hurtfulness.",
+            "ptExample": "Todos notaram sua dor"
+          }
+        ]
+      },
+      {
+        "word": "huskiness",
+        "phonetics": "/ˈhəskinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being big and strong",
+        "ptDefinition": "a propriedade de ser grande e forte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her huskiness.",
+            "ptExample": "Todos notaram sua rouquidão"
+          }
+        ]
+      },
+      {
+        "word": "hyperawareness",
+        "phonetics": "/hˈaɪpɝwˌɔriːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hyperaware",
+        "ptDefinition": "o estado ou qualidade de ser hiperconsciente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hyperawareness.",
+            "ptExample": "Todos notaram sua hiperconsciência"
+          }
+        ]
+      },
+      {
+        "word": "habitability",
+        "phonetics": "/ˈhæbətəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "suitability for living in or on",
+        "ptDefinition": "aptidão para viver dentro ou fora",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her habitability.",
+            "ptExample": "Todos notaram sua habitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "haecceity",
+        "phonetics": "/hɛkˈsiː.ə.tiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the essence that makes something the kind of thing it is and makes it different from any other",
+        "ptDefinition": "a essência que faz de algo o tipo de coisa que é e o torna diferente de qualquer outro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her haecceity.",
+            "ptExample": "Todos notaram sua hecceidade."
+          }
+        ]
+      },
+      {
+        "word": "hatchability",
+        "phonetics": "/hˌætʃʌtˈɪblʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hatchable",
+        "ptDefinition": "o estado ou qualidade de ser incubado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hatchability.",
+            "ptExample": "Todos notaram sua eclodibilidade."
+          }
+        ]
+      },
+      {
+        "word": "helicity",
+        "phonetics": "/hɪlˈɪsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being helical",
+        "ptDefinition": "qualidade do que é helicoidal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her helicity.",
+            "ptExample": "Todos notaram sua helicidade."
+          }
+        ]
+      },
+      {
+        "word": "hepatotoxicity",
+        "phonetics": "/hˌɛpʌtʌsʌtˈɪskʌtiːz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hepatotoxic",
+        "ptDefinition": "o estado ou qualidade de ser hepatotóxico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hepatotoxicity.",
+            "ptExample": "Todos notaram sua hepatotoxicidade."
+          }
+        ]
+      },
+      {
+        "word": "heredity",
+        "phonetics": "/hɪˈrɛdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the biological process whereby genetic factors are transmitted from one generation to the next",
+        "ptDefinition": "o processo biológico pelo qual os fatores genéticos são transmitidos de uma geração para a seguinte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heredity.",
+            "ptExample": "Todos notaram sua hereditariedade."
+          }
+        ]
+      },
+      {
+        "word": "heritability",
+        "phonetics": "/ˈhɛrətəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being heritable",
+        "ptDefinition": "o estado ou qualidade de ser hereditário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heritability.",
+            "ptExample": "Todos notaram sua herdabilidade."
+          }
+        ]
+      },
+      {
+        "word": "heterogeneity",
+        "phonetics": "/ˌhɛtərədʒɪˈniəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being diverse and not comparable in kind",
+        "ptDefinition": "a qualidade de ser diverso e não comparável em espécie",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heterogeneity.",
+            "ptExample": "Todos notaram sua heterogeneidade."
+          }
+        ]
+      },
+      {
+        "word": "heterosexuality",
+        "phonetics": "/ˌhɛtəroʊˌsɛkʃuˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sexual attraction to (or sexual relations with) persons of the opposite sex",
+        "ptDefinition": "uma atração sexual por (ou relações sexuais com) pessoas do sexo oposto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heterosexuality.",
+            "ptExample": "Todos notaram sua heterossexualidade."
+          }
+        ]
+      },
+      {
+        "word": "heterozygosity",
+        "phonetics": "/ˌhɛtərəˈzaɪgəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being heterozygous; having two different alleles of the same gene",
+        "ptDefinition": "o estado de ser heterozigoto; tendo dois alelos diferentes do mesmo gene",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her heterozygosity.",
+            "ptExample": "Todos notaram sua heterozigosidade."
+          }
+        ]
+      },
+      {
+        "word": "hideosity",
+        "phonetics": "/ˈhɪdiəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hideous",
+        "ptDefinition": "o estado ou qualidade de ser horrível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hideosity.",
+            "ptExample": "Todos notaram sua hediondez."
+          }
+        ]
+      },
+      {
+        "word": "hilarity",
+        "phonetics": "/hɪˈlærɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "great merriment",
+        "ptDefinition": "grande alegria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hilarity.",
+            "ptExample": "Todos notaram sua hilaridade."
+          }
+        ]
+      },
+      {
+        "word": "historicity",
+        "phonetics": "/ˌhɪstəˈrɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being historic",
+        "ptDefinition": "o estado ou qualidade de ser histórico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her historicity.",
+            "ptExample": "Todos notaram sua historicidade."
+          }
+        ]
+      },
+      {
+        "word": "homogeneity",
+        "phonetics": "/ˌhɒm.ə(ʊ).dʒəˈniː.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being similar or comparable in kind or nature",
+        "ptDefinition": "a qualidade de ser semelhante ou comparável em espécie ou natureza",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homogeneity.",
+            "ptExample": "Todos notaram sua homogeneidade."
+          }
+        ]
+      },
+      {
+        "word": "homosexuality",
+        "phonetics": "/ˌhoʊməˌsɛkʃuˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sexual attraction to (or sexual relations with) persons of the same sex",
+        "ptDefinition": "uma atração sexual por (ou relações sexuais com) pessoas do mesmo sexo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homosexuality.",
+            "ptExample": "Todos notaram sua homossexualidade."
+          }
+        ]
+      },
+      {
+        "word": "homosociality",
+        "phonetics": "/hˌoʊmoʊsˌɛʃʌsˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being homosocial",
+        "ptDefinition": "o estado ou qualidade de ser homossocial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homosociality.",
+            "ptExample": "Todos notaram sua homossocialidade."
+          }
+        ]
+      },
+      {
+        "word": "homozygosity",
+        "phonetics": "/ˌhoʊmoʊˈzaɪgəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being homozygous; having two identical alleles of the same gene",
+        "ptDefinition": "o estado de ser homozigoto; tendo dois alelos idênticos do mesmo gene",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her homozygosity.",
+            "ptExample": "Todos notaram sua homozigose."
+          }
+        ]
+      },
+      {
+        "word": "honorability",
+        "phonetics": "/ˈɑnərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being honorable",
+        "ptDefinition": "o estado ou qualidade de ser honrado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her honorability.",
+            "ptExample": "Todos notaram sua honrabilidade."
+          }
+        ]
+      },
+      {
+        "word": "horizontality",
+        "phonetics": "/ˌhɔːr.əˈzɑːn.t̬ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being parallel to the horizon",
+        "ptDefinition": "qualidade de estar paralelo ao horizonte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her horizontality.",
+            "ptExample": "Todos notaram sua horizontalidade."
+          }
+        ]
+      },
+      {
+        "word": "hospitality",
+        "phonetics": "/ˌhɒs.pɪˈtæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "kindness in welcoming guests or strangers",
+        "ptDefinition": "gentileza em receber convidados ou estranhos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hospitality.",
+            "ptExample": "Todos notaram sua hospitalidade."
+          }
+        ]
+      },
+      {
+        "word": "humidity",
+        "phonetics": "/hjuːˈmɪd.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "wetness in the atmosphere",
+        "ptDefinition": "umidade na atmosfera",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her humidity.",
+            "ptExample": "Todos notaram sua umidade."
+          }
+        ]
+      },
+      {
+        "word": "humility",
+        "phonetics": "/hjuːˈmɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to be humble; a lack of false pride",
+        "ptDefinition": "uma disposição para ser humilde; falta de falso orgulho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her humility.",
+            "ptExample": "Todos notaram sua humildade."
+          }
+        ]
+      },
+      {
+        "word": "hybridity",
+        "phonetics": "/haɪˈbrɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hybrid",
+        "ptDefinition": "o estado ou qualidade de ser híbrido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hybridity.",
+            "ptExample": "Todos notaram seu hibridismo."
+          }
+        ]
+      },
+      {
+        "word": "hydrophilicity",
+        "phonetics": "/ˌhaɪdrəˈfɪlɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hydrophilic",
+        "ptDefinition": "o estado ou qualidade de ser hidrofílico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hydrophilicity.",
+            "ptExample": "Todos notaram sua hidrofilicidade."
+          }
+        ]
+      },
+      {
+        "word": "hydrophobicity",
+        "phonetics": "/hˌaɪdrʌfʌbˈɔɪkɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being water-repellent; tending to repel and not absorb water",
+        "ptDefinition": "a propriedade de ser hidrorrepelente; tendendo a repelir e não absorver água",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hydrophobicity.",
+            "ptExample": "Todos notaram sua hidrofobicidade."
+          }
+        ]
+      },
+      {
+        "word": "hygroscopicity",
+        "phonetics": "/hˌaɪɡrʌspʌkˈeɪʃʌpiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hygroscopic",
+        "ptDefinition": "estado ou qualidade de ser higroscópico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hygroscopicity.",
+            "ptExample": "Todos notaram sua higroscopicidade."
+          }
+        ]
+      },
+      {
+        "word": "hyperacidity",
+        "phonetics": "/hˌaɪpɝʌsˈɪtɪdiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive acidity",
+        "ptDefinition": "acidez excessiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hyperacidity.",
+            "ptExample": "Todos notaram sua hiperacidez."
+          }
+        ]
+      },
+      {
+        "word": "hyperactivity",
+        "phonetics": "/ˌhaɪpərækˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a condition characterized by excessive restlessness and movement",
+        "ptDefinition": "uma condição caracterizada por inquietação e movimento excessivos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hyperactivity.",
+            "ptExample": "Todos notaram sua hiperatividade."
+          }
+        ]
+      },
+      {
+        "word": "hyperacuity",
+        "phonetics": "/hˌaɪpɝɪkˈætɪswiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sensory performance finer than the receptor grain",
+        "ptDefinition": "desempenho sensorial mais fino que o grão receptor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hyperacuity.",
+            "ptExample": "Todos notaram sua hiperacuidade."
+          }
+        ]
+      },
+      {
+        "word": "hypermobility",
+        "phonetics": "/hˌaɪpɝmoʊbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an excess amount of elasticity in a bodily joint",
+        "ptDefinition": "uma quantidade excessiva de elasticidade em uma articulação corporal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypermobility.",
+            "ptExample": "Todos notaram sua hipermobilidade."
+          }
+        ]
+      },
+      {
+        "word": "hypermutability",
+        "phonetics": "/hˌaɪpɝmjˌuːtʌbˈɪθʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hypermutable",
+        "ptDefinition": "o estado ou qualidade de ser hipermutável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypermutability.",
+            "ptExample": "Todos notaram sua hipermutabilidade."
+          }
+        ]
+      },
+      {
+        "word": "hyperreactivity",
+        "phonetics": "/hˌaɪpɝrɪpɪtɪktiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hyperreactiv",
+        "ptDefinition": "o estado ou qualidade de ser hiperreativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hyperreactivity.",
+            "ptExample": "Todos notaram sua hiperreatividade."
+          }
+        ]
+      },
+      {
+        "word": "hypersalinity",
+        "phonetics": "/hˌaɪpɝsʌlˈæntˌaɪʌn/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hypersalin",
+        "ptDefinition": "o estado ou qualidade de ser hipersalino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypersalinity.",
+            "ptExample": "Todos notaram sua hipersalinidade."
+          }
+        ]
+      },
+      {
+        "word": "hypersexuality",
+        "phonetics": "/hˌaɪpɝskwɛpʌʃˈɛlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hypersexual",
+        "ptDefinition": "o estado ou qualidade de ser hipersexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypersexuality.",
+            "ptExample": "Todos notaram sua hipersexualidade."
+          }
+        ]
+      },
+      {
+        "word": "hypertonicity",
+        "phonetics": "/ˌhaɪpərˈtɑnɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(of a solution) the extent to which a solution has a higher osmotic pressure than some other",
+        "ptDefinition": "(de uma solução) até que ponto uma solução tem uma pressão osmótica mais alta do que alguma outra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypertonicity.",
+            "ptExample": "Todos notaram sua hipertonicidade."
+          }
+        ]
+      },
+      {
+        "word": "hypervelocity",
+        "phonetics": "/hˌaɪpɝvʌlvˈeɪʃʌl/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive velocity",
+        "ptDefinition": "velocidade excessiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypervelocity.",
+            "ptExample": "Todos notaram sua hipervelocidade."
+          }
+        ]
+      },
+      {
+        "word": "hyperviscosity",
+        "phonetics": "/haɪpˌɝvɪkˈæsɪvʌst/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "increased viscosity, especially of the blood",
+        "ptDefinition": "aumento da viscosidade, especialmente do sangue",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hyperviscosity.",
+            "ptExample": "Todos notaram sua hiperviscosidade."
+          }
+        ]
+      },
+      {
+        "word": "hypnotizability",
+        "phonetics": "/hˌɪpnʌtʌzʌtˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being hypnotizable",
+        "ptDefinition": "o estado ou qualidade de ser hipnotizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypnotizability.",
+            "ptExample": "Todos notaram sua hipnotizabilidade."
+          }
+        ]
+      },
+      {
+        "word": "hypotonicity",
+        "phonetics": "/hˌaɪpʌtʌnˈɪstɪk/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(of a solution) the extent to which a solution has a lower osmotic pressure than some other",
+        "ptDefinition": "(de uma solução) a medida em que uma solução tem uma pressão osmótica mais baixa do que alguma outra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her hypotonicity.",
+            "ptExample": "Todos notaram sua hipotonicidade."
+          }
+        ]
       }
     ]
   },

@@ -1,3 +1,4 @@
+import { Clock2 } from "lucide-react";
 import { useNavigate } from "react-router";
 
 import { ProgressCollectionCard } from "@/components/content/ProgressCollectionCard";
@@ -7,6 +8,7 @@ type AuthenticDateLesson = {
   label: string;
   description: string;
   publishedAt: string;
+  duration: string;
 };
 
 type AuthenticDateCardProps = {
@@ -55,6 +57,12 @@ export function AuthenticDateCard({
           ),
           title: lesson.label,
           description: lesson.description,
+          meta: (
+            <span className="inline-flex items-center gap-1.5">
+              <Clock2 aria-hidden="true" className="size-5 shrink-0" />
+              <span>{lesson.duration}</span>
+            </span>
+          ),
           isCompleted,
           isLocked: false,
           ariaLabel: `${isCompleted ? "Completed" : "Open"} ${lesson.label}`,

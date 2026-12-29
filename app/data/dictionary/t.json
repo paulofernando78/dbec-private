@@ -6066,7 +6066,48 @@
           }
         ],
         "antonyms": ["lie"],
-        "seeAlso": ["true", "honest"]
+        "seeAlso": ["true", "honest", "truthful", "truthfulness"]
+      },
+      {
+        "word": "truthful",
+        "phonetics": "/ˈtruːθ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "telling the truth or expressing the truth; honest",
+        "ptDefinition": "verdadeiro; sincero",
+        "examples": [
+          {
+            "enExample": "She gave a truthful account of what happened.",
+            "ptExample": "Ela deu um relato verdadeiro do que aconteceu."
+          },
+          {
+            "enExample": "Try to be truthful with your friends.",
+            "ptExample": "Tente ser sincero com seus amigos."
+          }
+        ],
+        "synonyms": ["honest", "sincere", "frank"],
+        "antonyms": ["dishonest", "untruthful", "false"],
+        "seeAlso": ["truth", "truthfulness", "honest"]
+      },
+      {
+        "word": "truthfulness",
+        "phonetics": "/ˈtruːθ.fəl.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of telling the truth and being honest",
+        "ptDefinition": "veracidade; sinceridade",
+        "examples": [
+          {
+            "enExample": "I admire her truthfulness.",
+            "ptExample": "Eu admiro a sinceridade dela."
+          },
+          {
+            "enExample": "He answered with complete truthfulness.",
+            "ptExample": "Ele respondeu com total sinceridade."
+          }
+        ],
+        "synonyms": ["honesty", "sincerity", "integrity"],
+        "antonyms": ["dishonesty", "deceit"],
+        "seeAlso": ["truthful", "truth", "honesty"]
       },
       {
         "word": "try on",
@@ -9456,6 +9497,2735 @@
           "src": "tabby-cat.avif?v=1",
           "alt": "A brown tabby cat with dark stripes and green eyes sitting and looking forward."
         }
+      },
+      {
+        "word": "tableful",
+        "phonetics": "/ˈteɪbəlfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as fills a table",
+        "ptDefinition": "mesa cheia",
+        "examples": [
+          {
+            "enExample": "The hosts prepared a tableful of delicious dishes.",
+            "ptExample": "Os anfitriões prepararam uma mesa cheia de pratos deliciosos."
+          }
+        ]
+      },
+      {
+        "word": "tablespoonful",
+        "phonetics": "/ˈteɪbəlˌspunfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a tablespoon holds",
+        "ptDefinition": "colherada de sopa",
+        "examples": [
+          {
+            "enExample": "Add a tablespoonful of oil to the pan.",
+            "ptExample": "Adicione uma colher de sopa de óleo à frigideira."
+          }
+        ]
+      },
+      {
+        "word": "tactful",
+        "phonetics": "/ˈtæktfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing tact and sensitivity",
+        "ptDefinition": "diplomático; delicado",
+        "examples": [
+          {
+            "enExample": "Her tactful reply calmed the angry customer.",
+            "ptExample": "A resposta diplomática dela acalmou o cliente irado."
+          }
+        ]
+      },
+      {
+        "word": "tankful",
+        "phonetics": "/ˈtæŋkfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fills a tank",
+        "ptDefinition": "tanque cheio",
+        "examples": [
+          {
+            "enExample": "The truck carried a tankful of fresh water.",
+            "ptExample": "O caminhão levava um tanque cheio de água doce."
+          }
+        ]
+      },
+      {
+        "word": "tasteful",
+        "phonetics": "/ˈteɪstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having good taste; elegant",
+        "ptDefinition": "de bom gosto; elegante",
+        "examples": [
+          {
+            "enExample": "The room was decorated in tasteful neutral colors.",
+            "ptExample": "O quarto foi decorado com cores neutras de bom gosto."
+          }
+        ]
+      },
+      {
+        "word": "teacupful",
+        "phonetics": "/ˈtiː.kʌp.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a teacup holds",
+        "ptDefinition": "xícara de chá cheia",
+        "examples": [
+          {
+            "enExample": "She drank a teacupful of warm herbal tea.",
+            "ptExample": "Ela tomou uma xícara de chá de ervas quente."
+          }
+        ]
+      },
+      {
+        "word": "tearful",
+        "phonetics": "/ˈtɪə(r)fʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "crying or about to cry",
+        "ptDefinition": "choroso; com lágrimas nos olhos",
+        "examples": [
+          {
+            "enExample": "The tearful child said goodbye to her friend.",
+            "ptExample": "A criança chorosa se despediu da amiga."
+          }
+        ]
+      },
+      {
+        "word": "teaspoonful",
+        "phonetics": "/ˈtiːspuːnfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a teaspoon holds",
+        "ptDefinition": "colher de chá (medida)",
+        "examples": [
+          {
+            "enExample": "Add half a teaspoonful of salt to the soup.",
+            "ptExample": "Adicione meia colher de chá de sal à sopa."
+          }
+        ]
+      },
+      {
+        "word": "teenful",
+        "phonetics": "/ˈtiːnfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of grief or trouble (archaic)",
+        "ptDefinition": "aflito; atribulado",
+        "examples": [
+          {
+            "enExample": "The teenful mother worried about her lost son.",
+            "ptExample": "A mãe aflita se preocupava com o filho perdido."
+          }
+        ]
+      },
+      {
+        "word": "thimbleful",
+        "phonetics": "/ˈθɪmbəlfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very small amount",
+        "ptDefinition": "dedada; pouquinho",
+        "examples": [
+          {
+            "enExample": "He drank a thimbleful of strong coffee.",
+            "ptExample": "Ele bebeu um pouquinho de café forte."
+          }
+        ]
+      },
+      {
+        "word": "thrustful",
+        "phonetics": "/ˈθrəstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "pushy and ambitious",
+        "ptDefinition": "agressivo; ambicioso",
+        "examples": [
+          {
+            "enExample": "The thrustful young agent wanted the top job.",
+            "ptExample": "O jovem agressivo queria o cargo mais alto."
+          }
+        ]
+      },
+      {
+        "word": "tinful",
+        "phonetics": "/ˈtɪnfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a tin holds",
+        "ptDefinition": "lata cheia",
+        "examples": [
+          {
+            "enExample": "She opened a tinful of sweet peaches.",
+            "ptExample": "Ela abriu uma lata cheia de pêssegos doces."
+          }
+        ]
+      },
+      {
+        "word": "toilful",
+        "phonetics": "/ˈtɔɪlfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "involving hard work",
+        "ptDefinition": "laborioso; penoso",
+        "examples": [
+          {
+            "enExample": "The toilful climb exhausted the hikers.",
+            "ptExample": "A subida penosa exauriu os caminhantes."
+          }
+        ]
+      },
+      {
+        "word": "topful",
+        "phonetics": "/ˈtɒpfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full to the top",
+        "ptDefinition": "cheio até o topo",
+        "examples": [
+          {
+            "enExample": "The bucket stood topful of rainwater.",
+            "ptExample": "O balde estava cheio até o topo de água da chuva."
+          }
+        ]
+      },
+      {
+        "word": "trainful",
+        "phonetics": "/ˈtreɪnfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quantity contained in a train",
+        "ptDefinition": "trem cheio",
+        "examples": [
+          {
+            "enExample": "A trainful of passengers arrived at the station.",
+            "ptExample": "Um trem cheio de passageiros chegou à estação."
+          }
+        ]
+      },
+      {
+        "word": "trayful",
+        "phonetics": "/ˈtreɪfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a tray holds",
+        "ptDefinition": "bandeja cheia",
+        "examples": [
+          {
+            "enExample": "The waiter carried a trayful of glasses.",
+            "ptExample": "O garçom carregava uma bandeja cheia de copos."
+          }
+        ]
+      },
+      {
+        "word": "tristful",
+        "phonetics": "/ˈtrɪst.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "sad or melancholy",
+        "ptDefinition": "tristonho; melancólico",
+        "examples": [
+          {
+            "enExample": "The tristful music matched her quiet mood.",
+            "ptExample": "A música melancólica combinava com seu humor quieto."
+          }
+        ]
+      },
+      {
+        "word": "truckful",
+        "phonetics": "/ˈtrəkfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a truck can hold",
+        "ptDefinition": "caminhão cheio",
+        "examples": [
+          {
+            "enExample": "They ordered a truckful of bricks for the building.",
+            "ptExample": "Eles encomendaram um caminhão cheio de tijolos para a obra."
+          }
+        ]
+      },
+      {
+        "word": "trunkful",
+        "phonetics": "/ˈtrəŋkfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a trunk holds",
+        "ptDefinition": "baú cheio; mala cheia",
+        "examples": [
+          {
+            "enExample": "He packed a trunkful of clothes for the journey.",
+            "ptExample": "Ele encheu um baú de roupas para a viagem."
+          }
+        ]
+      },
+      {
+        "word": "trustful",
+        "phonetics": "/ˈtrəstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "trusting or willing to trust",
+        "ptDefinition": "confiante; crédulo",
+        "examples": [
+          {
+            "enExample": "The trustful puppy followed the stranger home.",
+            "ptExample": "O filhote confiante seguiu o estranho até em casa."
+          }
+        ]
+      },
+      {
+        "word": "tubful",
+        "phonetics": "/ˈtʌb.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fills a tub",
+        "ptDefinition": "banheira cheia",
+        "examples": [
+          {
+            "enExample": "She filled a tubful of hot water.",
+            "ptExample": "Ela encheu uma banheira de água quente."
+          }
+        ]
+      },
+      {
+        "word": "tumblerful",
+        "phonetics": "/ˈtəmblərfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a tumbler holds",
+        "ptDefinition": "copo cheio",
+        "examples": [
+          {
+            "enExample": "He poured a tumblerful of lemonade.",
+            "ptExample": "Ele serviu um copo cheio de limonada."
+          }
+        ]
+      },
+      {
+        "word": "tuneful",
+        "phonetics": "/ˈtunfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "pleasant-sounding; melodic",
+        "ptDefinition": "melodioso; afinado",
+        "examples": [
+          {
+            "enExample": "The tuneful guitar made everyone smile.",
+            "ptExample": "O violão melodioso fez todos sorrirem."
+          }
+        ]
+      },
+      {
+        "word": "tacitness",
+        "phonetics": "/ˈtæsɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tacit",
+        "ptDefinition": "o estado ou qualidade de ser tácito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tacitness.",
+            "ptExample": "Todos notaram sua tacitância"
+          }
+        ]
+      },
+      {
+        "word": "tackiness",
+        "phonetics": "/ˈtækinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being cohesive and sticky",
+        "ptDefinition": "a propriedade de ser coeso e pegajoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tackiness.",
+            "ptExample": "Todos notaram sua pegajosidade"
+          }
+        ]
+      },
+      {
+        "word": "tactfulness",
+        "phonetics": "/ˈtæktfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "consideration in dealing with others and avoiding giving offense",
+        "ptDefinition": "consideração ao lidar com os outros e evitar ofender",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tactfulness.",
+            "ptExample": "Todos notaram seu tato"
+          }
+        ]
+      },
+      {
+        "word": "tactlessness",
+        "phonetics": "/ˈtæktləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking tact",
+        "ptDefinition": "qualidade de falta de tato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tactlessness.",
+            "ptExample": "Todos notaram sua falta de tato"
+          }
+        ]
+      },
+      {
+        "word": "talkativeness",
+        "phonetics": "/ˈtɔkətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being wordy and talkative",
+        "ptDefinition": "qualidade de ser prolixo e falante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her talkativeness.",
+            "ptExample": "Todos notaram sua tagarelice"
+          }
+        ]
+      },
+      {
+        "word": "talkiness",
+        "phonetics": "/ˈtɔkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being talky",
+        "ptDefinition": "o estado ou qualidade de ser falador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her talkiness.",
+            "ptExample": "Todos notaram sua falação"
+          }
+        ]
+      },
+      {
+        "word": "tallness",
+        "phonetics": "/ˈtɔːlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the vertical dimension of extension; distance from the base of something to the top",
+        "ptDefinition": "a dimensão vertical da extensão; distância da base de algo até o topo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tallness.",
+            "ptExample": "Todos notaram sua altura"
+          }
+        ]
+      },
+      {
+        "word": "tameness",
+        "phonetics": "/ˈteɪmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being vapid and unsophisticated",
+        "ptDefinition": "qualidade do que é insípido e pouco sofisticado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tameness.",
+            "ptExample": "Todos notaram sua mansidão"
+          }
+        ]
+      },
+      {
+        "word": "tangibleness",
+        "phonetics": "/ˈtændʒəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being perceivable by touch",
+        "ptDefinition": "a qualidade de ser perceptível pelo toque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tangibleness.",
+            "ptExample": "Todos notaram sua tangibilidade"
+          }
+        ]
+      },
+      {
+        "word": "tardiness",
+        "phonetics": "/ˈtɑrdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or habit of not adhering to a correct or usual or expected time",
+        "ptDefinition": "a qualidade ou hábito de não respeitar um horário correto, usual ou esperado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tardiness.",
+            "ptExample": "Todos notaram seu atraso"
+          }
+        ]
+      },
+      {
+        "word": "tartness",
+        "phonetics": "/ˈtɑrtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the taste experience when vinegar or lemon juice is taken into the mouth",
+        "ptDefinition": "a experiência do sabor quando vinagre ou suco de limão é levado à boca",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tartness.",
+            "ptExample": "Todos notaram sua acidez"
+          }
+        ]
+      },
+      {
+        "word": "tastefulness",
+        "phonetics": "/ˈteɪstfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "elegance indicated by good taste",
+        "ptDefinition": "elegância indicada pelo bom gosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tastefulness.",
+            "ptExample": "Todos notaram seu bom gosto"
+          }
+        ]
+      },
+      {
+        "word": "tastelessness",
+        "phonetics": "/ˈteɪstləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having no flavor",
+        "ptDefinition": "a propriedade de não ter sabor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tastelessness.",
+            "ptExample": "Todos notaram seu mau gosto"
+          }
+        ]
+      },
+      {
+        "word": "tastiness",
+        "phonetics": "/ˈteɪstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pleasant palatability",
+        "ptDefinition": "palatabilidade agradável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tastiness.",
+            "ptExample": "Todos notaram seu sabor"
+          }
+        ]
+      },
+      {
+        "word": "tattiness",
+        "phonetics": "/ˈtæˌtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tatty",
+        "ptDefinition": "o estado ou qualidade de ser esfarrapado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tattiness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "tautness",
+        "phonetics": "/ˈtɔtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical condition of being stretched or strained",
+        "ptDefinition": "a condição física de estar esticado ou tenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tautness.",
+            "ptExample": "Todos notaram sua tensão"
+          }
+        ]
+      },
+      {
+        "word": "tawdriness",
+        "phonetics": "/ˈtɔdrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tasteless showiness",
+        "ptDefinition": "ostentação de mau gosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tawdriness.",
+            "ptExample": "Todos notaram seu mau gosto"
+          }
+        ]
+      },
+      {
+        "word": "tawniness",
+        "phonetics": "/ˈtɑninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of being the color of tanned leather",
+        "ptDefinition": "a qualidade ou estado da cor do couro curtido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tawniness.",
+            "ptExample": "Todos notaram seu tom moreno"
+          }
+        ]
+      },
+      {
+        "word": "teachableness",
+        "phonetics": "/ˈtitʃəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being teachable",
+        "ptDefinition": "o estado ou qualidade de ser ensinável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her teachableness.",
+            "ptExample": "Todos notaram sua capacidade de ensino"
+          }
+        ]
+      },
+      {
+        "word": "tearfulness",
+        "phonetics": "/ˈtɪə(r)fʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sadness expressed by weeping",
+        "ptDefinition": "tristeza expressa pelo choro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tearfulness.",
+            "ptExample": "Todos notaram seu choro"
+          }
+        ]
+      },
+      {
+        "word": "tediousness",
+        "phonetics": "/ˈtidiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "dullness owing to length or slowness",
+        "ptDefinition": "embotamento devido ao comprimento ou lentidão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tediousness.",
+            "ptExample": "Todos notaram seu tédio"
+          }
+        ]
+      },
+      {
+        "word": "teemingness",
+        "phonetics": "/ˈtimɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of a more than adequate quantity or supply",
+        "ptDefinition": "a propriedade de uma quantidade ou oferta mais do que adequada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her teemingness.",
+            "ptExample": "Todos notaram sua abundância"
+          }
+        ]
+      },
+      {
+        "word": "temerariousness",
+        "phonetics": "/tˌɛmɝˈɪriːʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being temerarious",
+        "ptDefinition": "o estado ou qualidade de ser temerário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her temerariousness.",
+            "ptExample": "Todos notaram sua temeridade"
+          }
+        ]
+      },
+      {
+        "word": "temperateness",
+        "phonetics": "/ˈtɛmpərətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "moderate weather; suitable for outdoor activities",
+        "ptDefinition": "clima moderado; adequado para atividades ao ar livre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her temperateness.",
+            "ptExample": "Todos notaram sua temperança"
+          }
+        ]
+      },
+      {
+        "word": "tempestuousness",
+        "phonetics": "/ˌtɛmˈpɛstʃuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of wild storminess",
+        "ptDefinition": "um estado de tempestade selvagem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tempestuousness.",
+            "ptExample": "Todos notaram sua tempestuosidade"
+          }
+        ]
+      },
+      {
+        "word": "temporariness",
+        "phonetics": "/ˈtem.pə.rer.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of lasting only a short time",
+        "ptDefinition": "a propriedade de durar pouco tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her temporariness.",
+            "ptExample": "Todos notaram sua transitoriedade"
+          }
+        ]
+      },
+      {
+        "word": "tenableness",
+        "phonetics": "/ˈtɛnəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being plausible or acceptable to a reasonable person",
+        "ptDefinition": "a qualidade de ser plausível ou aceitável para uma pessoa razoável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenableness.",
+            "ptExample": "Todos notaram sua sustentabilidade"
+          }
+        ]
+      },
+      {
+        "word": "tenaciousness",
+        "phonetics": "/təˈneɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "persistent determination",
+        "ptDefinition": "determinação persistente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenaciousness.",
+            "ptExample": "Todos notaram sua tenacidade"
+          }
+        ]
+      },
+      {
+        "word": "tendentiousness",
+        "phonetics": "/ˌtɛnˈdɛnʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an intentional and controversial bias",
+        "ptDefinition": "um preconceito intencional e controverso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tendentiousness.",
+            "ptExample": "Todos notaram sua tendenciosidade"
+          }
+        ]
+      },
+      {
+        "word": "tenderness",
+        "phonetics": "/ˈten.dɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a tendency to express warm and affectionate feeling",
+        "ptDefinition": "uma tendência a expressar sentimentos calorosos e afetuosos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenderness.",
+            "ptExample": "Todos notaram sua ternura"
+          }
+        ]
+      },
+      {
+        "word": "tenseness",
+        "phonetics": "/ˈtɛnsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical condition of being stretched or strained",
+        "ptDefinition": "a condição física de estar esticado ou tenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenseness.",
+            "ptExample": "Todos notaram sua tensão"
+          }
+        ]
+      },
+      {
+        "word": "tentativeness",
+        "phonetics": "/ˈtɛntətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tentative",
+        "ptDefinition": "o estado ou qualidade de ser provisório",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tentativeness.",
+            "ptExample": "Todos notaram sua hesitação"
+          }
+        ]
+      },
+      {
+        "word": "tenuousness",
+        "phonetics": "/ˈtɛnjəwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tenuous",
+        "ptDefinition": "o estado ou qualidade de ser tênue",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenuousness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "tepidness",
+        "phonetics": "/ˈtɛpɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a warmness resembling the temperature of the skin",
+        "ptDefinition": "um calor semelhante à temperatura da pele",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tepidness.",
+            "ptExample": "Todos notaram sua tibieza"
+          }
+        ]
+      },
+      {
+        "word": "terminableness",
+        "phonetics": "/ˈtərmənəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being terminable",
+        "ptDefinition": "o estado ou qualidade de ser rescindível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her terminableness.",
+            "ptExample": "Todos notaram sua terminabilidade"
+          }
+        ]
+      },
+      {
+        "word": "terribleness",
+        "phonetics": "/ˈter.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quality of extreme unpleasantness",
+        "ptDefinition": "uma qualidade de extremo desagrado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her terribleness.",
+            "ptExample": "Todos notaram sua terribilidade"
+          }
+        ]
+      },
+      {
+        "word": "terseness",
+        "phonetics": "/ˈtərsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a neatly short and concise expressive style",
+        "ptDefinition": "um estilo expressivo bem curto e conciso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her terseness.",
+            "ptExample": "Todos notaram sua concisão"
+          }
+        ]
+      },
+      {
+        "word": "testiness",
+        "phonetics": "/ˈtɛstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling easily irritated",
+        "ptDefinition": "sentindo-se facilmente irritado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her testiness.",
+            "ptExample": "Todos notaram sua irritabilidade"
+          }
+        ]
+      },
+      {
+        "word": "tetchiness",
+        "phonetics": "/tˈɛtʃiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling easily irritated",
+        "ptDefinition": "sentindo-se facilmente irritado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tetchiness.",
+            "ptExample": "Todos notaram sua irritação"
+          }
+        ]
+      },
+      {
+        "word": "thankfulness",
+        "phonetics": "/ˈθæŋkfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "warm friendly feelings of gratitude",
+        "ptDefinition": "sentimentos calorosos e amigáveis de gratidão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thankfulness.",
+            "ptExample": "Todos notaram sua gratidão"
+          }
+        ]
+      },
+      {
+        "word": "thanklessness",
+        "phonetics": "/ˈθæŋkləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being thankless",
+        "ptDefinition": "o estado ou qualidade de ser ingrato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thanklessness.",
+            "ptExample": "Todos notaram sua ingratidão"
+          }
+        ]
+      },
+      {
+        "word": "thievishness",
+        "phonetics": "/θˈiːvɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having a disposition to steal",
+        "ptDefinition": "tendo disposição para roubar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thievishness.",
+            "ptExample": "Todos notaram sua ladroagem"
+          }
+        ]
+      },
+      {
+        "word": "thingness",
+        "phonetics": "/ˈθɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being thing",
+        "ptDefinition": "o estado ou qualidade de ser coisa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thingness.",
+            "ptExample": "Todos notaram sua coisa"
+          }
+        ]
+      },
+      {
+        "word": "thinkableness",
+        "phonetics": "/θˈɪŋkʌnblʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being thinkable",
+        "ptDefinition": "o estado ou qualidade de ser pensável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thinkableness.",
+            "ptExample": "Todos notaram sua pensabilidade"
+          }
+        ]
+      },
+      {
+        "word": "thinkingness",
+        "phonetics": "/ˈθɪŋ.kɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being thinking",
+        "ptDefinition": "o estado ou qualidade de estar pensando",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thinkingness.",
+            "ptExample": "Todos notaram seu pensamento"
+          }
+        ]
+      },
+      {
+        "word": "thinness",
+        "phonetics": "/ˈθɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "relatively small dimension through an object as opposed to its length or width",
+        "ptDefinition": "dimensão relativamente pequena através de um objeto em oposição ao seu comprimento ou largura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thinness.",
+            "ptExample": "Todos notaram sua magreza"
+          }
+        ]
+      },
+      {
+        "word": "thirstiness",
+        "phonetics": "/ˈθɜːr.stinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a deficiency of moisture (especially when resulting from a permanent absence of rainfall)",
+        "ptDefinition": "uma deficiência de umidade (especialmente quando resultante de uma ausência permanente de chuva)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thirstiness.",
+            "ptExample": "Todos notaram sua sede"
+          }
+        ]
+      },
+      {
+        "word": "thorniness",
+        "phonetics": "/ˈθɔrninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being covered with prickly thorns or spines",
+        "ptDefinition": "qualidade de estar coberto de espinhos ou espinhos espinhosos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thorniness.",
+            "ptExample": "Todos notaram sua espinhosa"
+          }
+        ]
+      },
+      {
+        "word": "thoroughness",
+        "phonetics": "/ˈθɜːr.oʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "conscientiousness in performing all aspects of a task",
+        "ptDefinition": "consciência na execução de todos os aspectos de uma tarefa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thoroughness.",
+            "ptExample": "Todos notaram sua meticulosidade"
+          }
+        ]
+      },
+      {
+        "word": "thoughtfulness",
+        "phonetics": "/ˈθɔːtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a calm, lengthy, intent consideration",
+        "ptDefinition": "uma consideração calma, longa e atenta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thoughtfulness.",
+            "ptExample": "Todos notaram sua consideração"
+          }
+        ]
+      },
+      {
+        "word": "thoughtlessness",
+        "phonetics": "/ˈθɔtləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of failing to be considerate of others",
+        "ptDefinition": "qualidade de não ter consideração pelos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thoughtlessness.",
+            "ptExample": "Todos notaram sua imprudência"
+          }
+        ]
+      },
+      {
+        "word": "threadbareness",
+        "phonetics": "/θˈrɛdˌbɛrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being threadbare",
+        "ptDefinition": "o estado ou qualidade de estar desgastado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her threadbareness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "threadiness",
+        "phonetics": "/θrˈɛdʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being thready",
+        "ptDefinition": "o estado ou qualidade de ser em fio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her threadiness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "thriftiness",
+        "phonetics": "/θˈrɪftinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "frugality in the expenditure of money or resources",
+        "ptDefinition": "frugalidade no gasto de dinheiro ou recursos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thriftiness.",
+            "ptExample": "Todos notaram sua economia"
+          }
+        ]
+      },
+      {
+        "word": "thriftlessness",
+        "phonetics": "/θrˈɪftslˌɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of wasting resources",
+        "ptDefinition": "a característica de desperdiçar recursos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thriftlessness.",
+            "ptExample": "Todos notaram sua frugalidade"
+          }
+        ]
+      },
+      {
+        "word": "throatiness",
+        "phonetics": "/θˈroʊtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being throaty",
+        "ptDefinition": "o estado ou qualidade de ser gutural",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her throatiness.",
+            "ptExample": "Todos notaram sua garganta"
+          }
+        ]
+      },
+      {
+        "word": "ticklishness",
+        "phonetics": "/ˈtɪkəlɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ticklish",
+        "ptDefinition": "o estado ou qualidade de ser delicado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ticklishness.",
+            "ptExample": "Todos notaram suas cócegas"
+          }
+        ]
+      },
+      {
+        "word": "tidiness",
+        "phonetics": "/ˈtaɪ.dinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the habit of being tidy",
+        "ptDefinition": "o hábito de ser arrumado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tidiness.",
+            "ptExample": "Todos notaram sua arrumação"
+          }
+        ]
+      },
+      {
+        "word": "tigerishness",
+        "phonetics": "/tˈaɪɡʌʃrˌɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tigerish",
+        "ptDefinition": "o estado ou qualidade de ser tigre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tigerishness.",
+            "ptExample": "Todos notaram seu caráter de tigre"
+          }
+        ]
+      },
+      {
+        "word": "tightfistedness",
+        "phonetics": "/ˈtaɪtˈfɪstɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme stinginess",
+        "ptDefinition": "extrema mesquinhez",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tightfistedness.",
+            "ptExample": "Todos notaram sua rigidez"
+          }
+        ]
+      },
+      {
+        "word": "tightness",
+        "phonetics": "/ˈtaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state occasioned by scarcity of money and a shortage of credit",
+        "ptDefinition": "um estado ocasionado pela escassez de dinheiro e pela escassez de crédito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tightness.",
+            "ptExample": "Todos notaram seu aperto"
+          }
+        ]
+      },
+      {
+        "word": "timelessness",
+        "phonetics": "/ˈtaɪmləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of eternal existence believed in some religions to characterize the afterlife",
+        "ptDefinition": "um estado de existência eterna que algumas religiões acreditam caracterizar a vida após a morte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her timelessness.",
+            "ptExample": "Todos notaram sua atemporalidade"
+          }
+        ]
+      },
+      {
+        "word": "timeliness",
+        "phonetics": "/ˈtaɪm.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being at the right time",
+        "ptDefinition": "estar na hora certa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her timeliness.",
+            "ptExample": "Todos notaram sua pontualidade"
+          }
+        ]
+      },
+      {
+        "word": "timidness",
+        "phonetics": "/ˈtɪmɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fear of the unknown or unfamiliar or fear of making decisions",
+        "ptDefinition": "medo do desconhecido ou desconhecido ou medo de tomar decisões",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her timidness.",
+            "ptExample": "Todos notaram sua timidez"
+          }
+        ]
+      },
+      {
+        "word": "timorousness",
+        "phonetics": "/ˈtɪmərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fear of the unknown or unfamiliar or fear of making decisions",
+        "ptDefinition": "medo do desconhecido ou desconhecido ou medo de tomar decisões",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her timorousness.",
+            "ptExample": "Todos notaram seu timidez"
+          }
+        ]
+      },
+      {
+        "word": "tininess",
+        "phonetics": "/ˈtaɪ.ninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being very small in size",
+        "ptDefinition": "a propriedade de ser muito pequeno em tamanho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tininess.",
+            "ptExample": "Todos notaram sua pequenez"
+          }
+        ]
+      },
+      {
+        "word": "tinniness",
+        "phonetics": "/ˈtɪninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tinny",
+        "ptDefinition": "o estado ou qualidade de ser minúsculo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tinniness.",
+            "ptExample": "Todos notaram sua pequenez"
+          }
+        ]
+      },
+      {
+        "word": "tipsiness",
+        "phonetics": "/ˈtɪpsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a temporary state resulting from excessive consumption of alcohol",
+        "ptDefinition": "um estado temporário resultante do consumo excessivo de álcool",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tipsiness.",
+            "ptExample": "Todos notaram sua embriaguez"
+          }
+        ]
+      },
+      {
+        "word": "tiredness",
+        "phonetics": "/ˈtaɪərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "temporary loss of strength and energy resulting from hard physical or mental work",
+        "ptDefinition": "perda temporária de força e energia resultante de trabalho físico ou mental árduo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tiredness.",
+            "ptExample": "Todos notaram seu cansaço"
+          }
+        ]
+      },
+      {
+        "word": "tirelessness",
+        "phonetics": "/ˈtaɪərləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tireless determination",
+        "ptDefinition": "determinação incansável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tirelessness.",
+            "ptExample": "Todos notaram sua incansabilidade"
+          }
+        ]
+      },
+      {
+        "word": "tiresomeness",
+        "phonetics": "/ˈtaɪərsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "dullness owing to length or slowness",
+        "ptDefinition": "embotamento devido ao comprimento ou lentidão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tiresomeness.",
+            "ptExample": "Todos notaram seu cansaço"
+          }
+        ]
+      },
+      {
+        "word": "titaness",
+        "phonetics": "/ˈtaɪ.tə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a female titan or very powerful woman",
+        "ptDefinition": "titânide",
+        "examples": [
+          {
+            "enExample": "The titaness in the myth held up the sky.",
+            "ptExample": "A titânide do mito sustentava o céu."
+          }
+        ]
+      },
+      {
+        "word": "togetherness",
+        "phonetics": "/təˈɡeð.ɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "affectionate closeness",
+        "ptDefinition": "proximidade afetuosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her togetherness.",
+            "ptExample": "Todos notaram sua união"
+          }
+        ]
+      },
+      {
+        "word": "toilsomeness",
+        "phonetics": "/tˈɔɪlsʌmʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of requiring extended effort",
+        "ptDefinition": "a qualidade de exigir esforço prolongado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her toilsomeness.",
+            "ptExample": "Todos notaram sua fadiga"
+          }
+        ]
+      },
+      {
+        "word": "tomboyishness",
+        "phonetics": "/tʌmbˈaɪʌnsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "masculinity in women (especially in girls and young women)",
+        "ptDefinition": "masculinidade nas mulheres (especialmente em meninas e mulheres jovens)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tomboyishness.",
+            "ptExample": "Todos notaram sua atitude moleca"
+          }
+        ]
+      },
+      {
+        "word": "tonelessness",
+        "phonetics": "/tˈoʊnlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being toneless",
+        "ptDefinition": "o estado ou qualidade de ser sem tom",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tonelessness.",
+            "ptExample": "Todos notaram sua falta de tom"
+          }
+        ]
+      },
+      {
+        "word": "toothsomeness",
+        "phonetics": "/tˈuːθsʌmˌiːnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme appetizingness",
+        "ptDefinition": "apetitoso extremo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her toothsomeness.",
+            "ptExample": "Todos notaram sua dentição"
+          }
+        ]
+      },
+      {
+        "word": "toplessness",
+        "phonetics": "/ˈtɑpləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being topless",
+        "ptDefinition": "o estado ou qualidade de estar em topless",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her toplessness.",
+            "ptExample": "Todos notaram seu topless"
+          }
+        ]
+      },
+      {
+        "word": "toploftiness",
+        "phonetics": "/tˈɑplʌtfʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being toplofty",
+        "ptDefinition": "o estado ou qualidade de ser elevado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her toploftiness.",
+            "ptExample": "Todos notaram sua superioridade"
+          }
+        ]
+      },
+      {
+        "word": "torridness",
+        "phonetics": "/ˈtɔrədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being torrid",
+        "ptDefinition": "estado ou qualidade de ser tórrido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her torridness.",
+            "ptExample": "Todos notaram sua torpor"
+          }
+        ]
+      },
+      {
+        "word": "tortuousness",
+        "phonetics": "/ˈtɔrtʃəwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a tortuous and twisted shape or position",
+        "ptDefinition": "uma forma ou posição tortuosa e torcida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tortuousness.",
+            "ptExample": "Todos notaram sua tortuosidade"
+          }
+        ]
+      },
+      {
+        "word": "touchiness",
+        "phonetics": "/ˈtətʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling easily irritated",
+        "ptDefinition": "sentindo-se facilmente irritado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her touchiness.",
+            "ptExample": "Todos notaram sua sensibilidade"
+          }
+        ]
+      },
+      {
+        "word": "toughness",
+        "phonetics": "/ˈtʌfnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "enduring strength and energy",
+        "ptDefinition": "força e energia duradouras",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her toughness.",
+            "ptExample": "Todos notaram sua dureza"
+          }
+        ]
+      },
+      {
+        "word": "towardliness",
+        "phonetics": "/tˈaʊɝdʌlnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being towardly",
+        "ptDefinition": "o estado ou qualidade de ser em direção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her towardliness.",
+            "ptExample": "Todos notaram sua atitude"
+          }
+        ]
+      },
+      {
+        "word": "tractableness",
+        "phonetics": "/ˈtræktəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being easily persuaded",
+        "ptDefinition": "a característica de ser facilmente persuadido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tractableness.",
+            "ptExample": "Todos notaram sua tratabilidade"
+          }
+        ]
+      },
+      {
+        "word": "tranquilness",
+        "phonetics": "/ˈtræŋkwɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tranquil",
+        "ptDefinition": "o estado ou qualidade de estar tranquilo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tranquilness.",
+            "ptExample": "Todos notaram sua tranquilidade"
+          }
+        ]
+      },
+      {
+        "word": "transitiveness",
+        "phonetics": "/trænsˈɪtɪvnʌst/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the grammatical relation created by a transitive verb",
+        "ptDefinition": "a relação gramatical criada por um verbo transitivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her transitiveness.",
+            "ptExample": "Todos notaram sua transitividade"
+          }
+        ]
+      },
+      {
+        "word": "transitoriness",
+        "phonetics": "/ˈtrænzəˌtɔrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an impermanence that suggests the inevitability of ending or dying",
+        "ptDefinition": "uma impermanência que sugere a inevitabilidade de terminar ou morrer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her transitoriness.",
+            "ptExample": "Todos notaram sua transitoriedade"
+          }
+        ]
+      },
+      {
+        "word": "transparentness",
+        "phonetics": "/trænsˈper.əntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being clear and transparent",
+        "ptDefinition": "qualidade do que é claro e transparente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her transparentness.",
+            "ptExample": "Todos notaram sua transparência"
+          }
+        ]
+      },
+      {
+        "word": "trashiness",
+        "phonetics": "/ˈtræʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being cheaply imitative of something better",
+        "ptDefinition": "a qualidade de ser uma imitação barata de algo melhor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trashiness.",
+            "ptExample": "Todos notaram sua inutilidade"
+          }
+        ]
+      },
+      {
+        "word": "treacherousness",
+        "phonetics": "/ˈtrɛtʃərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being treacherous",
+        "ptDefinition": "o estado ou qualidade de ser traiçoeiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her treacherousness.",
+            "ptExample": "Todos notaram sua traição"
+          }
+        ]
+      },
+      {
+        "word": "tremendousness",
+        "phonetics": "/trəˈmen.dəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tremendous",
+        "ptDefinition": "o estado ou qualidade de ser tremendo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tremendousness.",
+            "ptExample": "Todos notaram sua tremendaza"
+          }
+        ]
+      },
+      {
+        "word": "tremulousness",
+        "phonetics": "/ˈtrɛmjələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tremulous",
+        "ptDefinition": "o estado ou qualidade de estar trêmulo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tremulousness.",
+            "ptExample": "Todos notaram seu tremor"
+          }
+        ]
+      },
+      {
+        "word": "trendiness",
+        "phonetics": "/ˈtrɛndinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being trendy",
+        "ptDefinition": "o estado ou qualidade de estar na moda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trendiness.",
+            "ptExample": "Todos notaram sua tendência"
+          }
+        ]
+      },
+      {
+        "word": "trickiness",
+        "phonetics": "/ˈtrɪkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being a slippery rascal",
+        "ptDefinition": "qualidade de ser um patife escorregadio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trickiness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "trickishness",
+        "phonetics": "/trˈɪkɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being trickish",
+        "ptDefinition": "o estado ou qualidade de ser complicado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trickishness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "tricksiness",
+        "phonetics": "/trˈɪksiːnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tricksy",
+        "ptDefinition": "o estado ou qualidade de ser complicado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tricksiness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "trigness",
+        "phonetics": "/ˈtrɪgnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being trig",
+        "ptDefinition": "o estado ou qualidade de ser trigonométrico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trigness.",
+            "ptExample": "Todos notaram sua trigness"
+          }
+        ]
+      },
+      {
+        "word": "trimness",
+        "phonetics": "/ˈtrɪmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of arrangement or appearance",
+        "ptDefinition": "um estado de arranjo ou aparência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trimness.",
+            "ptExample": "Todos notaram sua elegância"
+          }
+        ]
+      },
+      {
+        "word": "tristfulness",
+        "phonetics": "/ˈtrɪst.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tristful",
+        "ptDefinition": "o estado ou qualidade de ser triste",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tristfulness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "triteness",
+        "phonetics": "/ˈtraɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unoriginality as a result of being dull and hackneyed",
+        "ptDefinition": "falta de originalidade como resultado de ser chato e banal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her triteness.",
+            "ptExample": "Todos notaram sua banalidade"
+          }
+        ]
+      },
+      {
+        "word": "troublesomeness",
+        "phonetics": "/ˈtrəbəlsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a difficulty that causes anxiety",
+        "ptDefinition": "uma dificuldade que causa ansiedade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her troublesomeness.",
+            "ptExample": "Todos notaram sua dificuldade"
+          }
+        ]
+      },
+      {
+        "word": "troublousness",
+        "phonetics": "/trˈʌbʌlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being troublous",
+        "ptDefinition": "o estado ou qualidade de ser problemático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her troublousness.",
+            "ptExample": "Todos notaram sua preocupação"
+          }
+        ]
+      },
+      {
+        "word": "trueheartedness",
+        "phonetics": "/trˈʊtrhˌɑtɪndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being truehearted",
+        "ptDefinition": "o estado ou qualidade de ser sincero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trueheartedness.",
+            "ptExample": "Todos notaram sua sinceridade"
+          }
+        ]
+      },
+      {
+        "word": "trueness",
+        "phonetics": "/ˈtruːnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "conformity to reality or actuality",
+        "ptDefinition": "conformidade com a realidade ou atualidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trueness.",
+            "ptExample": "Todos notaram sua veracidade"
+          }
+        ]
+      },
+      {
+        "word": "trustfulness",
+        "phonetics": "/ˈtrəstfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of believing in the honesty and reliability of others",
+        "ptDefinition": "a característica de acreditar na honestidade e confiabilidade dos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trustfulness.",
+            "ptExample": "Todos notaram sua confiança"
+          }
+        ]
+      },
+      {
+        "word": "trustiness",
+        "phonetics": "/ˈtrəstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of deserving trust and confidence",
+        "ptDefinition": "a característica de merecer confiança e segurança",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trustiness.",
+            "ptExample": "Todos notaram sua confiança"
+          }
+        ]
+      },
+      {
+        "word": "trustingness",
+        "phonetics": "/ˈtrəstɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of believing in the honesty and reliability of others",
+        "ptDefinition": "a característica de acreditar na honestidade e confiabilidade dos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trustingness.",
+            "ptExample": "Todos notaram sua confiança"
+          }
+        ]
+      },
+      {
+        "word": "trustworthiness",
+        "phonetics": "/ˈtrʌstˌwɜː.ðinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of deserving trust and confidence",
+        "ptDefinition": "a característica de merecer confiança e confiança",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trustworthiness.",
+            "ptExample": "Todos notaram sua confiabilidade"
+          }
+        ]
+      },
+      {
+        "word": "tumultuousness",
+        "phonetics": "/ˌtuˈməˌltʃuəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of commotion and noise and confusion",
+        "ptDefinition": "um estado de comoção, barulho e confusão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tumultuousness.",
+            "ptExample": "Todos notaram sua tumultuosidade"
+          }
+        ]
+      },
+      {
+        "word": "tunableness",
+        "phonetics": "/ˈtunəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tunable",
+        "ptDefinition": "o estado ou qualidade de ser sintonizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tunableness.",
+            "ptExample": "Todos notaram sua sintonia"
+          }
+        ]
+      },
+      {
+        "word": "tunefulness",
+        "phonetics": "/ˈtunfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having a melody",
+        "ptDefinition": "a propriedade de ter uma melodia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tunefulness.",
+            "ptExample": "Todos notaram sua melodia"
+          }
+        ]
+      },
+      {
+        "word": "turbidness",
+        "phonetics": "/tˈɝbɪdnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "muddiness created by stirring up sediment or having foreign particles suspended",
+        "ptDefinition": "lama criada pela agitação de sedimentos ou pela suspensão de partículas estranhas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her turbidness.",
+            "ptExample": "Todos notaram sua turvação"
+          }
+        ]
+      },
+      {
+        "word": "turgidness",
+        "phonetics": "/ˈtərdʒɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pompously embellished language",
+        "ptDefinition": "linguagem pomposamente embelezada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her turgidness.",
+            "ptExample": "Todos notaram sua turgidez"
+          }
+        ]
+      },
+      {
+        "word": "tweediness",
+        "phonetics": "/tˈwidinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "looseness or roughness in texture (as of cloth)",
+        "ptDefinition": "frouxidão ou rugosidade na textura (como de tecido)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tweediness.",
+            "ptExample": "Todos notaram sua tweediness"
+          }
+        ]
+      },
+      {
+        "word": "typicalness",
+        "phonetics": "/ˈtɪp.ɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being typical",
+        "ptDefinition": "o estado ou qualidade de ser típico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her typicalness.",
+            "ptExample": "Todos notaram sua tipicidade"
+          }
+        ]
+      },
+      {
+        "word": "tyrannicalness",
+        "phonetics": "/tərˈænɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tyrannical",
+        "ptDefinition": "o estado ou qualidade de ser tirânico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tyrannicalness.",
+            "ptExample": "Todos notaram sua tirania"
+          }
+        ]
+      },
+      {
+        "word": "taciturnity",
+        "phonetics": "/ˈtæsɪˌtərnəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being uncommunicative; not volunteering anything more than necessary",
+        "ptDefinition": "a característica de ser pouco comunicativo; não oferecer nada além do necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her taciturnity.",
+            "ptExample": "Todos notaram sua taciturnidade."
+          }
+        ]
+      },
+      {
+        "word": "tactility",
+        "phonetics": "/tˈæktʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the faculty of perceiving (via the skin) pressure or heat or pain",
+        "ptDefinition": "a faculdade de perceber (através da pele) pressão, calor ou dor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tactility.",
+            "ptExample": "Todos notaram sua tato."
+          }
+        ]
+      },
+      {
+        "word": "tangibility",
+        "phonetics": "/ˈtændʒəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being perceivable by touch",
+        "ptDefinition": "a qualidade de ser perceptível pelo toque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tangibility.",
+            "ptExample": "Todos notaram sua tangibilidade."
+          }
+        ]
+      },
+      {
+        "word": "technicality",
+        "phonetics": "/ˌtɛknɪˈkælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a detail that is considered insignificant",
+        "ptDefinition": "um detalhe considerado insignificante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her technicality.",
+            "ptExample": "Todos notaram seu tecnicismo."
+          }
+        ]
+      },
+      {
+        "word": "temerity",
+        "phonetics": "/tɪˈmɛr.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fearless daring",
+        "ptDefinition": "ousadia destemida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her temerity.",
+            "ptExample": "Todos notaram sua ousadia."
+          }
+        ]
+      },
+      {
+        "word": "temporality",
+        "phonetics": "/ˈtɛmpərələti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the worldly possessions of a church",
+        "ptDefinition": "as posses mundanas de uma igreja",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the temporality.",
+            "ptExample": "Todos falaram sobre a temporalidade."
+          }
+        ]
+      },
+      {
+        "word": "tenability",
+        "phonetics": "/ˈtɛnəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being plausible or acceptable to a reasonable person",
+        "ptDefinition": "a qualidade de ser plausível ou aceitável para uma pessoa razoável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenability.",
+            "ptExample": "Todos notaram sua sustentabilidade."
+          }
+        ]
+      },
+      {
+        "word": "tenacity",
+        "phonetics": "/təˈnæs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "persistent determination",
+        "ptDefinition": "determinação persistente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenacity.",
+            "ptExample": "Todos notaram sua tenacidade."
+          }
+        ]
+      },
+      {
+        "word": "tensility",
+        "phonetics": "/tˌɛnsˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tensil",
+        "ptDefinition": "o estado ou qualidade de ser tenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tensility.",
+            "ptExample": "Todos notaram sua tensão."
+          }
+        ]
+      },
+      {
+        "word": "tensity",
+        "phonetics": "/ˈtɛnsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the physical condition of being stretched or strained",
+        "ptDefinition": "a condição física de estar esticado ou tenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tensity.",
+            "ptExample": "Todos notaram sua tensão."
+          }
+        ]
+      },
+      {
+        "word": "tenuity",
+        "phonetics": "/təˈnjuːɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "relatively small dimension through an object as opposed to its length or width",
+        "ptDefinition": "dimensão relativamente pequena através de um objeto em oposição ao seu comprimento ou largura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tenuity.",
+            "ptExample": "Todos notaram sua tenuidade."
+          }
+        ]
+      },
+      {
+        "word": "tepidity",
+        "phonetics": "/təˈpɪd.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a warmness resembling the temperature of the skin",
+        "ptDefinition": "um calor semelhante à temperatura da pele",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tepidity.",
+            "ptExample": "Todos notaram sua tibieza."
+          }
+        ]
+      },
+      {
+        "word": "teratogenicity",
+        "phonetics": "/tˌɛrʌtʌdʒˈɪnɪkˌeɪtɝ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being teratogenic",
+        "ptDefinition": "o estado ou qualidade de ser teratogênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her teratogenicity.",
+            "ptExample": "Todos notaram sua teratogenicidade."
+          }
+        ]
+      },
+      {
+        "word": "territoriality",
+        "phonetics": "/tɛrɪtɔːrɪˈalɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the behavior of a male animal that defines and defends its territory",
+        "ptDefinition": "o comportamento de um animal macho que define e defende seu território",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her territoriality.",
+            "ptExample": "Todos notaram sua territorialidade."
+          }
+        ]
+      },
+      {
+        "word": "testability",
+        "phonetics": "/tˌɛstʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being testable",
+        "ptDefinition": "o estado ou qualidade de ser testável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her testability.",
+            "ptExample": "Todos notaram sua testabilidade."
+          }
+        ]
+      },
+      {
+        "word": "theatricality",
+        "phonetics": "/θiˈæt.rɪ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an artificial and mannered quality",
+        "ptDefinition": "uma qualidade artificial e educada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her theatricality.",
+            "ptExample": "Todos notaram sua teatralidade."
+          }
+        ]
+      },
+      {
+        "word": "theocentricity",
+        "phonetics": "/θˌiːʌsˌɛntrˈɪsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being theocentric",
+        "ptDefinition": "o estado ou qualidade de ser teocêntrico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her theocentricity.",
+            "ptExample": "Todos notaram sua teocentricidade."
+          }
+        ]
+      },
+      {
+        "word": "thermolability",
+        "phonetics": "/θˌɝmʌlˈæbʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being thermolabil",
+        "ptDefinition": "o estado ou qualidade de ser termolábil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thermolability.",
+            "ptExample": "Todos notaram sua termolabilidade."
+          }
+        ]
+      },
+      {
+        "word": "thermostability",
+        "phonetics": "/θˌɝmoʊstˈæbɪtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being thermostable",
+        "ptDefinition": "o estado ou qualidade de ser termoestável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her thermostability.",
+            "ptExample": "Todos notaram sua termoestabilidade."
+          }
+        ]
+      },
+      {
+        "word": "timidity",
+        "phonetics": "/tɪˈmɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fear of the unknown or unfamiliar or fear of making decisions",
+        "ptDefinition": "medo do desconhecido ou desconhecido ou medo de tomar decisões",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her timidity.",
+            "ptExample": "Todos notaram sua timidez."
+          }
+        ]
+      },
+      {
+        "word": "tolerability",
+        "phonetics": "/ˈtɑlərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tolerable",
+        "ptDefinition": "o estado ou qualidade de ser tolerável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tolerability.",
+            "ptExample": "Todos notaram sua tolerabilidade."
+          }
+        ]
+      },
+      {
+        "word": "tonality",
+        "phonetics": "/təʊnˈæl.ɪ.tiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "any of 24 major or minor diatonic scales that provide the tonal framework for a piece of music",
+        "ptDefinition": "qualquer uma das 24 escalas diatônicas maiores ou menores que fornecem a estrutura tonal para uma peça musical",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tonality.",
+            "ptExample": "Todos notaram sua tonalidade."
+          }
+        ]
+      },
+      {
+        "word": "tonicity",
+        "phonetics": "/təˈnɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the elastic tension of living muscles, arteries, etc. that facilitate response to stimuli",
+        "ptDefinition": "a tensão elástica dos músculos vivos, artérias, etc. que facilitam a resposta aos estímulos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tonicity.",
+            "ptExample": "Todos notaram sua tonicidade."
+          }
+        ]
+      },
+      {
+        "word": "topicality",
+        "phonetics": "/ˈtɑpɪkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the attribute of being of interest at the present time",
+        "ptDefinition": "o atributo de ser de interesse no momento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her topicality.",
+            "ptExample": "Todos notaram sua atualidade."
+          }
+        ]
+      },
+      {
+        "word": "torosity",
+        "phonetics": "/tɝˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being toros",
+        "ptDefinition": "o estado ou qualidade de ser toros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her torosity.",
+            "ptExample": "Todos notaram sua torosidade."
+          }
+        ]
+      },
+      {
+        "word": "torpidity",
+        "phonetics": "/ˈtɔrpədəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of motor and mental inactivity with a partial suspension of sensibility",
+        "ptDefinition": "um estado de inatividade motora e mental com suspensão parcial da sensibilidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her torpidity.",
+            "ptExample": "Todos notaram sua torpidez."
+          }
+        ]
+      },
+      {
+        "word": "torridity",
+        "phonetics": "/ˈtɔrədəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme heat",
+        "ptDefinition": "calor extremo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her torridity.",
+            "ptExample": "Todos notaram sua torridez."
+          }
+        ]
+      },
+      {
+        "word": "tortuosity",
+        "phonetics": "/ˈtɔrtʃəwəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a tortuous and twisted shape or position",
+        "ptDefinition": "uma forma ou posição tortuosa e torcida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tortuosity.",
+            "ptExample": "Todos notaram sua tortuosidade."
+          }
+        ]
+      },
+      {
+        "word": "totality",
+        "phonetics": "/toʊˈtælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being total and complete",
+        "ptDefinition": "o estado de ser total e completo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her totality.",
+            "ptExample": "Todos notaram sua totalidade."
+          }
+        ]
+      },
+      {
+        "word": "toxicity",
+        "phonetics": "/tɒkˈsɪs.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the degree to which something is poisonous",
+        "ptDefinition": "o grau em que algo é venenoso",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the toxicity.",
+            "ptExample": "Todo mundo falou sobre a toxicidade."
+          }
+        ]
+      },
+      {
+        "word": "toxigenicity",
+        "phonetics": "/tˌɑksɪdʒʌnsˈɪtɪk/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being toxigenic",
+        "ptDefinition": "o estado ou qualidade de ser toxigênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her toxigenicity.",
+            "ptExample": "Todos notaram sua toxigenicidade."
+          }
+        ]
+      },
+      {
+        "word": "traceability",
+        "phonetics": "/ˌtreɪsəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being traceable",
+        "ptDefinition": "o estado ou qualidade de ser rastreável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her traceability.",
+            "ptExample": "Todos notaram sua rastreabilidade."
+          }
+        ]
+      },
+      {
+        "word": "tractability",
+        "phonetics": "/ˈtræktəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being easily persuaded",
+        "ptDefinition": "a característica de ser facilmente persuadido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tractability.",
+            "ptExample": "Todos notaram sua tratabilidade."
+          }
+        ]
+      },
+      {
+        "word": "trafficability",
+        "phonetics": "/trˌæfɪkʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being trafficable",
+        "ptDefinition": "o estado ou qualidade de ser trafegável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trafficability.",
+            "ptExample": "Todos notaram sua trafegabilidade."
+          }
+        ]
+      },
+      {
+        "word": "trainability",
+        "phonetics": "/ˈtreɪnəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being trainable",
+        "ptDefinition": "o estado ou qualidade de ser treinável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trainability.",
+            "ptExample": "Todos notaram sua treinabilidade."
+          }
+        ]
+      },
+      {
+        "word": "tranquility",
+        "phonetics": "/træŋˈkwɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition free from stress or emotion",
+        "ptDefinition": "uma disposição livre de estresse ou emoção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tranquility.",
+            "ptExample": "Todos notaram sua tranquilidade."
+          }
+        ]
+      },
+      {
+        "word": "tranquillity",
+        "phonetics": "/træŋˈkwɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an untroubled state; free from disturbances",
+        "ptDefinition": "um estado imperturbável; livre de perturbações",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tranquillity.",
+            "ptExample": "Todos notaram sua tranquilidade."
+          }
+        ]
+      },
+      {
+        "word": "transferability",
+        "phonetics": "/ˌtrænsfərəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being transferable or exchangeable",
+        "ptDefinition": "qualidade do que é transferível ou trocável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her transferability.",
+            "ptExample": "Todos notaram sua transferibilidade."
+          }
+        ]
+      },
+      {
+        "word": "transitivity",
+        "phonetics": "/ˌtrænzɪˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(logic and mathematics) a relation between three elements such that if it holds between the first and second and it also holds between the second and third it must necessarily hold between the first and third",
+        "ptDefinition": "(lógica e matemática) uma relação entre três elementos tal que, se for válida entre o primeiro e o segundo e também for válida entre o segundo e o terceiro, deve necessariamente ser válida entre o primeiro e o terceiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her transitivity.",
+            "ptExample": "Todos notaram sua transitividade."
+          }
+        ]
+      },
+      {
+        "word": "translatability",
+        "phonetics": "/trænzˌleɪtəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being translatable",
+        "ptDefinition": "o estado ou qualidade de ser traduzível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her translatability.",
+            "ptExample": "Todos notaram sua traduzibilidade."
+          }
+        ]
+      },
+      {
+        "word": "transmissivity",
+        "phonetics": "/trænzmˈæstɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being transmissiv",
+        "ptDefinition": "o estado ou qualidade de ser transmissível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her transmissivity.",
+            "ptExample": "Todos notaram sua transmissividade."
+          }
+        ]
+      },
+      {
+        "word": "transsexuality",
+        "phonetics": "/trænˈsɛkʃjuələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being transsexual",
+        "ptDefinition": "o estado ou qualidade de ser transexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her transsexuality.",
+            "ptExample": "Todos notaram sua transexualidade."
+          }
+        ]
+      },
+      {
+        "word": "treatability",
+        "phonetics": "/ˈtritəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being treatable",
+        "ptDefinition": "o estado ou qualidade de ser tratável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her treatability.",
+            "ptExample": "Todos notaram sua tratabilidade."
+          }
+        ]
+      },
+      {
+        "word": "triangularity",
+        "phonetics": "/traɪˈæŋgjələrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being shaped like a triangle",
+        "ptDefinition": "a propriedade de ter a forma de um triângulo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her triangularity.",
+            "ptExample": "Todos notaram sua triangularidade."
+          }
+        ]
+      },
+      {
+        "word": "triaxiality",
+        "phonetics": "/traɪˈæksʌtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being triaxial",
+        "ptDefinition": "o estado ou qualidade de ser triaxial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her triaxiality.",
+            "ptExample": "Todos notaram sua triaxialidade."
+          }
+        ]
+      },
+      {
+        "word": "trinity",
+        "phonetics": "/ˈtrɪnɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the cardinal number that is the sum of one and one and one",
+        "ptDefinition": "o número cardinal que é a soma de um e um e um",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the trinity.",
+            "ptExample": "Todos falaram sobre a trindade."
+          }
+        ]
+      },
+      {
+        "word": "triplicity",
+        "phonetics": "/trɪˈplɪsɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "(astrology) one of four groups of the zodiac where each group consists of three signs separated from each other by 120 degrees",
+        "ptDefinition": "(astrologia) um dos quatro grupos do zodíaco onde cada grupo consiste em três signos separados entre si por 120 graus",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the triplicity.",
+            "ptExample": "Todos falaram sobre a triplicidade."
+          }
+        ]
+      },
+      {
+        "word": "triunity",
+        "phonetics": "/traɪˈjuːnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being triun",
+        "ptDefinition": "o estado ou qualidade de ser triuno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her triunity.",
+            "ptExample": "Todos notaram sua triunidade."
+          }
+        ]
+      },
+      {
+        "word": "triviality",
+        "phonetics": "/ˌtrɪviˈæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being unimportant and petty or frivolous",
+        "ptDefinition": "a qualidade de ser sem importância e mesquinho ou frívolo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her triviality.",
+            "ptExample": "Todos notaram sua trivialidade."
+          }
+        ]
+      },
+      {
+        "word": "trustability",
+        "phonetics": "/trˌʌstʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being trustable",
+        "ptDefinition": "o estado ou qualidade de ser confiável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her trustability.",
+            "ptExample": "Todos notaram sua confiabilidade."
+          }
+        ]
+      },
+      {
+        "word": "tuberosity",
+        "phonetics": "/ˌtjuːbəˈrɒsɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a protuberance on a bone especially for attachment of a muscle or ligament",
+        "ptDefinition": "uma protuberância em um osso especialmente para fixação de um músculo ou ligamento",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the tuberosity.",
+            "ptExample": "Todo mundo falou sobre a tuberosidade."
+          }
+        ]
+      },
+      {
+        "word": "tumidity",
+        "phonetics": "/tuːmˈɪdɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "slight swelling of an organ or part",
+        "ptDefinition": "ligeiro inchaço de um órgão ou parte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tumidity.",
+            "ptExample": "Todos notaram sua barriga."
+          }
+        ]
+      },
+      {
+        "word": "tumorigenicity",
+        "phonetics": "/tˌuːmɝˌɪdʒɪnˈæstiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tumorigenic",
+        "ptDefinition": "o estado ou qualidade de ser tumorigênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tumorigenicity.",
+            "ptExample": "Todos notaram sua tumorigenicidade."
+          }
+        ]
+      },
+      {
+        "word": "tunability",
+        "phonetics": "/ˈtunəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being tunable",
+        "ptDefinition": "o estado ou qualidade de ser sintonizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her tunability.",
+            "ptExample": "Todos notaram sua afinação."
+          }
+        ]
+      },
+      {
+        "word": "turbidity",
+        "phonetics": "/tərˈbɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "muddiness created by stirring up sediment or having foreign particles suspended",
+        "ptDefinition": "lama criada pela agitação de sedimentos ou pela suspensão de partículas estranhas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her turbidity.",
+            "ptExample": "Todos notaram sua turvação."
+          }
+        ]
+      },
+      {
+        "word": "turgidity",
+        "phonetics": "/ˈtərdʒɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pompously embellished language",
+        "ptDefinition": "linguagem pomposamente embelezada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her turgidity.",
+            "ptExample": "Todos notaram sua turgidez."
+          }
+        ]
+      },
+      {
+        "word": "typicality",
+        "phonetics": "/ˈtɪp.ɪ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being that is typical",
+        "ptDefinition": "o estado de ser que é típico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her typicality.",
+            "ptExample": "Todos notaram sua tipicidade."
+          }
+        ]
       }
     ]
   },

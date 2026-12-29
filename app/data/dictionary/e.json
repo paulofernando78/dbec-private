@@ -6895,6 +6895,2235 @@
             "ptNote": "As bagas de sabugueiro crescem em cachos e geralmente são cozidas antes de serem consumidas."
           }
         ]
+      },
+      {
+        "word": "earful",
+        "phonetics": "/ˈɪr.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a long angry reprimand; intimate gossip",
+        "ptDefinition": "bronca; fofoca",
+        "examples": [
+          {
+            "enExample": "He got an earful from his boss for being late.",
+            "ptExample": "Ele levou uma bronca do chefe por se atrasar."
+          }
+        ]
+      },
+      {
+        "word": "easeful",
+        "phonetics": "/ˈiːz.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of ease; comfortable",
+        "ptDefinition": "tranquilo; confortável",
+        "examples": [
+          {
+            "enExample": "They enjoyed an easeful walk through the park.",
+            "ptExample": "Eles desfrutaram de uma caminhada tranquila pelo parque."
+          }
+        ]
+      },
+      {
+        "word": "effortful",
+        "phonetics": "/ˈɛfərtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "requiring or showing effort",
+        "ptDefinition": "esforçado; laborioso",
+        "examples": [
+          {
+            "enExample": "Lifting the heavy box was effortful for the child.",
+            "ptExample": "Levantar a caixa pesada foi trabalhoso para a criança."
+          }
+        ]
+      },
+      {
+        "word": "eventful",
+        "phonetics": "/ɪˈvɛntfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of memorable events",
+        "ptDefinition": "movimentado; cheio de acontecimentos",
+        "examples": [
+          {
+            "enExample": "It was an eventful day for the whole family.",
+            "ptExample": "Foi um dia cheio de acontecimentos para toda a família."
+          }
+        ]
+      },
+      {
+        "word": "eyeful",
+        "phonetics": "/ˈaɪfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a full look; a remarkable or attractive sight",
+        "ptDefinition": "boa olhada; visão marcante",
+        "examples": [
+          {
+            "enExample": "She got an eyeful of the colorful parade.",
+            "ptExample": "Ela deu uma boa olhada no desfile colorido."
+          }
+        ]
+      },
+      {
+        "word": "eagerness",
+        "phonetics": "/ˈiː.ɡɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a positive feeling of wanting to push ahead with something",
+        "ptDefinition": "um sentimento positivo de querer avançar com algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eagerness.",
+            "ptExample": "Todos notaram sua ansiedade"
+          }
+        ]
+      },
+      {
+        "word": "earliness",
+        "phonetics": "/ˈɝː.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "quality of coming early or earlier in time",
+        "ptDefinition": "qualidade de chegar cedo ou mais cedo no tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her earliness.",
+            "ptExample": "Todos notaram sua precocidade"
+          }
+        ]
+      },
+      {
+        "word": "earnestness",
+        "phonetics": "/ˈərnɪstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an earnest and sincere feeling",
+        "ptDefinition": "um sentimento sério e sincero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her earnestness.",
+            "ptExample": "Todos notaram sua seriedade"
+          }
+        ]
+      },
+      {
+        "word": "earthiness",
+        "phonetics": "/ˈərθinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being earthy",
+        "ptDefinition": "o estado ou qualidade de ser terreno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her earthiness.",
+            "ptExample": "Todos notaram sua natureza terrena"
+          }
+        ]
+      },
+      {
+        "word": "earthliness",
+        "phonetics": "/ˈɜːrθlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being earthly",
+        "ptDefinition": "o estado ou qualidade de ser terreno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her earthliness.",
+            "ptExample": "Todos notaram sua mundanidade"
+          }
+        ]
+      },
+      {
+        "word": "earwitness",
+        "phonetics": "/ˈɪrˌwɪt.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who hears an event and can describe it",
+        "ptDefinition": "testemunha auditiva",
+        "examples": [
+          {
+            "enExample": "The earwitness described the loud argument.",
+            "ptExample": "A testemunha auditiva descreveu a discussão em voz alta."
+          }
+        ]
+      },
+      {
+        "word": "easiness",
+        "phonetics": "/ˈiː.zinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of refreshing tranquility and an absence of tension or worry",
+        "ptDefinition": "uma sensação de tranquilidade refrescante e ausência de tensão ou preocupação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her easiness.",
+            "ptExample": "Todos notaram sua facilidade"
+          }
+        ]
+      },
+      {
+        "word": "easygoingness",
+        "phonetics": "/ˈiziˈgoʊɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being without worry or concern",
+        "ptDefinition": "estar sem preocupação ou preocupação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her easygoingness.",
+            "ptExample": "Todos notaram sua descontração"
+          }
+        ]
+      },
+      {
+        "word": "edginess",
+        "phonetics": "/ˈɛdʒinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feelings of anxiety that make you tense and irritable",
+        "ptDefinition": "sentimentos de ansiedade que deixam você tenso e irritado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her edginess.",
+            "ptExample": "Todos notaram seu nervosismo"
+          }
+        ]
+      },
+      {
+        "word": "edibleness",
+        "phonetics": "/ˈɛdəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being fit to eat",
+        "ptDefinition": "a propriedade de estar apto para comer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her edibleness.",
+            "ptExample": "Todos notaram sua comestibilidade"
+          }
+        ]
+      },
+      {
+        "word": "educatedness",
+        "phonetics": "/ˈedʒ.ə.keɪ.t̬ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being educated",
+        "ptDefinition": "o estado ou qualidade de ser educado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her educatedness.",
+            "ptExample": "Todos notaram sua educação"
+          }
+        ]
+      },
+      {
+        "word": "eeriness",
+        "phonetics": "/ˈɪriːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strangeness by virtue of being mysterious and inspiring fear",
+        "ptDefinition": "estranheza em virtude de ser misterioso e inspirar medo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eeriness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "effectualness",
+        "phonetics": "/ɪfˈɛkʃʌnlʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "power to be effective; the quality of being able to bring about an effect",
+        "ptDefinition": "poder para ser eficaz; a qualidade de ser capaz de provocar um efeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her effectualness.",
+            "ptExample": "Todos notaram sua eficácia"
+          }
+        ]
+      },
+      {
+        "word": "effeteness",
+        "phonetics": "/ɛˈfitnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being effete",
+        "ptDefinition": "o estado ou qualidade de ser estéril",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her effeteness.",
+            "ptExample": "Todos notaram sua efetividade"
+          }
+        ]
+      },
+      {
+        "word": "efficaciousness",
+        "phonetics": "/ˌɛfəˈkeɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "capacity or power to produce a desired effect",
+        "ptDefinition": "capacidade ou poder para produzir um efeito desejado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her efficaciousness.",
+            "ptExample": "Todos notaram sua eficácia"
+          }
+        ]
+      },
+      {
+        "word": "effortfulness",
+        "phonetics": "/ˈɛfərtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of requiring deliberate effort",
+        "ptDefinition": "a qualidade de exigir esforço deliberado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her effortfulness.",
+            "ptExample": "Todos notaram seu esforço"
+          }
+        ]
+      },
+      {
+        "word": "effortlessness",
+        "phonetics": "/ˈɛfərtləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of requiring little effort",
+        "ptDefinition": "qualidade de exigir pouco esforço",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her effortlessness.",
+            "ptExample": "Todos notaram sua facilidade"
+          }
+        ]
+      },
+      {
+        "word": "effusiveness",
+        "phonetics": "/ˈɛfjusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a friendly open trait of a talkative person",
+        "ptDefinition": "um traço amigável e aberto de uma pessoa falante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her effusiveness.",
+            "ptExample": "Todos notaram sua efusividade"
+          }
+        ]
+      },
+      {
+        "word": "eggheadedness",
+        "phonetics": "/ˈɛɡhˌɛdˌiːndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being eggheaded",
+        "ptDefinition": "o estado ou qualidade de ser teimoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eggheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "egregiousness",
+        "phonetics": "/ɪˈgridʒəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being egregious",
+        "ptDefinition": "o estado ou qualidade de ser flagrante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her egregiousness.",
+            "ptExample": "Todos notaram sua flagranteidade"
+          }
+        ]
+      },
+      {
+        "word": "elaborateness",
+        "phonetics": "/ɪˈlæb.ɚ.eɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "marked by elaborately complex detail",
+        "ptDefinition": "marcado por detalhes elaboradamente complexos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her elaborateness.",
+            "ptExample": "Todos notaram sua elaboração"
+          }
+        ]
+      },
+      {
+        "word": "elatedness",
+        "phonetics": "/ɪˈleɪtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being elated",
+        "ptDefinition": "o estado ou qualidade de estar exultante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her elatedness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "elderliness",
+        "phonetics": "/ˈel.dɚ.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being elderly",
+        "ptDefinition": "o estado ou qualidade de ser idoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her elderliness.",
+            "ptExample": "Todos notaram sua velhice"
+          }
+        ]
+      },
+      {
+        "word": "electiveness",
+        "phonetics": "/ɪˈlɛktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being elective",
+        "ptDefinition": "o estado ou qualidade de ser eletivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her electiveness.",
+            "ptExample": "Todos notaram sua eletividade"
+          }
+        ]
+      },
+      {
+        "word": "elementariness",
+        "phonetics": "/ˌel.əˈmen.t̬ɚ.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being elementary",
+        "ptDefinition": "o estado ou qualidade de ser elementar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her elementariness.",
+            "ptExample": "Todos notaram sua elementaridade"
+          }
+        ]
+      },
+      {
+        "word": "elusiveness",
+        "phonetics": "/ɪˈlusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being difficult to grasp or pin down",
+        "ptDefinition": "a qualidade de ser difícil de compreender ou definir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her elusiveness.",
+            "ptExample": "Todos notaram sua evasão"
+          }
+        ]
+      },
+      {
+        "word": "emotionlessness",
+        "phonetics": "/ɪmˈoʊʃʌnlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "apathy demonstrated by an absence of emotional reactions",
+        "ptDefinition": "apatia demonstrada por ausência de reações emocionais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her emotionlessness.",
+            "ptExample": "Todos notaram sua falta de emoção"
+          }
+        ]
+      },
+      {
+        "word": "emptiness",
+        "phonetics": "/ˈemp.tinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of containing nothing",
+        "ptDefinition": "o estado de não conter nada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her emptiness.",
+            "ptExample": "Todos notaram seu vazio"
+          }
+        ]
+      },
+      {
+        "word": "emulousness",
+        "phonetics": "/ˈɛmjʌlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being emulous",
+        "ptDefinition": "o estado ou qualidade de ser emuloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her emulousness.",
+            "ptExample": "Todos notaram sua emulidade"
+          }
+        ]
+      },
+      {
+        "word": "endlessness",
+        "phonetics": "/ˈend.ləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being (or seeming to be) without end",
+        "ptDefinition": "a propriedade de ser (ou parecer ser) sem fim",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her endlessness.",
+            "ptExample": "Todos notaram sua infinidade"
+          }
+        ]
+      },
+      {
+        "word": "enduringness",
+        "phonetics": "/ɪnˈdʊrɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "permanence by virtue of the power to resist stress or force",
+        "ptDefinition": "permanência em virtude do poder de resistir ao estresse ou à força",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enduringness.",
+            "ptExample": "Todos notaram sua resistência"
+          }
+        ]
+      },
+      {
+        "word": "enjoyableness",
+        "phonetics": "/ɪnˈdʒɔɪ.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pleasantness resulting from something that can be enjoyed",
+        "ptDefinition": "agradabilidade resultante de algo que pode ser apreciado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enjoyableness.",
+            "ptExample": "Todos notaram sua diversão"
+          }
+        ]
+      },
+      {
+        "word": "enormousness",
+        "phonetics": "/ɪˈnɔːr.məsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unusual largeness in size or extent or number",
+        "ptDefinition": "grandeza incomum em tamanho, extensão ou número",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enormousness.",
+            "ptExample": "Todos notaram sua enormeza"
+          }
+        ]
+      },
+      {
+        "word": "entireness",
+        "phonetics": "/ɪnˈtaɪrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being total and complete",
+        "ptDefinition": "o estado de ser total e completo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her entireness.",
+            "ptExample": "Todos notaram sua integridade"
+          }
+        ]
+      },
+      {
+        "word": "enviableness",
+        "phonetics": "/ˈɛnviəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being enviable",
+        "ptDefinition": "o estado ou qualidade de ser invejável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enviableness.",
+            "ptExample": "Todos notaram sua invejabilidade"
+          }
+        ]
+      },
+      {
+        "word": "enviousness",
+        "phonetics": "/ˈɛnviəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of grudging admiration and desire to have something that is possessed by another",
+        "ptDefinition": "um sentimento de admiração relutante e desejo de ter algo que é possuído por outra pessoa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enviousness.",
+            "ptExample": "Todos notaram sua inveja"
+          }
+        ]
+      },
+      {
+        "word": "equableness",
+        "phonetics": "/ˈɛkwəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being equable",
+        "ptDefinition": "o estado ou qualidade de ser igual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equableness.",
+            "ptExample": "Todos notaram sua igualdade"
+          }
+        ]
+      },
+      {
+        "word": "equitableness",
+        "phonetics": "/ˈɛkwɪtəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being equitable",
+        "ptDefinition": "o estado ou qualidade de ser equitativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equitableness.",
+            "ptExample": "Todos notaram sua equidade"
+          }
+        ]
+      },
+      {
+        "word": "equivocalness",
+        "phonetics": "/ɪkˈwɪvəkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unclearness by virtue of having more than one meaning",
+        "ptDefinition": "falta de clareza em virtude de ter mais de um significado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equivocalness.",
+            "ptExample": "Todos notaram sua equivocidade"
+          }
+        ]
+      },
+      {
+        "word": "erectness",
+        "phonetics": "/ɪˈrektnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being upright in posture",
+        "ptDefinition": "a propriedade de estar ereto na postura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her erectness.",
+            "ptExample": "Todos notaram sua ereção"
+          }
+        ]
+      },
+      {
+        "word": "erosiveness",
+        "phonetics": "/ɪˈroʊsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being erosive",
+        "ptDefinition": "o estado ou qualidade de ser erosivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her erosiveness.",
+            "ptExample": "Todos notaram sua erosividade"
+          }
+        ]
+      },
+      {
+        "word": "erroneousness",
+        "phonetics": "/ɛˈroʊniəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inadvertent incorrectness",
+        "ptDefinition": "incorreção inadvertida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her erroneousness.",
+            "ptExample": "Todos notaram seu erro"
+          }
+        ]
+      },
+      {
+        "word": "essentialness",
+        "phonetics": "/ɪˈsen.ʃəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "basic importance",
+        "ptDefinition": "importância básica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her essentialness.",
+            "ptExample": "Todos notaram sua essencialidade"
+          }
+        ]
+      },
+      {
+        "word": "estimableness",
+        "phonetics": "/ˈɛstəməbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being estimable",
+        "ptDefinition": "o estado ou qualidade de ser estimável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her estimableness.",
+            "ptExample": "Todos notaram sua estimabilidade"
+          }
+        ]
+      },
+      {
+        "word": "eternalness",
+        "phonetics": "/ɪˈtɝː.nəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being eternal",
+        "ptDefinition": "o estado ou qualidade de ser eterno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eternalness.",
+            "ptExample": "Todos notaram sua eternidade"
+          }
+        ]
+      },
+      {
+        "word": "etherealness",
+        "phonetics": "/ɪˈθɪriəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ethereal",
+        "ptDefinition": "o estado ou qualidade de ser etéreo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her etherealness.",
+            "ptExample": "Todos notaram sua eteridade"
+          }
+        ]
+      },
+      {
+        "word": "ethicalness",
+        "phonetics": "/ˈeθ.ɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ethical",
+        "ptDefinition": "o estado ou qualidade de ser ético",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ethicalness.",
+            "ptExample": "Todos notaram sua ética"
+          }
+        ]
+      },
+      {
+        "word": "euphoniousness",
+        "phonetics": "/jˌuːfʌnˈiːʒʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being euphonious",
+        "ptDefinition": "o estado ou qualidade de ser eufônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her euphoniousness.",
+            "ptExample": "Todos notaram sua eufonia"
+          }
+        ]
+      },
+      {
+        "word": "evasiveness",
+        "phonetics": "/ɪˈveɪzɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intentionally vague or ambiguous",
+        "ptDefinition": "intencionalmente vago ou ambíguo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her evasiveness.",
+            "ptExample": "Todos notaram sua evasão"
+          }
+        ]
+      },
+      {
+        "word": "evenhandedness",
+        "phonetics": "/ˈivənˈhændɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being evenhanded",
+        "ptDefinition": "o estado ou qualidade de ser imparcial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her evenhandedness.",
+            "ptExample": "Todos notaram sua imparcialidade"
+          }
+        ]
+      },
+      {
+        "word": "evenness",
+        "phonetics": "/ˈiː.vənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the parity of even numbers (divisible by two)",
+        "ptDefinition": "a paridade dos números pares (divisível por dois)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her evenness.",
+            "ptExample": "Todos notaram sua uniformidade"
+          }
+        ]
+      },
+      {
+        "word": "eventfulness",
+        "phonetics": "/ɪˈvɛntfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being eventful",
+        "ptDefinition": "o estado ou qualidade de ser agitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eventfulness.",
+            "ptExample": "Todos notaram sua agitação"
+          }
+        ]
+      },
+      {
+        "word": "everlastingness",
+        "phonetics": "/ˌɛvərˈlæstɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of lasting forever",
+        "ptDefinition": "a propriedade de durar para sempre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her everlastingness.",
+            "ptExample": "Todos notaram sua eternidade"
+          }
+        ]
+      },
+      {
+        "word": "everydayness",
+        "phonetics": "/ˈev.ri.deɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "ordinariness as a consequence of being frequent and commonplace",
+        "ptDefinition": "normalidade como consequência de ser frequente e comum",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her everydayness.",
+            "ptExample": "Todos notaram sua cotidianidade"
+          }
+        ]
+      },
+      {
+        "word": "evilness",
+        "phonetics": "/ˈiː.vəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being morally wrong in principle or practice",
+        "ptDefinition": "a qualidade de ser moralmente errado em princípio ou prática",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her evilness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "evocativeness",
+        "phonetics": "/ɪˈvɑkətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being evocative",
+        "ptDefinition": "o estado ou qualidade de ser evocativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her evocativeness.",
+            "ptExample": "Todos notaram sua evocatividade"
+          }
+        ]
+      },
+      {
+        "word": "exactingness",
+        "phonetics": "/ɪgˈzæktɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exacting",
+        "ptDefinition": "o estado ou qualidade de ser exigente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exactingness.",
+            "ptExample": "Todos notaram sua exatidão"
+          }
+        ]
+      },
+      {
+        "word": "exactness",
+        "phonetics": "/ɪɡˈzæktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being exact",
+        "ptDefinition": "qualidade do que é exato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exactness.",
+            "ptExample": "Todos notaram sua exatidão"
+          }
+        ]
+      },
+      {
+        "word": "exaggeratedness",
+        "phonetics": "/ɪɡˈzædʒ.ə.reɪ.t̬ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exaggerated",
+        "ptDefinition": "o estado ou qualidade de ser exagerado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exaggeratedness.",
+            "ptExample": "Todos notaram seu exagero"
+          }
+        ]
+      },
+      {
+        "word": "exceptionalness",
+        "phonetics": "/ɪkˈsep.ʃən.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exceptional",
+        "ptDefinition": "o estado ou qualidade de ser excepcional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exceptionalness.",
+            "ptExample": "Todos notaram sua excepcionalidade"
+          }
+        ]
+      },
+      {
+        "word": "excessiveness",
+        "phonetics": "/ɪkˈses.ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "immoderation as a consequence of going beyond sufficient or permitted limits",
+        "ptDefinition": "imoderada como consequência de ir além dos limites suficientes ou permitidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her excessiveness.",
+            "ptExample": "Todos notaram seu excesso"
+          }
+        ]
+      },
+      {
+        "word": "excitableness",
+        "phonetics": "/ɪkˈsaɪtəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being easily excited",
+        "ptDefinition": "ficar facilmente excitado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her excitableness.",
+            "ptExample": "Todos notaram sua excitabilidade"
+          }
+        ]
+      },
+      {
+        "word": "exclusiveness",
+        "phonetics": "/ɪkˈskluː.sɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tendency to associate with only a select group",
+        "ptDefinition": "tendência de se associar apenas a um grupo seleto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exclusiveness.",
+            "ptExample": "Todos notaram sua exclusividade"
+          }
+        ]
+      },
+      {
+        "word": "excursiveness",
+        "phonetics": "/ɪkskˈɝsʌvʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being excursive",
+        "ptDefinition": "o estado ou qualidade de ser excursivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her excursiveness.",
+            "ptExample": "Todos notaram sua excursividade"
+          }
+        ]
+      },
+      {
+        "word": "excusableness",
+        "phonetics": "/ɪkˈskjuzəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being excusable",
+        "ptDefinition": "o estado ou qualidade de ser desculpável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her excusableness.",
+            "ptExample": "Todos notaram sua desculpa"
+          }
+        ]
+      },
+      {
+        "word": "execrableness",
+        "phonetics": "/ˌɛgˈzɛkrəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being execrable",
+        "ptDefinition": "o estado ou qualidade de ser execrável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her execrableness.",
+            "ptExample": "Todos notaram sua execrabilidade"
+          }
+        ]
+      },
+      {
+        "word": "exemplariness",
+        "phonetics": "/ɪgˈzɛmplərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exemplary",
+        "ptDefinition": "o estado ou qualidade de ser exemplar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exemplariness.",
+            "ptExample": "Todos notaram sua exemplaridade"
+          }
+        ]
+      },
+      {
+        "word": "exhaustiveness",
+        "phonetics": "/ɪgˈzɔstɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exhaustive",
+        "ptDefinition": "o estado ou qualidade de ser exaustivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exhaustiveness.",
+            "ptExample": "Todos notaram sua exaustividade"
+          }
+        ]
+      },
+      {
+        "word": "exhaustlessness",
+        "phonetics": "/ɪɡzˈɔstlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exhaustless",
+        "ptDefinition": "o estado ou qualidade de ser inesgotável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exhaustlessness.",
+            "ptExample": "Todos notaram sua exaustão"
+          }
+        ]
+      },
+      {
+        "word": "exiguousness",
+        "phonetics": "/ˌɛksɪɡjˈuːzʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exiguous",
+        "ptDefinition": "o estado ou qualidade de ser exíguo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exiguousness.",
+            "ptExample": "Todos notaram sua exiguidade"
+          }
+        ]
+      },
+      {
+        "word": "exoticness",
+        "phonetics": "/ɪɡˈzɑː.t̬ɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being exotic",
+        "ptDefinition": "qualidade do que é exótico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exoticness.",
+            "ptExample": "Todos notaram seu exotismo"
+          }
+        ]
+      },
+      {
+        "word": "expansiveness",
+        "phonetics": "/ɪkˈspænsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quality characterized by magnificence of scale or the tendency to expand",
+        "ptDefinition": "uma qualidade caracterizada pela magnificência da escala ou pela tendência de expansão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expansiveness.",
+            "ptExample": "Todos notaram sua expansividade"
+          }
+        ]
+      },
+      {
+        "word": "expectedness",
+        "phonetics": "/ɪkˈspek.t̬ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being that is commonly observed",
+        "ptDefinition": "o estado de ser que é comumente observado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expectedness.",
+            "ptExample": "Todos notaram sua expectativa"
+          }
+        ]
+      },
+      {
+        "word": "expeditiousness",
+        "phonetics": "/ˌɛkspəˈdɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being prompt and efficient",
+        "ptDefinition": "a propriedade de ser rápido e eficiente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expeditiousness.",
+            "ptExample": "Todos notaram sua rapidez"
+          }
+        ]
+      },
+      {
+        "word": "expensiveness",
+        "phonetics": "/ɪkˈspen.sɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being high-priced",
+        "ptDefinition": "a qualidade do que é caro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expensiveness.",
+            "ptExample": "Todos notaram seu custo"
+          }
+        ]
+      },
+      {
+        "word": "expertness",
+        "phonetics": "/ˈek.spɝːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "skillfulness by virtue of possessing special knowledge",
+        "ptDefinition": "habilidade em virtude de possuir conhecimento especial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expertness.",
+            "ptExample": "Todos notaram sua habilidade"
+          }
+        ]
+      },
+      {
+        "word": "explicitness",
+        "phonetics": "/ɪkˈsplɪs.ɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "clarity as a consequence of being explicit",
+        "ptDefinition": "clareza como consequência de ser explícito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her explicitness.",
+            "ptExample": "Todos notaram sua explicitação"
+          }
+        ]
+      },
+      {
+        "word": "explosiveness",
+        "phonetics": "/ɪkˈsploʊ.sɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being explosive",
+        "ptDefinition": "o estado ou qualidade de ser explosivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her explosiveness.",
+            "ptExample": "Todos notaram sua explosividade"
+          }
+        ]
+      },
+      {
+        "word": "expressiveness",
+        "phonetics": "/ɪkˈsprɛsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being expressive",
+        "ptDefinition": "qualidade do que é expressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expressiveness.",
+            "ptExample": "Todos notaram sua expressividade"
+          }
+        ]
+      },
+      {
+        "word": "exquisiteness",
+        "phonetics": "/ˈɛkskwəzətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme beauty of a delicate sort",
+        "ptDefinition": "beleza extrema de um tipo delicado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exquisiteness.",
+            "ptExample": "Todos notaram seu requinte"
+          }
+        ]
+      },
+      {
+        "word": "extendedness",
+        "phonetics": "/ɪkˈstɛndɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being extended",
+        "ptDefinition": "o estado ou qualidade de ser estendido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extendedness.",
+            "ptExample": "Todos notaram sua extensão"
+          }
+        ]
+      },
+      {
+        "word": "extensiveness",
+        "phonetics": "/ɪkˈsten.sɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "large or extensive in breadth or importance or comprehensiveness",
+        "ptDefinition": "grande ou extenso em amplitude, importância ou abrangência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extensiveness.",
+            "ptExample": "Todos notaram sua extensão"
+          }
+        ]
+      },
+      {
+        "word": "extraneousness",
+        "phonetics": "/ɛkˈstreɪniəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unrelatedness by virtue of falling outside the matter at hand",
+        "ptDefinition": "falta de relacionamento em virtude de ficar fora do assunto em questão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extraneousness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "extremeness",
+        "phonetics": "/ɪkˈstriːmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being extreme",
+        "ptDefinition": "qualidade do que é extremo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extremeness.",
+            "ptExample": "Todos notaram seu extremo"
+          }
+        ]
+      },
+      {
+        "word": "eyedness",
+        "phonetics": "/ˈaɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of favoring one eye over the other (as in taking aim)",
+        "ptDefinition": "a propriedade de favorecer um olho em detrimento do outro (como na mira)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eyedness.",
+            "ptExample": "Todos notaram sua visão"
+          }
+        ]
+      },
+      {
+        "word": "eyewitness",
+        "phonetics": "/ˈaɪˌwɪt.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a person who saw an event happen",
+        "ptDefinition": "testemunha ocular",
+        "examples": [
+          {
+            "enExample": "An eyewitness identified the driver of the car.",
+            "ptExample": "Uma testemunha ocular identificou o motorista do carro."
+          }
+        ]
+      },
+      {
+        "word": "eccentricity",
+        "phonetics": "/ˌɛk.sɛnˈtrɪs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strange and unconventional behavior",
+        "ptDefinition": "comportamento estranho e não convencional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eccentricity.",
+            "ptExample": "Todos notaram sua excentricidade."
+          }
+        ]
+      },
+      {
+        "word": "ecumenicity",
+        "phonetics": "/ɪkjˌuːmʌnˈɪsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ecumenic",
+        "ptDefinition": "o estado ou qualidade de ser ecumênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ecumenicity.",
+            "ptExample": "Todos notaram sua ecumenicidade."
+          }
+        ]
+      },
+      {
+        "word": "edacity",
+        "phonetics": "/ɪˈdæsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive desire to eat",
+        "ptDefinition": "vontade excessiva de comer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her edacity.",
+            "ptExample": "Todos notaram sua edacidade."
+          }
+        ]
+      },
+      {
+        "word": "edibility",
+        "phonetics": "/ˈɛdəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being fit to eat",
+        "ptDefinition": "a propriedade de estar apto para comer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her edibility.",
+            "ptExample": "Todos notaram sua comestibilidade."
+          }
+        ]
+      },
+      {
+        "word": "educability",
+        "phonetics": "/ˌɛdʒʌkʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being educable",
+        "ptDefinition": "o estado ou qualidade de ser educável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her educability.",
+            "ptExample": "Todos notaram sua educabilidade."
+          }
+        ]
+      },
+      {
+        "word": "effectivity",
+        "phonetics": "/əˈfek.tɪv.ə.t̬i/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "power to be effective; the quality of being able to bring about an effect",
+        "ptDefinition": "poder para ser eficaz; a qualidade de ser capaz de provocar um efeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her effectivity.",
+            "ptExample": "Todos notaram sua efetividade."
+          }
+        ]
+      },
+      {
+        "word": "effectuality",
+        "phonetics": "/ɪfˌɛktʃuːˈeɪljɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "power to be effective; the quality of being able to bring about an effect",
+        "ptDefinition": "poder para ser eficaz; a qualidade de ser capaz de provocar um efeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her effectuality.",
+            "ptExample": "Todos notaram sua eficácia."
+          }
+        ]
+      },
+      {
+        "word": "efficacity",
+        "phonetics": "/ˌɛfʌkˈæʃʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "effectiveness; efficacy",
+        "ptDefinition": "eficácia",
+        "examples": [
+          {
+            "enExample": "The efficacity of the new medicine surprised the doctors.",
+            "ptExample": "A eficácia do novo remédio surpreendeu os médicos."
+          }
+        ]
+      },
+      {
+        "word": "egocentricity",
+        "phonetics": "/ˌigoʊˈsɛntrɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being egocentric",
+        "ptDefinition": "o estado ou qualidade de ser egocêntrico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her egocentricity.",
+            "ptExample": "Todos notaram seu egocentrismo."
+          }
+        ]
+      },
+      {
+        "word": "elasticity",
+        "phonetics": "/ɪ.læsˈtɪs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the tendency of a body to return to its original shape after it has been stretched or compressed",
+        "ptDefinition": "a tendência de um corpo retornar à sua forma original depois de ter sido esticado ou comprimido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her elasticity.",
+            "ptExample": "Todos notaram sua elasticidade."
+          }
+        ]
+      },
+      {
+        "word": "electability",
+        "phonetics": "/ɪˌlɛktəˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being electable",
+        "ptDefinition": "o estado ou qualidade de ser elegível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her electability.",
+            "ptExample": "Todos notaram sua elegibilidade."
+          }
+        ]
+      },
+      {
+        "word": "eligibility",
+        "phonetics": "/ˌɛl.ɪ.dʒəˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of being eligible",
+        "ptDefinition": "a qualidade ou estado de ser elegível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eligibility.",
+            "ptExample": "Todos notaram sua elegibilidade."
+          }
+        ]
+      },
+      {
+        "word": "ellipticity",
+        "phonetics": "/ɪlˌɪpɪtsˈɪptiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by a round shape that is flattened at the poles",
+        "ptDefinition": "a propriedade possuída por uma forma redonda que é achatada nos pólos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ellipticity.",
+            "ptExample": "Todos notaram sua elipticidade."
+          }
+        ]
+      },
+      {
+        "word": "emissivity",
+        "phonetics": "/ˌɛmɪsˈɪsʌtiːv/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being emissiv",
+        "ptDefinition": "o estado ou qualidade de ser emissivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her emissivity.",
+            "ptExample": "Todos notaram sua emissividade."
+          }
+        ]
+      },
+      {
+        "word": "emotionality",
+        "phonetics": "/ɪˈmoʊ.ʃən.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "emotional nature or quality",
+        "ptDefinition": "natureza ou qualidade emocional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her emotionality.",
+            "ptExample": "Todos notaram sua emotividade."
+          }
+        ]
+      },
+      {
+        "word": "emotivity",
+        "phonetics": "/ɪmˌɑpɪtˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being emotiv",
+        "ptDefinition": "o estado ou qualidade de ser emotivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her emotivity.",
+            "ptExample": "Todos notaram sua emotividade."
+          }
+        ]
+      },
+      {
+        "word": "employability",
+        "phonetics": "/ɪmˌplɔɪəˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being employable",
+        "ptDefinition": "o estado ou qualidade de ser empregável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her employability.",
+            "ptExample": "Todos notaram sua empregabilidade."
+          }
+        ]
+      },
+      {
+        "word": "endemicity",
+        "phonetics": "/ɛnˈdɛmɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being endemic",
+        "ptDefinition": "o estado ou qualidade de ser endêmico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her endemicity.",
+            "ptExample": "Todos notaram sua endemicidade."
+          }
+        ]
+      },
+      {
+        "word": "enforceability",
+        "phonetics": "/ɛnˌfɔrsəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being enforceable",
+        "ptDefinition": "o estado ou qualidade de ser executável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enforceability.",
+            "ptExample": "Todos notaram sua aplicabilidade."
+          }
+        ]
+      },
+      {
+        "word": "enmity",
+        "phonetics": "/ˈɛn.mɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of deep-seated ill-will",
+        "ptDefinition": "um estado de má vontade profunda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enmity.",
+            "ptExample": "Todos notaram sua inimizade."
+          }
+        ]
+      },
+      {
+        "word": "enormity",
+        "phonetics": "/ɪˈnɔːmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being outrageous",
+        "ptDefinition": "qualidade do que é ultrajante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enormity.",
+            "ptExample": "Todos notaram sua enormidade."
+          }
+        ]
+      },
+      {
+        "word": "enumerability",
+        "phonetics": "/ɪnˌuːmɝʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being enumerable",
+        "ptDefinition": "o estado ou qualidade de ser enumerável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her enumerability.",
+            "ptExample": "Todos notaram sua enumerabilidade."
+          }
+        ]
+      },
+      {
+        "word": "ephemerality",
+        "phonetics": "/ɪˈfɛmərələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of lasting for a very short time",
+        "ptDefinition": "a propriedade de durar muito pouco tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ephemerality.",
+            "ptExample": "Todos notaram sua efemeridade."
+          }
+        ]
+      },
+      {
+        "word": "epidemicity",
+        "phonetics": "/ˌep.əˈdem.ɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being epidemic",
+        "ptDefinition": "o estado ou qualidade de ser epidêmico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her epidemicity.",
+            "ptExample": "Todos notaram sua epidemia."
+          }
+        ]
+      },
+      {
+        "word": "equability",
+        "phonetics": "/ˈɛkwəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being equable",
+        "ptDefinition": "o estado ou qualidade de ser igual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equability.",
+            "ptExample": "Todos notaram sua igualdade."
+          }
+        ]
+      },
+      {
+        "word": "equanimity",
+        "phonetics": "/ˌɛkwəˈnɪmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "steadiness of mind under stress",
+        "ptDefinition": "estabilidade de espírito sob estresse",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equanimity.",
+            "ptExample": "Todos notaram sua equanimidade."
+          }
+        ]
+      },
+      {
+        "word": "equinity",
+        "phonetics": "/ɪkwˈɪnʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being equin",
+        "ptDefinition": "o estado ou qualidade de ser equitativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equinity.",
+            "ptExample": "Todos notaram sua equidade."
+          }
+        ]
+      },
+      {
+        "word": "equitability",
+        "phonetics": "/ˌɛkwɪtəˈbɪlɪtɪ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being equitable",
+        "ptDefinition": "o estado ou qualidade de ser equitativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equitability.",
+            "ptExample": "Todos notaram sua equidade."
+          }
+        ]
+      },
+      {
+        "word": "equity",
+        "phonetics": "/ˈɛk.wɪ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the difference between the market value of a property and the claims held against it",
+        "ptDefinition": "a diferença entre o valor de mercado de uma propriedade e os créditos contra ela",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the equity.",
+            "ptExample": "Todo mundo falou sobre o patrimônio."
+          }
+        ]
+      },
+      {
+        "word": "equivocality",
+        "phonetics": "/ɪkˈwɪvəkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being equivocal",
+        "ptDefinition": "o estado ou qualidade de ser equívoco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her equivocality.",
+            "ptExample": "Todos notaram sua equivocidade."
+          }
+        ]
+      },
+      {
+        "word": "erasability",
+        "phonetics": "/ˈireɪsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being erasable",
+        "ptDefinition": "o estado ou qualidade de ser apagável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her erasability.",
+            "ptExample": "Todos notaram sua capacidade de apagamento."
+          }
+        ]
+      },
+      {
+        "word": "erectility",
+        "phonetics": "/ɪrˌɛktˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being erectil",
+        "ptDefinition": "o estado ou qualidade de ser erétil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her erectility.",
+            "ptExample": "Todos notaram sua eretilidade."
+          }
+        ]
+      },
+      {
+        "word": "ergodicity",
+        "phonetics": "/ɝɡˌɑdʌsˈaɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an attribute of stochastic systems; generally, a system that tends in probability to a limiting form that is independent of the initial conditions",
+        "ptDefinition": "um atributo dos sistemas estocásticos; geralmente, um sistema que tende em probabilidade para uma forma limite que é independente das condições iniciais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ergodicity.",
+            "ptExample": "Todos notaram sua ergodicidade."
+          }
+        ]
+      },
+      {
+        "word": "erodibility",
+        "phonetics": "/ɪˈroʊdəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being erodible",
+        "ptDefinition": "o estado ou qualidade de ser erodível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her erodibility.",
+            "ptExample": "Todos notaram sua erodibilidade."
+          }
+        ]
+      },
+      {
+        "word": "erosivity",
+        "phonetics": "/ɪrˌoʊsˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being erosiv",
+        "ptDefinition": "o estado ou qualidade de ser erosivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her erosivity.",
+            "ptExample": "Todos notaram sua erosividade."
+          }
+        ]
+      },
+      {
+        "word": "essentiality",
+        "phonetics": "/ɪˈsen.ʃələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "basic importance",
+        "ptDefinition": "importância básica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her essentiality.",
+            "ptExample": "Todos notaram sua essencialidade."
+          }
+        ]
+      },
+      {
+        "word": "eternity",
+        "phonetics": "/ɪˈtɜːnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "time without end",
+        "ptDefinition": "tempo sem fim",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her eternity.",
+            "ptExample": "Todos notaram sua eternidade."
+          }
+        ]
+      },
+      {
+        "word": "ethereality",
+        "phonetics": "/iˌθɪə̯.riˈæl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ethereal",
+        "ptDefinition": "o estado ou qualidade de ser etéreo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ethereality.",
+            "ptExample": "Todos notaram sua etereidade."
+          }
+        ]
+      },
+      {
+        "word": "ethicality",
+        "phonetics": "/ˈeθ.ɪ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ethical",
+        "ptDefinition": "o estado ou qualidade de ser ético",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ethicality.",
+            "ptExample": "Todos notaram sua ética."
+          }
+        ]
+      },
+      {
+        "word": "ethnicity",
+        "phonetics": "/ɛθˈnɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an ethnic quality or affiliation resulting from racial or cultural ties",
+        "ptDefinition": "uma qualidade étnica ou afiliação resultante de laços raciais ou culturais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ethnicity.",
+            "ptExample": "Todos notaram sua etnia."
+          }
+        ]
+      },
+      {
+        "word": "ethnocentricity",
+        "phonetics": "/ˌɛθnoʊˈsɛntrɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ethnocentric",
+        "ptDefinition": "o estado ou qualidade de ser etnocêntrico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ethnocentricity.",
+            "ptExample": "Todos notaram seu etnocentrismo."
+          }
+        ]
+      },
+      {
+        "word": "eventuality",
+        "phonetics": "/ɪˌvɛntjuˈælɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a possible event or occurrence or result",
+        "ptDefinition": "um possível evento, ocorrência ou resultado",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the eventuality.",
+            "ptExample": "Todos falaram sobre a eventualidade."
+          }
+        ]
+      },
+      {
+        "word": "exceptionality",
+        "phonetics": "/ɪkˈsep.ʃən.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exceptional",
+        "ptDefinition": "o estado ou qualidade de ser excepcional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exceptionality.",
+            "ptExample": "Todos notaram sua excepcionalidade."
+          }
+        ]
+      },
+      {
+        "word": "exchangeability",
+        "phonetics": "/ɪksˈtʃeɪndʒəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being capable of exchange or interchange",
+        "ptDefinition": "a qualidade de ser capaz de troca ou intercâmbio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exchangeability.",
+            "ptExample": "Todos notaram sua permutabilidade."
+          }
+        ]
+      },
+      {
+        "word": "excitability",
+        "phonetics": "/ɪkˈsaɪtəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive sensitivity of an organ or body part",
+        "ptDefinition": "sensibilidade excessiva de um órgão ou parte do corpo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her excitability.",
+            "ptExample": "Todos notaram sua excitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "excludability",
+        "phonetics": "/ɪkˈskludəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being excludable",
+        "ptDefinition": "o estado ou qualidade de ser excludente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her excludability.",
+            "ptExample": "Todos notaram sua exclusividade."
+          }
+        ]
+      },
+      {
+        "word": "exclusivity",
+        "phonetics": "/ˌɛkskluːˈsɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exclusiv",
+        "ptDefinition": "o estado ou qualidade de ser exclusivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exclusivity.",
+            "ptExample": "Todos notaram sua exclusividade."
+          }
+        ]
+      },
+      {
+        "word": "exemplarity",
+        "phonetics": "/ɪgˈzɛmplɑrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exemplar",
+        "ptDefinition": "o estado ou qualidade de ser exemplar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exemplarity.",
+            "ptExample": "Todos notaram sua exemplaridade."
+          }
+        ]
+      },
+      {
+        "word": "exhaustibility",
+        "phonetics": "/ˌɛksoʊstʌbˈɪtɪsliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exhaustible",
+        "ptDefinition": "o estado ou qualidade de ser esgotável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exhaustibility.",
+            "ptExample": "Todos notaram sua exaustão."
+          }
+        ]
+      },
+      {
+        "word": "exhaustivity",
+        "phonetics": "/ˌɛksoʊstʌvˈɪtstiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exhaustiv",
+        "ptDefinition": "o estado ou qualidade de ser exaustivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exhaustivity.",
+            "ptExample": "Todos notaram sua exaustividade."
+          }
+        ]
+      },
+      {
+        "word": "exiguity",
+        "phonetics": "/ɛɡzɪˈɡjuːɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being meager; -George Eliot",
+        "ptDefinition": "a qualidade de ser escasso; -George Eliot",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exiguity.",
+            "ptExample": "Todos notaram sua exiguidade."
+          }
+        ]
+      },
+      {
+        "word": "exothermicity",
+        "phonetics": "/ˌɛksoʊˈθərmɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exothermic",
+        "ptDefinition": "o estado ou qualidade de ser exotérmico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exothermicity.",
+            "ptExample": "Todos notaram sua exotermicidade."
+          }
+        ]
+      },
+      {
+        "word": "expandability",
+        "phonetics": "/ɪkˈspændəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being expandable",
+        "ptDefinition": "o estado ou qualidade de ser expansível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expandability.",
+            "ptExample": "Todos notaram sua capacidade de expansão."
+          }
+        ]
+      },
+      {
+        "word": "expansibility",
+        "phonetics": "/ˌɛkspˌænsʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being expansible",
+        "ptDefinition": "o estado ou qualidade de ser expansível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expansibility.",
+            "ptExample": "Todos notaram sua expansibilidade."
+          }
+        ]
+      },
+      {
+        "word": "expansivity",
+        "phonetics": "/ɪkspˈænsɪtɪviː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the fractional change in length or area or volume per unit change in temperature at a given constant pressure",
+        "ptDefinition": "a mudança fracionária em comprimento ou área ou volume por unidade de mudança na temperatura a uma determinada pressão constante",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the expansivity.",
+            "ptExample": "Todo mundo falou sobre a expansividade."
+          }
+        ]
+      },
+      {
+        "word": "expendability",
+        "phonetics": "/ɪkˈspɛndəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being expendable",
+        "ptDefinition": "o estado ou qualidade de ser dispensável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expendability.",
+            "ptExample": "Todos notaram sua dispensabilidade."
+          }
+        ]
+      },
+      {
+        "word": "exportability",
+        "phonetics": "/ɛkˈspɔrtəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exportable",
+        "ptDefinition": "o estado ou qualidade de ser exportável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exportability.",
+            "ptExample": "Todos notaram sua exportabilidade."
+          }
+        ]
+      },
+      {
+        "word": "expressivity",
+        "phonetics": "/ˌɛk.sprɛˈsɪ.vɪ.tɪ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being expressiv",
+        "ptDefinition": "o estado ou qualidade de ser expressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her expressivity.",
+            "ptExample": "Todos notaram sua expressividade."
+          }
+        ]
+      },
+      {
+        "word": "extemporaneity",
+        "phonetics": "/ɪkstˌɛrʌmpʌnˈɪtriː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of speaking or acting without preparation",
+        "ptDefinition": "espontaneidade; improvisação",
+        "examples": [
+          {
+            "enExample": "The extemporaneity of his speech kept the audience engaged.",
+            "ptExample": "A espontaneidade do discurso dele manteve o público atento."
+          }
+        ]
+      },
+      {
+        "word": "extendability",
+        "phonetics": "/ˌɛkˈstɛndəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being extendable",
+        "ptDefinition": "o estado ou qualidade de ser extensível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extendability.",
+            "ptExample": "Todos notaram sua extensibilidade."
+          }
+        ]
+      },
+      {
+        "word": "extensibility",
+        "phonetics": "/ɛkˌstɛn.səˈbɪ.lə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being extensible",
+        "ptDefinition": "o estado ou qualidade de ser extensível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extensibility.",
+            "ptExample": "Todos notaram sua extensibilidade."
+          }
+        ]
+      },
+      {
+        "word": "extensionality",
+        "phonetics": "/ˌɛkskʌnsˌeɪnʃʌlˈætiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being extensional",
+        "ptDefinition": "o estado ou qualidade de ser extensional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extensionality.",
+            "ptExample": "Todos notaram sua extensionalidade."
+          }
+        ]
+      },
+      {
+        "word": "extensity",
+        "phonetics": "/ɪkstˈɛnsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being extensive; extent",
+        "ptDefinition": "extensividade; extensão",
+        "examples": [
+          {
+            "enExample": "The extensity of the plain made the journey seem endless.",
+            "ptExample": "A extensão da planície fez a viagem parecer interminável."
+          }
+        ]
+      },
+      {
+        "word": "exteriority",
+        "phonetics": "/ɪkˌstɪriˈɔrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being exterior",
+        "ptDefinition": "o estado ou qualidade de ser exterior",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her exteriority.",
+            "ptExample": "Todos notaram sua exterioridade."
+          }
+        ]
+      },
+      {
+        "word": "externality",
+        "phonetics": "/ɛkstəˈnælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of being outside or directed toward or relating to the outside or exterior",
+        "ptDefinition": "a qualidade ou estado de estar fora ou direcionado ou relacionado ao exterior ou exterior",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her externality.",
+            "ptExample": "Todos notaram sua externalidade."
+          }
+        ]
+      },
+      {
+        "word": "extractability",
+        "phonetics": "/ˌɛkstrˌæktʌbˈɪltiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being extractable",
+        "ptDefinition": "o estado ou qualidade de ser extraível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extractability.",
+            "ptExample": "Todos notaram sua capacidade de extração."
+          }
+        ]
+      },
+      {
+        "word": "extrality",
+        "phonetics": "/ˌɛkstrˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being extra or outside; exteriority",
+        "ptDefinition": "exterioridade",
+        "examples": [
+          {
+            "enExample": "The extrality of the document was noted by the lawyer.",
+            "ptExample": "A exterioridade do documento foi observada pelo advogado."
+          }
+        ]
+      },
+      {
+        "word": "extremity",
+        "phonetics": "/ɪkˈstrɛmɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an external body part that projects from the body",
+        "ptDefinition": "uma parte externa do corpo que se projeta do corpo",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the extremity.",
+            "ptExample": "Todo mundo falou sobre a extremidade."
+          }
+        ]
+      },
+      {
+        "word": "extrudability",
+        "phonetics": "/ˌɛkstrʌdˈæzʌtʌbliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being extrudable",
+        "ptDefinition": "o estado ou qualidade de ser extrudável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her extrudability.",
+            "ptExample": "Todos notaram sua extrusabilidade."
+          }
+        ]
       }
     ]
   },

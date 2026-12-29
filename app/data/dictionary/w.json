@@ -5238,6 +5238,1641 @@
             "ptNote": "Wolfberry e goji berry são dois nomes para a mesma fruta."
           }
         ]
+      },
+      {
+        "word": "waeful",
+        "phonetics": "/ˈweɪfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "woeful or sorrowful (archaic)",
+        "ptDefinition": "pesaroso; triste",
+        "examples": [
+          {
+            "enExample": "The waeful widow wept by the river.",
+            "ptExample": "A viúva pesarosa chorava à beira do rio."
+          }
+        ]
+      },
+      {
+        "word": "wailful",
+        "phonetics": "/ˈweɪlfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "mournful and full of wailing",
+        "ptDefinition": "lamentoso; choroso",
+        "examples": [
+          {
+            "enExample": "The wailful sirens echoed through the night.",
+            "ptExample": "As sirenes lamentosas ecoaram pela noite."
+          }
+        ]
+      },
+      {
+        "word": "wakeful",
+        "phonetics": "/ˈweɪk.fʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "awake; unable to sleep",
+        "ptDefinition": "desperto; insone",
+        "examples": [
+          {
+            "enExample": "The wakeful baby cried throughout the night.",
+            "ptExample": "O bebê insone chorou a noite inteira."
+          }
+        ]
+      },
+      {
+        "word": "wameful",
+        "phonetics": "/ˈweɪmfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a bellyful (rare)",
+        "ptDefinition": "barrigada; estômago cheio",
+        "examples": [
+          {
+            "enExample": "He ate a wameful of stew and rested.",
+            "ptExample": "Ele comeu até encher a barriga de ensopado e descansou."
+          }
+        ]
+      },
+      {
+        "word": "wasteful",
+        "phonetics": "/ˈweɪstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "using resources carelessly",
+        "ptDefinition": "esbanjador; desperdiçador",
+        "examples": [
+          {
+            "enExample": "The wasteful factory left the lights on all night.",
+            "ptExample": "A fábrica desperdiçadora deixou as luzes acesas a noite toda."
+          }
+        ]
+      },
+      {
+        "word": "watchful",
+        "phonetics": "/ˈwɒtʃ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "observant and vigilant",
+        "ptDefinition": "vigilante; atento",
+        "examples": [
+          {
+            "enExample": "The watchful dog waited by the gate.",
+            "ptExample": "O cachorro vigilante esperava junto ao portão."
+          }
+        ]
+      },
+      {
+        "word": "weariful",
+        "phonetics": "/ˈwɪrifəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing weariness or very weary",
+        "ptDefinition": "exaustivo; cansativo",
+        "examples": [
+          {
+            "enExample": "The weariful journey took two full days.",
+            "ptExample": "A jornada exaustiva levou dois dias inteiros."
+          }
+        ]
+      },
+      {
+        "word": "wilful",
+        "phonetics": "/ˈwɪlfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "deliberate or stubborn (British)",
+        "ptDefinition": "deliberado; teimoso",
+        "examples": [
+          {
+            "enExample": "The wilful child ignored every warning.",
+            "ptExample": "A criança teimosa ignorou todos os avisos."
+          }
+        ]
+      },
+      {
+        "word": "willful",
+        "phonetics": "/ˈwɪl.fəl/",
+        "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "wilful",
+          "phonetics": "/ˈwɪl.fəl/"
+        },
+        "enDefinition": "American spelling of wilful",
+        "ptDefinition": "deliberado; teimoso",
+        "examples": [
+          {
+            "enExample": "The willful damage was discovered the next morning.",
+            "ptExample": "O dano deliberado foi descoberto na manhã seguinte."
+          }
+        ]
+      },
+      {
+        "word": "wishful",
+        "phonetics": "/ˈwɪʃfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "expressing a wish or longing",
+        "ptDefinition": "desejoso",
+        "examples": [
+          {
+            "enExample": "She gave a wishful look at the distant mountains.",
+            "ptExample": "Ela olhou desejosa para as montanhas distantes."
+          }
+        ]
+      },
+      {
+        "word": "wistful",
+        "phonetics": "/ˈwɪstfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of longing or gentle sadness",
+        "ptDefinition": "nostálgico; melancólico",
+        "examples": [
+          {
+            "enExample": "He felt wistful when he heard the old song.",
+            "ptExample": "Ele se sentiu nostálgico ao ouvir a velha canção."
+          }
+        ]
+      },
+      {
+        "word": "woeful",
+        "phonetics": "/ˈwəʊfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very sad or full of woe",
+        "ptDefinition": "lastimável; aflito",
+        "examples": [
+          {
+            "enExample": "The team gave a woeful performance.",
+            "ptExample": "A equipe fez uma apresentação lastimável."
+          }
+        ]
+      },
+      {
+        "word": "woful",
+        "phonetics": "/ˈwoʊfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "archaic spelling of woeful",
+        "ptDefinition": "lastimável; triste",
+        "examples": [
+          {
+            "enExample": "The woful tale moved the listeners to tears.",
+            "ptExample": "O conto triste emocionou os ouvintes às lágrimas."
+          }
+        ]
+      },
+      {
+        "word": "worshipful",
+        "phonetics": "/ˈwɜːʃɪpfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing reverence or respect",
+        "ptDefinition": "reverente; respeitoso",
+        "examples": [
+          {
+            "enExample": "The worshipful crowd bowed their heads.",
+            "ptExample": "A multidão reverente inclinou as cabeças."
+          }
+        ]
+      },
+      {
+        "word": "worthful",
+        "phonetics": "/ˈwɜːθ.fʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of worth or merit",
+        "ptDefinition": "valioso; digno",
+        "examples": [
+          {
+            "enExample": "Her worthful contribution was praised by the committee.",
+            "ptExample": "A contribuição valiosa dela foi elogiada pelo comitê."
+          }
+        ]
+      },
+      {
+        "word": "wrackful",
+        "phonetics": "/ˈræk.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "ruinous or destructive",
+        "ptDefinition": "destruidor; arruinador",
+        "examples": [
+          {
+            "enExample": "The wrackful storm damaged the harbor.",
+            "ptExample": "A tempestade destruidora danificou o porto."
+          }
+        ]
+      },
+      {
+        "word": "wrathful",
+        "phonetics": "/ˈrɒθfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very angry; full of wrath",
+        "ptDefinition": "furioso; colérico",
+        "examples": [
+          {
+            "enExample": "The wrathful king demanded an immediate answer.",
+            "ptExample": "O rei furioso exigiu uma resposta imediata."
+          }
+        ]
+      },
+      {
+        "word": "wreckful",
+        "phonetics": "/ˈwrekfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "causing ruin or wreckage",
+        "ptDefinition": "catastrófico; destruidor",
+        "examples": [
+          {
+            "enExample": "The wreckful accident closed the road for hours.",
+            "ptExample": "O acidente catastrófico fechou a estrada por horas."
+          }
+        ]
+      },
+      {
+        "word": "wrongful",
+        "phonetics": "/ˈrɒŋfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "unjust or unlawful",
+        "ptDefinition": "injusto; ilegal",
+        "examples": [
+          {
+            "enExample": "The court overturned his wrongful conviction.",
+            "ptExample": "O tribunal anulou sua condenação injusta."
+          }
+        ]
+      },
+      {
+        "word": "wrothful",
+        "phonetics": "/ˈrɔθfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "alternative form of wrathful",
+        "ptDefinition": "furioso; colérico",
+        "examples": [
+          {
+            "enExample": "The wrothful mob marched to the castle.",
+            "ptExample": "A multidão furiosa marchou até o castelo."
+          }
+        ]
+      },
+      {
+        "word": "wackiness",
+        "phonetics": "/ˈwækinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wacky",
+        "ptDefinition": "o estado ou qualidade de ser maluco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wackiness.",
+            "ptExample": "Todos notaram sua loucura"
+          }
+        ]
+      },
+      {
+        "word": "waeness",
+        "phonetics": "/wˈeɪnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wae",
+        "ptDefinition": "o estado ou qualidade de ser wae",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waeness.",
+            "ptExample": "Todos notaram sua hesitação"
+          }
+        ]
+      },
+      {
+        "word": "waggishness",
+        "phonetics": "/wˈæɡɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "waggish behavior",
+        "ptDefinition": "comportamento brincalhão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waggishness.",
+            "ptExample": "Todos notaram sua brincadeira"
+          }
+        ]
+      },
+      {
+        "word": "wakefulness",
+        "phonetics": "/ˈweɪk.fʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a periodic state during which you are conscious and aware of the world",
+        "ptDefinition": "um estado periódico durante o qual você está consciente e consciente do mundo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wakefulness.",
+            "ptExample": "Todos notaram sua vigília"
+          }
+        ]
+      },
+      {
+        "word": "wanness",
+        "phonetics": "/ˈwɑnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unnatural lack of color in the skin (as from bruising or sickness or emotional distress)",
+        "ptDefinition": "falta de cor não natural na pele (como resultado de hematomas, doença ou sofrimento emocional)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wanness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "wantonness",
+        "phonetics": "/ˈwɔntənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of lacking restraint or control; reckless freedom from inhibition or worry",
+        "ptDefinition": "a característica de falta de restrição ou controle; liberdade imprudente de inibição ou preocupação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wantonness.",
+            "ptExample": "Todos notaram sua devassidão"
+          }
+        ]
+      },
+      {
+        "word": "wariness",
+        "phonetics": "/ˈwɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being cautious and watchful",
+        "ptDefinition": "a característica de ser cauteloso e vigilante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wariness.",
+            "ptExample": "Todos notaram sua cautela"
+          }
+        ]
+      },
+      {
+        "word": "warmheartedness",
+        "phonetics": "/wˈɔrmhˌɔθrʌdnʌst/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a warmhearted feeling",
+        "ptDefinition": "um sentimento caloroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her warmheartedness.",
+            "ptExample": "Todos notaram sua cordialidade"
+          }
+        ]
+      },
+      {
+        "word": "warmness",
+        "phonetics": "/ˈwɔːrmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a positive feeling of liking",
+        "ptDefinition": "um sentimento positivo de gostar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her warmness.",
+            "ptExample": "Todos notaram seu calor"
+          }
+        ]
+      },
+      {
+        "word": "warrantableness",
+        "phonetics": "/wˈɔrʌntʌbʌnʌlz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being warrantable",
+        "ptDefinition": "o estado ou qualidade de ser garantido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her warrantableness.",
+            "ptExample": "Todos notaram sua garantia"
+          }
+        ]
+      },
+      {
+        "word": "waspishness",
+        "phonetics": "/wˈɔspɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being waspish",
+        "ptDefinition": "o estado ou qualidade de ser irascível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waspishness.",
+            "ptExample": "Todos notaram sua irritação"
+          }
+        ]
+      },
+      {
+        "word": "wastefulness",
+        "phonetics": "/ˈweɪstfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of wasting resources",
+        "ptDefinition": "a característica de desperdiçar recursos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wastefulness.",
+            "ptExample": "Todos notaram seu desperdício"
+          }
+        ]
+      },
+      {
+        "word": "watchfulness",
+        "phonetics": "/ˈwɒtʃ.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the process of paying close and continuous attention",
+        "ptDefinition": "o processo de prestar atenção próxima e contínua",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her watchfulness.",
+            "ptExample": "Todos notaram sua vigilância"
+          }
+        ]
+      },
+      {
+        "word": "wateriness",
+        "phonetics": "/ˈwɔtərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the wetness of ground that is covered or soaked with water",
+        "ptDefinition": "a umidade do solo que está coberto ou encharcado de água",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wateriness.",
+            "ptExample": "Todos notaram sua aguada"
+          }
+        ]
+      },
+      {
+        "word": "waterishness",
+        "phonetics": "/ˈwɔtərɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being waterish",
+        "ptDefinition": "o estado ou qualidade de ser aguado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waterishness.",
+            "ptExample": "Todos notaram sua aguada"
+          }
+        ]
+      },
+      {
+        "word": "waterlessness",
+        "phonetics": "/wˈɔtɝlˌɛsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of not containing or being covered by a liquid (especially water)",
+        "ptDefinition": "a condição de não conter ou ser coberto por um líquido (especialmente água)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waterlessness.",
+            "ptExample": "Todos notaram sua falta de água"
+          }
+        ]
+      },
+      {
+        "word": "waterproofness",
+        "phonetics": "/ˈwɔtərˌprufnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being waterproof",
+        "ptDefinition": "o estado ou qualidade de ser à prova d’água",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waterproofness.",
+            "ptExample": "Todos notaram sua impermeabilidade"
+          }
+        ]
+      },
+      {
+        "word": "watertightness",
+        "phonetics": "/ˈwɔtərˌtaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being watertight",
+        "ptDefinition": "o estado ou qualidade de ser estanque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her watertightness.",
+            "ptExample": "Todos notaram sua estanqueidade"
+          }
+        ]
+      },
+      {
+        "word": "waviness",
+        "phonetics": "/ˈweɪvinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(of hair) a tendency to curl",
+        "ptDefinition": "(de cabelo) tendência a enrolar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waviness.",
+            "ptExample": "Todos notaram sua ondulação"
+          }
+        ]
+      },
+      {
+        "word": "waxiness",
+        "phonetics": "/ˈwæk.sinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being made of wax or covered with wax",
+        "ptDefinition": "a qualidade de ser feito de cera ou coberto com cera",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waxiness.",
+            "ptExample": "Todos notaram sua cerosidade"
+          }
+        ]
+      },
+      {
+        "word": "waywardness",
+        "phonetics": "/ˈweɪwərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wayward",
+        "ptDefinition": "o estado ou qualidade de ser rebelde",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her waywardness.",
+            "ptExample": "Todos notaram sua obstinação"
+          }
+        ]
+      },
+      {
+        "word": "weakliness",
+        "phonetics": "/ˈwiklinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being weakly",
+        "ptDefinition": "o estado ou qualidade de ser fracamente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her weakliness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "wealthiness",
+        "phonetics": "/ˈwel.θinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being rich and affluent; having a plentiful supply of material goods and money",
+        "ptDefinition": "o estado de ser rico e abastado; ter um suprimento abundante de bens materiais e dinheiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wealthiness.",
+            "ptExample": "Todos notaram sua riqueza"
+          }
+        ]
+      },
+      {
+        "word": "wearifulness",
+        "phonetics": "/ˈwɪrifəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being weariful",
+        "ptDefinition": "o estado ou qualidade de estar cansado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wearifulness.",
+            "ptExample": "Todos notaram seu cansaço"
+          }
+        ]
+      },
+      {
+        "word": "weariness",
+        "phonetics": "/ˈwɪrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "temporary loss of strength and energy resulting from hard physical or mental work",
+        "ptDefinition": "perda temporária de força e energia resultante de trabalho físico ou mental árduo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her weariness.",
+            "ptExample": "Todos notaram seu cansaço"
+          }
+        ]
+      },
+      {
+        "word": "wearisomeness",
+        "phonetics": "/ˈwɪrisəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wearisome",
+        "ptDefinition": "o estado ou qualidade de ser cansativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wearisomeness.",
+            "ptExample": "Todos notaram seu cansaço"
+          }
+        ]
+      },
+      {
+        "word": "weediness",
+        "phonetics": "/ˈwidinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being weedy",
+        "ptDefinition": "o estado ou qualidade de ser daninho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her weediness.",
+            "ptExample": "Todos notaram sua magreza"
+          }
+        ]
+      },
+      {
+        "word": "weightiness",
+        "phonetics": "/ˈweɪˌtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the relative importance granted to something",
+        "ptDefinition": "a importância relativa concedida a algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her weightiness.",
+            "ptExample": "Todos notaram seu peso"
+          }
+        ]
+      },
+      {
+        "word": "weightlessness",
+        "phonetics": "/ˈweɪtləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being comparatively small in weight",
+        "ptDefinition": "a propriedade de ser comparativamente pequeno em peso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her weightlessness.",
+            "ptExample": "Todos notaram sua leveza"
+          }
+        ]
+      },
+      {
+        "word": "weirdness",
+        "phonetics": "/ˈwɪrdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strikingly out of the ordinary",
+        "ptDefinition": "surpreendentemente fora do comum",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her weirdness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "welcomeness",
+        "phonetics": "/ˈwel.kəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being welcome",
+        "ptDefinition": "o estado ou qualidade de ser bem-vindo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her welcomeness.",
+            "ptExample": "Todos notaram sua acolhida"
+          }
+        ]
+      },
+      {
+        "word": "wellness",
+        "phonetics": "/ˈwɛlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a healthy state of wellbeing free from disease",
+        "ptDefinition": "um estado saudável de bem-estar livre de doenças",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wellness.",
+            "ptExample": "Todos notaram seu bem-estar"
+          }
+        ]
+      },
+      {
+        "word": "wetness",
+        "phonetics": "/ˈwetnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of containing or being covered by a liquid (especially water)",
+        "ptDefinition": "a condição de conter ou ser coberto por um líquido (especialmente água)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wetness.",
+            "ptExample": "Todos notaram sua umidade"
+          }
+        ]
+      },
+      {
+        "word": "whatness",
+        "phonetics": "/ˈwʌtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being what",
+        "ptDefinition": "o estado ou qualidade de ser o que",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her whatness.",
+            "ptExample": "Todos notaram o que ela era"
+          }
+        ]
+      },
+      {
+        "word": "wheeziness",
+        "phonetics": "/wˈiːziːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "presence of abnormal high-pitched sound heard with a stethoscope when an airway is blocked (as in asthma or chronic bronchitis)",
+        "ptDefinition": "presença de som agudo anormal ouvido com um estetoscópio quando uma via aérea está bloqueada (como na asma ou bronquite crônica)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wheeziness.",
+            "ptExample": "Todos notaram sua respiração ofegante"
+          }
+        ]
+      },
+      {
+        "word": "whimsicalness",
+        "phonetics": "/ˈwɪm.zɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being whimsical",
+        "ptDefinition": "o estado ou qualidade de ser caprichoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her whimsicalness.",
+            "ptExample": "Todos notaram seu capricho"
+          }
+        ]
+      },
+      {
+        "word": "whiteness",
+        "phonetics": "/ˈwaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of the achromatic color of greatest lightness (bearing the least resemblance to black)",
+        "ptDefinition": "a qualidade ou estado da cor acromática de maior luminosidade (com menor semelhança com o preto)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her whiteness.",
+            "ptExample": "Todos notaram sua brancura"
+          }
+        ]
+      },
+      {
+        "word": "wholeness",
+        "phonetics": "/ˈhoʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an undivided or unbroken completeness or totality with nothing wanting",
+        "ptDefinition": "uma completude ou totalidade indivisa ou ininterrupta sem nada querer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wholeness.",
+            "ptExample": "Todos notaram sua integridade"
+          }
+        ]
+      },
+      {
+        "word": "wholesomeness",
+        "phonetics": "/ˈhoʊlsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being beneficial and generally good for you",
+        "ptDefinition": "a qualidade de ser benéfico e geralmente bom para você",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wholesomeness.",
+            "ptExample": "Todos notaram sua salubridade"
+          }
+        ]
+      },
+      {
+        "word": "wickedness",
+        "phonetics": "/ˈwɪkədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "morally objectionable behavior",
+        "ptDefinition": "comportamento moralmente questionável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wickedness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "wideness",
+        "phonetics": "/ˈwaɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being wide; having great width",
+        "ptDefinition": "a propriedade de ser amplo; tendo grande largura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wideness.",
+            "ptExample": "Todos notaram sua amplitude"
+          }
+        ]
+      },
+      {
+        "word": "wifeliness",
+        "phonetics": "/wˈaɪfʌlˌɪnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wifely",
+        "ptDefinition": "o estado ou qualidade de ser esposa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wifeliness.",
+            "ptExample": "Todos notaram sua esposa"
+          }
+        ]
+      },
+      {
+        "word": "wilderness",
+        "phonetics": "/ˈwaɪldərnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(politics) a state of disfavor",
+        "ptDefinition": "(política) um estado de desfavor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wilderness.",
+            "ptExample": "Todos notaram seu deserto"
+          }
+        ]
+      },
+      {
+        "word": "wildness",
+        "phonetics": "/ˈwaɪldnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of extreme emotional intensity",
+        "ptDefinition": "uma sensação de extrema intensidade emocional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wildness.",
+            "ptExample": "Todos notaram sua selvageria"
+          }
+        ]
+      },
+      {
+        "word": "wiliness",
+        "phonetics": "/ˈwaɪlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "shrewdness as demonstrated by being skilled in deception",
+        "ptDefinition": "astúcia demonstrada por ser hábil em enganar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wiliness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "willfulness",
+        "phonetics": "/ˈwɪl.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being prone to disobedience and lack of discipline",
+        "ptDefinition": "a característica de ser propenso à desobediência e falta de disciplina",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her willfulness.",
+            "ptExample": "Todos notaram sua obstinação"
+          }
+        ]
+      },
+      {
+        "word": "wimpiness",
+        "phonetics": "/ˈwɪmpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wimpy",
+        "ptDefinition": "o estado ou qualidade de ser fraco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wimpiness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "wimpishness",
+        "phonetics": "/wˈɪmpʃʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wimpish",
+        "ptDefinition": "o estado ou qualidade de ser fraco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wimpishness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "windiness",
+        "phonetics": "/ˈwɪndinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a mildly windy state of the air",
+        "ptDefinition": "um estado de ar levemente ventoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her windiness.",
+            "ptExample": "Todos notaram seu vento"
+          }
+        ]
+      },
+      {
+        "word": "winglessness",
+        "phonetics": "/wˈɪŋɡʌlsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wingless",
+        "ptDefinition": "o estado ou qualidade de não ter asas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her winglessness.",
+            "ptExample": "Todos notaram sua falta de asas"
+          }
+        ]
+      },
+      {
+        "word": "winsomeness",
+        "phonetics": "/ˈwɪnsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "childlike charm or appeal",
+        "ptDefinition": "charme ou apelo infantil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her winsomeness.",
+            "ptExample": "Todos notaram sua simpatia"
+          }
+        ]
+      },
+      {
+        "word": "wintriness",
+        "phonetics": "/ˈwɪntrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wintry",
+        "ptDefinition": "o estado ou qualidade de ser invernal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wintriness.",
+            "ptExample": "Todos notaram seu inverno"
+          }
+        ]
+      },
+      {
+        "word": "wiriness",
+        "phonetics": "/ˈwɪrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being lean and tough and sinewy",
+        "ptDefinition": "a propriedade de ser magro, resistente e musculoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wiriness.",
+            "ptExample": "Todos notaram sua rigidez"
+          }
+        ]
+      },
+      {
+        "word": "wiseness",
+        "phonetics": "/ˈwaɪznəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being prudent and sensible",
+        "ptDefinition": "qualidade do que é prudente e sensato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wiseness.",
+            "ptExample": "Todos notaram sua sabedoria"
+          }
+        ]
+      },
+      {
+        "word": "wishfulness",
+        "phonetics": "/ˈwɪʃfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an unrealistic yearning",
+        "ptDefinition": "um anseio irreal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wishfulness.",
+            "ptExample": "Todos notaram seu desejo"
+          }
+        ]
+      },
+      {
+        "word": "wispiness",
+        "phonetics": "/ˈwɪspinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wispy",
+        "ptDefinition": "o estado ou qualidade de ser fino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wispiness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "wistfulness",
+        "phonetics": "/ˈwɪstfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sadly pensive longing",
+        "ptDefinition": "uma saudade tristemente pensativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wistfulness.",
+            "ptExample": "Todos notaram sua melancolia"
+          }
+        ]
+      },
+      {
+        "word": "withdrawnness",
+        "phonetics": "/wɪθˈdrɔnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to be distant and unsympathetic in manner",
+        "ptDefinition": "uma disposição para ser distante e antipático de maneira",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her withdrawnness.",
+            "ptExample": "Todos notaram seu retraimento"
+          }
+        ]
+      },
+      {
+        "word": "witlessness",
+        "phonetics": "/ˈwɪtləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being witless",
+        "ptDefinition": "o estado ou qualidade de ser estúpido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her witlessness.",
+            "ptExample": "Todos notaram sua estupidez"
+          }
+        ]
+      },
+      {
+        "word": "wittiness",
+        "phonetics": "/ˈwɪtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a message whose ingenuity or verbal skill or incongruity has the power to evoke laughter",
+        "ptDefinition": "uma mensagem cuja engenhosidade, habilidade verbal ou incongruência tem o poder de provocar risos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wittiness.",
+            "ptExample": "Todos notaram sua inteligência"
+          }
+        ]
+      },
+      {
+        "word": "wobbliness",
+        "phonetics": "/ˈwɑbəlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wobbly",
+        "ptDefinition": "o estado ou qualidade de ser instável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wobbliness.",
+            "ptExample": "Todos notaram sua instabilidade"
+          }
+        ]
+      },
+      {
+        "word": "woebegoneness",
+        "phonetics": "/ˈwoʊbɪˌgɔnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being woebegone",
+        "ptDefinition": "o estado ou qualidade de estar desolado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her woebegoneness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "woefulness",
+        "phonetics": "/ˈwəʊfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intense mournfulness",
+        "ptDefinition": "luto intenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her woefulness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "woeness",
+        "phonetics": "/ˈwoʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being woe",
+        "ptDefinition": "o estado ou qualidade de ser ai",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her woeness.",
+            "ptExample": "Todos notaram sua tristeza"
+          }
+        ]
+      },
+      {
+        "word": "wolfishness",
+        "phonetics": "/wˈʊlfɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wolfish",
+        "ptDefinition": "o estado ou qualidade de ser lobo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wolfishness.",
+            "ptExample": "Todos notaram seu caráter lupino"
+          }
+        ]
+      },
+      {
+        "word": "womanishness",
+        "phonetics": "/wˈʊmʌnʃʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being effeminate (derogatory of a man)",
+        "ptDefinition": "a característica de ser afeminado (depreciativo de um homem)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her womanishness.",
+            "ptExample": "Todos notaram sua feminilidade"
+          }
+        ]
+      },
+      {
+        "word": "womanliness",
+        "phonetics": "/ˈwʊmənlɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being womanly; having the characteristics of an adult female",
+        "ptDefinition": "a característica de ser feminina; tendo as características de uma mulher adulta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her womanliness.",
+            "ptExample": "Todos notaram sua feminilidade"
+          }
+        ]
+      },
+      {
+        "word": "wonderfulness",
+        "phonetics": "/ˈwʌn.dɚ.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "admirable excellence",
+        "ptDefinition": "excelência admirável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wonderfulness.",
+            "ptExample": "Todos notaram sua maravilha"
+          }
+        ]
+      },
+      {
+        "word": "wondrousness",
+        "phonetics": "/ˈwəndrəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wondrous",
+        "ptDefinition": "o estado ou qualidade de ser maravilhoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wondrousness.",
+            "ptExample": "Todos notaram sua maravilha"
+          }
+        ]
+      },
+      {
+        "word": "wontedness",
+        "phonetics": "/wˈʌntdʌnds/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wonted",
+        "ptDefinition": "o estado ou qualidade de ser habitual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wontedness.",
+            "ptExample": "Todos notaram sua obstinação"
+          }
+        ]
+      },
+      {
+        "word": "woodenness",
+        "phonetics": "/ˈwʊd.ənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being wooden and awkward",
+        "ptDefinition": "a qualidade de ser de madeira e estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her woodenness.",
+            "ptExample": "Todos notaram sua rigidez"
+          }
+        ]
+      },
+      {
+        "word": "woodiness",
+        "phonetics": "/ˈwʊdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of abounding in trees",
+        "ptDefinition": "a qualidade de árvores abundantes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her woodiness.",
+            "ptExample": "Todos notaram sua amadeirada"
+          }
+        ]
+      },
+      {
+        "word": "woolliness",
+        "phonetics": "/ˈwʊlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being woolly",
+        "ptDefinition": "o estado ou qualidade de ser lanoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her woolliness.",
+            "ptExample": "Todos notaram sua lanosidade"
+          }
+        ]
+      },
+      {
+        "word": "wooziness",
+        "phonetics": "/ˈwuzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being woozy",
+        "ptDefinition": "o estado ou qualidade de estar tonto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wooziness.",
+            "ptExample": "Todos notaram sua tontura"
+          }
+        ]
+      },
+      {
+        "word": "wordiness",
+        "phonetics": "/ˈwərdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "boring verbosity",
+        "ptDefinition": "verbosidade chata",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wordiness.",
+            "ptExample": "Todos notaram seu prolixo"
+          }
+        ]
+      },
+      {
+        "word": "wordlessness",
+        "phonetics": "/ˈwərdləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wordless",
+        "ptDefinition": "o estado ou qualidade de estar sem palavras",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wordlessness.",
+            "ptExample": "Todos notaram sua falta de palavras"
+          }
+        ]
+      },
+      {
+        "word": "workableness",
+        "phonetics": "/ˈwərkəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being workable",
+        "ptDefinition": "o estado ou qualidade de ser viável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her workableness.",
+            "ptExample": "Todos notaram sua funcionalidade"
+          }
+        ]
+      },
+      {
+        "word": "worklessness",
+        "phonetics": "/wˈɝklʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being workless",
+        "ptDefinition": "o estado ou qualidade de estar sem trabalho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her worklessness.",
+            "ptExample": "Todos notaram sua falta de trabalho"
+          }
+        ]
+      },
+      {
+        "word": "worldliness",
+        "phonetics": "/ˈwərldlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or character of being intellectually sophisticated and worldly through cultivation or experience or disillusionment",
+        "ptDefinition": "a qualidade ou caráter de ser intelectualmente sofisticado e mundano por meio de cultivo, experiência ou desilusão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her worldliness.",
+            "ptExample": "Todos notaram seu mundanismo"
+          }
+        ]
+      },
+      {
+        "word": "wornness",
+        "phonetics": "/ˈwɔrnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being worn",
+        "ptDefinition": "o estado ou qualidade de ser usado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wornness.",
+            "ptExample": "Todos notaram seu desgaste"
+          }
+        ]
+      },
+      {
+        "word": "worrisomeness",
+        "phonetics": "/ˈwərisəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being worrisome",
+        "ptDefinition": "o estado ou qualidade de ser preocupante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her worrisomeness.",
+            "ptExample": "Todos notaram sua preocupação"
+          }
+        ]
+      },
+      {
+        "word": "worshipfulness",
+        "phonetics": "/ˈwɜːʃɪpfl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being worshipful",
+        "ptDefinition": "o estado ou qualidade de ser adorador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her worshipfulness.",
+            "ptExample": "Todos notaram sua adoração"
+          }
+        ]
+      },
+      {
+        "word": "worthiness",
+        "phonetics": "/ˈwɜːr.ðinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of having merit or value",
+        "ptDefinition": "a qualidade ou estado de ter mérito ou valor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her worthiness.",
+            "ptExample": "Todos notaram seu valor"
+          }
+        ]
+      },
+      {
+        "word": "worthlessness",
+        "phonetics": "/ˈwərθləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having no qualities that would render it valuable or useful",
+        "ptDefinition": "não tendo qualidades que o tornem valioso ou útil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her worthlessness.",
+            "ptExample": "Todos notaram sua inutilidade"
+          }
+        ]
+      },
+      {
+        "word": "worthwhileness",
+        "phonetics": "/ˌwɜːrθˈwaɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "value sufficient to repay time or effort spent",
+        "ptDefinition": "valor suficiente para compensar o tempo ou esforço despendido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her worthwhileness.",
+            "ptExample": "Todos notaram seu valor"
+          }
+        ]
+      },
+      {
+        "word": "wrathfulness",
+        "phonetics": "/ˈrɒθfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wrathful",
+        "ptDefinition": "o estado ou qualidade de ser irado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wrathfulness.",
+            "ptExample": "Todos notaram sua ira"
+          }
+        ]
+      },
+      {
+        "word": "wretchedness",
+        "phonetics": "/ˈrɛtʃɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of ill-being due to affliction or misfortune",
+        "ptDefinition": "um estado de mal-estar devido a aflição ou infortúnio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wretchedness.",
+            "ptExample": "Todos notaram sua miséria"
+          }
+        ]
+      },
+      {
+        "word": "wrongfulness",
+        "phonetics": "/ˈrɒŋfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "that which is contrary to the principles of justice or law",
+        "ptDefinition": "aquilo que é contrário aos princípios da justiça ou do direito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wrongfulness.",
+            "ptExample": "Todos notaram sua injustiça"
+          }
+        ]
+      },
+      {
+        "word": "wrongheadedness",
+        "phonetics": "/ˈrɔŋˌhɛdɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wrongheaded",
+        "ptDefinition": "o estado ou qualidade de ser equivocado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wrongheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "wrongness",
+        "phonetics": "/ˈrɔːŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inappropriate conduct",
+        "ptDefinition": "conduta inadequada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wrongness.",
+            "ptExample": "Todos notaram seu erro"
+          }
+        ]
+      },
+      {
+        "word": "wryness",
+        "phonetics": "/ˈraɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wry",
+        "ptDefinition": "o estado ou qualidade de ser irônico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wryness.",
+            "ptExample": "Todos notaram sua ironia"
+          }
+        ]
+      },
+      {
+        "word": "washability",
+        "phonetics": "/ˈwɑʃəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being washable",
+        "ptDefinition": "o estado ou qualidade de ser lavável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her washability.",
+            "ptExample": "Todos notaram sua lavabilidade."
+          }
+        ]
+      },
+      {
+        "word": "wearability",
+        "phonetics": "/ˈwɛrəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wearable",
+        "ptDefinition": "o estado ou qualidade de ser vestível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wearability.",
+            "ptExample": "Todos notaram sua usabilidade."
+          }
+        ]
+      },
+      {
+        "word": "weatherability",
+        "phonetics": "/wˌɛθɝˈæbʌtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or degree of being weatherable",
+        "ptDefinition": "a qualidade ou grau de resistência às intempéries",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her weatherability.",
+            "ptExample": "Todos notaram sua resistência às intempéries."
+          }
+        ]
+      },
+      {
+        "word": "wettability",
+        "phonetics": "/wˌɛtʌbˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being wettable",
+        "ptDefinition": "o estado ou qualidade de ser molhável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her wettability.",
+            "ptExample": "Todos notaram sua molhabilidade."
+          }
+        ]
+      },
+      {
+        "word": "whimsicality",
+        "phonetics": "/ˈwɪm.zɪ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of acting unpredictably and more from whim or caprice than from reason or judgment",
+        "ptDefinition": "a característica de agir de forma imprevisível e mais por capricho ou capricho do que por razão ou julgamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her whimsicality.",
+            "ptExample": "Todos notaram seu capricho."
+          }
+        ]
+      },
+      {
+        "word": "whity",
+        "phonetics": "/wˈaɪtiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "close to white in colour",
+        "ptDefinition": "esbranquiçado",
+        "examples": [
+          {
+            "enExample": "The walls had a whity grey paint.",
+            "ptExample": "As paredes tinham uma tinta cinza esbranquiçada."
+          }
+        ]
+      },
+      {
+        "word": "workability",
+        "phonetics": "/ˈwərkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being workable",
+        "ptDefinition": "o estado ou qualidade de ser viável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her workability.",
+            "ptExample": "Todos notaram sua trabalhabilidade."
+          }
+        ]
       }
     ]
   },

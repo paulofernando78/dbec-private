@@ -6454,6 +6454,3407 @@
           "src": "frisk.avif?v=1",
           "alt": "A police officer searching a young man by patting his arms and sides."
         }
+      },
+      {
+        "word": "factful",
+        "phonetics": "/ˈfæktfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "factually accurate",
+        "ptDefinition": "factual; baseado em fatos",
+        "examples": [
+          {
+            "enExample": "The factful report avoided guesses and rumours.",
+            "ptExample": "O relatório factual evitou suposições e boatos."
+          }
+        ]
+      },
+      {
+        "word": "fanciful",
+        "phonetics": "/ˈfænsɪfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "imaginative or unrealistic",
+        "ptDefinition": "fantasioso; imaginativo",
+        "examples": [
+          {
+            "enExample": "The fanciful story about dragons delighted the children.",
+            "ptExample": "A história fantasiosa sobre dragões encantou as crianças."
+          }
+        ]
+      },
+      {
+        "word": "fateful",
+        "phonetics": "/ˈfeɪtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having important consequences",
+        "ptDefinition": "fatídico; decisivo",
+        "examples": [
+          {
+            "enExample": "The fateful meeting changed the course of his life.",
+            "ptExample": "A reunião decisiva mudou o rumo da vida dele."
+          }
+        ]
+      },
+      {
+        "word": "fearful",
+        "phonetics": "/ˈfɪəfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "feeling or causing fear",
+        "ptDefinition": "medroso; assustador",
+        "examples": [
+          {
+            "enExample": "The fearful kitten hid under the sofa.",
+            "ptExample": "O gatinho medroso se escondeu debaixo do sofá."
+          }
+        ]
+      },
+      {
+        "word": "feastful",
+        "phonetics": "/ˈfiːst.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "festive and lavish",
+        "ptDefinition": "festivo; suntuoso",
+        "examples": [
+          {
+            "enExample": "They prepared a feastful dinner for the holiday.",
+            "ptExample": "Eles prepararam um jantar suntuoso para o feriado."
+          }
+        ]
+      },
+      {
+        "word": "fistful",
+        "phonetics": "/ˈfɪstˌfʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fits in a fist",
+        "ptDefinition": "punhado",
+        "examples": [
+          {
+            "enExample": "He threw a fistful of seeds to the birds.",
+            "ptExample": "Ele jogou um punhado de sementes para os pássaros."
+          }
+        ]
+      },
+      {
+        "word": "fitful",
+        "phonetics": "/ˈfɪtf(ʊ)l/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "irregular; stopping and starting",
+        "ptDefinition": "irregular; intermitente",
+        "examples": [
+          {
+            "enExample": "She slept a fitful sleep before the exam.",
+            "ptExample": "Ela dormiu um sono agitado antes da prova."
+          }
+        ]
+      },
+      {
+        "word": "flavorful",
+        "phonetics": "/ˈfleɪ.vɚ.fəl/",
+        "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "flavourful",
+          "phonetics": "/ˈfleɪ.və.fəl/"
+        },
+        "enDefinition": "full of flavour",
+        "ptDefinition": "saboroso; cheio de sabor",
+        "examples": [
+          {
+            "enExample": "The restaurant serves a flavorful vegetable soup.",
+            "ptExample": "O restaurante serve uma sopa de legumes saborosa."
+          }
+        ]
+      },
+      {
+        "word": "flowerful",
+        "phonetics": "/ˈflaʊərfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of flowers",
+        "ptDefinition": "florido",
+        "examples": [
+          {
+            "enExample": "The garden was flowerful in early spring.",
+            "ptExample": "O jardim estava florido no início da primavera."
+          }
+        ]
+      },
+      {
+        "word": "forceful",
+        "phonetics": "/ˈfɔːsfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "strong and assertive",
+        "ptDefinition": "enérgico; vigoroso",
+        "examples": [
+          {
+            "enExample": "The coach gave a forceful speech before the match.",
+            "ptExample": "O técnico fez um discurso enérgico antes da partida."
+          }
+        ]
+      },
+      {
+        "word": "foresightful",
+        "phonetics": "/ˈfɔrˌsaɪtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "showing foresight; prudent",
+        "ptDefinition": "previdente; prudente",
+        "examples": [
+          {
+            "enExample": "Her foresightful planning saved the project money.",
+            "ptExample": "O planejamento previdente dela economizou dinheiro do projeto."
+          }
+        ]
+      },
+      {
+        "word": "forethoughtful",
+        "phonetics": "/ˈfɔrθɔtfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of forethought; provident",
+        "ptDefinition": "previdente; cauteloso",
+        "examples": [
+          {
+            "enExample": "The forethoughtful farmer stored food for winter.",
+            "ptExample": "O fazendeiro previdente estocou comida para o inverno."
+          }
+        ]
+      },
+      {
+        "word": "forgetful",
+        "phonetics": "/fərˈɡɛtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "likely to forget things",
+        "ptDefinition": "esquecido; distraído",
+        "examples": [
+          {
+            "enExample": "My forgetful uncle left his keys at the restaurant.",
+            "ptExample": "Meu tio esquecido deixou as chaves no restaurante."
+          }
+        ]
+      },
+      {
+        "word": "forkful",
+        "phonetics": "/ˈfɔrkfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fits on a fork",
+        "ptDefinition": "garfada",
+        "examples": [
+          {
+            "enExample": "He ate a forkful of cake.",
+            "ptExample": "Ele comeu uma garfada de bolo."
+          }
+        ]
+      },
+      {
+        "word": "formful",
+        "phonetics": "/ˈfɔrmfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having form; creative",
+        "ptDefinition": "cheio de forma; criativo",
+        "examples": [
+          {
+            "enExample": "The formful sculpture attracted many visitors.",
+            "ptExample": "A escultura criativa atraiu muitos visitantes."
+          }
+        ]
+      },
+      {
+        "word": "fretful",
+        "phonetics": "/ˈfrɛtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "worried, restless, or irritable",
+        "ptDefinition": "apreensivo; irritadiço",
+        "examples": [
+          {
+            "enExample": "The fretful baby cried during the long trip.",
+            "ptExample": "O bebê irritadiço chorou durante a longa viagem."
+          }
+        ]
+      },
+      {
+        "word": "frightful",
+        "phonetics": "/ˈfraɪtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "very unpleasant or frightening",
+        "ptDefinition": "assustador; horroroso",
+        "examples": [
+          {
+            "enExample": "The frightful noise woke everyone in the building.",
+            "ptExample": "O barulho assustador acordou todos no prédio."
+          }
+        ]
+      },
+      {
+        "word": "fruitful",
+        "phonetics": "/ˈfruːtfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "productive or successful",
+        "ptDefinition": "produtivo; frutífero",
+        "examples": [
+          {
+            "enExample": "Their meeting was fruitful and led to a new plan.",
+            "ptExample": "A reunião deles foi produtiva e levou a um novo plano."
+          }
+        ]
+      },
+      {
+        "word": "fabulousness",
+        "phonetics": "/ˈfæb.jə.ləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fabulous",
+        "ptDefinition": "o estado ou qualidade de ser fabuloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fabulousness.",
+            "ptExample": "Todos notaram sua fabulosidade"
+          }
+        ]
+      },
+      {
+        "word": "facelessness",
+        "phonetics": "/ˈfeɪsləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being faceless",
+        "ptDefinition": "o estado ou qualidade de ser sem rosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her facelessness.",
+            "ptExample": "Todos notaram sua falta de rosto"
+          }
+        ]
+      },
+      {
+        "word": "facetiousness",
+        "phonetics": "/fəˈsiʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "playful humor",
+        "ptDefinition": "humor brincalhão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her facetiousness.",
+            "ptExample": "Todos notaram sua jocosidade"
+          }
+        ]
+      },
+      {
+        "word": "facileness",
+        "phonetics": "/ˈfæsəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being facile",
+        "ptDefinition": "o estado ou qualidade de ser fácil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her facileness.",
+            "ptExample": "Todos notaram sua facilidade"
+          }
+        ]
+      },
+      {
+        "word": "factiousness",
+        "phonetics": "/fˈækʃʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being factious",
+        "ptDefinition": "o estado ou qualidade de ser faccioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her factiousness.",
+            "ptExample": "Todos notaram sua facciosidade"
+          }
+        ]
+      },
+      {
+        "word": "factitiousness",
+        "phonetics": "/fækˈtɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being factitious",
+        "ptDefinition": "o estado ou qualidade de ser factício",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her factitiousness.",
+            "ptExample": "Todos notaram sua factícia"
+          }
+        ]
+      },
+      {
+        "word": "factualness",
+        "phonetics": "/ˈfæktʃuəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being actual or based on fact",
+        "ptDefinition": "a qualidade de ser real ou baseado em fato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her factualness.",
+            "ptExample": "Todos notaram sua factualidade"
+          }
+        ]
+      },
+      {
+        "word": "faddishness",
+        "phonetics": "/ˈfædɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being faddish",
+        "ptDefinition": "o estado ou qualidade de ser modismo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her faddishness.",
+            "ptExample": "Todos notaram sua modismo"
+          }
+        ]
+      },
+      {
+        "word": "faintishness",
+        "phonetics": "/fˈeɪntɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being faintish",
+        "ptDefinition": "o estado ou qualidade de estar desmaiado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her faintishness.",
+            "ptExample": "Todos notaram seu desmaio"
+          }
+        ]
+      },
+      {
+        "word": "faintness",
+        "phonetics": "/ˈfeɪntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of faintness and of being ready to swoon",
+        "ptDefinition": "uma sensação de fraqueza e de estar prestes a desmaiar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her faintness.",
+            "ptExample": "Todos notaram seu desmaio"
+          }
+        ]
+      },
+      {
+        "word": "faithfulness",
+        "phonetics": "/ˈfeɪθ.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being faithful",
+        "ptDefinition": "qualidade de ser fiel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her faithfulness.",
+            "ptExample": "Todos notaram sua fidelidade"
+          }
+        ]
+      },
+      {
+        "word": "faithlessness",
+        "phonetics": "/fˈeɪθlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unfaithfulness by virtue of being unreliable or treacherous",
+        "ptDefinition": "infidelidade em virtude de não ser confiável ou traiçoeiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her faithlessness.",
+            "ptExample": "Todos notaram sua falta de fé"
+          }
+        ]
+      },
+      {
+        "word": "fallaciousness",
+        "phonetics": "/fəˈleɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "result of a fallacy or error in reasoning",
+        "ptDefinition": "resultado de uma falácia ou erro de raciocínio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fallaciousness.",
+            "ptExample": "Todos notaram sua falácia"
+          }
+        ]
+      },
+      {
+        "word": "fallowness",
+        "phonetics": "/ˈfæˌloʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fallow",
+        "ptDefinition": "o estado ou qualidade de estar em pousio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fallowness.",
+            "ptExample": "Todos notaram seu abandono"
+          }
+        ]
+      },
+      {
+        "word": "falseness",
+        "phonetics": "/ˈfɔːlsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being false or untrue",
+        "ptDefinition": "o estado de ser falso ou falso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her falseness.",
+            "ptExample": "Todos notaram sua falsidade"
+          }
+        ]
+      },
+      {
+        "word": "familiarness",
+        "phonetics": "/fəˈmɪl.jɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being familiar",
+        "ptDefinition": "o estado ou qualidade de ser familiar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her familiarness.",
+            "ptExample": "Todos notaram sua familiaridade"
+          }
+        ]
+      },
+      {
+        "word": "famousness",
+        "phonetics": "/ˈfeɪ.məsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being famous",
+        "ptDefinition": "o estado ou qualidade de ser famoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her famousness.",
+            "ptExample": "Todos notaram sua fama"
+          }
+        ]
+      },
+      {
+        "word": "fanaticalness",
+        "phonetics": "/fəˈnætɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fanatical",
+        "ptDefinition": "o estado ou qualidade de ser fanático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fanaticalness.",
+            "ptExample": "Todos notaram seu fanatismo"
+          }
+        ]
+      },
+      {
+        "word": "fancifulness",
+        "phonetics": "/ˈfænsɪfl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fanciful",
+        "ptDefinition": "o estado ou qualidade de ser fantasioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fancifulness.",
+            "ptExample": "Todos notaram sua imaginação"
+          }
+        ]
+      },
+      {
+        "word": "fanciness",
+        "phonetics": "/ˈfæn.sinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fancy",
+        "ptDefinition": "o estado ou qualidade de ser chique",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fanciness.",
+            "ptExample": "Todos notaram sua elegância"
+          }
+        ]
+      },
+      {
+        "word": "fantasticalness",
+        "phonetics": "/fanˈtastɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fantastical",
+        "ptDefinition": "o estado ou qualidade de ser fantástico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fantasticalness.",
+            "ptExample": "Todos notaram sua fantasia"
+          }
+        ]
+      },
+      {
+        "word": "farfetchedness",
+        "phonetics": "/ˈfɑrˈfɛtʃtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being farfetched",
+        "ptDefinition": "o estado ou qualidade de ser rebuscado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her farfetchedness.",
+            "ptExample": "Todos notaram seu exagero"
+          }
+        ]
+      },
+      {
+        "word": "farness",
+        "phonetics": "/ˈfɑːrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being remote",
+        "ptDefinition": "a propriedade de ser remoto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her farness.",
+            "ptExample": "Todos notaram sua distância"
+          }
+        ]
+      },
+      {
+        "word": "farsightedness",
+        "phonetics": "/ˈfɑrˌsaɪtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a reduced ability to focus on near objects caused by loss of elasticity of the crystalline lens after age 45",
+        "ptDefinition": "uma capacidade reduzida de focar objetos próximos causada pela perda de elasticidade do cristalino após os 45 anos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her farsightedness.",
+            "ptExample": "Todos notaram sua clarividência"
+          }
+        ]
+      },
+      {
+        "word": "fashionableness",
+        "phonetics": "/ˈfæʃ.ən.ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fashionable",
+        "ptDefinition": "o estado ou qualidade de estar na moda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fashionableness.",
+            "ptExample": "Todos notaram sua moda"
+          }
+        ]
+      },
+      {
+        "word": "fastidiousness",
+        "phonetics": "/fæˈstɪdiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being meticulous about matters of taste or style",
+        "ptDefinition": "a característica de ser meticuloso em questões de gosto ou estilo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fastidiousness.",
+            "ptExample": "Todos notaram sua meticulosidade"
+          }
+        ]
+      },
+      {
+        "word": "fastness",
+        "phonetics": "/ˈfæstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a rate (usually rapid) at which something happens",
+        "ptDefinition": "uma taxa (geralmente rápida) na qual algo acontece",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fastness.",
+            "ptExample": "Todos notaram sua rapidez"
+          }
+        ]
+      },
+      {
+        "word": "fatefulness",
+        "phonetics": "/ˈfeɪtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fateful",
+        "ptDefinition": "o estado ou qualidade de ser fatídico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fatefulness.",
+            "ptExample": "Todos notaram sua fatalidade"
+          }
+        ]
+      },
+      {
+        "word": "fatheadedness",
+        "phonetics": "/fˌæθiːdˈiːnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fatheaded",
+        "ptDefinition": "o estado ou qualidade de ser estúpido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fatheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "fatherliness",
+        "phonetics": "/ˈfɑðərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the benignity and protectiveness of or befitting a father",
+        "ptDefinition": "a benignidade e proteção de ou condizente com um pai",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fatherliness.",
+            "ptExample": "Todos notaram sua paternidade"
+          }
+        ]
+      },
+      {
+        "word": "fathomlessness",
+        "phonetics": "/fˈæðʌmlˌæsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fathomless",
+        "ptDefinition": "o estado ou qualidade de ser insondável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fathomlessness.",
+            "ptExample": "Todos notaram sua insondabilidade"
+          }
+        ]
+      },
+      {
+        "word": "fatness",
+        "phonetics": "/ˈfætnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excess bodily weight",
+        "ptDefinition": "excesso de peso corporal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fatness.",
+            "ptExample": "Todos notaram sua gordura"
+          }
+        ]
+      },
+      {
+        "word": "fattiness",
+        "phonetics": "/ˈfætinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "having the property of containing fat",
+        "ptDefinition": "tendo a propriedade de conter gordura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fattiness.",
+            "ptExample": "Todos notaram sua gordura"
+          }
+        ]
+      },
+      {
+        "word": "fatuousness",
+        "phonetics": "/ˈfætʃəwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a ludicrous folly",
+        "ptDefinition": "uma loucura ridícula",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fatuousness.",
+            "ptExample": "Todos notaram sua estupidez"
+          }
+        ]
+      },
+      {
+        "word": "faultiness",
+        "phonetics": "/ˈfɔltinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being defective",
+        "ptDefinition": "o estado de ser defeituoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her faultiness.",
+            "ptExample": "Todos notaram sua falha"
+          }
+        ]
+      },
+      {
+        "word": "faultlessness",
+        "phonetics": "/fˈɔltlˌɛsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being without an error or fault",
+        "ptDefinition": "a qualidade de estar sem erro ou falha",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her faultlessness.",
+            "ptExample": "Todos notaram sua impecabilidade"
+          }
+        ]
+      },
+      {
+        "word": "favorableness",
+        "phonetics": "/ˈfeɪvərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "favourableness"
+        },
+        "uncountable": true,
+        "enDefinition": "the quality of being encouraging or promising of a successful outcome",
+        "ptDefinition": "a qualidade de ser encorajador ou promissor de um resultado bem-sucedido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her favorableness.",
+            "ptExample": "Todos notaram sua favorabilidade"
+          }
+        ]
+      },
+      {
+        "word": "fearfulness",
+        "phonetics": "/ˈfɪəfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight)",
+        "ptDefinition": "uma emoção experimentada em antecipação a alguma dor ou perigo específico (geralmente acompanhada por um desejo de fugir ou lutar)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fearfulness.",
+            "ptExample": "Todos notaram seu medo"
+          }
+        ]
+      },
+      {
+        "word": "fearlessness",
+        "phonetics": "/ˈfɪrləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling no fear",
+        "ptDefinition": "não sentindo medo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fearlessness.",
+            "ptExample": "Todos notaram seu destemor"
+          }
+        ]
+      },
+      {
+        "word": "fearsomeness",
+        "phonetics": "/ˈfɪrsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fearsome",
+        "ptDefinition": "o estado ou qualidade de ser temível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fearsomeness.",
+            "ptExample": "Todos notaram seu temor"
+          }
+        ]
+      },
+      {
+        "word": "fecklessness",
+        "phonetics": "/ˈfɛklɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "worthlessness due to being feeble and ineffectual",
+        "ptDefinition": "inutilidade por ser fraco e ineficaz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fecklessness.",
+            "ptExample": "Todos notaram sua irresponsabilidade"
+          }
+        ]
+      },
+      {
+        "word": "feebleness",
+        "phonetics": "/ˈfibəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being weak in health or body (especially from old age)",
+        "ptDefinition": "o estado de fraqueza na saúde ou no corpo (especialmente na velhice)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feebleness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "feelingness",
+        "phonetics": "/ˈfiː.lɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being feeling",
+        "ptDefinition": "o estado ou qualidade de estar sentindo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feelingness.",
+            "ptExample": "Todos notaram seu sentimento"
+          }
+        ]
+      },
+      {
+        "word": "feistiness",
+        "phonetics": "/ˈfaɪstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being feisty",
+        "ptDefinition": "o estado ou qualidade de ser agressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feistiness.",
+            "ptExample": "Todos notaram sua agressividade"
+          }
+        ]
+      },
+      {
+        "word": "felicitousness",
+        "phonetics": "/fɪˈlɪsətəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pleasing and appropriate manner or style (especially manner or style of expression)",
+        "ptDefinition": "maneira ou estilo agradável e apropriado (especialmente maneira ou estilo de expressão)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her felicitousness.",
+            "ptExample": "Todos notaram sua felicidade"
+          }
+        ]
+      },
+      {
+        "word": "fellness",
+        "phonetics": "/ˈfɛlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fell",
+        "ptDefinition": "o estado ou qualidade de ser caído",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fellness.",
+            "ptExample": "Todos notaram sua queda"
+          }
+        ]
+      },
+      {
+        "word": "feloniousness",
+        "phonetics": "/fɛˈloʊniəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being felonious",
+        "ptDefinition": "o estado ou qualidade de ser criminoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feloniousness.",
+            "ptExample": "Todos notaram sua criminalidade"
+          }
+        ]
+      },
+      {
+        "word": "femaleness",
+        "phonetics": "/ˈfiː.meɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the properties characteristic of the female sex",
+        "ptDefinition": "as propriedades características do sexo feminino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her femaleness.",
+            "ptExample": "Todos notaram sua feminilidade"
+          }
+        ]
+      },
+      {
+        "word": "feminineness",
+        "phonetics": "/ˈfɛmənənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the properties characteristic of the female sex",
+        "ptDefinition": "as propriedades características do sexo feminino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feminineness.",
+            "ptExample": "Todos notaram sua feminilidade"
+          }
+        ]
+      },
+      {
+        "word": "fencelessness",
+        "phonetics": "/ˈfɛnsləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fenceless",
+        "ptDefinition": "o estado ou qualidade de ser sem cerca",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fencelessness.",
+            "ptExample": "Todos notaram sua falta de cerca"
+          }
+        ]
+      },
+      {
+        "word": "ferociousness",
+        "phonetics": "/fərˈoʊʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of extreme cruelty",
+        "ptDefinition": "o traço de extrema crueldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ferociousness.",
+            "ptExample": "Todos notaram sua ferocidade"
+          }
+        ]
+      },
+      {
+        "word": "fertileness",
+        "phonetics": "/ˈfərtəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fertile",
+        "ptDefinition": "o estado ou qualidade de ser fértil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fertileness.",
+            "ptExample": "Todos notaram sua fertilidade"
+          }
+        ]
+      },
+      {
+        "word": "fervidness",
+        "phonetics": "/ˈfərvədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feelings of great warmth and intensity",
+        "ptDefinition": "sentimentos de grande calor e intensidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fervidness.",
+            "ptExample": "Todos notaram seu fervor"
+          }
+        ]
+      },
+      {
+        "word": "festiveness",
+        "phonetics": "/ˈfɛstɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being festive",
+        "ptDefinition": "o estado ou qualidade de ser festivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her festiveness.",
+            "ptExample": "Todos notaram sua festividade"
+          }
+        ]
+      },
+      {
+        "word": "fetidness",
+        "phonetics": "/ˈfɛtədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the attribute of having a strong offensive smell",
+        "ptDefinition": "o atributo de ter um cheiro forte e ofensivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fetidness.",
+            "ptExample": "Todos notaram sua fétida"
+          }
+        ]
+      },
+      {
+        "word": "feverishness",
+        "phonetics": "/ˈfivərɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a rise in the temperature of the body; frequently a symptom of infection",
+        "ptDefinition": "aumento da temperatura corporal; frequentemente um sintoma de infecção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feverishness.",
+            "ptExample": "Todos notaram sua febre"
+          }
+        ]
+      },
+      {
+        "word": "fewness",
+        "phonetics": "/ˈfjuːnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being small in number",
+        "ptDefinition": "qualidade do que é pequeno em número",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fewness.",
+            "ptExample": "Todos notaram sua escassez"
+          }
+        ]
+      },
+      {
+        "word": "feyness",
+        "phonetics": "/ˈfeɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fey",
+        "ptDefinition": "o estado ou qualidade de ser feérico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feyness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "fickleness",
+        "phonetics": "/ˈfɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unfaithfulness by virtue of being unreliable or treacherous",
+        "ptDefinition": "infidelidade em virtude de não ser confiável ou traiçoeiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fickleness.",
+            "ptExample": "Todos notaram sua inconstância"
+          }
+        ]
+      },
+      {
+        "word": "fictitiousness",
+        "phonetics": "/fɪkˈtɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fictitious",
+        "ptDefinition": "o estado ou qualidade de ser fictício",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fictitiousness.",
+            "ptExample": "Todos notaram sua fictícia"
+          }
+        ]
+      },
+      {
+        "word": "fictiveness",
+        "phonetics": "/fˈɪktɪvnʌsts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fictive",
+        "ptDefinition": "o estado ou qualidade de ser fictício",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fictiveness.",
+            "ptExample": "Todos notaram sua ficção"
+          }
+        ]
+      },
+      {
+        "word": "fidgetiness",
+        "phonetics": "/fˈɪdʒʌtsˌiːnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of agitation expressed in continual motion",
+        "ptDefinition": "uma sensação de agitação expressa em movimento contínuo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fidgetiness.",
+            "ptExample": "Todos notaram sua inquietação"
+          }
+        ]
+      },
+      {
+        "word": "fiendishness",
+        "phonetics": "/ˈfindɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fiendish",
+        "ptDefinition": "o estado ou qualidade de ser diabólico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fiendishness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "fierceness",
+        "phonetics": "/ˈfɪrsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being wild or turbulent",
+        "ptDefinition": "a propriedade de ser selvagem ou turbulento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fierceness.",
+            "ptExample": "Todos notaram sua ferocidade"
+          }
+        ]
+      },
+      {
+        "word": "fieriness",
+        "phonetics": "/ˈfaɪərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the heat or the color of fire",
+        "ptDefinition": "o calor ou a cor do fogo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fieriness.",
+            "ptExample": "Todos notaram sua impetuosidade"
+          }
+        ]
+      },
+      {
+        "word": "figurativeness",
+        "phonetics": "/ˈfɪgjərətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being figurative",
+        "ptDefinition": "o estado ou qualidade de ser figurativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her figurativeness.",
+            "ptExample": "Todos notaram sua figuratividade"
+          }
+        ]
+      },
+      {
+        "word": "filminess",
+        "phonetics": "/fˈɪlmʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being filmy",
+        "ptDefinition": "o estado ou qualidade de ser filmado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her filminess.",
+            "ptExample": "Todos notaram sua película"
+          }
+        ]
+      },
+      {
+        "word": "filthiness",
+        "phonetics": "/ˈfɪlθinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state characterized by foul or disgusting dirt and refuse",
+        "ptDefinition": "um estado caracterizado por sujeira e lixo nojentos ou nojentos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her filthiness.",
+            "ptExample": "Todos notaram sua imundície"
+          }
+        ]
+      },
+      {
+        "word": "fineness",
+        "phonetics": "/ˈfaɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being very good indeed",
+        "ptDefinition": "a qualidade de ser realmente muito bom",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fineness.",
+            "ptExample": "Todos notaram sua delicadeza"
+          }
+        ]
+      },
+      {
+        "word": "finicalness",
+        "phonetics": "/fˈɪnɪklʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being finical",
+        "ptDefinition": "o estado ou qualidade de ser financeiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her finicalness.",
+            "ptExample": "Todos notaram sua meticulosidade"
+          }
+        ]
+      },
+      {
+        "word": "finickiness",
+        "phonetics": "/ˈfɪnəkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being finicky",
+        "ptDefinition": "o estado ou qualidade de ser meticuloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her finickiness.",
+            "ptExample": "Todos notaram sua meticulosidade"
+          }
+        ]
+      },
+      {
+        "word": "finiteness",
+        "phonetics": "/ˈfaɪˌnaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being finite",
+        "ptDefinition": "a qualidade do que é finito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her finiteness.",
+            "ptExample": "Todos notaram sua finitude"
+          }
+        ]
+      },
+      {
+        "word": "firmness",
+        "phonetics": "/ˈfɝːmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the muscle tone of healthy tissue",
+        "ptDefinition": "o tônus ​​muscular do tecido saudável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her firmness.",
+            "ptExample": "Todos notaram sua firmeza"
+          }
+        ]
+      },
+      {
+        "word": "fissiparousness",
+        "phonetics": "/fˈɪsʌfʌnsɝz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fissiparous",
+        "ptDefinition": "o estado ou qualidade de ser fissíparo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fissiparousness.",
+            "ptExample": "Todos notaram sua fissiparidade"
+          }
+        ]
+      },
+      {
+        "word": "fitfulness",
+        "phonetics": "/ˈfɪtf(ʊ)lnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being spasmodic and irregular",
+        "ptDefinition": "qualidade do que é espasmódico e irregular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fitfulness.",
+            "ptExample": "Todos notaram sua instabilidade"
+          }
+        ]
+      },
+      {
+        "word": "fittingness",
+        "phonetics": "/ˈfɪtɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being suitable",
+        "ptDefinition": "qualidade do que é adequado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fittingness.",
+            "ptExample": "Todos notaram sua adequação"
+          }
+        ]
+      },
+      {
+        "word": "fixedness",
+        "phonetics": "/ˈfɪkstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "remaining in place",
+        "ptDefinition": "permanecendo no lugar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fixedness.",
+            "ptExample": "Todos notaram sua fixidez"
+          }
+        ]
+      },
+      {
+        "word": "flabbiness",
+        "phonetics": "/ˈflæbinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a flabby softness",
+        "ptDefinition": "uma suavidade flácida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flabbiness.",
+            "ptExample": "Todos notaram sua flacidez"
+          }
+        ]
+      },
+      {
+        "word": "flagitiousness",
+        "phonetics": "/fləˈdʒɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being flagitious",
+        "ptDefinition": "o estado ou qualidade de ser flagrante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flagitiousness.",
+            "ptExample": "Todos notaram sua flagiosidade"
+          }
+        ]
+      },
+      {
+        "word": "flakiness",
+        "phonetics": "/ˈfleɪkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "informal terms for insanity",
+        "ptDefinition": "termos informais para insanidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flakiness.",
+            "ptExample": "Todos notaram sua descamação"
+          }
+        ]
+      },
+      {
+        "word": "flashiness",
+        "phonetics": "/ˈflæʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tasteless showiness",
+        "ptDefinition": "ostentação de mau gosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flashiness.",
+            "ptExample": "Todos notaram sua ostentação"
+          }
+        ]
+      },
+      {
+        "word": "flatness",
+        "phonetics": "/ˈflætnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having two dimensions",
+        "ptDefinition": "a propriedade de ter duas dimensões",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flatness.",
+            "ptExample": "Todos notaram sua planicidade"
+          }
+        ]
+      },
+      {
+        "word": "flawlessness",
+        "phonetics": "/ˈflɔləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being without a flaw or defect",
+        "ptDefinition": "o estado de estar sem falha ou defeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flawlessness.",
+            "ptExample": "Todos notaram sua perfeição"
+          }
+        ]
+      },
+      {
+        "word": "fleetingness",
+        "phonetics": "/ˈflitɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of lasting for a very short time",
+        "ptDefinition": "a propriedade de durar muito pouco tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fleetingness.",
+            "ptExample": "Todos notaram sua fugacidade"
+          }
+        ]
+      },
+      {
+        "word": "fleetness",
+        "phonetics": "/ˈfliːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "rapidity of movement",
+        "ptDefinition": "rapidez de movimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fleetness.",
+            "ptExample": "Todos notaram sua agilidade"
+          }
+        ]
+      },
+      {
+        "word": "fleshiness",
+        "phonetics": "/ˈflɛʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "more than average fatness",
+        "ptDefinition": "gordura acima da média",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fleshiness.",
+            "ptExample": "Todos notaram sua carnalidade"
+          }
+        ]
+      },
+      {
+        "word": "flightiness",
+        "phonetics": "/ˈflaɪtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of acting unpredictably and more from whim or caprice than from reason or judgment",
+        "ptDefinition": "a característica de agir de forma imprevisível e mais por capricho ou capricho do que por razão ou julgamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flightiness.",
+            "ptExample": "Todos notaram sua volúpia"
+          }
+        ]
+      },
+      {
+        "word": "flimsiness",
+        "phonetics": "/ˈflɪmzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of weakness by virtue of careless construction",
+        "ptDefinition": "a propriedade da fraqueza em virtude da construção descuidada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flimsiness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "flintiness",
+        "phonetics": "/ˈflɪntinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being flinty",
+        "ptDefinition": "o estado ou qualidade de ser duro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flintiness.",
+            "ptExample": "Todos notaram sua firmeza"
+          }
+        ]
+      },
+      {
+        "word": "flirtatiousness",
+        "phonetics": "/flərˈteɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being flirtatious",
+        "ptDefinition": "o estado ou qualidade de ser paquerador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flirtatiousness.",
+            "ptExample": "Todos notaram seu flerte"
+          }
+        ]
+      },
+      {
+        "word": "floppiness",
+        "phonetics": "/ˈflɑpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being floppy",
+        "ptDefinition": "o estado ou qualidade de ser disquete",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her floppiness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "floridness",
+        "phonetics": "/ˈflɔrədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extravagant elaborateness",
+        "ptDefinition": "elaboração extravagante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her floridness.",
+            "ptExample": "Todos notaram seu florido"
+          }
+        ]
+      },
+      {
+        "word": "floriferousness",
+        "phonetics": "/flˈɔrʌfɝʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being floriferous",
+        "ptDefinition": "o estado ou qualidade de ser florífero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her floriferousness.",
+            "ptExample": "Todos notaram sua floricultura"
+          }
+        ]
+      },
+      {
+        "word": "floweriness",
+        "phonetics": "/ˈflaʊərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being flowery",
+        "ptDefinition": "o estado ou qualidade de ser florido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her floweriness.",
+            "ptExample": "Todos notaram seu florescimento"
+          }
+        ]
+      },
+      {
+        "word": "fluffiness",
+        "phonetics": "/ˈfləfinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a light softness",
+        "ptDefinition": "uma leve suavidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fluffiness.",
+            "ptExample": "Todos notaram sua fofura"
+          }
+        ]
+      },
+      {
+        "word": "fluidness",
+        "phonetics": "/ˈfluː.ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of flowing easily",
+        "ptDefinition": "a propriedade de fluir facilmente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fluidness.",
+            "ptExample": "Todos notaram sua fluidez"
+          }
+        ]
+      },
+      {
+        "word": "flushness",
+        "phonetics": "/ˈfləʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being flush",
+        "ptDefinition": "o estado ou qualidade de estar nivelado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flushness.",
+            "ptExample": "Todos notaram seu rubor"
+          }
+        ]
+      },
+      {
+        "word": "foaminess",
+        "phonetics": "/ˈfoʊminəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being foamy",
+        "ptDefinition": "a propriedade de ser espumoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foaminess.",
+            "ptExample": "Todos notaram sua espuma"
+          }
+        ]
+      },
+      {
+        "word": "fogginess",
+        "phonetics": "/ˈfɑginəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an atmosphere in which visibility is reduced because of a cloud of some substance",
+        "ptDefinition": "uma atmosfera em que a visibilidade é reduzida devido a uma nuvem de alguma substância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fogginess.",
+            "ptExample": "Todos notaram sua nebulosidade"
+          }
+        ]
+      },
+      {
+        "word": "folkishness",
+        "phonetics": "/ˈfoʊkɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being folkish",
+        "ptDefinition": "o estado ou qualidade de ser folclórico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her folkishness.",
+            "ptExample": "Todos notaram seu folcloreismo"
+          }
+        ]
+      },
+      {
+        "word": "folksiness",
+        "phonetics": "/ˈfoʊksinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being folksy",
+        "ptDefinition": "o estado ou qualidade de ser folclórico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her folksiness.",
+            "ptExample": "Todos notaram seu caráter folclórico"
+          }
+        ]
+      },
+      {
+        "word": "fondness",
+        "phonetics": "/ˈfɑːndnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a predisposition to like something",
+        "ptDefinition": "uma predisposição para gostar de algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fondness.",
+            "ptExample": "Todos notaram seu carinho"
+          }
+        ]
+      },
+      {
+        "word": "foodlessness",
+        "phonetics": "/fˈuːdlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being foodless",
+        "ptDefinition": "o estado ou qualidade de estar sem comida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foodlessness.",
+            "ptExample": "Todos notaram sua falta de comida"
+          }
+        ]
+      },
+      {
+        "word": "foolhardiness",
+        "phonetics": "/ˈfuˌlhɑrdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of giving little thought to danger",
+        "ptDefinition": "a característica de dar pouca atenção ao perigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foolhardiness.",
+            "ptExample": "Todos notaram sua imprudência"
+          }
+        ]
+      },
+      {
+        "word": "foolishness",
+        "phonetics": "/ˈfulɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of acting stupidly or rashly",
+        "ptDefinition": "a característica de agir de forma estúpida ou precipitada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foolishness.",
+            "ptExample": "Todos notaram sua tolice"
+          }
+        ]
+      },
+      {
+        "word": "footlessness",
+        "phonetics": "/fˈʊtlˌɛsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being footless",
+        "ptDefinition": "o estado ou qualidade de estar sem pés",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her footlessness.",
+            "ptExample": "Todos notaram sua falta de pés"
+          }
+        ]
+      },
+      {
+        "word": "footsoreness",
+        "phonetics": "/fˈʊtsɝˌiːnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being footsore",
+        "ptDefinition": "o estado ou qualidade de estar com os pés doloridos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her footsoreness.",
+            "ptExample": "Todos notaram seus pés doloridos"
+          }
+        ]
+      },
+      {
+        "word": "foppishness",
+        "phonetics": "/fˈɑpʃʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the manner and dress of a fop or dandy",
+        "ptDefinition": "a maneira e o vestido de um almofadinha ou dândi",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foppishness.",
+            "ptExample": "Todos notaram sua petulância"
+          }
+        ]
+      },
+      {
+        "word": "forcefulness",
+        "phonetics": "/ˈfɔːsfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "physical energy or intensity",
+        "ptDefinition": "energia física ou intensidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forcefulness.",
+            "ptExample": "Todos notaram sua contundência"
+          }
+        ]
+      },
+      {
+        "word": "forcibleness",
+        "phonetics": "/ˈfɔrsəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being forcible",
+        "ptDefinition": "o estado ou qualidade de ser forçado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forcibleness.",
+            "ptExample": "Todos notaram sua força"
+          }
+        ]
+      },
+      {
+        "word": "forebodingness",
+        "phonetics": "/fɔrˈboʊdɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being foreboding",
+        "ptDefinition": "o estado ou qualidade de ser um pressentimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forebodingness.",
+            "ptExample": "Todos notaram seu pressentimento"
+          }
+        ]
+      },
+      {
+        "word": "forehandedness",
+        "phonetics": "/fˈɔrhˌændʌndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being forehanded",
+        "ptDefinition": "o estado ou qualidade de ser forehanded",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forehandedness.",
+            "ptExample": "Todos notaram sua destreza"
+          }
+        ]
+      },
+      {
+        "word": "foreignness",
+        "phonetics": "/ˈfɔːr.ənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being alien or not native",
+        "ptDefinition": "qualidade de ser estrangeiro ou não nativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foreignness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "foresightedness",
+        "phonetics": "/fˌɔrfˈɛzʌtʌndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "providence by virtue of planning prudently for the future",
+        "ptDefinition": "providência em virtude de planejar prudentemente para o futuro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foresightedness.",
+            "ptExample": "Todos notaram sua previsão"
+          }
+        ]
+      },
+      {
+        "word": "foreverness",
+        "phonetics": "/fɚˈev.ɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being forever",
+        "ptDefinition": "o estado ou qualidade de ser para sempre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foreverness.",
+            "ptExample": "Todos notaram sua eternidade"
+          }
+        ]
+      },
+      {
+        "word": "forgetfulness",
+        "phonetics": "/fərˈɡɛtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tendency to forget",
+        "ptDefinition": "tendência a esquecer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forgetfulness.",
+            "ptExample": "Todos notaram seu esquecimento"
+          }
+        ]
+      },
+      {
+        "word": "forgiveness",
+        "phonetics": "/fɚˈɡɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "compassionate feelings that support a willingness to forgive",
+        "ptDefinition": "sentimentos de compaixão que apoiam a disposição de perdoar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forgiveness.",
+            "ptExample": "Todos notaram seu perdão"
+          }
+        ]
+      },
+      {
+        "word": "forgivingness",
+        "phonetics": "/fərˈgɪvɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tendency to be kind and forgiving",
+        "ptDefinition": "tendência a ser gentil e perdoar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forgivingness.",
+            "ptExample": "Todos notaram seu perdão"
+          }
+        ]
+      },
+      {
+        "word": "forlornness",
+        "phonetics": "/fərˈlɔrnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sadness resulting from being forsaken or abandoned",
+        "ptDefinition": "tristeza resultante de ser abandonado ou abandonado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forlornness.",
+            "ptExample": "Todos notaram seu desamparo"
+          }
+        ]
+      },
+      {
+        "word": "formalness",
+        "phonetics": "/ˈfɔːr.məlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a manner that strictly observes all forms and ceremonies",
+        "ptDefinition": "uma maneira que observa rigorosamente todas as formas e cerimônias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her formalness.",
+            "ptExample": "Todos notaram sua formalidade"
+          }
+        ]
+      },
+      {
+        "word": "formidableness",
+        "phonetics": "/ˌfɔrˈmɪdəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being formidable",
+        "ptDefinition": "o estado ou qualidade de ser formidável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her formidableness.",
+            "ptExample": "Todos notaram sua formidabilidade"
+          }
+        ]
+      },
+      {
+        "word": "formlessness",
+        "phonetics": "/ˈfɔːmləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being formless",
+        "ptDefinition": "o estado ou qualidade de ser sem forma",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her formlessness.",
+            "ptExample": "Todos notaram sua falta de forma"
+          }
+        ]
+      },
+      {
+        "word": "forthrightness",
+        "phonetics": "/ˈfɔrθˈraɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being honest and straightforward in attitude and speech",
+        "ptDefinition": "a qualidade de ser honesto e direto em atitude e discurso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forthrightness.",
+            "ptExample": "Todos notaram sua franqueza"
+          }
+        ]
+      },
+      {
+        "word": "fortuitousness",
+        "phonetics": "/fɔrˈtuɪtəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of happening accidentally and by lucky chance",
+        "ptDefinition": "a qualidade de acontecer acidentalmente e por sorte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fortuitousness.",
+            "ptExample": "Todos notaram sua sorte"
+          }
+        ]
+      },
+      {
+        "word": "fortunateness",
+        "phonetics": "/ˈfɔːr.tʃə.nətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fortunate",
+        "ptDefinition": "o estado ou qualidade de ser afortunado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fortunateness.",
+            "ptExample": "Todos notaram sua sorte"
+          }
+        ]
+      },
+      {
+        "word": "forwardness",
+        "phonetics": "/ˈfɔːr.wɚdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "offensive boldness and assertiveness",
+        "ptDefinition": "ousadia ofensiva e assertividade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forwardness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "foulness",
+        "phonetics": "/ˈfaʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "disgusting wickedness and immorality",
+        "ptDefinition": "maldade e imoralidade repugnantes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foulness.",
+            "ptExample": "Todos notaram sua sujeira"
+          }
+        ]
+      },
+      {
+        "word": "foxiness",
+        "phonetics": "/ˈfɑksinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "shrewdness as demonstrated by being skilled in deception",
+        "ptDefinition": "astúcia demonstrada por ser hábil em enganar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foxiness.",
+            "ptExample": "Todos notaram sua astúcia"
+          }
+        ]
+      },
+      {
+        "word": "foziness",
+        "phonetics": "/fˈoʊziːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fozy",
+        "ptDefinition": "o estado ou qualidade de estar confuso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foziness.",
+            "ptExample": "Todos notaram sua confusão"
+          }
+        ]
+      },
+      {
+        "word": "fractiousness",
+        "phonetics": "/ˈfrækʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being prone to disobedience and lack of discipline",
+        "ptDefinition": "a característica de ser propenso à desobediência e falta de disciplina",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fractiousness.",
+            "ptExample": "Todos notaram sua rebeldia"
+          }
+        ]
+      },
+      {
+        "word": "fragmentariness",
+        "phonetics": "/ˈfrægmənˌtɛrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fragmentary",
+        "ptDefinition": "o estado ou qualidade de ser fragmentário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fragmentariness.",
+            "ptExample": "Todos notaram sua fragmentação"
+          }
+        ]
+      },
+      {
+        "word": "frailness",
+        "phonetics": "/ˈfreɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being weak in health or body (especially from old age)",
+        "ptDefinition": "o estado de fraqueza na saúde ou no corpo (especialmente na velhice)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frailness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "frankness",
+        "phonetics": "/ˈfræŋknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being honest and straightforward in attitude and speech",
+        "ptDefinition": "a qualidade de ser honesto e direto em atitude e discurso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frankness.",
+            "ptExample": "Todos notaram sua franqueza"
+          }
+        ]
+      },
+      {
+        "word": "franticness",
+        "phonetics": "/ˈfræntɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being frantic",
+        "ptDefinition": "o estado ou qualidade de estar frenético",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her franticness.",
+            "ptExample": "Todos notaram sua frenética"
+          }
+        ]
+      },
+      {
+        "word": "fraudulentness",
+        "phonetics": "/ˈfrɔdʒələntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fraudulent",
+        "ptDefinition": "o estado ou qualidade de ser fraudulento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fraudulentness.",
+            "ptExample": "Todos notaram sua fraude"
+          }
+        ]
+      },
+      {
+        "word": "freakiness",
+        "phonetics": "/ˈfrikinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being freaky",
+        "ptDefinition": "o estado ou qualidade de ser estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her freakiness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "freakishness",
+        "phonetics": "/frˈiːkɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "marked strangeness as a consequence of being abnormal",
+        "ptDefinition": "estranheza marcada como consequência de ser anormal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her freakishness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "freehandedness",
+        "phonetics": "/frˈiːhʌndˌaɪndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being freehanded",
+        "ptDefinition": "o estado ou qualidade de ser mão livre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her freehandedness.",
+            "ptExample": "Todos notaram sua liberdade"
+          }
+        ]
+      },
+      {
+        "word": "freeness",
+        "phonetics": "/ˈfriːnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being free",
+        "ptDefinition": "o estado ou qualidade de ser livre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her freeness.",
+            "ptExample": "Todos notaram sua liberdade"
+          }
+        ]
+      },
+      {
+        "word": "frequentness",
+        "phonetics": "/ˈfriː.kwəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being frequent",
+        "ptDefinition": "o estado ou qualidade de ser frequente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frequentness.",
+            "ptExample": "Todos notaram sua frequência"
+          }
+        ]
+      },
+      {
+        "word": "freshness",
+        "phonetics": "/ˈfreʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being pure and fresh (as if newly made); not stale or deteriorated",
+        "ptDefinition": "a propriedade de ser puro e fresco (como se fosse feito recentemente); não velho ou deteriorado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her freshness.",
+            "ptExample": "Todos notaram seu frescor"
+          }
+        ]
+      },
+      {
+        "word": "fretfulness",
+        "phonetics": "/ˈfrɛtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an irritable petulant feeling",
+        "ptDefinition": "um sentimento irritável e petulante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fretfulness.",
+            "ptExample": "Todos notaram sua irritação"
+          }
+        ]
+      },
+      {
+        "word": "friendlessness",
+        "phonetics": "/ˈfrɛndləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being without friends",
+        "ptDefinition": "estar sem amigos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her friendlessness.",
+            "ptExample": "Todos notaram sua falta de amigos"
+          }
+        ]
+      },
+      {
+        "word": "friendliness",
+        "phonetics": "/ˈfrend.linəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of liking for another person; enjoyment in their company",
+        "ptDefinition": "sentimento de simpatia por outra pessoa; diversão em sua companhia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her friendliness.",
+            "ptExample": "Todos notaram sua simpatia"
+          }
+        ]
+      },
+      {
+        "word": "frightfulness",
+        "phonetics": "/ˈfraɪtfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being frightful",
+        "ptDefinition": "qualidade do que é assustador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frightfulness.",
+            "ptExample": "Todos notaram seu terror"
+          }
+        ]
+      },
+      {
+        "word": "frigidness",
+        "phonetics": "/ˈfrɪdʒədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sexual unresponsiveness (especially of women) and inability to achieve orgasm during intercourse",
+        "ptDefinition": "falta de resposta sexual (especialmente das mulheres) e incapacidade de atingir o orgasmo durante a relação sexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frigidness.",
+            "ptExample": "Todos notaram sua frigidez"
+          }
+        ]
+      },
+      {
+        "word": "friskiness",
+        "phonetics": "/ˈfrɪskinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lively high-spirited playfulness",
+        "ptDefinition": "brincadeira animada e espirituosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her friskiness.",
+            "ptExample": "Todos notaram sua frieza"
+          }
+        ]
+      },
+      {
+        "word": "frivolousness",
+        "phonetics": "/ˈfrɪvələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being frivolous; not serious or sensible",
+        "ptDefinition": "a característica de ser frívolo; não é sério ou sensato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frivolousness.",
+            "ptExample": "Todos notaram sua frivolidade"
+          }
+        ]
+      },
+      {
+        "word": "frizziness",
+        "phonetics": "/frˈɪzʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being frizzy",
+        "ptDefinition": "o estado ou qualidade de ser crespo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frizziness.",
+            "ptExample": "Todos notaram seu frizz"
+          }
+        ]
+      },
+      {
+        "word": "frostiness",
+        "phonetics": "/ˈfrɔstinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "coldness as evidenced by frost",
+        "ptDefinition": "frieza evidenciada pela geada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frostiness.",
+            "ptExample": "Todos notaram sua frieza"
+          }
+        ]
+      },
+      {
+        "word": "frothiness",
+        "phonetics": "/ˈfrɔθinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of giving off bubbles",
+        "ptDefinition": "a propriedade de emitir bolhas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frothiness.",
+            "ptExample": "Todos notaram sua espumosidade"
+          }
+        ]
+      },
+      {
+        "word": "frowardness",
+        "phonetics": "/frˈaʊɝdnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being froward",
+        "ptDefinition": "o estado ou qualidade de ser perverso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frowardness.",
+            "ptExample": "Todos notaram sua perversidade"
+          }
+        ]
+      },
+      {
+        "word": "frozenness",
+        "phonetics": "/ˈfroʊ.zənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being frozen",
+        "ptDefinition": "o estado ou qualidade de estar congelado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frozenness.",
+            "ptExample": "Todos notaram seu congelamento"
+          }
+        ]
+      },
+      {
+        "word": "fruitfulness",
+        "phonetics": "/ˈfruːtfl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of something that causes or assists healthy growth",
+        "ptDefinition": "a qualidade de algo que causa ou auxilia o crescimento saudável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fruitfulness.",
+            "ptExample": "Todos notaram sua fecundidade"
+          }
+        ]
+      },
+      {
+        "word": "fruitiness",
+        "phonetics": "/ˈfrutinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fruity",
+        "ptDefinition": "o estado ou qualidade de ser frutado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fruitiness.",
+            "ptExample": "Todos notaram seu frutado"
+          }
+        ]
+      },
+      {
+        "word": "fruitlessness",
+        "phonetics": "/ˈfrutləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of creative imagination",
+        "ptDefinition": "falta de imaginação criativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fruitlessness.",
+            "ptExample": "Todos notaram sua inutilidade"
+          }
+        ]
+      },
+      {
+        "word": "fugitiveness",
+        "phonetics": "/fˈjudʒɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fugitive",
+        "ptDefinition": "o estado ou qualidade de ser fugitivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fugitiveness.",
+            "ptExample": "Todos notaram sua fugitividade"
+          }
+        ]
+      },
+      {
+        "word": "fullness",
+        "phonetics": "/ˈfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "completeness over a broad scope",
+        "ptDefinition": "completude em um amplo escopo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fullness.",
+            "ptExample": "Todos notaram sua plenitude"
+          }
+        ]
+      },
+      {
+        "word": "fulness",
+        "phonetics": "/ˈfʊl.nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being full; fullness",
+        "ptDefinition": "plenitude; saciedade",
+        "examples": [
+          {
+            "enExample": "She felt a sense of fulness after the meal.",
+            "ptExample": "Ela sentiu uma sensação de saciedade depois da refeição."
+          }
+        ]
+      },
+      {
+        "word": "fulsomeness",
+        "phonetics": "/ˈfʊlsəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive but superficial compliments given with affected charm",
+        "ptDefinition": "elogios excessivos, mas superficiais, dados com charme afetado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fulsomeness.",
+            "ptExample": "Todos notaram sua plenitude"
+          }
+        ]
+      },
+      {
+        "word": "funkiness",
+        "phonetics": "/ˈfəŋkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being funky",
+        "ptDefinition": "o estado ou qualidade de ser descolado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her funkiness.",
+            "ptExample": "Todos notaram sua diversão"
+          }
+        ]
+      },
+      {
+        "word": "funniness",
+        "phonetics": "/ˈfʌn.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a comic incident or series of incidents",
+        "ptDefinition": "um incidente cômico ou uma série de incidentes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her funniness.",
+            "ptExample": "Todos notaram sua graça"
+          }
+        ]
+      },
+      {
+        "word": "furtiveness",
+        "phonetics": "/ˈfərtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to be sly and stealthy and to do things surreptitiously",
+        "ptDefinition": "uma disposição para ser astuto e furtivo e fazer as coisas sub-repticiamente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her furtiveness.",
+            "ptExample": "Todos notaram sua furtividade"
+          }
+        ]
+      },
+      {
+        "word": "fussiness",
+        "phonetics": "/ˈfəsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an irritable petulant feeling",
+        "ptDefinition": "um sentimento irritável e petulante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fussiness.",
+            "ptExample": "Todos notaram sua agitação"
+          }
+        ]
+      },
+      {
+        "word": "fustiness",
+        "phonetics": "/fˈʌstʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fusty",
+        "ptDefinition": "o estado ou qualidade de ser mofado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fustiness.",
+            "ptExample": "Todos notaram sua fuligem"
+          }
+        ]
+      },
+      {
+        "word": "futileness",
+        "phonetics": "/fˈjutəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being futile",
+        "ptDefinition": "o estado ou qualidade de ser fútil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her futileness.",
+            "ptExample": "Todos notaram sua futilidade"
+          }
+        ]
+      },
+      {
+        "word": "futurelessness",
+        "phonetics": "/fjˈuːtʃɝlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being futureless",
+        "ptDefinition": "o estado ou qualidade de não ter futuro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her futurelessness.",
+            "ptExample": "Todos notaram sua falta de futuro"
+          }
+        ]
+      },
+      {
+        "word": "fuzziness",
+        "phonetics": "/ˈfəzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being indistinct and without sharp outlines",
+        "ptDefinition": "a qualidade de ser indistinto e sem contornos nítidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fuzziness.",
+            "ptExample": "Todos notaram sua imprecisão"
+          }
+        ]
+      },
+      {
+        "word": "facticity",
+        "phonetics": "/fækˈtɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being a fact; factualness",
+        "ptDefinition": "factualidade; caráter factual",
+        "examples": [
+          {
+            "enExample": "The facticity of the report was confirmed by two witnesses.",
+            "ptExample": "O caráter factual do relatório foi confirmado por duas testemunhas."
+          }
+        ]
+      },
+      {
+        "word": "factuality",
+        "phonetics": "/ˈfæktʃuələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being actual or based on fact",
+        "ptDefinition": "a qualidade de ser real ou baseado em fato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her factuality.",
+            "ptExample": "Todos notaram sua factualidade."
+          }
+        ]
+      },
+      {
+        "word": "fallibility",
+        "phonetics": "/fæləˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the likelihood of making errors",
+        "ptDefinition": "a probabilidade de cometer erros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fallibility.",
+            "ptExample": "Todos notaram sua falibilidade."
+          }
+        ]
+      },
+      {
+        "word": "falsifiability",
+        "phonetics": "/fˌælsʌfʌbˈɪʃʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being falsifiable",
+        "ptDefinition": "o estado ou qualidade de ser falsificável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her falsifiability.",
+            "ptExample": "Todos notaram sua falsificabilidade."
+          }
+        ]
+      },
+      {
+        "word": "falsity",
+        "phonetics": "/ˈfɔːl.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being false or untrue",
+        "ptDefinition": "o estado de ser falso ou falso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her falsity.",
+            "ptExample": "Todos notaram sua falsidade."
+          }
+        ]
+      },
+      {
+        "word": "familiarity",
+        "phonetics": "/fəmɪliˈærɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "personal knowledge or information about someone or something",
+        "ptDefinition": "conhecimento pessoal ou informação sobre alguém ou algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her familiarity.",
+            "ptExample": "Todos notaram sua familiaridade."
+          }
+        ]
+      },
+      {
+        "word": "fantasticality",
+        "phonetics": "/fˌæntʌstɪktˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fantastical",
+        "ptDefinition": "o estado ou qualidade de ser fantástico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fantasticality.",
+            "ptExample": "Todos notaram sua fantasticidade."
+          }
+        ]
+      },
+      {
+        "word": "farcicality",
+        "phonetics": "/ˈfɑrsɪkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being farcical",
+        "ptDefinition": "o estado ou qualidade de ser ridículo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her farcicality.",
+            "ptExample": "Todos notaram sua farsa."
+          }
+        ]
+      },
+      {
+        "word": "fashionability",
+        "phonetics": "/ˈfæʃ.ən.ə.bələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fashionable",
+        "ptDefinition": "o estado ou qualidade de estar na moda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fashionability.",
+            "ptExample": "Todos notaram sua moda."
+          }
+        ]
+      },
+      {
+        "word": "fatality",
+        "phonetics": "/feɪˈtælɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a death resulting from an accident or a disaster",
+        "ptDefinition": "uma morte resultante de um acidente ou desastre",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the fatality.",
+            "ptExample": "Todos falaram sobre a fatalidade."
+          }
+        ]
+      },
+      {
+        "word": "fatigability",
+        "phonetics": "/fˌætɪɡʌdˈæbʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "susceptibility to fatigue; a tendency to get tired or lose strength",
+        "ptDefinition": "suscetibilidade à fadiga; tendência a ficar cansado ou perder força",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fatigability.",
+            "ptExample": "Todos notaram sua fadiga."
+          }
+        ]
+      },
+      {
+        "word": "fatuity",
+        "phonetics": "/fəˈtjuːəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a ludicrous folly",
+        "ptDefinition": "uma loucura ridícula",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fatuity.",
+            "ptExample": "Todos notaram sua fatuidade."
+          }
+        ]
+      },
+      {
+        "word": "feasibility",
+        "phonetics": "/ˌfiːzɪˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being doable",
+        "ptDefinition": "a qualidade do que é factível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feasibility.",
+            "ptExample": "Todos notaram sua viabilidade."
+          }
+        ]
+      },
+      {
+        "word": "fecundity",
+        "phonetics": "/fɪˈkʌndɪtɪ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the intellectual productivity of a creative imagination",
+        "ptDefinition": "a produtividade intelectual de uma imaginação criativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fecundity.",
+            "ptExample": "Todos notaram sua fecundidade."
+          }
+        ]
+      },
+      {
+        "word": "felicity",
+        "phonetics": "/fɪˈlɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pleasing and appropriate manner or style (especially manner or style of expression)",
+        "ptDefinition": "maneira ou estilo agradável e apropriado (especialmente maneira ou estilo de expressão)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her felicity.",
+            "ptExample": "Todos notaram sua felicidade."
+          }
+        ]
+      },
+      {
+        "word": "felinity",
+        "phonetics": "/fʌlˈɪnʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being felin",
+        "ptDefinition": "o estado ou qualidade de ser felino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her felinity.",
+            "ptExample": "Todos notaram sua felinidade."
+          }
+        ]
+      },
+      {
+        "word": "femininity",
+        "phonetics": "/ˌfɛmɪˈnɪnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of behaving in ways considered typical for women",
+        "ptDefinition": "a característica de se comportar de maneiras consideradas típicas das mulheres",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her femininity.",
+            "ptExample": "Todos notaram sua feminilidade."
+          }
+        ]
+      },
+      {
+        "word": "feminity",
+        "phonetics": "/fʌmˈɪnʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being feminine",
+        "ptDefinition": "feminilidade",
+        "examples": [
+          {
+            "enExample": "The poem celebrates the feminity of the spring landscape.",
+            "ptExample": "O poema celebra a feminilidade da paisagem primaveril."
+          }
+        ]
+      },
+      {
+        "word": "feracity",
+        "phonetics": "/fɝˈæsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being feracious, or fruitful",
+        "ptDefinition": "o estado de ser feroz ou frutífero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feracity.",
+            "ptExample": "Todos notaram sua ferocidade."
+          }
+        ]
+      },
+      {
+        "word": "ferity",
+        "phonetics": "/ˈfɛrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fer",
+        "ptDefinition": "o estado ou qualidade de ser fer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ferity.",
+            "ptExample": "Todos notaram sua feridade."
+          }
+        ]
+      },
+      {
+        "word": "ferocity",
+        "phonetics": "/fəˈrɑsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being wild or turbulent",
+        "ptDefinition": "a propriedade de ser selvagem ou turbulento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ferocity.",
+            "ptExample": "Todos notaram sua ferocidade."
+          }
+        ]
+      },
+      {
+        "word": "fertility",
+        "phonetics": "/fə(r)ˈtɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the ratio of live births in an area to the population of that area; expressed per 1000 population per year",
+        "ptDefinition": "a proporção de nascidos vivos numa área em relação à população dessa área; expresso por 1000 habitantes por ano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fertility.",
+            "ptExample": "Todos notaram sua fertilidade."
+          }
+        ]
+      },
+      {
+        "word": "festivity",
+        "phonetics": "/fɛˈstɪvəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "any joyous diversion",
+        "ptDefinition": "qualquer diversão alegre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her festivity.",
+            "ptExample": "Todos notaram sua festividade."
+          }
+        ]
+      },
+      {
+        "word": "feudality",
+        "phonetics": "/fˈjudələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being feudal",
+        "ptDefinition": "o estado ou qualidade de ser feudal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her feudality.",
+            "ptExample": "Todos notaram sua feudalidade."
+          }
+        ]
+      },
+      {
+        "word": "fictionality",
+        "phonetics": "/ˈfɪkʃənələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fictional",
+        "ptDefinition": "o estado ou qualidade de ser fictício",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fictionality.",
+            "ptExample": "Todos notaram sua ficcionalidade."
+          }
+        ]
+      },
+      {
+        "word": "fidelity",
+        "phonetics": "/fɪˈdɛlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "accuracy with which an electronic system reproduces the sound or image of its input signal",
+        "ptDefinition": "precisão com que um sistema eletrônico reproduz o som ou imagem de seu sinal de entrada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fidelity.",
+            "ptExample": "Todos notaram sua fidelidade."
+          }
+        ]
+      },
+      {
+        "word": "filterability",
+        "phonetics": "/fˌɪltɝˈætɪbʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being filterable",
+        "ptDefinition": "o estado ou qualidade de ser filtrável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her filterability.",
+            "ptExample": "Todos notaram sua filtrabilidade."
+          }
+        ]
+      },
+      {
+        "word": "finality",
+        "phonetics": "/faɪˈnælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being final or definitely settled",
+        "ptDefinition": "a qualidade de ser final ou definitivamente resolvido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her finality.",
+            "ptExample": "Todos notaram sua finalidade."
+          }
+        ]
+      },
+      {
+        "word": "fishability",
+        "phonetics": "/fɪʃʌbˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fishable",
+        "ptDefinition": "o estado ou qualidade de ser pescável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fishability.",
+            "ptExample": "Todos notaram sua pescabilidade."
+          }
+        ]
+      },
+      {
+        "word": "fissility",
+        "phonetics": "/fɪsˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fissil",
+        "ptDefinition": "o estado ou qualidade de ser físsil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fissility.",
+            "ptExample": "Todos notaram sua fissilidade."
+          }
+        ]
+      },
+      {
+        "word": "fissionability",
+        "phonetics": "/ˈfɪʃənəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fissionable",
+        "ptDefinition": "o estado ou qualidade de ser fissionável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fissionability.",
+            "ptExample": "Todos notaram sua fissionabilidade."
+          }
+        ]
+      },
+      {
+        "word": "fixity",
+        "phonetics": "/ˈfɪksɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being fixed in place as by some firm attachment",
+        "ptDefinition": "a qualidade de ser fixado no lugar como por algum apego firme",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fixity.",
+            "ptExample": "Todos notaram sua fixidez."
+          }
+        ]
+      },
+      {
+        "word": "flaccidity",
+        "phonetics": "/ˈflækɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a flabby softness",
+        "ptDefinition": "uma suavidade flácida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flaccidity.",
+            "ptExample": "Todos notaram sua flacidez."
+          }
+        ]
+      },
+      {
+        "word": "flammability",
+        "phonetics": "/ˌflæməˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being easily ignited and burning rapidly",
+        "ptDefinition": "a qualidade de ser facilmente inflamado e queimar rapidamente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her flammability.",
+            "ptExample": "Todos notaram sua inflamabilidade."
+          }
+        ]
+      },
+      {
+        "word": "floridity",
+        "phonetics": "/ˈflɔrədəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extravagant elaborateness",
+        "ptDefinition": "elaboração extravagante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her floridity.",
+            "ptExample": "Todos notaram sua floridez."
+          }
+        ]
+      },
+      {
+        "word": "fluidity",
+        "phonetics": "/fluːˈɪd.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of flowing easily",
+        "ptDefinition": "a propriedade de fluir facilmente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fluidity.",
+            "ptExample": "Todos notaram sua fluidez."
+          }
+        ]
+      },
+      {
+        "word": "foreseeability",
+        "phonetics": "/fɔrˈsiəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being foreseeable",
+        "ptDefinition": "o estado ou qualidade de ser previsível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her foreseeability.",
+            "ptExample": "Todos notaram sua previsibilidade."
+          }
+        ]
+      },
+      {
+        "word": "forgeability",
+        "phonetics": "/fɝdʒʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being forgeable",
+        "ptDefinition": "o estado ou qualidade de ser forjável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her forgeability.",
+            "ptExample": "Todos notaram sua capacidade de forjabilidade."
+          }
+        ]
+      },
+      {
+        "word": "formability",
+        "phonetics": "/fɔrmˈæmʌbʌlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being formable",
+        "ptDefinition": "o estado ou qualidade de ser formável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her formability.",
+            "ptExample": "Todos notaram sua formabilidade."
+          }
+        ]
+      },
+      {
+        "word": "formality",
+        "phonetics": "/fɔːrˈmælɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a requirement of etiquette or custom",
+        "ptDefinition": "um requisito de etiqueta ou costume",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the formality.",
+            "ptExample": "Todos falaram sobre a formalidade."
+          }
+        ]
+      },
+      {
+        "word": "formidability",
+        "phonetics": "/ˌfɔrˈmɪdəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "impressive difficulty",
+        "ptDefinition": "dificuldade impressionante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her formidability.",
+            "ptExample": "Todos notaram sua formidabilidade."
+          }
+        ]
+      },
+      {
+        "word": "fortuity",
+        "phonetics": "/forˈtuː.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "anything that happens suddenly or by chance without an apparent cause",
+        "ptDefinition": "qualquer coisa que acontece de repente ou por acaso sem uma causa aparente",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the fortuity.",
+            "ptExample": "Todo mundo falou sobre o acaso."
+          }
+        ]
+      },
+      {
+        "word": "fragility",
+        "phonetics": "/frəˈdʒɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "quality of being easily damaged or destroyed",
+        "ptDefinition": "qualidade de ser facilmente danificado ou destruído",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fragility.",
+            "ptExample": "Todos notaram sua fragilidade."
+          }
+        ]
+      },
+      {
+        "word": "frangibility",
+        "phonetics": "/frˌæŋɡɪbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "quality of being easily damaged or destroyed",
+        "ptDefinition": "qualidade de ser facilmente danificado ou destruído",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frangibility.",
+            "ptExample": "Todos notaram sua frangibilidade."
+          }
+        ]
+      },
+      {
+        "word": "fraternity",
+        "phonetics": "/frəˈtɜːnɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a social club for male undergraduates",
+        "ptDefinition": "um clube social para estudantes de graduação do sexo masculino",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the fraternity.",
+            "ptExample": "Todos falaram sobre a fraternidade."
+          }
+        ]
+      },
+      {
+        "word": "friability",
+        "phonetics": "/frˌiːʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive breakableness",
+        "ptDefinition": "quebrabilidade excessiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her friability.",
+            "ptExample": "Todos notaram sua friabilidade."
+          }
+        ]
+      },
+      {
+        "word": "frigidity",
+        "phonetics": "/ˈfrɪdʒədəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "sexual unresponsiveness (especially of women) and inability to achieve orgasm during intercourse",
+        "ptDefinition": "falta de resposta sexual (especialmente das mulheres) e incapacidade de atingir o orgasmo durante a relação sexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frigidity.",
+            "ptExample": "Todos notaram sua frigidez."
+          }
+        ]
+      },
+      {
+        "word": "frivolity",
+        "phonetics": "/frɪˈvɒlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being frivolous; not serious or sensible",
+        "ptDefinition": "a característica de ser frívolo; não é sério ou sensato",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frivolity.",
+            "ptExample": "Todos notaram sua frivolidade."
+          }
+        ]
+      },
+      {
+        "word": "frontality",
+        "phonetics": "/ˈfrəntələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being frontal",
+        "ptDefinition": "o estado ou qualidade de ser frontal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frontality.",
+            "ptExample": "Todos notaram sua frontalidade."
+          }
+        ]
+      },
+      {
+        "word": "frugality",
+        "phonetics": "/fruːˈɡæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "prudence in avoiding waste",
+        "ptDefinition": "prudência em evitar desperdícios",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her frugality.",
+            "ptExample": "Todos notaram sua frugalidade."
+          }
+        ]
+      },
+      {
+        "word": "fruity",
+        "phonetics": "/ˈfruːti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fru",
+        "ptDefinition": "o estado ou qualidade de ser fru",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fruity.",
+            "ptExample": "Todos a notaram frutada."
+          }
+        ]
+      },
+      {
+        "word": "fugacity",
+        "phonetics": "/fjuːˈɡæsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the tendency of a gas to expand or escape",
+        "ptDefinition": "a tendência de um gás se expandir ou escapar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fugacity.",
+            "ptExample": "Todos notaram sua fugacidade."
+          }
+        ]
+      },
+      {
+        "word": "functionality",
+        "phonetics": "/ˈfʌŋk.ʃən.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "capable of serving a purpose well",
+        "ptDefinition": "capaz de servir bem a um propósito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her functionality.",
+            "ptExample": "Todos notaram sua funcionalidade."
+          }
+        ]
+      },
+      {
+        "word": "fungibility",
+        "phonetics": "/ˈfəndʒɪbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being capable of exchange or interchange",
+        "ptDefinition": "a qualidade de ser capaz de troca ou intercâmbio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fungibility.",
+            "ptExample": "Todos notaram sua fungibilidade."
+          }
+        ]
+      },
+      {
+        "word": "furmity",
+        "phonetics": "/ˈfɜːmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a sweet dish made from wheat boiled in milk",
+        "ptDefinition": "doce de trigo com leite",
+        "examples": [
+          {
+            "enExample": "The family served furmity at the winter festival.",
+            "ptExample": "A família serviu doce de trigo com leite na festa de inverno."
+          }
+        ]
+      },
+      {
+        "word": "fusibility",
+        "phonetics": "/fˈjuzəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being fusible",
+        "ptDefinition": "o estado ou qualidade de ser fusível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her fusibility.",
+            "ptExample": "Todos notaram sua fusibilidade."
+          }
+        ]
+      },
+      {
+        "word": "futility",
+        "phonetics": "/fjuːˈtɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "uselessness as a consequence of having no practical result",
+        "ptDefinition": "inutilidade como consequência de não ter resultado prático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her futility.",
+            "ptExample": "Todos notaram sua futilidade."
+          }
+        ]
+      },
+      {
+        "word": "futurity",
+        "phonetics": "/fjuːˈtjʊərɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the time yet to come",
+        "ptDefinition": "o tempo ainda está por vir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her futurity.",
+            "ptExample": "Todos notaram seu futuro."
+          }
+        ]
       }
     ]
   },

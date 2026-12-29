@@ -279,6 +279,75 @@
           }
         ],
         "seeAlso": ["pasta", "macaroni", "cheese", "tomato sauce"]
+      },
+      {
+        "word": "zestful",
+        "phonetics": "/ˈzɛs(t)f(ʊ)l/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of zest; lively",
+        "ptDefinition": "entusiasmado; cheio de energia",
+        "examples": [
+          {
+            "enExample": "The zestful host welcomed every guest warmly.",
+            "ptExample": "O anfitrião entusiasmado recebeu cada convidado calorosamente."
+          }
+        ]
+      },
+      {
+        "word": "zaniness",
+        "phonetics": "/ˈzeɪninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being zany",
+        "ptDefinition": "o estado ou qualidade de ser maluco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her zaniness.",
+            "ptExample": "Todos notaram sua loucura"
+          }
+        ]
+      },
+      {
+        "word": "zealousness",
+        "phonetics": "/ˈzɛləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being zealous",
+        "ptDefinition": "o estado ou qualidade de ser zeloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her zealousness.",
+            "ptExample": "Todos notaram seu zelo"
+          }
+        ]
+      },
+      {
+        "word": "zestfulness",
+        "phonetics": "/ˈzɛs(t)f(ʊ)lnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "vigorous and enthusiastic enjoyment",
+        "ptDefinition": "prazer vigoroso e entusiasmado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her zestfulness.",
+            "ptExample": "Todos notaram seu entusiasmo"
+          }
+        ]
+      },
+      {
+        "word": "zygosity",
+        "phonetics": "/zaɪɡˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being zygose",
+        "ptDefinition": "o estado ou qualidade de ser zigose",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her zygosity.",
+            "ptExample": "Todos notaram sua zigosidade."
+          }
+        ]
       }
     ]
   },

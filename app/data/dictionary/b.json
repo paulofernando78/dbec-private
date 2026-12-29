@@ -8736,7 +8736,2169 @@
           "ptNote": "A forma completa é “born with a silver spoon in one’s mouth”."
         }
       ]
-    }
+    },
+      {
+        "word": "bagful",
+        "phonetics": "/ˈbæɡfʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a bag can hold",
+        "ptDefinition": "sacada; quantidade que cabe numa sacola",
+        "examples": [
+          {
+            "enExample": "He bought a bagful of oranges at the market.",
+            "ptExample": "Ele comprou uma sacada de laranjas no mercado."
+          }
+        ]
+      },
+      {
+        "word": "baleful",
+        "phonetics": "/ˈbeɪl.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "threatening evil or harm; ominous",
+        "ptDefinition": "ameaçador; sinistro",
+        "examples": [
+          {
+            "enExample": "The baleful look in his eyes made everyone uneasy.",
+            "ptExample": "O olhar ameaçador dele deixou todos inquietos."
+          }
+        ]
+      },
+      {
+        "word": "baneful",
+        "phonetics": "/ˈbeɪnfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "harmful or destructive",
+        "ptDefinition": "nocivo; prejudicial",
+        "examples": [
+          {
+            "enExample": "The baneful effects of the pollution were soon visible.",
+            "ptExample": "Os efeitos nocivos da poluição logo ficaram visíveis."
+          }
+        ]
+      },
+      {
+        "word": "barrelful",
+        "phonetics": "/ˈbɛrəlfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a barrel can hold",
+        "ptDefinition": "barril cheio; grande quantidade",
+        "examples": [
+          {
+            "enExample": "The brewery sold a barrelful of fresh beer.",
+            "ptExample": "A cervejaria vendeu um barril cheio de cerveja fresca."
+          }
+        ]
+      },
+      {
+        "word": "bashful",
+        "phonetics": "/ˈbæʃfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "shy and easily embarrassed",
+        "ptDefinition": "tímido; envergonhado",
+        "examples": [
+          {
+            "enExample": "The bashful boy hid behind his mother.",
+            "ptExample": "O menino tímido se escondeu atrás da mãe."
+          }
+        ]
+      },
+      {
+        "word": "basinful",
+        "phonetics": "/ˈbeɪsənfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a basin can hold",
+        "ptDefinition": "bacia cheia",
+        "examples": [
+          {
+            "enExample": "She washed a basinful of fresh vegetables.",
+            "ptExample": "Ela lavou uma bacia cheia de legumes frescos."
+          }
+        ]
+      },
+      {
+        "word": "basketful",
+        "phonetics": "/ˈbæskətfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a basket can hold",
+        "ptDefinition": "cesta cheia",
+        "examples": [
+          {
+            "enExample": "We picked a basketful of apples in the orchard.",
+            "ptExample": "Colhemos uma cesta cheia de maçãs no pomar."
+          }
+        ]
+      },
+      {
+        "word": "bellyful",
+        "phonetics": "/ˈbɛlifəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "enough to fill the stomach, often too much",
+        "ptDefinition": "barrigada; quantidade exagerada",
+        "examples": [
+          {
+            "enExample": "He ate a bellyful of pasta and still wanted dessert.",
+            "ptExample": "Ele comeu até ficar cheio de massa e ainda quis sobremesa."
+          }
+        ]
+      },
+      {
+        "word": "blameful",
+        "phonetics": "/ˈbleɪmfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "deserving blame or expressing blame",
+        "ptDefinition": "censurável; acusatório",
+        "examples": [
+          {
+            "enExample": "His blameful remarks upset the whole team.",
+            "ptExample": "Seus comentários acusatórios aborreceram a equipe inteira."
+          }
+        ]
+      },
+      {
+        "word": "blissful",
+        "phonetics": "/ˈblɪsfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "extremely happy; full of joy",
+        "ptDefinition": "muito feliz; maravilhoso",
+        "examples": [
+          {
+            "enExample": "They spent a blissful afternoon by the lake.",
+            "ptExample": "Passaram uma tarde maravilhosa à beira do lago."
+          }
+        ]
+      },
+      {
+        "word": "blushful",
+        "phonetics": "/ˈblʌʃfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of blushes; shy or rosy",
+        "ptDefinition": "envergonhado; corado",
+        "examples": [
+          {
+            "enExample": "The blushful girl smiled when the teacher praised her.",
+            "ptExample": "A menina corada sorriu quando a professora a elogiou."
+          }
+        ]
+      },
+      {
+        "word": "boastful",
+        "phonetics": "/ˈbəʊstfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "tending to boast or brag",
+        "ptDefinition": "gabola; fanfarrão",
+        "examples": [
+          {
+            "enExample": "The boastful athlete talked about his victories all evening.",
+            "ptExample": "O atleta fanfarrão falou das vitórias a noite toda."
+          }
+        ]
+      },
+      {
+        "word": "boatful",
+        "phonetics": "/ˈboʊtfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount or number that fills a boat",
+        "ptDefinition": "barco cheio",
+        "examples": [
+          {
+            "enExample": "A boatful of tourists arrived at the small island.",
+            "ptExample": "Um barco cheio de turistas chegou à pequena ilha."
+          }
+        ]
+      },
+      {
+        "word": "bookful",
+        "phonetics": "/ˈbʊk.fəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a book holds",
+        "ptDefinition": "livro cheio; grande quantidade",
+        "examples": [
+          {
+            "enExample": "She read a bookful of poems in one evening.",
+            "ptExample": "Ela leu um livro inteiro de poemas numa noite."
+          }
+        ]
+      },
+      {
+        "word": "bottleful",
+        "phonetics": "/ˈbɑtəlfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a bottle holds",
+        "ptDefinition": "garrafada; garrafa cheia",
+        "examples": [
+          {
+            "enExample": "The nurse gave the baby a bottleful of milk.",
+            "ptExample": "A enfermeira deu ao bebê uma garrafa cheia de leite."
+          }
+        ]
+      },
+      {
+        "word": "bountiful",
+        "phonetics": "/ˈbaʊntɪfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "generous or abundant",
+        "ptDefinition": "abundante; generoso",
+        "examples": [
+          {
+            "enExample": "The bountiful harvest provided food for the whole village.",
+            "ptExample": "A colheita abundante forneceu comida para a vila inteira."
+          }
+        ]
+      },
+      {
+        "word": "bowlful",
+        "phonetics": "/ˈboʊlfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a bowl can hold",
+        "ptDefinition": "tigela cheia",
+        "examples": [
+          {
+            "enExample": "He ate a bowlful of hot soup for lunch.",
+            "ptExample": "Ele comeu uma tigela cheia de sopa quente no almoço."
+          }
+        ]
+      },
+      {
+        "word": "boxful",
+        "phonetics": "/ˈbɑksfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a box holds",
+        "ptDefinition": "caixa cheia",
+        "examples": [
+          {
+            "enExample": "They donated a boxful of old toys.",
+            "ptExample": "Eles doaram uma caixa cheia de brinquedos velhos."
+          }
+        ]
+      },
+      {
+        "word": "brimful",
+        "phonetics": "/ˈbrɪmfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "filled to the top; full of",
+        "ptDefinition": "transbordante; cheio até a borda",
+        "examples": [
+          {
+            "enExample": "Her cup was brimful of warm tea.",
+            "ptExample": "A xícara dela estava cheia até a borda de chá quente."
+          }
+        ]
+      },
+      {
+        "word": "bucketful",
+        "phonetics": "/ˈbəkɪtfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quantity contained in a bucket",
+        "ptDefinition": "balde cheio",
+        "examples": [
+          {
+            "enExample": "He threw a bucketful of water over the fire.",
+            "ptExample": "Ele jogou um balde cheio de água no fogo."
+          }
+        ]
+      },
+      {
+        "word": "backwardness",
+        "phonetics": "/ˈbæk.wɚdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of normal development of intellectual capacities",
+        "ptDefinition": "falta de desenvolvimento normal das capacidades intelectuais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her backwardness.",
+            "ptExample": "Todos notaram seu atraso"
+          }
+        ]
+      },
+      {
+        "word": "badness",
+        "phonetics": "/ˈbædnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "that which is below standard or expectations as of ethics or decency",
+        "ptDefinition": "aquilo que está abaixo do padrão ou das expectativas de ética ou decência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her badness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "bagginess",
+        "phonetics": "/ˈbæginəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being baggy",
+        "ptDefinition": "o estado ou qualidade de ser folgado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bagginess.",
+            "ptExample": "Todos notaram sua folga"
+          }
+        ]
+      },
+      {
+        "word": "baldness",
+        "phonetics": "/ˈbɔldnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of having no hair on the top of the head",
+        "ptDefinition": "a condição de não ter cabelo no topo da cabeça",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her baldness.",
+            "ptExample": "Todos notaram sua calvície"
+          }
+        ]
+      },
+      {
+        "word": "balefulness",
+        "phonetics": "/ˈbeɪl.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or nature of being harmful or evil",
+        "ptDefinition": "a qualidade ou natureza de ser prejudicial ou mau",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her balefulness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "balkiness",
+        "phonetics": "/ˈbɔkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "likely to stop abruptly and unexpectedly",
+        "ptDefinition": "provavelmente irá parar abruptamente e inesperadamente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her balkiness.",
+            "ptExample": "Todos notaram sua obstinação"
+          }
+        ]
+      },
+      {
+        "word": "balminess",
+        "phonetics": "/ˈbɑminəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of weather that is deliciously mild and soothing",
+        "ptDefinition": "a qualidade do clima que é deliciosamente ameno e relaxante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her balminess.",
+            "ptExample": "Todos notaram seu bálsamo"
+          }
+        ]
+      },
+      {
+        "word": "barbarousness",
+        "phonetics": "/ˈbɑrbərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being shockingly cruel and inhumane",
+        "ptDefinition": "a qualidade de ser chocantemente cruel e desumano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her barbarousness.",
+            "ptExample": "Todos notaram sua barbárie"
+          }
+        ]
+      },
+      {
+        "word": "barefacedness",
+        "phonetics": "/bˈɛrʌfˌæsʌndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being barefaced",
+        "ptDefinition": "o estado ou qualidade de estar descalço",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her barefacedness.",
+            "ptExample": "Todos notaram sua nudez"
+          }
+        ]
+      },
+      {
+        "word": "bareness",
+        "phonetics": "/ˈbernəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a bleak and desolate atmosphere",
+        "ptDefinition": "uma atmosfera sombria e desolada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bareness.",
+            "ptExample": "Todos notaram sua nudez"
+          }
+        ]
+      },
+      {
+        "word": "baroness",
+        "phonetics": "/ˈbær.ə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman who holds the rank of baron, or the wife of a baron",
+        "ptDefinition": "baronesa",
+        "examples": [
+          {
+            "enExample": "The baroness invited the villagers to her estate.",
+            "ptExample": "A baronesa convidou os aldeões para sua propriedade."
+          }
+        ]
+      },
+      {
+        "word": "barrenness",
+        "phonetics": "/ˈbɛrənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state (usually of a woman) of having no children or being unable to have children",
+        "ptDefinition": "o estado (geralmente de uma mulher) de não ter filhos ou de ser incapaz de ter filhos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her barrenness.",
+            "ptExample": "Todos notaram sua esterilidade"
+          }
+        ]
+      },
+      {
+        "word": "baseness",
+        "phonetics": "/ˈbeɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unworthiness by virtue of lacking higher values",
+        "ptDefinition": "indignidade em virtude da falta de valores mais elevados",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her baseness.",
+            "ptExample": "Todos notaram sua baixeza"
+          }
+        ]
+      },
+      {
+        "word": "bashfulness",
+        "phonetics": "/ˈbæʃfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feeling embarrassed due to modesty",
+        "ptDefinition": "sentindo-se envergonhado devido à modéstia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bashfulness.",
+            "ptExample": "Todos notaram sua timidez"
+          }
+        ]
+      },
+      {
+        "word": "bassness",
+        "phonetics": "/ˈbeɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bass",
+        "ptDefinition": "o estado ou qualidade de ser baixo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bassness.",
+            "ptExample": "Todos notaram seu baixo"
+          }
+        ]
+      },
+      {
+        "word": "battiness",
+        "phonetics": "/ˈbætinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being batty",
+        "ptDefinition": "o estado ou qualidade de ser maluco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her battiness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "bawdiness",
+        "phonetics": "/ˈbɔdinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of behaving in an obscene manner",
+        "ptDefinition": "a característica de se comportar de maneira obscena",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bawdiness.",
+            "ptExample": "Todos notaram sua obscenidade"
+          }
+        ]
+      },
+      {
+        "word": "beardedness",
+        "phonetics": "/ˈbɪrdədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bearded",
+        "ptDefinition": "o estado ou qualidade de ser barbudo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her beardedness.",
+            "ptExample": "Todos notaram sua barba"
+          }
+        ]
+      },
+      {
+        "word": "bearishness",
+        "phonetics": "/ˈbɛrɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bearish",
+        "ptDefinition": "o estado ou qualidade de ser baixista",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bearishness.",
+            "ptExample": "Todos notaram sua baixa"
+          }
+        ]
+      },
+      {
+        "word": "beastliness",
+        "phonetics": "/ˈbiˌstlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being deliberately mean",
+        "ptDefinition": "a qualidade de ser deliberadamente mau",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her beastliness.",
+            "ptExample": "Todos notaram sua bestialidade"
+          }
+        ]
+      },
+      {
+        "word": "beauteousness",
+        "phonetics": "/bˈɔɪtʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being good looking and attractive",
+        "ptDefinition": "a qualidade de ser bonito e atraente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her beauteousness.",
+            "ptExample": "Todos notaram sua beleza"
+          }
+        ]
+      },
+      {
+        "word": "beautifulness",
+        "phonetics": "/ˈbjuː.t̬ə.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being beautiful",
+        "ptDefinition": "o estado ou qualidade de ser bonito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her beautifulness.",
+            "ptExample": "Todos notaram sua beleza"
+          }
+        ]
+      },
+      {
+        "word": "beggarliness",
+        "phonetics": "/bˈɛɡɝlˌaɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being beggarly",
+        "ptDefinition": "o estado ou qualidade de ser mendigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her beggarliness.",
+            "ptExample": "Todos notaram sua mendicância"
+          }
+        ]
+      },
+      {
+        "word": "belatedness",
+        "phonetics": "/bɪˈleɪtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being belated",
+        "ptDefinition": "o estado ou qualidade de estar atrasado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her belatedness.",
+            "ptExample": "Todos notaram seu atraso"
+          }
+        ]
+      },
+      {
+        "word": "belongingness",
+        "phonetics": "/bɪˈlɔŋɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being belonging",
+        "ptDefinition": "o estado ou qualidade de pertencer",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her belongingness.",
+            "ptExample": "Todos notaram seu pertencimento"
+          }
+        ]
+      },
+      {
+        "word": "beneficialness",
+        "phonetics": "/ˌben.əˈfɪʃ.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being beneficial",
+        "ptDefinition": "o estado ou qualidade de ser benéfico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her beneficialness.",
+            "ptExample": "Todos notaram sua utilidade"
+          }
+        ]
+      },
+      {
+        "word": "benevolentness",
+        "phonetics": "/bəˈnɛvələntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being benevolent",
+        "ptDefinition": "o estado ou qualidade de ser benevolente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her benevolentness.",
+            "ptExample": "Todos notaram sua benevolência"
+          }
+        ]
+      },
+      {
+        "word": "benightedness",
+        "phonetics": "/bɪˈnaɪtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being benighted",
+        "ptDefinition": "o estado ou qualidade de ser ignorante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her benightedness.",
+            "ptExample": "Todos notaram sua ignorância"
+          }
+        ]
+      },
+      {
+        "word": "betweenness",
+        "phonetics": "/bɪˈtwiːnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being between",
+        "ptDefinition": "o estado ou qualidade de estar entre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her betweenness.",
+            "ptExample": "Todos notaram sua intermediação"
+          }
+        ]
+      },
+      {
+        "word": "bewilderedness",
+        "phonetics": "/bɪˈwɪldərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bewildered",
+        "ptDefinition": "o estado ou qualidade de estar confuso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bewilderedness.",
+            "ptExample": "Todos notaram sua perplexidade"
+          }
+        ]
+      },
+      {
+        "word": "biasness",
+        "phonetics": "/ˈbaɪ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bias",
+        "ptDefinition": "o estado ou qualidade de ser tendencioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her biasness.",
+            "ptExample": "Todos notaram seu preconceito"
+          }
+        ]
+      },
+      {
+        "word": "bibulousness",
+        "phonetics": "/bˈɪbʌlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bibulous",
+        "ptDefinition": "o estado ou qualidade de ser bíbulo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bibulousness.",
+            "ptExample": "Todos notaram sua bibulosidade"
+          }
+        ]
+      },
+      {
+        "word": "bigheartedness",
+        "phonetics": "/ˌbɪˈghɑrtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being kind and generous",
+        "ptDefinition": "qualidade de ser gentil e generoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bigheartedness.",
+            "ptExample": "Todos notaram seu grande coração"
+          }
+        ]
+      },
+      {
+        "word": "bigness",
+        "phonetics": "/ˈbɪɡnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having a relatively great size",
+        "ptDefinition": "a propriedade de ter um tamanho relativamente grande",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bigness.",
+            "ptExample": "Todos notaram sua grandeza"
+          }
+        ]
+      },
+      {
+        "word": "biliousness",
+        "phonetics": "/ˈbɪliəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "gastric distress caused by a disorder of the liver or gall bladder",
+        "ptDefinition": "desconforto gástrico causado por um distúrbio do fígado ou da vesícula biliar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her biliousness.",
+            "ptExample": "Todos notaram sua biliosidade"
+          }
+        ]
+      },
+      {
+        "word": "bindingness",
+        "phonetics": "/ˈbaɪndɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being binding",
+        "ptDefinition": "o estado ou qualidade de ser vinculativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bindingness.",
+            "ptExample": "Todos notaram sua ligação"
+          }
+        ]
+      },
+      {
+        "word": "bitchiness",
+        "phonetics": "/ˈbɪtʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "malevolence by virtue of being malicious or spiteful or nasty",
+        "ptDefinition": "malevolência em virtude de ser malicioso, rancoroso ou desagradável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bitchiness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "bitterness",
+        "phonetics": "/ˈbɪt̬.ɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of deep and bitter anger and ill-will",
+        "ptDefinition": "um sentimento de raiva profunda e amarga e má vontade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bitterness.",
+            "ptExample": "Todos notaram sua amargura"
+          }
+        ]
+      },
+      {
+        "word": "bittersweetness",
+        "phonetics": "/ˈbɪtərsˌwitnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bittersweet",
+        "ptDefinition": "o estado ou qualidade de ser agridoce",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bittersweetness.",
+            "ptExample": "Todos notaram sua doçura agridoce"
+          }
+        ]
+      },
+      {
+        "word": "biuniqueness",
+        "phonetics": "/baɪnˈiːkwʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being biunique",
+        "ptDefinition": "o estado ou qualidade de ser biúnico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her biuniqueness.",
+            "ptExample": "Todos notaram sua bisingularidade"
+          }
+        ]
+      },
+      {
+        "word": "bizarreness",
+        "phonetics": "/bəˈzɑːrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strikingly out of the ordinary",
+        "ptDefinition": "surpreendentemente fora do comum",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bizarreness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "blackness",
+        "phonetics": "/ˈblæknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or state of the achromatic color of least lightness (bearing the least resemblance to white)",
+        "ptDefinition": "a qualidade ou estado da cor acromática de menor luminosidade (com menor semelhança com o branco)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blackness.",
+            "ptExample": "Todos notaram sua escuridão"
+          }
+        ]
+      },
+      {
+        "word": "blamelessness",
+        "phonetics": "/ˈbleɪmləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of innocence",
+        "ptDefinition": "um estado de inocência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blamelessness.",
+            "ptExample": "Todos notaram sua inocência"
+          }
+        ]
+      },
+      {
+        "word": "blameworthiness",
+        "phonetics": "/blˈeɪmwˌɝðiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of guilt",
+        "ptDefinition": "um estado de culpa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blameworthiness.",
+            "ptExample": "Todos notaram sua culpabilidade"
+          }
+        ]
+      },
+      {
+        "word": "blandness",
+        "phonetics": "/ˈblændnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of exhibiting no personal embarrassment or concern",
+        "ptDefinition": "a característica de não demonstrar nenhum constrangimento ou preocupação pessoal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blandness.",
+            "ptExample": "Todos notaram sua suavidade"
+          }
+        ]
+      },
+      {
+        "word": "blankness",
+        "phonetics": "/ˈblæŋknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being blank; void; emptiness",
+        "ptDefinition": "o estado de estar em branco; vazio; vazio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blankness.",
+            "ptExample": "Todos notaram seu vazio"
+          }
+        ]
+      },
+      {
+        "word": "blasphemousness",
+        "phonetics": "/ˈblæsfəməsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being blasphemous",
+        "ptDefinition": "o estado ou qualidade de ser blasfemo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blasphemousness.",
+            "ptExample": "Todos notaram sua blasfêmia"
+          }
+        ]
+      },
+      {
+        "word": "bleakness",
+        "phonetics": "/ˈbliknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a bleak and desolate atmosphere",
+        "ptDefinition": "uma atmosfera sombria e desolada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bleakness.",
+            "ptExample": "Todos notaram sua desolação"
+          }
+        ]
+      },
+      {
+        "word": "bleariness",
+        "phonetics": "/ˈblɪrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bleary",
+        "ptDefinition": "o estado ou qualidade de estar turvo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bleariness.",
+            "ptExample": "Todos notaram sua tontura"
+          }
+        ]
+      },
+      {
+        "word": "blessedness",
+        "phonetics": "/ˈblɛstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of supreme happiness",
+        "ptDefinition": "um estado de felicidade suprema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blessedness.",
+            "ptExample": "Todos notaram sua bem-aventurança"
+          }
+        ]
+      },
+      {
+        "word": "blimpishness",
+        "phonetics": "/blˈɪmpʃʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being blimpish",
+        "ptDefinition": "o estado ou qualidade de ser dirigível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blimpishness.",
+            "ptExample": "Todos notaram sua fraqueza"
+          }
+        ]
+      },
+      {
+        "word": "blindness",
+        "phonetics": "/ˈblaɪndnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being blind or lacking sight",
+        "ptDefinition": "o estado de ser cego ou sem visão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blindness.",
+            "ptExample": "Todos notaram sua cegueira"
+          }
+        ]
+      },
+      {
+        "word": "blissfulness",
+        "phonetics": "/ˈblɪsfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of extreme happiness",
+        "ptDefinition": "um estado de extrema felicidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blissfulness.",
+            "ptExample": "Todos notaram sua felicidade"
+          }
+        ]
+      },
+      {
+        "word": "bloodguiltiness",
+        "phonetics": "/blˈʌdɡiːlˌaɪtsɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bloodguilty",
+        "ptDefinition": "o estado ou qualidade de ser culpado de sangue",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bloodguiltiness.",
+            "ptExample": "Todos notaram sua culpa de sangue"
+          }
+        ]
+      },
+      {
+        "word": "bloodiness",
+        "phonetics": "/ˈblədinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being bloody",
+        "ptDefinition": "o estado de estar sangrento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bloodiness.",
+            "ptExample": "Todos notaram seu sangue"
+          }
+        ]
+      },
+      {
+        "word": "bloodlessness",
+        "phonetics": "/ˈblədləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bloodless",
+        "ptDefinition": "o estado ou qualidade de estar sem sangue",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bloodlessness.",
+            "ptExample": "Todos notaram sua falta de sangue"
+          }
+        ]
+      },
+      {
+        "word": "blueness",
+        "phonetics": "/ˈbluːnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "blue color or pigment; resembling the color of the clear sky in the daytime",
+        "ptDefinition": "cor ou pigmento azul; lembrando a cor do céu claro durante o dia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blueness.",
+            "ptExample": "Todos notaram seu azul"
+          }
+        ]
+      },
+      {
+        "word": "bluffness",
+        "phonetics": "/ˈbləfnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "good-natured frankness",
+        "ptDefinition": "franqueza bem-humorada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bluffness.",
+            "ptExample": "Todos notaram seu blefe"
+          }
+        ]
+      },
+      {
+        "word": "bluishness",
+        "phonetics": "/ˈbluɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bluish",
+        "ptDefinition": "o estado ou qualidade de ser azulado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bluishness.",
+            "ptExample": "Todos notaram seu azulado"
+          }
+        ]
+      },
+      {
+        "word": "bluntness",
+        "phonetics": "/ˈbləntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being direct and outspoken",
+        "ptDefinition": "qualidade do que é direto e franco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bluntness.",
+            "ptExample": "Todos notaram sua franqueza"
+          }
+        ]
+      },
+      {
+        "word": "blurriness",
+        "phonetics": "/ˈblərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being indistinct and without sharp outlines",
+        "ptDefinition": "a qualidade de ser indistinto e sem contornos nítidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her blurriness.",
+            "ptExample": "Todos notaram seu borrão"
+          }
+        ]
+      },
+      {
+        "word": "boastfulness",
+        "phonetics": "/ˈbəʊstfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "outspoken conceit",
+        "ptDefinition": "presunção franca",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boastfulness.",
+            "ptExample": "Todos notaram sua arrogância"
+          }
+        ]
+      },
+      {
+        "word": "boisterousness",
+        "phonetics": "/ˈbɔɪstərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a turbulent and stormy state of the sea",
+        "ptDefinition": "um estado turbulento e tempestuoso do mar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boisterousness.",
+            "ptExample": "Todos notaram sua agitação"
+          }
+        ]
+      },
+      {
+        "word": "boldness",
+        "phonetics": "/ˈboʊldnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being willing to undertake things that involve risk or danger",
+        "ptDefinition": "a característica de estar disposto a empreender coisas que envolvem risco ou perigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boldness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "boneheadedness",
+        "phonetics": "/bˈoʊniːhˌɛdʌndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being boneheaded",
+        "ptDefinition": "o estado ou qualidade de ser estúpido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boneheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "boniness",
+        "phonetics": "/ˈboʊninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme leanness (usually caused by starvation or disease)",
+        "ptDefinition": "magreza extrema (geralmente causada por fome ou doença)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boniness.",
+            "ptExample": "Todos notaram sua ossatura"
+          }
+        ]
+      },
+      {
+        "word": "bookishness",
+        "phonetics": "/ˈbʊkɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "exaggerated studiousness",
+        "ptDefinition": "estudo exagerado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bookishness.",
+            "ptExample": "Todos notaram seu gosto literário"
+          }
+        ]
+      },
+      {
+        "word": "boorishness",
+        "phonetics": "/ˈbʊrɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the manner of a rude or insensitive person",
+        "ptDefinition": "a maneira de uma pessoa rude ou insensível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boorishness.",
+            "ptExample": "Todos notaram sua grosseria"
+          }
+        ]
+      },
+      {
+        "word": "bootlessness",
+        "phonetics": "/bˈuːtlˌɛsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bootless",
+        "ptDefinition": "o estado ou qualidade de ser incapaz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bootlessness.",
+            "ptExample": "Todos notaram sua inutilidade"
+          }
+        ]
+      },
+      {
+        "word": "boringness",
+        "phonetics": "/ˈbɔːrɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme dullness; lacking spirit or interest",
+        "ptDefinition": "embotamento extremo; falta de espírito ou interesse",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boringness.",
+            "ptExample": "Todos notaram seu tédio"
+          }
+        ]
+      },
+      {
+        "word": "bossiness",
+        "phonetics": "/ˈbɔsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bossy",
+        "ptDefinition": "o estado ou qualidade de ser mandão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bossiness.",
+            "ptExample": "Todos notaram sua mandona"
+          }
+        ]
+      },
+      {
+        "word": "bottomlessness",
+        "phonetics": "/ˈbɑtəmləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being very deep; without limit",
+        "ptDefinition": "a propriedade de ser muito profundo; sem limite",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bottomlessness.",
+            "ptExample": "Todos notaram sua falta de fundo"
+          }
+        ]
+      },
+      {
+        "word": "boundedness",
+        "phonetics": "/ˈbaʊndɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being finite",
+        "ptDefinition": "a qualidade do que é finito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boundedness.",
+            "ptExample": "Todos notaram sua limitação"
+          }
+        ]
+      },
+      {
+        "word": "boundlessness",
+        "phonetics": "/ˈbaʊndləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being infinite; without bound or limit",
+        "ptDefinition": "a qualidade de ser infinito; sem limite ou limite",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boundlessness.",
+            "ptExample": "Todos notaram sua ilimitação"
+          }
+        ]
+      },
+      {
+        "word": "bounteousness",
+        "phonetics": "/bˈaʊntʌsˌiːnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "generosity evidenced by a willingness to give freely",
+        "ptDefinition": "generosidade evidenciada pela disposição de dar gratuitamente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bounteousness.",
+            "ptExample": "Todos notaram sua generosidade"
+          }
+        ]
+      },
+      {
+        "word": "bountifulness",
+        "phonetics": "/ˈbaʊntɪfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of copious abundance",
+        "ptDefinition": "a propriedade da abundância abundante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bountifulness.",
+            "ptExample": "Todos notaram sua generosidade"
+          }
+        ]
+      },
+      {
+        "word": "boxiness",
+        "phonetics": "/ˈbɑksinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being boxy",
+        "ptDefinition": "o estado ou qualidade de ser quadradão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boxiness.",
+            "ptExample": "Todos notaram sua quadratura"
+          }
+        ]
+      },
+      {
+        "word": "boyishness",
+        "phonetics": "/ˈbɔɪɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being characteristic of a boy",
+        "ptDefinition": "sendo característico de um menino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her boyishness.",
+            "ptExample": "Todos notaram sua infantilidade"
+          }
+        ]
+      },
+      {
+        "word": "brackishness",
+        "phonetics": "/ˈbrækɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being salty, as the saltiness of water",
+        "ptDefinition": "a qualidade de ser salgado, como a salinidade da água",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brackishness.",
+            "ptExample": "Todos notaram sua salobra"
+          }
+        ]
+      },
+      {
+        "word": "braininess",
+        "phonetics": "/ˈbreɪninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being brainy",
+        "ptDefinition": "o estado ou qualidade de ser inteligente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her braininess.",
+            "ptExample": "Todos notaram sua inteligência"
+          }
+        ]
+      },
+      {
+        "word": "brainlessness",
+        "phonetics": "/ˈbreɪnlɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being brainless",
+        "ptDefinition": "o estado ou qualidade de ser sem cérebro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brainlessness.",
+            "ptExample": "Todos notaram sua falta de cérebro"
+          }
+        ]
+      },
+      {
+        "word": "brashness",
+        "phonetics": "/ˈbræʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "tasteless showiness",
+        "ptDefinition": "ostentação de mau gosto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brashness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "brassiness",
+        "phonetics": "/ˈbræsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being brassy",
+        "ptDefinition": "o estado ou qualidade de ser atrevido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brassiness.",
+            "ptExample": "Todos notaram seu atrevimento"
+          }
+        ]
+      },
+      {
+        "word": "brattiness",
+        "phonetics": "/brˈætiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bratty",
+        "ptDefinition": "o estado ou qualidade de ser malcriado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brattiness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "brawniness",
+        "phonetics": "/ˈbrɔninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "possessing muscular strength",
+        "ptDefinition": "possuindo força muscular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brawniness.",
+            "ptExample": "Todos notaram sua musculatura"
+          }
+        ]
+      },
+      {
+        "word": "brazenness",
+        "phonetics": "/ˈbreɪzənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "behavior marked by a bold defiance of the proprieties and lack of shame",
+        "ptDefinition": "comportamento marcado por um ousado desafio às conveniências e falta de vergonha",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brazenness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "breathiness",
+        "phonetics": "/ˈbrɛθinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being breathy",
+        "ptDefinition": "o estado ou qualidade de estar respirando",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her breathiness.",
+            "ptExample": "Todos notaram sua respiração"
+          }
+        ]
+      },
+      {
+        "word": "breathlessness",
+        "phonetics": "/ˈbrɛθləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a dyspneic condition",
+        "ptDefinition": "uma condição dispneica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her breathlessness.",
+            "ptExample": "Todos notaram sua falta de ar"
+          }
+        ]
+      },
+      {
+        "word": "breeziness",
+        "phonetics": "/ˈbrizinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a mildly windy state of the air",
+        "ptDefinition": "um estado de ar levemente ventoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her breeziness.",
+            "ptExample": "Todos notaram sua leveza"
+          }
+        ]
+      },
+      {
+        "word": "briefness",
+        "phonetics": "/ˈbriːfnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the temporal property of being very short",
+        "ptDefinition": "a propriedade temporal de ser muito curto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her briefness.",
+            "ptExample": "Todos notaram sua brevidade"
+          }
+        ]
+      },
+      {
+        "word": "brightness",
+        "phonetics": "/ˈbraɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the location of a visual perception along a continuum from black to white",
+        "ptDefinition": "a localização de uma percepção visual ao longo de um continuum do preto ao branco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brightness.",
+            "ptExample": "Todos notaram seu brilho"
+          }
+        ]
+      },
+      {
+        "word": "brininess",
+        "phonetics": "/brˈɪniːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the relative proportion of salt in a solution",
+        "ptDefinition": "a proporção relativa de sal em uma solução",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brininess.",
+            "ptExample": "Todos notaram sua salinidade"
+          }
+        ]
+      },
+      {
+        "word": "briskness",
+        "phonetics": "/ˈbrɪsknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "liveliness and eagerness",
+        "ptDefinition": "vivacidade e ânsia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her briskness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "brittleness",
+        "phonetics": "/ˈbrɪtəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "firm but easily broken",
+        "ptDefinition": "firme, mas facilmente quebrado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brittleness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "broadness",
+        "phonetics": "/ˈbrɔːdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being wide; having great width",
+        "ptDefinition": "a propriedade de ser amplo; tendo grande largura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her broadness.",
+            "ptExample": "Todos notaram sua amplitude"
+          }
+        ]
+      },
+      {
+        "word": "brokenness",
+        "phonetics": "/ˈbroʊ.kənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being broken",
+        "ptDefinition": "o estado ou qualidade de estar quebrado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brokenness.",
+            "ptExample": "Todos notaram sua fragilidade"
+          }
+        ]
+      },
+      {
+        "word": "broodiness",
+        "phonetics": "/ˈbrudinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being broody",
+        "ptDefinition": "o estado ou qualidade de ser taciturno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her broodiness.",
+            "ptExample": "Todos notaram sua melancolia"
+          }
+        ]
+      },
+      {
+        "word": "brotherliness",
+        "phonetics": "/ˈbrəðərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being brotherly",
+        "ptDefinition": "o estado ou qualidade de ser fraterno",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brotherliness.",
+            "ptExample": "Todos notaram sua fraternidade"
+          }
+        ]
+      },
+      {
+        "word": "brusqueness",
+        "phonetics": "/ˈbrəsknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an abrupt discourteous manner",
+        "ptDefinition": "uma maneira abrupta e descortês",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brusqueness.",
+            "ptExample": "Todos notaram sua brusquidão"
+          }
+        ]
+      },
+      {
+        "word": "brutishness",
+        "phonetics": "/ˈbrutɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being brutish",
+        "ptDefinition": "o estado ou qualidade de ser brutal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brutishness.",
+            "ptExample": "Todos notaram sua brutalidade"
+          }
+        ]
+      },
+      {
+        "word": "bulkiness",
+        "phonetics": "/ˈbəlkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an unwieldy largeness",
+        "ptDefinition": "uma grandeza incontrolável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bulkiness.",
+            "ptExample": "Todos notaram seu volume"
+          }
+        ]
+      },
+      {
+        "word": "bullheadedness",
+        "phonetics": "/bˈʊlhˌɛdʌndz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "resolute adherence to your own ideas or desires",
+        "ptDefinition": "adesão resoluta às suas próprias idéias ou desejos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bullheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "bullishness",
+        "phonetics": "/ˈbʊlɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bullish",
+        "ptDefinition": "o estado ou qualidade de ser otimista",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bullishness.",
+            "ptExample": "Todos notaram seu otimismo"
+          }
+        ]
+      },
+      {
+        "word": "bumpiness",
+        "phonetics": "/ˈbəmpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the texture of a surface that has many bumps",
+        "ptDefinition": "a textura de uma superfície que tem muitas saliências",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bumpiness.",
+            "ptExample": "Todos notaram sua irregularidade"
+          }
+        ]
+      },
+      {
+        "word": "bumptiousness",
+        "phonetics": "/bˈʌmpʃʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "offensive boldness and assertiveness",
+        "ptDefinition": "ousadia ofensiva e assertividade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bumptiousness.",
+            "ptExample": "Todos notaram sua arrogância"
+          }
+        ]
+      },
+      {
+        "word": "burliness",
+        "phonetics": "/ˈbərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being burly",
+        "ptDefinition": "o estado ou qualidade de ser corpulento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her burliness.",
+            "ptExample": "Todos notaram sua corpulência"
+          }
+        ]
+      },
+      {
+        "word": "bushiness",
+        "phonetics": "/ˈbʊʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bushy",
+        "ptDefinition": "o estado ou qualidade de ser espesso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bushiness.",
+            "ptExample": "Todos notaram seu arbusto"
+          }
+        ]
+      },
+      {
+        "word": "busyness",
+        "phonetics": "/ˈbɪz.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being or appearing to be actively engaged in an activity",
+        "ptDefinition": "o estado de estar ou parecer estar ativamente envolvido em uma atividade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her busyness.",
+            "ptExample": "Todos notaram sua ocupação"
+          }
+        ]
+      },
+      {
+        "word": "buxomness",
+        "phonetics": "/ˈbəksəmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the bodily property of being attractively plump and vigorous and (of women) full-bosomed",
+        "ptDefinition": "a propriedade corporal de ser atraentemente rechonchudo e vigoroso e (das mulheres) de seios fartos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her buxomness.",
+            "ptExample": "Todos notaram sua robustez"
+          }
+        ]
+      },
+      {
+        "word": "banality",
+        "phonetics": "/bəˈnælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a trite or obvious remark",
+        "ptDefinition": "uma observação banal ou óbvia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her banality.",
+            "ptExample": "Todos notaram sua banalidade."
+          }
+        ]
+      },
+      {
+        "word": "bankability",
+        "phonetics": "/ˈbæŋkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bankable",
+        "ptDefinition": "o estado ou qualidade de ser financiável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bankability.",
+            "ptExample": "Todos notaram sua bancabilidade."
+          }
+        ]
+      },
+      {
+        "word": "barbarity",
+        "phonetics": "/bɑː(r)ˈbærɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being shockingly cruel and inhumane",
+        "ptDefinition": "a qualidade de ser chocantemente cruel e desumano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her barbarity.",
+            "ptExample": "Todos notaram sua barbárie."
+          }
+        ]
+      },
+      {
+        "word": "basicity",
+        "phonetics": "/ˈbeɪ.sɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being basic",
+        "ptDefinition": "o estado ou qualidade de ser básico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her basicity.",
+            "ptExample": "Todos notaram sua basicidade."
+          }
+        ]
+      },
+      {
+        "word": "bearability",
+        "phonetics": "/ˈbɛrəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bearable",
+        "ptDefinition": "o estado ou qualidade de ser suportável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bearability.",
+            "ptExample": "Todos notaram sua tolerabilidade."
+          }
+        ]
+      },
+      {
+        "word": "believability",
+        "phonetics": "/bəˌlivəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being believable or trustworthy",
+        "ptDefinition": "a qualidade de ser crível ou confiável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her believability.",
+            "ptExample": "Todos notaram sua credibilidade."
+          }
+        ]
+      },
+      {
+        "word": "bellicosity",
+        "phonetics": "/ˌbɛlɪˈkɒsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a natural disposition to fight",
+        "ptDefinition": "uma disposição natural para lutar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bellicosity.",
+            "ptExample": "Todos notaram sua belicosidade."
+          }
+        ]
+      },
+      {
+        "word": "benignity",
+        "phonetics": "/bəˈnɪɡnəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being kind and gentle",
+        "ptDefinition": "qualidade de ser gentil e gentil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her benignity.",
+            "ptExample": "Todos notaram sua benignidade."
+          }
+        ]
+      },
+      {
+        "word": "bestiality",
+        "phonetics": "/ˌbɛstiˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the stupid brutal quality of a beast",
+        "ptDefinition": "a qualidade estúpida e brutal de uma fera",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bestiality.",
+            "ptExample": "Todos notaram sua bestialidade."
+          }
+        ]
+      },
+      {
+        "word": "biconcavity",
+        "phonetics": "/bɪkˌɑnkʌvˈɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being biconcav",
+        "ptDefinition": "o estado ou qualidade de ser bicôncavo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her biconcavity.",
+            "ptExample": "Todos notaram sua bincavidade."
+          }
+        ]
+      },
+      {
+        "word": "biconvexity",
+        "phonetics": "/bɪkˌɑnvˈɛstɪviː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being biconvex",
+        "ptDefinition": "o estado ou qualidade de ser biconvexo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her biconvexity.",
+            "ptExample": "Todos notaram sua biconvexidade."
+          }
+        ]
+      },
+      {
+        "word": "biddability",
+        "phonetics": "/ˈbɪdəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being biddable",
+        "ptDefinition": "o estado ou qualidade de ser licitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her biddability.",
+            "ptExample": "Todos notaram sua capacidade de ser obediente."
+          }
+        ]
+      },
+      {
+        "word": "bifidity",
+        "phonetics": "/bʌfˈɪdʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bifid",
+        "ptDefinition": "o estado ou qualidade de ser bífido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bifidity.",
+            "ptExample": "Todos notaram sua bifidez."
+          }
+        ]
+      },
+      {
+        "word": "biggity",
+        "phonetics": "/ˈbɪɡɪti/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "conceited and uppity",
+        "ptDefinition": "convencido; arrogante",
+        "examples": [
+          {
+            "enExample": "His biggity attitude annoyed the whole team.",
+            "ptExample": "A atitude arrogante dele aborreceu a equipe inteira."
+          }
+        ]
+      },
+      {
+        "word": "bimodality",
+        "phonetics": "/ˌbaɪˈmoʊdələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bimodal",
+        "ptDefinition": "o estado ou qualidade de ser bimodal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bimodality.",
+            "ptExample": "Todos notaram sua bimodalidade."
+          }
+        ]
+      },
+      {
+        "word": "binocularity",
+        "phonetics": "/bəˈnɑkjələrəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being binocular",
+        "ptDefinition": "o estado ou qualidade de ser binocular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her binocularity.",
+            "ptExample": "Todos notaram sua binocularidade."
+          }
+        ]
+      },
+      {
+        "word": "bioactivity",
+        "phonetics": "/bˌaɪoʊkʌtˈɪvʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bioactiv",
+        "ptDefinition": "o estado ou qualidade de ser bioativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bioactivity.",
+            "ptExample": "Todos notaram sua bioatividade."
+          }
+        ]
+      },
+      {
+        "word": "bioavailability",
+        "phonetics": "/bˌaɪoʊʌvʌlˈætɪdʒʌ/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bioavailable",
+        "ptDefinition": "o estado ou qualidade de ser biodisponível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bioavailability.",
+            "ptExample": "Todos notaram sua biodisponibilidade."
+          }
+        ]
+      },
+      {
+        "word": "bioelectricity",
+        "phonetics": "/bˌaɪʌlˌɛtrˈɪstɪkliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "electric phenomena in animals or plants",
+        "ptDefinition": "fenômenos elétricos em animais ou plantas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bioelectricity.",
+            "ptExample": "Todos notaram sua bioeletricidade."
+          }
+        ]
+      },
+      {
+        "word": "bipedality",
+        "phonetics": "/bˌaɪpʌdˈɛnɪtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bipedal",
+        "ptDefinition": "o estado ou qualidade de ser bípede",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bipedality.",
+            "ptExample": "Todos notaram sua bipedalidade."
+          }
+        ]
+      },
+      {
+        "word": "bipolarity",
+        "phonetics": "/baɪˈpoʊlərəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bipolar",
+        "ptDefinition": "o estado ou qualidade de ser bipolar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bipolarity.",
+            "ptExample": "Todos notaram sua bipolaridade."
+          }
+        ]
+      },
+      {
+        "word": "bisexuality",
+        "phonetics": "/ˌbaɪsɛkʃuˈæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "showing characteristics of both sexes",
+        "ptDefinition": "mostrando características de ambos os sexos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bisexuality.",
+            "ptExample": "Todos notaram sua bissexualidade."
+          }
+        ]
+      },
+      {
+        "word": "bovinity",
+        "phonetics": "/bə.vɪ.nɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being bovin",
+        "ptDefinition": "o estado ou qualidade de ser bovino",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her bovinity.",
+            "ptExample": "Todos notaram sua bovinidade."
+          }
+        ]
+      },
+      {
+        "word": "breathability",
+        "phonetics": "/ˌbriː.ðəˈbɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being breathable",
+        "ptDefinition": "o estado ou qualidade de ser respirável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her breathability.",
+            "ptExample": "Todos notaram sua respirabilidade."
+          }
+        ]
+      },
+      {
+        "word": "brevity",
+        "phonetics": "/ˈbrɛvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the use of brief expressions",
+        "ptDefinition": "o uso de expressões breves",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brevity.",
+            "ptExample": "Todos notaram sua brevidade."
+          }
+        ]
+      },
+      {
+        "word": "brushability",
+        "phonetics": "/brʌʃʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or degree of being brushable",
+        "ptDefinition": "a qualidade ou grau de ser escovável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brushability.",
+            "ptExample": "Todos notaram sua escovabilidade."
+          }
+        ]
+      },
+      {
+        "word": "brutality",
+        "phonetics": "/ˌbruːˈtælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of extreme cruelty",
+        "ptDefinition": "o traço de extrema crueldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her brutality.",
+            "ptExample": "Todos notaram sua brutalidade."
+          }
+        ]
+      }
     ]
   },
   {

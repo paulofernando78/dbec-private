@@ -658,6 +658,61 @@
           "src": "yam.avif?v=1",
           "alt": "A long brown yam with rough skin and tapered ends."
         }
+      },
+      {
+        "word": "youthful",
+        "phonetics": "/ˈjuːθfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "young or looking young",
+        "ptDefinition": "jovem; juvenil",
+        "examples": [
+          {
+            "enExample": "Her youthful energy inspired the whole group.",
+            "ptExample": "A energia juvenil dela inspirou o grupo inteiro."
+          }
+        ]
+      },
+      {
+        "word": "yeastiness",
+        "phonetics": "/jˈiːstʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being yeasty",
+        "ptDefinition": "o estado ou qualidade de ser fermentado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her yeastiness.",
+            "ptExample": "Todos notaram seu fermento"
+          }
+        ]
+      },
+      {
+        "word": "youngness",
+        "phonetics": "/ˈjʌŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the opposite of oldness",
+        "ptDefinition": "o oposto da velhice",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her youngness.",
+            "ptExample": "Todos notaram sua juventude"
+          }
+        ]
+      },
+      {
+        "word": "youthfulness",
+        "phonetics": "/ˈjuːθfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the freshness and vitality characteristic of a young person",
+        "ptDefinition": "o frescor e a vitalidade característicos de um jovem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her youthfulness.",
+            "ptExample": "Todos notaram sua juventude"
+          }
+        ]
       }
     ]
   },

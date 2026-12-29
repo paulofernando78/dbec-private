@@ -11971,6 +11971,4503 @@
           "comfortable",
           "cozy"
         ]
+      },
+      {
+        "word": "pailful",
+        "phonetics": "/ˈpeɪlfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount that fills a pail",
+        "ptDefinition": "balde cheio",
+        "examples": [
+          {
+            "enExample": "He gathered a pailful of blackberries.",
+            "ptExample": "Ele juntou um balde cheio de amoras."
+          }
+        ]
+      },
+      {
+        "word": "panful",
+        "phonetics": "/ˈpænfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a pan holds",
+        "ptDefinition": "panela cheia",
+        "examples": [
+          {
+            "enExample": "She cooked a panful of rice for dinner.",
+            "ptExample": "Ela cozinhou uma panela cheia de arroz para o jantar."
+          }
+        ]
+      },
+      {
+        "word": "pipeful",
+        "phonetics": "/ˈpaɪpfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "enough tobacco to fill a pipe",
+        "ptDefinition": "cachimbada",
+        "examples": [
+          {
+            "enExample": "The old man smoked a pipeful after dinner.",
+            "ptExample": "O velho fumou um cachimbo depois do jantar."
+          }
+        ]
+      },
+      {
+        "word": "pitcherful",
+        "phonetics": "/ˈpɪtʃərfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quantity a pitcher can hold",
+        "ptDefinition": "jarro cheio",
+        "examples": [
+          {
+            "enExample": "The waiter brought a pitcherful of iced tea.",
+            "ptExample": "O garçom trouxe um jarro cheio de chá gelado."
+          }
+        ]
+      },
+      {
+        "word": "pitiful",
+        "phonetics": "/ˈpɪt.ɪ.fl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "deserving pity; or deserving contempt",
+        "ptDefinition": "lamentável; digno de pena",
+        "examples": [
+          {
+            "enExample": "The abandoned puppy looked pitiful in the rain.",
+            "ptExample": "O filhote abandonado parecia digno de pena na chuva."
+          }
+        ]
+      },
+      {
+        "word": "plaintful",
+        "phonetics": "/ˈpleɪnt.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "complaining or sorrowful",
+        "ptDefinition": "queixoso; lamentoso",
+        "examples": [
+          {
+            "enExample": "The plaintful letter described his loneliness.",
+            "ptExample": "A carta queixosa descrevia sua solidão."
+          }
+        ]
+      },
+      {
+        "word": "plateful",
+        "phonetics": "/ˈpleɪtfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the quantity contained on a plate",
+        "ptDefinition": "prato cheio",
+        "examples": [
+          {
+            "enExample": "He ate a plateful of noodles.",
+            "ptExample": "Ele comeu um prato cheio de macarrão."
+          }
+        ]
+      },
+      {
+        "word": "platterful",
+        "phonetics": "/ˈplætərfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a platter holds",
+        "ptDefinition": "travessa cheia",
+        "examples": [
+          {
+            "enExample": "She arranged a platterful of cheese and fruit.",
+            "ptExample": "Ela arrumou uma travessa cheia de queijo e frutas."
+          }
+        ]
+      },
+      {
+        "word": "plentiful",
+        "phonetics": "/ˈplɛntɪfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "existing in large amounts",
+        "ptDefinition": "abundante",
+        "examples": [
+          {
+            "enExample": "Fish were plentiful in the river that summer.",
+            "ptExample": "Os peixes eram abundantes no rio naquele verão."
+          }
+        ]
+      },
+      {
+        "word": "pocketful",
+        "phonetics": "/ˈpɑkətˌfʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the amount a pocket holds; a small amount",
+        "ptDefinition": "bolso cheio; punhado",
+        "examples": [
+          {
+            "enExample": "He carried a pocketful of coins.",
+            "ptExample": "Ele carregava um bolso cheio de moedas."
+          }
+        ]
+      },
+      {
+        "word": "potful",
+        "phonetics": "/ˈpɑtfəl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "as much as a pot holds",
+        "ptDefinition": "panela cheia",
+        "examples": [
+          {
+            "enExample": "She brewed a potful of herbal tea.",
+            "ptExample": "Ela preparou uma panela cheia de chá de ervas."
+          }
+        ]
+      },
+      {
+        "word": "poutful",
+        "phonetics": "/ˈpaʊtfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "pouty; sulky",
+        "ptDefinition": "amuado; emburrado",
+        "examples": [
+          {
+            "enExample": "The poutful child refused to answer.",
+            "ptExample": "A criança emburrada se recusou a responder."
+          }
+        ]
+      },
+      {
+        "word": "prayerful",
+        "phonetics": "/ˈprerfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "devout or given to prayer",
+        "ptDefinition": "devoto; contemplativo",
+        "examples": [
+          {
+            "enExample": "The prayerful crowd knelt in the church.",
+            "ptExample": "A multidão devota se ajoelhou na igreja."
+          }
+        ]
+      },
+      {
+        "word": "presageful",
+        "phonetics": "/ˈprɛsɪdʒfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of omens; ominous",
+        "ptDefinition": "agourento; premonitório",
+        "examples": [
+          {
+            "enExample": "The presageful silence made the villagers worried.",
+            "ptExample": "O silêncio premonitório deixou os aldeões preocupados."
+          }
+        ]
+      },
+      {
+        "word": "prestigeful",
+        "phonetics": "/prɛˈstiʒfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "respected and admired",
+        "ptDefinition": "prestigioso; respeitado",
+        "examples": [
+          {
+            "enExample": "She works at a prestigeful university.",
+            "ptExample": "Ela trabalha numa universidade prestigiosa."
+          }
+        ]
+      },
+      {
+        "word": "prideful",
+        "phonetics": "/ˈprʌɪdfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "full of pride; arrogant or proud",
+        "ptDefinition": "orgulhoso; soberbo",
+        "examples": [
+          {
+            "enExample": "The prideful athlete refused to admit defeat.",
+            "ptExample": "O atleta orgulhoso se recusou a admitir a derrota."
+          }
+        ]
+      },
+      {
+        "word": "proudful",
+        "phonetics": "/ˈpraʊdfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "excessively proud; full of pride",
+        "ptDefinition": "muito orgulhoso; vaidoso",
+        "examples": [
+          {
+            "enExample": "He gave a proudful smile after the award.",
+            "ptExample": "Ele deu um sorriso vaidoso depois do prêmio."
+          }
+        ]
+      },
+      {
+        "word": "purposeful",
+        "phonetics": "/ˈpɜː.pəs.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "having a clear purpose; determined",
+        "ptDefinition": "proposital; determinado",
+        "examples": [
+          {
+            "enExample": "She took a purposeful step toward the stage.",
+            "ptExample": "Ela deu um passo decidido em direção ao palco."
+          }
+        ]
+      },
+      {
+        "word": "pushful",
+        "phonetics": "/ˈpʊʃfʊl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "energetic and pushy",
+        "ptDefinition": "agressivo; insistente",
+        "examples": [
+          {
+            "enExample": "The pushful salesman would not leave the shop.",
+            "ptExample": "O vendedor insistente não saía da loja."
+          }
+        ]
+      },
+      {
+        "word": "packness",
+        "phonetics": "/ˈpæknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pack",
+        "ptDefinition": "o estado ou qualidade de ser embalado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her packness.",
+            "ptExample": "Todos notaram sua mochila"
+          }
+        ]
+      },
+      {
+        "word": "painfulness",
+        "phonetics": "/ˈpeɪn.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "emotional distress; a fundamental feeling that people try to avoid",
+        "ptDefinition": "sofrimento emocional; um sentimento fundamental que as pessoas tentam evitar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her painfulness.",
+            "ptExample": "Todos notaram sua dor"
+          }
+        ]
+      },
+      {
+        "word": "painlessness",
+        "phonetics": "/ˈpeɪnləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being painless",
+        "ptDefinition": "o estado ou qualidade de ser indolor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her painlessness.",
+            "ptExample": "Todos notaram sua ausência de dor"
+          }
+        ]
+      },
+      {
+        "word": "painterliness",
+        "phonetics": "/ˈpeɪnərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being painterly",
+        "ptDefinition": "o estado ou qualidade de ser pictórico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her painterliness.",
+            "ptExample": "Todos notaram sua pintura"
+          }
+        ]
+      },
+      {
+        "word": "palatableness",
+        "phonetics": "/ˈpælətəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being acceptable to the mouth",
+        "ptDefinition": "a propriedade de ser aceitável para a boca",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her palatableness.",
+            "ptExample": "Todos notaram sua palatabilidade"
+          }
+        ]
+      },
+      {
+        "word": "palatialness",
+        "phonetics": "/pəˈleɪʃəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being palatial",
+        "ptDefinition": "o estado ou qualidade de ser palaciano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her palatialness.",
+            "ptExample": "Todos notaram sua palaciana"
+          }
+        ]
+      },
+      {
+        "word": "paleness",
+        "phonetics": "/ˈpeɪlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unnatural lack of color in the skin (as from bruising or sickness or emotional distress)",
+        "ptDefinition": "falta de cor não natural na pele (como resultado de hematomas, doença ou sofrimento emocional)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paleness.",
+            "ptExample": "Todos notaram sua palidez"
+          }
+        ]
+      },
+      {
+        "word": "pallidness",
+        "phonetics": "/ˈpælədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unnatural lack of color in the skin (as from bruising or sickness or emotional distress)",
+        "ptDefinition": "falta de cor não natural na pele (como resultado de hematomas, doença ou sofrimento emocional)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pallidness.",
+            "ptExample": "Todos notaram sua palidez"
+          }
+        ]
+      },
+      {
+        "word": "paltriness",
+        "phonetics": "/ˈpɔltrinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "worthlessness due to insignificance",
+        "ptDefinition": "inutilidade devido à insignificância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paltriness.",
+            "ptExample": "Todos notaram sua mesquinhez"
+          }
+        ]
+      },
+      {
+        "word": "paperiness",
+        "phonetics": "/ˈpeɪpərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being papery",
+        "ptDefinition": "o estado ou qualidade de ser papel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paperiness.",
+            "ptExample": "Todos notaram sua aparência de papel"
+          }
+        ]
+      },
+      {
+        "word": "paradoxicalness",
+        "phonetics": "/ˌpɛrəˈdɑksɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being paradoxical",
+        "ptDefinition": "o estado ou qualidade de ser paradoxal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paradoxicalness.",
+            "ptExample": "Todos notaram seu paradoxo"
+          }
+        ]
+      },
+      {
+        "word": "pardonableness",
+        "phonetics": "/pˈɑrdʌnʌbʌnʌlz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pardonable",
+        "ptDefinition": "o estado ou qualidade de ser perdoável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pardonableness.",
+            "ptExample": "Todos notaram seu perdão"
+          }
+        ]
+      },
+      {
+        "word": "passionateness",
+        "phonetics": "/ˈpæʃ.ən.ətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a strong feeling or emotion",
+        "ptDefinition": "um forte sentimento ou emoção",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her passionateness.",
+            "ptExample": "Todos notaram sua paixão"
+          }
+        ]
+      },
+      {
+        "word": "passiveness",
+        "phonetics": "/ˈpæs.ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "submission to others or to outside influences",
+        "ptDefinition": "submissão a outros ou a influências externas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her passiveness.",
+            "ptExample": "Todos notaram sua passividade"
+          }
+        ]
+      },
+      {
+        "word": "pastiness",
+        "phonetics": "/pˈæstʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pasty",
+        "ptDefinition": "o estado ou qualidade de ser pastoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pastiness.",
+            "ptExample": "Todos notaram sua pastosidade"
+          }
+        ]
+      },
+      {
+        "word": "pastness",
+        "phonetics": "/ˈpæstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being past",
+        "ptDefinition": "qualidade do que é passado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pastness.",
+            "ptExample": "Todos notaram seu passado"
+          }
+        ]
+      },
+      {
+        "word": "pastoralness",
+        "phonetics": "/ˈpæstərəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pastoral",
+        "ptDefinition": "o estado ou qualidade de ser pastoral",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pastoralness.",
+            "ptExample": "Todos notaram sua pastoralidade"
+          }
+        ]
+      },
+      {
+        "word": "patchiness",
+        "phonetics": "/ˈpætʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unevenness in quality or performance",
+        "ptDefinition": "desigualdade na qualidade ou desempenho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her patchiness.",
+            "ptExample": "Todos notaram sua irregularidade"
+          }
+        ]
+      },
+      {
+        "word": "pathlessness",
+        "phonetics": "/pˈæθlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pathless",
+        "ptDefinition": "o estado ou qualidade de ser sem caminho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pathlessness.",
+            "ptExample": "Todos notaram sua falta de caminho"
+          }
+        ]
+      },
+      {
+        "word": "patness",
+        "phonetics": "/ˈpætnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "timely convenience",
+        "ptDefinition": "conveniência oportuna",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her patness.",
+            "ptExample": "Todos notaram sua patência"
+          }
+        ]
+      },
+      {
+        "word": "patroness",
+        "phonetics": "/ˈpeɪ.trə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a woman who gives financial or other support to a person or organization",
+        "ptDefinition": "protetora; patronesse",
+        "examples": [
+          {
+            "enExample": "The patroness donated money to the local library.",
+            "ptExample": "A protetora doou dinheiro para a biblioteca local."
+          }
+        ]
+      },
+      {
+        "word": "paunchiness",
+        "phonetics": "/ˈpɔntʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the bodily property of a protruding belly",
+        "ptDefinition": "a propriedade corporal de uma barriga saliente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paunchiness.",
+            "ptExample": "Todos notaram sua barriga"
+          }
+        ]
+      },
+      {
+        "word": "peaceableness",
+        "phonetics": "/ˈpisəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state that is calm and tranquil",
+        "ptDefinition": "um estado calmo e tranquilo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her peaceableness.",
+            "ptExample": "Todos notaram sua tranquilidade"
+          }
+        ]
+      },
+      {
+        "word": "peacefulness",
+        "phonetics": "/ˈpiːs.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state that is calm and tranquil",
+        "ptDefinition": "um estado calmo e tranquilo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her peacefulness.",
+            "ptExample": "Todos notaram sua tranquilidade"
+          }
+        ]
+      },
+      {
+        "word": "peakedness",
+        "phonetics": "/ˈpiktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being peaked",
+        "ptDefinition": "o estado ou qualidade de ser atingido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her peakedness.",
+            "ptExample": "Todos notaram seu pico"
+          }
+        ]
+      },
+      {
+        "word": "peevishness",
+        "phonetics": "/ˈpivɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an irritable petulant feeling",
+        "ptDefinition": "um sentimento irritável e petulante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her peevishness.",
+            "ptExample": "Todos notaram seu mau humor"
+          }
+        ]
+      },
+      {
+        "word": "pendulousness",
+        "phonetics": "/ˈpɛndʒələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pendulous",
+        "ptDefinition": "o estado ou qualidade de ser pendente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pendulousness.",
+            "ptExample": "Todos notaram sua pendulidade"
+          }
+        ]
+      },
+      {
+        "word": "pensiveness",
+        "phonetics": "/ˈpɛnsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "persistent morbid meditation on a problem",
+        "ptDefinition": "meditação mórbida persistente sobre um problema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pensiveness.",
+            "ptExample": "Todos notaram sua reflexão"
+          }
+        ]
+      },
+      {
+        "word": "penuriousness",
+        "phonetics": "/ˌpɛnˈjuriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of lacking money",
+        "ptDefinition": "um estado de falta de dinheiro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her penuriousness.",
+            "ptExample": "Todos notaram sua mesquinhez"
+          }
+        ]
+      },
+      {
+        "word": "pepperiness",
+        "phonetics": "/pˈɛpɝˌaɪnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a hot spiciness",
+        "ptDefinition": "um tempero quente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pepperiness.",
+            "ptExample": "Todos notaram seu sabor apimentado"
+          }
+        ]
+      },
+      {
+        "word": "peppiness",
+        "phonetics": "/ˈpɛpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "liveliness and energy",
+        "ptDefinition": "vivacidade e energia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her peppiness.",
+            "ptExample": "Todos notaram sua vitalidade"
+          }
+        ]
+      },
+      {
+        "word": "perceptiveness",
+        "phonetics": "/pərˈsɛptɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of understanding",
+        "ptDefinition": "um sentimento de compreensão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perceptiveness.",
+            "ptExample": "Todos notaram sua percepção"
+          }
+        ]
+      },
+      {
+        "word": "percussiveness",
+        "phonetics": "/pərˈkəsəvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being percussive",
+        "ptDefinition": "o estado ou qualidade de ser percussivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her percussiveness.",
+            "ptExample": "Todos notaram sua percussividade"
+          }
+        ]
+      },
+      {
+        "word": "peremptoriness",
+        "phonetics": "/pərˈɛmptərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being peremptory",
+        "ptDefinition": "o estado ou qualidade de ser peremptório",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her peremptoriness.",
+            "ptExample": "Todos notaram sua peremptoriaidade"
+          }
+        ]
+      },
+      {
+        "word": "perfectiveness",
+        "phonetics": "/pɝfˈɛktɪvnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being perfective",
+        "ptDefinition": "o estado ou qualidade de ser perfeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perfectiveness.",
+            "ptExample": "Todos notaram sua perfeição"
+          }
+        ]
+      },
+      {
+        "word": "perfectness",
+        "phonetics": "/ˈpɚ.fɪktnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being perfect",
+        "ptDefinition": "o estado ou qualidade de ser perfeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perfectness.",
+            "ptExample": "Todos notaram sua perfeição"
+          }
+        ]
+      },
+      {
+        "word": "perfidiousness",
+        "phonetics": "/pɝfˈɪdiːʌnsʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "betrayal of a trust",
+        "ptDefinition": "traição de uma confiança",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perfidiousness.",
+            "ptExample": "Todos notaram sua traição"
+          }
+        ]
+      },
+      {
+        "word": "perfunctoriness",
+        "phonetics": "/pərˈfəŋktərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being perfunctory",
+        "ptDefinition": "o estado ou qualidade de ser superficial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perfunctoriness.",
+            "ptExample": "Todos notaram sua superficialidade"
+          }
+        ]
+      },
+      {
+        "word": "perilousness",
+        "phonetics": "/ˈpɛrələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being dangerous",
+        "ptDefinition": "o estado de ser perigoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perilousness.",
+            "ptExample": "Todos notaram sua periculosidade"
+          }
+        ]
+      },
+      {
+        "word": "perkiness",
+        "phonetics": "/ˈpərkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "cheerfulness that bubbles to the surface",
+        "ptDefinition": "alegria que borbulha na superfície",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perkiness.",
+            "ptExample": "Todos notaram sua alegria"
+          }
+        ]
+      },
+      {
+        "word": "permanentness",
+        "phonetics": "/ˈpɚ.mə.nəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being permanent",
+        "ptDefinition": "o estado ou qualidade de ser permanente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her permanentness.",
+            "ptExample": "Todos notaram sua permanência"
+          }
+        ]
+      },
+      {
+        "word": "permissibleness",
+        "phonetics": "/pərˈmɪsəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being permissible",
+        "ptDefinition": "o estado ou qualidade de ser permitido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her permissibleness.",
+            "ptExample": "Todos notaram sua permissibilidade"
+          }
+        ]
+      },
+      {
+        "word": "permissiveness",
+        "phonetics": "/pərˈmɪsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to allow freedom of choice and behavior",
+        "ptDefinition": "uma disposição para permitir liberdade de escolha e comportamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her permissiveness.",
+            "ptExample": "Todos notaram sua permissividade"
+          }
+        ]
+      },
+      {
+        "word": "perniciousness",
+        "phonetics": "/pərˈnɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "grave harmfulness or deadliness",
+        "ptDefinition": "grave nocividade ou letalidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perniciousness.",
+            "ptExample": "Todos notaram sua perniciosidade"
+          }
+        ]
+      },
+      {
+        "word": "persnicketiness",
+        "phonetics": "/pɝsɪnsɪkˈeɪtnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being persnickety",
+        "ptDefinition": "o estado ou qualidade de ser perspicaz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her persnicketiness.",
+            "ptExample": "Todos notaram sua perseverança"
+          }
+        ]
+      },
+      {
+        "word": "personableness",
+        "phonetics": "/ˈpərsənəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the complex of attributes that make a person socially attractive",
+        "ptDefinition": "o complexo de atributos que tornam uma pessoa socialmente atraente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her personableness.",
+            "ptExample": "Todos notaram sua personalidade"
+          }
+        ]
+      },
+      {
+        "word": "perspicuousness",
+        "phonetics": "/pɝspˈɪkʃʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "clarity as a consequence of being perspicuous",
+        "ptDefinition": "clareza como consequência de ser perspícuo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perspicuousness.",
+            "ptExample": "Todos notaram sua clareza"
+          }
+        ]
+      },
+      {
+        "word": "persuasiveness",
+        "phonetics": "/pərsˈweɪsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the power to induce the taking of a course of action or the embracing of a point of view by means of argument or entreaty",
+        "ptDefinition": "o poder de induzir a adoção de um curso de ação ou a adoção de um ponto de vista por meio de argumentos ou súplicas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her persuasiveness.",
+            "ptExample": "Todos notaram sua persuasão"
+          }
+        ]
+      },
+      {
+        "word": "pertness",
+        "phonetics": "/ˈpərtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "inappropriate playfulness",
+        "ptDefinition": "brincadeira inadequada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pertness.",
+            "ptExample": "Todos notaram sua perseverança"
+          }
+        ]
+      },
+      {
+        "word": "pervasiveness",
+        "phonetics": "/pərˈveɪsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of filling or spreading throughout",
+        "ptDefinition": "a qualidade do enchimento ou distribuição por toda parte",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pervasiveness.",
+            "ptExample": "Todos notaram sua difusão"
+          }
+        ]
+      },
+      {
+        "word": "perverseness",
+        "phonetics": "/pərˈvərsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "deliberate and stubborn unruliness and resistance to guidance or discipline",
+        "ptDefinition": "indisciplina deliberada e teimosa e resistência à orientação ou disciplina",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perverseness.",
+            "ptExample": "Todos notaram sua perversidade"
+          }
+        ]
+      },
+      {
+        "word": "pervertedness",
+        "phonetics": "/pərˈvərtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being perverted",
+        "ptDefinition": "o estado ou qualidade de ser pervertido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pervertedness.",
+            "ptExample": "Todos notaram sua perversão"
+          }
+        ]
+      },
+      {
+        "word": "perviousness",
+        "phonetics": "/pˈɝviːʌsnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being penetrable (by people or light or missiles etc.)",
+        "ptDefinition": "a qualidade de ser penetrável (por pessoas, luz ou mísseis, etc.)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perviousness.",
+            "ptExample": "Todos notaram sua permeabilidade"
+          }
+        ]
+      },
+      {
+        "word": "pestiferousness",
+        "phonetics": "/pˌɛstʌfˈɝʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pestiferous",
+        "ptDefinition": "o estado ou qualidade de ser pestífero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pestiferousness.",
+            "ptExample": "Todos notaram sua pestilência"
+          }
+        ]
+      },
+      {
+        "word": "petiteness",
+        "phonetics": "/pəˈtitnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being very small in size",
+        "ptDefinition": "a propriedade de ser muito pequeno em tamanho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her petiteness.",
+            "ptExample": "Todos notaram sua pequenez"
+          }
+        ]
+      },
+      {
+        "word": "pettiness",
+        "phonetics": "/ˈpɛtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "narrowness of mind or ideas or views",
+        "ptDefinition": "estreiteza de mente ou ideias ou pontos de vista",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pettiness.",
+            "ptExample": "Todos notaram sua mesquinhez"
+          }
+        ]
+      },
+      {
+        "word": "pettishness",
+        "phonetics": "/ˈpɛtɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition to exhibit uncontrolled anger",
+        "ptDefinition": "uma disposição para exibir raiva descontrolada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pettishness.",
+            "ptExample": "Todos notaram sua mesquinhez"
+          }
+        ]
+      },
+      {
+        "word": "pharisaicalness",
+        "phonetics": "/fˌɛrʌsʌɡnˈæsʌns/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pharisaical",
+        "ptDefinition": "o estado ou qualidade de ser farisaico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pharisaicalness.",
+            "ptExample": "Todos notaram seu farisaísmo"
+          }
+        ]
+      },
+      {
+        "word": "phoniness",
+        "phonetics": "/ˈfoʊninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being phony",
+        "ptDefinition": "o estado ou qualidade de ser falso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her phoniness.",
+            "ptExample": "Todos notaram sua falsidade"
+          }
+        ]
+      },
+      {
+        "word": "physicalness",
+        "phonetics": "/ˈfɪz.ɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being physical; consisting of matter",
+        "ptDefinition": "a qualidade de ser físico; consistindo de matéria",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her physicalness.",
+            "ptExample": "Todos notaram sua fisicalidade"
+          }
+        ]
+      },
+      {
+        "word": "pictorialness",
+        "phonetics": "/pɪkˈtɔriəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pictorial",
+        "ptDefinition": "o estado ou qualidade de ser pictórico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pictorialness.",
+            "ptExample": "Todos notaram sua pictórica"
+          }
+        ]
+      },
+      {
+        "word": "picturesqueness",
+        "phonetics": "/ˈpɪktʃərəsknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being strikingly expressive or vivid",
+        "ptDefinition": "a qualidade de ser surpreendentemente expressivo ou vívido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her picturesqueness.",
+            "ptExample": "Todos notaram seu pitoresco"
+          }
+        ]
+      },
+      {
+        "word": "piggishness",
+        "phonetics": "/pˈɪɡɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an excessive desire for food",
+        "ptDefinition": "um desejo excessivo por comida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her piggishness.",
+            "ptExample": "Todos notaram sua porcaria"
+          }
+        ]
+      },
+      {
+        "word": "pigheadedness",
+        "phonetics": "/pˈaɪdʒʌdˌɛndʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "resolute adherence to your own ideas or desires",
+        "ptDefinition": "adesão resoluta às suas próprias idéias ou desejos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pigheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "pinheadedness",
+        "phonetics": "/pˌɪnhiːdˈɛnʌst/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pinheaded",
+        "ptDefinition": "o estado ou qualidade de ser cabeça de alfinete",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pinheadedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "pinkishness",
+        "phonetics": "/ˈpɪŋkɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pinkish",
+        "ptDefinition": "o estado ou qualidade de ser rosado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pinkishness.",
+            "ptExample": "Todos notaram seu tom rosado"
+          }
+        ]
+      },
+      {
+        "word": "pinkness",
+        "phonetics": "/ˈpɪŋknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being pink",
+        "ptDefinition": "a qualidade de ser rosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pinkness.",
+            "ptExample": "Todos notaram seu tom rosado"
+          }
+        ]
+      },
+      {
+        "word": "piousness",
+        "phonetics": "/ˈpaɪəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "righteousness by virtue of being pious",
+        "ptDefinition": "justiça em virtude de ser piedoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her piousness.",
+            "ptExample": "Todos notaram sua piedade"
+          }
+        ]
+      },
+      {
+        "word": "pipiness",
+        "phonetics": "/pˈɪpiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pipy",
+        "ptDefinition": "o estado ou qualidade de ser pipy",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pipiness.",
+            "ptExample": "Todos notaram sua vivacidade"
+          }
+        ]
+      },
+      {
+        "word": "piquantness",
+        "phonetics": "/ˈpikəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a tart spicy quality",
+        "ptDefinition": "uma qualidade azeda e picante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her piquantness.",
+            "ptExample": "Todos notaram seu tempero"
+          }
+        ]
+      },
+      {
+        "word": "piteousness",
+        "phonetics": "/pˈaɪtiːʌsnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being piteous",
+        "ptDefinition": "o estado ou qualidade de ser lamentável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her piteousness.",
+            "ptExample": "Todos notaram sua pena"
+          }
+        ]
+      },
+      {
+        "word": "pithiness",
+        "phonetics": "/ˈpɪθinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "terseness and economy in writing and speaking achieved by expressing a great deal in just a few words",
+        "ptDefinition": "concisão e economia na escrita e na fala, alcançadas ao expressar muito em apenas algumas palavras",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pithiness.",
+            "ptExample": "Todos notaram sua contundência"
+          }
+        ]
+      },
+      {
+        "word": "pitiableness",
+        "phonetics": "/ˈpɪtiəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pitiable",
+        "ptDefinition": "o estado ou qualidade de ser lamentável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pitiableness.",
+            "ptExample": "Todos notaram sua lamentável"
+          }
+        ]
+      },
+      {
+        "word": "pitifulness",
+        "phonetics": "/ˈpɪt.ɪ.fl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pitiful",
+        "ptDefinition": "o estado ou qualidade de ser lamentável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pitifulness.",
+            "ptExample": "Todos notaram sua pena"
+          }
+        ]
+      },
+      {
+        "word": "pitilessness",
+        "phonetics": "/ˈpɪtiləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "feelings of extreme heartlessness",
+        "ptDefinition": "sentimentos de extrema crueldade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pitilessness.",
+            "ptExample": "Todos notaram sua impiedade"
+          }
+        ]
+      },
+      {
+        "word": "pixiness",
+        "phonetics": "/pˈɪksiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pixy",
+        "ptDefinition": "o estado ou qualidade de ser duende",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pixiness.",
+            "ptExample": "Todos notaram sua elegância"
+          }
+        ]
+      },
+      {
+        "word": "placidness",
+        "phonetics": "/ˈplæsɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of calmness; a quiet and undisturbed feeling",
+        "ptDefinition": "uma sensação de calma; uma sensação tranquila e imperturbável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her placidness.",
+            "ptExample": "Todos notaram sua placidez"
+          }
+        ]
+      },
+      {
+        "word": "plainness",
+        "phonetics": "/ˈpleɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being unmixed with other material",
+        "ptDefinition": "o estado de não estar misturado com outro material",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plainness.",
+            "ptExample": "Todos notaram sua simplicidade"
+          }
+        ]
+      },
+      {
+        "word": "plainspokenness",
+        "phonetics": "/plˌaɪʌnspˈiːnskʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being plainspoken",
+        "ptDefinition": "o estado ou qualidade de ser franco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plainspokenness.",
+            "ptExample": "Todos notaram sua franqueza"
+          }
+        ]
+      },
+      {
+        "word": "plaintiveness",
+        "phonetics": "/ˈpleɪnɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "expressing sorrowfulness",
+        "ptDefinition": "expressando tristeza",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plaintiveness.",
+            "ptExample": "Todos notaram sua queixa"
+          }
+        ]
+      },
+      {
+        "word": "planlessness",
+        "phonetics": "/plˈænlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being planless",
+        "ptDefinition": "o estado ou qualidade de estar sem planejamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her planlessness.",
+            "ptExample": "Todos notaram sua falta de planejamento"
+          }
+        ]
+      },
+      {
+        "word": "plausibleness",
+        "phonetics": "/ˈplɔzəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "apparent validity",
+        "ptDefinition": "validade aparente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plausibleness.",
+            "ptExample": "Todos notaram sua plausibilidade"
+          }
+        ]
+      },
+      {
+        "word": "playfulness",
+        "phonetics": "/ˈpleɪ.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a festive merry feeling",
+        "ptDefinition": "um sentimento festivo e alegre",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her playfulness.",
+            "ptExample": "Todos notaram sua ludicidade"
+          }
+        ]
+      },
+      {
+        "word": "pleasantness",
+        "phonetics": "/ˈplez.əntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the feeling caused by agreeable stimuli; one pole of a continuum of states of feeling",
+        "ptDefinition": "a sensação provocada por estímulos agradáveis; um pólo de um continuum de estados de sentimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pleasantness.",
+            "ptExample": "Todos notaram sua simpatia"
+          }
+        ]
+      },
+      {
+        "word": "pleasingness",
+        "phonetics": "/ˈpliː.zɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "pleasant palatability",
+        "ptDefinition": "palatabilidade agradável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pleasingness.",
+            "ptExample": "Todos notaram sua simpatia"
+          }
+        ]
+      },
+      {
+        "word": "pleasurableness",
+        "phonetics": "/ˈplɛʒərəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pleasurable",
+        "ptDefinition": "o estado ou qualidade de ser prazeroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pleasurableness.",
+            "ptExample": "Todos notaram seu prazer"
+          }
+        ]
+      },
+      {
+        "word": "plenteousness",
+        "phonetics": "/plˈɛntʌswˌɪnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a full supply",
+        "ptDefinition": "um suprimento completo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plenteousness.",
+            "ptExample": "Todos notaram sua abundância"
+          }
+        ]
+      },
+      {
+        "word": "plentifulness",
+        "phonetics": "/ˈplɛntɪfl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a full supply",
+        "ptDefinition": "um suprimento completo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plentifulness.",
+            "ptExample": "Todos notaram sua abundância"
+          }
+        ]
+      },
+      {
+        "word": "pliableness",
+        "phonetics": "/ˈplaɪəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pliable",
+        "ptDefinition": "o estado ou qualidade de ser flexível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pliableness.",
+            "ptExample": "Todos notaram sua flexibilidade"
+          }
+        ]
+      },
+      {
+        "word": "pliantness",
+        "phonetics": "/ˈplaɪəntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being pliant and flexible",
+        "ptDefinition": "a propriedade de ser maleável e flexível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pliantness.",
+            "ptExample": "Todos notaram sua flexibilidade"
+          }
+        ]
+      },
+      {
+        "word": "plotlessness",
+        "phonetics": "/ˈplɑtləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being plotless",
+        "ptDefinition": "o estado ou qualidade de ser sem enredo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plotlessness.",
+            "ptExample": "Todos notaram sua falta de enredo"
+          }
+        ]
+      },
+      {
+        "word": "pluckiness",
+        "phonetics": "/ˈpləkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of showing courage and determination in spite of possible loss or injury",
+        "ptDefinition": "a característica de mostrar coragem e determinação apesar de uma possível perda ou lesão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pluckiness.",
+            "ptExample": "Todos notaram sua coragem"
+          }
+        ]
+      },
+      {
+        "word": "plumpness",
+        "phonetics": "/ˈpləmpnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the bodily property of being well rounded",
+        "ptDefinition": "a propriedade corporal de ser bem arredondado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plumpness.",
+            "ptExample": "Todos notaram sua gordura"
+          }
+        ]
+      },
+      {
+        "word": "plushiness",
+        "phonetics": "/plˈʌʃʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being plushy",
+        "ptDefinition": "o estado ou qualidade de ser felpudo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plushiness.",
+            "ptExample": "Todos notaram sua suavidade"
+          }
+        ]
+      },
+      {
+        "word": "plushness",
+        "phonetics": "/ˈplʌʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being plush",
+        "ptDefinition": "o estado ou qualidade de ser de pelúcia",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plushness.",
+            "ptExample": "Todos notaram sua suavidade"
+          }
+        ]
+      },
+      {
+        "word": "poeticalness",
+        "phonetics": "/pˈoʊʌtɪkʌnʌlz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being poetical",
+        "ptDefinition": "o estado ou qualidade de ser poético",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her poeticalness.",
+            "ptExample": "Todos notaram sua poeticidade"
+          }
+        ]
+      },
+      {
+        "word": "pointedness",
+        "phonetics": "/ˈpɔɪn.t̬ɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of a shape that tapers to a sharp tip",
+        "ptDefinition": "a propriedade de uma forma que se estreita em uma ponta afiada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pointedness.",
+            "ptExample": "Todos notaram sua perspicácia"
+          }
+        ]
+      },
+      {
+        "word": "pointlessness",
+        "phonetics": "/ˈpɔɪntləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "total lack of meaning or ideas",
+        "ptDefinition": "total falta de significado ou ideias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pointlessness.",
+            "ptExample": "Todos notaram sua inutilidade"
+          }
+        ]
+      },
+      {
+        "word": "pokiness",
+        "phonetics": "/ˈpoʊkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being poky",
+        "ptDefinition": "o estado ou qualidade de ser mesquinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pokiness.",
+            "ptExample": "Todos notaram sua irritação"
+          }
+        ]
+      },
+      {
+        "word": "politeness",
+        "phonetics": "/pəˈlaɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a courteous manner that respects accepted social usage",
+        "ptDefinition": "uma maneira cortês que respeita o uso social aceito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her politeness.",
+            "ptExample": "Todos notaram sua educação"
+          }
+        ]
+      },
+      {
+        "word": "pompousness",
+        "phonetics": "/ˈpɑmpəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of elegance as a consequence of being pompous and puffed up with vanity",
+        "ptDefinition": "falta de elegância por ser pomposo e cheio de vaidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pompousness.",
+            "ptExample": "Todos notaram sua pompa"
+          }
+        ]
+      },
+      {
+        "word": "ponderousness",
+        "phonetics": "/ˈpɑndərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an oppressive quality that is laborious and solemn and lacks grace or fluency",
+        "ptDefinition": "uma qualidade opressiva que é trabalhosa e solene e carece de graça ou fluência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ponderousness.",
+            "ptExample": "Todos notaram seu peso"
+          }
+        ]
+      },
+      {
+        "word": "poorness",
+        "phonetics": "/ˈpʊrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of having little or no money and few or no material possessions",
+        "ptDefinition": "o estado de ter pouco ou nenhum dinheiro e poucos ou nenhum bem material",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her poorness.",
+            "ptExample": "Todos notaram sua pobreza"
+          }
+        ]
+      },
+      {
+        "word": "populousness",
+        "phonetics": "/ˈpɑpjələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being populous",
+        "ptDefinition": "o estado ou qualidade de ser populoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her populousness.",
+            "ptExample": "Todos notaram sua populosidade"
+          }
+        ]
+      },
+      {
+        "word": "porousness",
+        "phonetics": "/ˈpɔrəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being porous; being able to absorb fluids",
+        "ptDefinition": "a propriedade de ser poroso; ser capaz de absorver fluidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her porousness.",
+            "ptExample": "Todos notaram sua porosidade"
+          }
+        ]
+      },
+      {
+        "word": "portentousness",
+        "phonetics": "/pɔrˈtɛntəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being portentous",
+        "ptDefinition": "o estado ou qualidade de ser portentoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her portentousness.",
+            "ptExample": "Todos notaram seu portento"
+          }
+        ]
+      },
+      {
+        "word": "portliness",
+        "phonetics": "/ˈpɔrtlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being portly",
+        "ptDefinition": "o estado ou qualidade de ser corpulento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her portliness.",
+            "ptExample": "Todos notaram sua corpulência"
+          }
+        ]
+      },
+      {
+        "word": "poshness",
+        "phonetics": "/ˈpɑʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being posh",
+        "ptDefinition": "o estado ou qualidade de ser elegante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her poshness.",
+            "ptExample": "Todos notaram sua elegância"
+          }
+        ]
+      },
+      {
+        "word": "positiveness",
+        "phonetics": "/ˈpɑː.zə.t̬ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the character of the positive electric pole",
+        "ptDefinition": "o caráter do pólo elétrico positivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her positiveness.",
+            "ptExample": "Todos notaram sua positividade"
+          }
+        ]
+      },
+      {
+        "word": "possessedness",
+        "phonetics": "/pəˈzɛstnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being possessed",
+        "ptDefinition": "o estado ou qualidade de estar possuído",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her possessedness.",
+            "ptExample": "Todos notaram sua possessão"
+          }
+        ]
+      },
+      {
+        "word": "possessiveness",
+        "phonetics": "/pəˈzɛsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive desire to possess or dominate",
+        "ptDefinition": "desejo excessivo de possuir ou dominar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her possessiveness.",
+            "ptExample": "Todos notaram sua possessividade"
+          }
+        ]
+      },
+      {
+        "word": "posthumousness",
+        "phonetics": "/ˈpɑstʃʊməsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being posthumous",
+        "ptDefinition": "o estado ou qualidade de ser póstumo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her posthumousness.",
+            "ptExample": "Todos notaram sua póstuma"
+          }
+        ]
+      },
+      {
+        "word": "potableness",
+        "phonetics": "/ˈpoʊtəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being potable",
+        "ptDefinition": "o estado ou qualidade de ser potável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her potableness.",
+            "ptExample": "Todos notaram sua potabilidade"
+          }
+        ]
+      },
+      {
+        "word": "powerlessness",
+        "phonetics": "/ˈpaʊərləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking strength or power; being weak and feeble",
+        "ptDefinition": "a qualidade de falta de força ou poder; sendo fraco e fraco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her powerlessness.",
+            "ptExample": "Todos notaram sua impotência"
+          }
+        ]
+      },
+      {
+        "word": "practicableness",
+        "phonetics": "/ˈpræktəkəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being usable",
+        "ptDefinition": "a qualidade do que é utilizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her practicableness.",
+            "ptExample": "Todos notaram sua praticidade"
+          }
+        ]
+      },
+      {
+        "word": "practicalness",
+        "phonetics": "/ˈpræk.tɪ.kəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being practical",
+        "ptDefinition": "o estado ou qualidade de ser prático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her practicalness.",
+            "ptExample": "Todos notaram sua praticidade"
+          }
+        ]
+      },
+      {
+        "word": "prankishness",
+        "phonetics": "/prˈæŋknɪʃʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of indulging in disreputable pranks",
+        "ptDefinition": "a característica de se entregar a pegadinhas de má reputação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prankishness.",
+            "ptExample": "Todos notaram sua brincadeira"
+          }
+        ]
+      },
+      {
+        "word": "prayerfulness",
+        "phonetics": "/ˈprerfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prayerful",
+        "ptDefinition": "o estado ou qualidade de estar em oração",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prayerfulness.",
+            "ptExample": "Todos notaram sua oração"
+          }
+        ]
+      },
+      {
+        "word": "preachiness",
+        "phonetics": "/ˈpritʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being preachy",
+        "ptDefinition": "o estado ou qualidade de ser pregador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preachiness.",
+            "ptExample": "Todos notaram sua pregação"
+          }
+        ]
+      },
+      {
+        "word": "precariousness",
+        "phonetics": "/priˈkɛriəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme dangerousness",
+        "ptDefinition": "extrema periculosidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her precariousness.",
+            "ptExample": "Todos notaram sua precariedade"
+          }
+        ]
+      },
+      {
+        "word": "preciousness",
+        "phonetics": "/ˈpreʃ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality possessed by something with a great price or value",
+        "ptDefinition": "a qualidade possuída por algo com um ótimo preço ou valor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preciousness.",
+            "ptExample": "Todos notaram sua preciosidade"
+          }
+        ]
+      },
+      {
+        "word": "precipitantness",
+        "phonetics": "/prɪsˈɪpʌtʌnts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being precipitant",
+        "ptDefinition": "o estado ou qualidade de ser precipitante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her precipitantness.",
+            "ptExample": "Todos notaram sua precipitação"
+          }
+        ]
+      },
+      {
+        "word": "precipitateness",
+        "phonetics": "/prɪˈsɪpɪˌteɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of happening with headlong haste or without warning",
+        "ptDefinition": "a qualidade de acontecer com pressa precipitada ou sem aviso prévio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her precipitateness.",
+            "ptExample": "Todos notaram sua precipitação"
+          }
+        ]
+      },
+      {
+        "word": "precipitousness",
+        "phonetics": "/prɪˈsɪpɪtəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by a slope that is very steep",
+        "ptDefinition": "a propriedade possui um declive muito acentuado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her precipitousness.",
+            "ptExample": "Todos notaram sua precipitação"
+          }
+        ]
+      },
+      {
+        "word": "preciseness",
+        "phonetics": "/prɪˈsaɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "clarity as a consequence of precision",
+        "ptDefinition": "clareza como consequência da precisão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preciseness.",
+            "ptExample": "Todos notaram sua precisão"
+          }
+        ]
+      },
+      {
+        "word": "precociousness",
+        "phonetics": "/prɪˈkoʊʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intelligence achieved far ahead of normal developmental schedules",
+        "ptDefinition": "inteligência alcançada muito antes dos cronogramas normais de desenvolvimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her precociousness.",
+            "ptExample": "Todos notaram sua precocidade"
+          }
+        ]
+      },
+      {
+        "word": "predaceousness",
+        "phonetics": "/priˈdeɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being predaceous",
+        "ptDefinition": "o estado ou qualidade de ser predador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her predaceousness.",
+            "ptExample": "Todos notaram sua predação"
+          }
+        ]
+      },
+      {
+        "word": "prejudicialness",
+        "phonetics": "/ˌprɛdʒəˈdɪʃəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prejudicial",
+        "ptDefinition": "o estado ou qualidade de ser prejudicial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prejudicialness.",
+            "ptExample": "Todos notaram sua preconceituosidade"
+          }
+        ]
+      },
+      {
+        "word": "prematureness",
+        "phonetics": "/ˌpriməˈtʃʊrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being premature",
+        "ptDefinition": "o estado de ser prematuro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prematureness.",
+            "ptExample": "Todos notaram sua prematuridade"
+          }
+        ]
+      },
+      {
+        "word": "preparedness",
+        "phonetics": "/prɪˈperdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of having been made ready or prepared for use or action (especially military action)",
+        "ptDefinition": "o estado de ter sido preparado ou preparado para uso ou ação (especialmente ação militar)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preparedness.",
+            "ptExample": "Todos notaram sua preparação"
+          }
+        ]
+      },
+      {
+        "word": "preppiness",
+        "phonetics": "/ˈprɛpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being preppy",
+        "ptDefinition": "o estado ou qualidade de ser formal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preppiness.",
+            "ptExample": "Todos notaram sua prepotência"
+          }
+        ]
+      },
+      {
+        "word": "presentableness",
+        "phonetics": "/prəˈzɛntəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being presentable",
+        "ptDefinition": "o estado ou qualidade de estar apresentável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her presentableness.",
+            "ptExample": "Todos notaram sua apresentabilidade"
+          }
+        ]
+      },
+      {
+        "word": "presentness",
+        "phonetics": "/ˈprez.əntnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being the present; - R.E.Spiller",
+        "ptDefinition": "a qualidade de ser o presente; -R.E.Spiller",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her presentness.",
+            "ptExample": "Todos notaram sua presença"
+          }
+        ]
+      },
+      {
+        "word": "prestigiousness",
+        "phonetics": "/preˈstɪdʒ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a high standing achieved through success or influence or wealth etc",
+        "ptDefinition": "uma posição elevada alcançada através de sucesso, influência ou riqueza, etc",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prestigiousness.",
+            "ptExample": "Todos notaram seu prestígio"
+          }
+        ]
+      },
+      {
+        "word": "pretentiousness",
+        "phonetics": "/priˈtɛnʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of elegance as a consequence of being pompous and puffed up with vanity",
+        "ptDefinition": "falta de elegância por ser pomposo e cheio de vaidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pretentiousness.",
+            "ptExample": "Todos notaram sua pretensão"
+          }
+        ]
+      },
+      {
+        "word": "prettiness",
+        "phonetics": "/ˈprɪt̬.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being appealing in a delicate or graceful way (of a girl or young woman)",
+        "ptDefinition": "a qualidade de ser atraente de uma forma delicada ou graciosa (de uma menina ou jovem)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prettiness.",
+            "ptExample": "Todos notaram sua beleza"
+          }
+        ]
+      },
+      {
+        "word": "preventiveness",
+        "phonetics": "/prɪˈvɛnɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being preventive",
+        "ptDefinition": "o estado ou qualidade de ser preventivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preventiveness.",
+            "ptExample": "Todos notaram sua prevenção"
+          }
+        ]
+      },
+      {
+        "word": "previousness",
+        "phonetics": "/ˈpriː.vi.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being previous",
+        "ptDefinition": "o estado ou qualidade de ser anterior",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her previousness.",
+            "ptExample": "Todos notaram sua anterioridade"
+          }
+        ]
+      },
+      {
+        "word": "prickliness",
+        "phonetics": "/ˈprɪklinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being covered with prickly thorns or spines",
+        "ptDefinition": "qualidade de estar coberto de espinhos ou espinhos espinhosos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prickliness.",
+            "ptExample": "Todos notaram sua irritação"
+          }
+        ]
+      },
+      {
+        "word": "pridefulness",
+        "phonetics": "/ˈprʌɪdfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of self-respect and personal worth",
+        "ptDefinition": "um sentimento de respeito próprio e valor pessoal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pridefulness.",
+            "ptExample": "Todos notaram seu orgulho"
+          }
+        ]
+      },
+      {
+        "word": "priestliness",
+        "phonetics": "/ˈpristlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being priestly",
+        "ptDefinition": "o estado ou qualidade de ser sacerdotal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her priestliness.",
+            "ptExample": "Todos notaram seu sacerdócio"
+          }
+        ]
+      },
+      {
+        "word": "priggishness",
+        "phonetics": "/prˈɪɡɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "exaggerated and arrogant properness",
+        "ptDefinition": "adequação exagerada e arrogante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her priggishness.",
+            "ptExample": "Todos notaram seu jeitão"
+          }
+        ]
+      },
+      {
+        "word": "primeness",
+        "phonetics": "/ˈpraɪmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prime",
+        "ptDefinition": "o estado ou qualidade de ser primo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her primeness.",
+            "ptExample": "Todos notaram sua primazia"
+          }
+        ]
+      },
+      {
+        "word": "primitiveness",
+        "phonetics": "/ˈprɪmɪtɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a wild or unrefined state",
+        "ptDefinition": "um estado selvagem ou não refinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her primitiveness.",
+            "ptExample": "Todos notaram sua primitividade"
+          }
+        ]
+      },
+      {
+        "word": "primness",
+        "phonetics": "/ˈprɪmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive or affected modesty",
+        "ptDefinition": "modéstia excessiva ou afetada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her primness.",
+            "ptExample": "Todos notaram sua afetação"
+          }
+        ]
+      },
+      {
+        "word": "princeliness",
+        "phonetics": "/ˈprɪnslinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being princely",
+        "ptDefinition": "o estado ou qualidade de ser principesco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her princeliness.",
+            "ptExample": "Todos notaram sua principesca"
+          }
+        ]
+      },
+      {
+        "word": "prissiness",
+        "phonetics": "/ˈprɪsinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prissy",
+        "ptDefinition": "o estado ou qualidade de ser certinho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prissiness.",
+            "ptExample": "Todos notaram sua afetação"
+          }
+        ]
+      },
+      {
+        "word": "privateness",
+        "phonetics": "/ˈpraɪ.vətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the condition of being concealed or hidden",
+        "ptDefinition": "a condição de estar oculto ou oculto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her privateness.",
+            "ptExample": "Todos notaram sua privacidade"
+          }
+        ]
+      },
+      {
+        "word": "prodigiousness",
+        "phonetics": "/prəˈdɪdʒəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prodigious",
+        "ptDefinition": "o estado ou qualidade de ser prodigioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prodigiousness.",
+            "ptExample": "Todos notaram sua prodigiosidade"
+          }
+        ]
+      },
+      {
+        "word": "productiveness",
+        "phonetics": "/prəˈdʌk.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being productive or having the power to produce",
+        "ptDefinition": "a qualidade de ser produtivo ou ter o poder de produzir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her productiveness.",
+            "ptExample": "Todos notaram sua produtividade"
+          }
+        ]
+      },
+      {
+        "word": "profaneness",
+        "phonetics": "/proʊˈfeɪnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an attitude of irreverence or contempt for a divinity",
+        "ptDefinition": "uma atitude de irreverência ou desprezo por uma divindade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her profaneness.",
+            "ptExample": "Todos notaram sua profanação"
+          }
+        ]
+      },
+      {
+        "word": "profitableness",
+        "phonetics": "/ˈprɑː.fɪ.t̬ə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being encouraging or promising of a successful outcome",
+        "ptDefinition": "a qualidade de ser encorajador ou promissor de um resultado bem-sucedido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her profitableness.",
+            "ptExample": "Todos notaram sua lucratividade"
+          }
+        ]
+      },
+      {
+        "word": "profoundness",
+        "phonetics": "/prəˈfaʊndnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extremeness of degree",
+        "ptDefinition": "extremo de grau",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her profoundness.",
+            "ptExample": "Todos notaram sua profundidade"
+          }
+        ]
+      },
+      {
+        "word": "profuseness",
+        "phonetics": "/prəfˈjusnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being extremely abundant",
+        "ptDefinition": "a propriedade de ser extremamente abundante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her profuseness.",
+            "ptExample": "Todos notaram sua profusão"
+          }
+        ]
+      },
+      {
+        "word": "progressiveness",
+        "phonetics": "/prəˈɡres.ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "advancement toward better conditions or policies or methods",
+        "ptDefinition": "avanço em direção a melhores condições, políticas ou métodos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her progressiveness.",
+            "ptExample": "Todos notaram sua progressividade"
+          }
+        ]
+      },
+      {
+        "word": "prohibitiveness",
+        "phonetics": "/proʊˈhɪbətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prohibitive",
+        "ptDefinition": "o estado ou qualidade de ser proibitivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prohibitiveness.",
+            "ptExample": "Todos notaram sua proibitividade"
+          }
+        ]
+      },
+      {
+        "word": "prolificness",
+        "phonetics": "/proʊˈlɪfɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prolific",
+        "ptDefinition": "o estado ou qualidade de ser prolífico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prolificness.",
+            "ptExample": "Todos notaram sua prolificidade"
+          }
+        ]
+      },
+      {
+        "word": "promiscuousness",
+        "phonetics": "/ˈproʊmɪskwəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "indulging in promiscuous (casual and indiscriminate) sexual relations",
+        "ptDefinition": "entregando-se a relações sexuais promíscuas (casuais e indiscriminadas)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her promiscuousness.",
+            "ptExample": "Todos notaram sua promiscuidade"
+          }
+        ]
+      },
+      {
+        "word": "promotiveness",
+        "phonetics": "/prʌmˈoʊtʌvʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being promotive",
+        "ptDefinition": "o estado ou qualidade de ser promocional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her promotiveness.",
+            "ptExample": "Todos notaram sua promoção"
+          }
+        ]
+      },
+      {
+        "word": "promptness",
+        "phonetics": "/ˈprɑːmptnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the characteristic of doing things without delay",
+        "ptDefinition": "a característica de fazer as coisas sem demora",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her promptness.",
+            "ptExample": "Todos notaram sua presteza"
+          }
+        ]
+      },
+      {
+        "word": "proneness",
+        "phonetics": "/ˈproʊnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being disposed to do something",
+        "ptDefinition": "estar disposto a fazer algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her proneness.",
+            "ptExample": "Todos notaram sua propensão"
+          }
+        ]
+      },
+      {
+        "word": "properness",
+        "phonetics": "/ˈprɑː.pɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "correct or appropriate behavior",
+        "ptDefinition": "comportamento correto ou apropriado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her properness.",
+            "ptExample": "Todos notaram sua adequação"
+          }
+        ]
+      },
+      {
+        "word": "propitiousness",
+        "phonetics": "/prəˈpɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the favorable quality of strongly indicating a successful result",
+        "ptDefinition": "a qualidade favorável de indicar fortemente um resultado bem-sucedido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her propitiousness.",
+            "ptExample": "Todos notaram sua propensão"
+          }
+        ]
+      },
+      {
+        "word": "prosiness",
+        "phonetics": "/prˈɑsiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "commonplaceness as a consequence of being humdrum and not exciting",
+        "ptDefinition": "banalidade como consequência de ser monótono e não excitante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prosiness.",
+            "ptExample": "Todos notaram sua prosiness"
+          }
+        ]
+      },
+      {
+        "word": "prosperousness",
+        "phonetics": "/ˈprɑspərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prosperous",
+        "ptDefinition": "o estado ou qualidade de ser próspero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prosperousness.",
+            "ptExample": "Todos notaram sua prosperidade"
+          }
+        ]
+      },
+      {
+        "word": "protectiveness",
+        "phonetics": "/prəˈtek.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of protective affection",
+        "ptDefinition": "um sentimento de afeto protetor",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her protectiveness.",
+            "ptExample": "Todos notaram sua proteção"
+          }
+        ]
+      },
+      {
+        "word": "protrusiveness",
+        "phonetics": "/proʊtrˈuːsʌvɪnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being protrusive",
+        "ptDefinition": "o estado ou qualidade de ser protrusivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her protrusiveness.",
+            "ptExample": "Todos notaram sua protrusividade"
+          }
+        ]
+      },
+      {
+        "word": "provableness",
+        "phonetics": "/ˈpruvəbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being provable",
+        "ptDefinition": "o estado ou qualidade de ser demonstrável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her provableness.",
+            "ptExample": "Todos notaram sua comprovação"
+          }
+        ]
+      },
+      {
+        "word": "provocativeness",
+        "phonetics": "/proʊˈvɑkətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being provocative",
+        "ptDefinition": "o estado ou qualidade de ser provocativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her provocativeness.",
+            "ptExample": "Todos notaram sua provocação"
+          }
+        ]
+      },
+      {
+        "word": "proximateness",
+        "phonetics": "/ˈprɑksəmətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being proximate",
+        "ptDefinition": "o estado ou qualidade de estar próximo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her proximateness.",
+            "ptExample": "Todos notaram sua proximidade"
+          }
+        ]
+      },
+      {
+        "word": "prudishness",
+        "phonetics": "/ˈprudɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive or affected modesty",
+        "ptDefinition": "modéstia excessiva ou afetada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prudishness.",
+            "ptExample": "Todos notaram seu pudor"
+          }
+        ]
+      },
+      {
+        "word": "publicness",
+        "phonetics": "/ˈpʌb.lɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being public",
+        "ptDefinition": "o estado ou qualidade de ser público",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her publicness.",
+            "ptExample": "Todos notaram sua publicidade"
+          }
+        ]
+      },
+      {
+        "word": "puckishness",
+        "phonetics": "/ˈpəkɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of behaving like an imp",
+        "ptDefinition": "a característica de se comportar como um diabrete",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her puckishness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "pudginess",
+        "phonetics": "/ˈpədʒinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of having a plump and round body",
+        "ptDefinition": "a propriedade de ter um corpo rechonchudo e redondo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pudginess.",
+            "ptExample": "Todos notaram sua rechonchuda"
+          }
+        ]
+      },
+      {
+        "word": "puffiness",
+        "phonetics": "/ˈpəfinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an abnormal protuberance or localized enlargement",
+        "ptDefinition": "uma protuberância anormal ou aumento localizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her puffiness.",
+            "ptExample": "Todos notaram seu inchaço"
+          }
+        ]
+      },
+      {
+        "word": "pugnaciousness",
+        "phonetics": "/pəgˈnæʃɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pugnacious",
+        "ptDefinition": "o estado ou qualidade de ser combativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pugnaciousness.",
+            "ptExample": "Todos notaram sua combatividade"
+          }
+        ]
+      },
+      {
+        "word": "pulpiness",
+        "phonetics": "/pˈʌlpʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a mushy pulpy softness",
+        "ptDefinition": "uma suavidade carnuda e mole",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pulpiness.",
+            "ptExample": "Todos notaram sua polpa"
+          }
+        ]
+      },
+      {
+        "word": "punctiliousness",
+        "phonetics": "/pəŋkˈtɪliəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strict attention to minute details",
+        "ptDefinition": "atenção estrita aos mínimos detalhes",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her punctiliousness.",
+            "ptExample": "Todos notaram sua meticulosidade"
+          }
+        ]
+      },
+      {
+        "word": "puniness",
+        "phonetics": "/ˈpjuninəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being unimportant and petty or frivolous",
+        "ptDefinition": "a qualidade de ser sem importância e mesquinho ou frívolo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her puniness.",
+            "ptExample": "Todos notaram sua punibilidade"
+          }
+        ]
+      },
+      {
+        "word": "punitiveness",
+        "phonetics": "/ˈpjunətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being punitive",
+        "ptDefinition": "o estado ou qualidade de ser punitivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her punitiveness.",
+            "ptExample": "Todos notaram sua punitividade"
+          }
+        ]
+      },
+      {
+        "word": "punkiness",
+        "phonetics": "/ˈpəŋkinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being punky",
+        "ptDefinition": "o estado ou qualidade de ser punk",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her punkiness.",
+            "ptExample": "Todos notaram sua punkiness"
+          }
+        ]
+      },
+      {
+        "word": "purblindness",
+        "phonetics": "/pˈɝblɪndʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being purblind",
+        "ptDefinition": "o estado ou qualidade de ser cego",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her purblindness.",
+            "ptExample": "Todos notaram sua cegueira"
+          }
+        ]
+      },
+      {
+        "word": "pureness",
+        "phonetics": "/ˈpjʊrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being undiluted or unmixed with extraneous material",
+        "ptDefinition": "sendo não diluído ou não misturado com material estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pureness.",
+            "ptExample": "Todos notaram sua pureza"
+          }
+        ]
+      },
+      {
+        "word": "purposefulness",
+        "phonetics": "/ˈpɜː.pəs.fəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of having a definite purpose",
+        "ptDefinition": "a qualidade de ter um propósito definido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her purposefulness.",
+            "ptExample": "Todos notaram seu propósito"
+          }
+        ]
+      },
+      {
+        "word": "purposelessness",
+        "phonetics": "/ˈpərpəsləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of lacking any definite purpose",
+        "ptDefinition": "qualidade de quem não tem propósito definido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her purposelessness.",
+            "ptExample": "Todos notaram sua falta de propósito"
+          }
+        ]
+      },
+      {
+        "word": "purposiveness",
+        "phonetics": "/ˈpɜː(r)pəsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being purposive",
+        "ptDefinition": "o estado ou qualidade de ser proposital",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her purposiveness.",
+            "ptExample": "Todos notaram sua determinação"
+          }
+        ]
+      },
+      {
+        "word": "pursiness",
+        "phonetics": "/pˈɝsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pursy",
+        "ptDefinition": "o estado ou qualidade de ser pury",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pursiness.",
+            "ptExample": "Todos notaram sua perseverança"
+          }
+        ]
+      },
+      {
+        "word": "pushfulness",
+        "phonetics": "/ˈpʊʃfʊlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pushful",
+        "ptDefinition": "o estado ou qualidade de ser agressivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pushfulness.",
+            "ptExample": "Todos notaram sua agressividade"
+          }
+        ]
+      },
+      {
+        "word": "pushiness",
+        "phonetics": "/ˈpʊʃinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "offensive boldness and assertiveness",
+        "ptDefinition": "ousadia ofensiva e assertividade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pushiness.",
+            "ptExample": "Todos notaram sua agressividade"
+          }
+        ]
+      },
+      {
+        "word": "pythoness",
+        "phonetics": "/ˈpɪθ.ə.nəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a female prophet or oracle",
+        "ptDefinition": "pitonisa",
+        "examples": [
+          {
+            "enExample": "The pythoness predicted the king's future.",
+            "ptExample": "A pitonisa previu o futuro do rei."
+          }
+        ]
+      },
+      {
+        "word": "packability",
+        "phonetics": "/pˌækʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being packable",
+        "ptDefinition": "o estado ou qualidade de ser embalável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her packability.",
+            "ptExample": "Todos notaram sua capacidade de embalagem."
+          }
+        ]
+      },
+      {
+        "word": "palatability",
+        "phonetics": "/ˌpælətəˈbɪləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being acceptable to the mouth",
+        "ptDefinition": "a propriedade de ser aceitável para a boca",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her palatability.",
+            "ptExample": "Todos notaram sua palatabilidade."
+          }
+        ]
+      },
+      {
+        "word": "palpability",
+        "phonetics": "/ˈpælpəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being perceivable by touch",
+        "ptDefinition": "a qualidade de ser perceptível pelo toque",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her palpability.",
+            "ptExample": "Todos notaram sua palpabilidade."
+          }
+        ]
+      },
+      {
+        "word": "pansexuality",
+        "phonetics": "/ˌpæn.sɛk.ʃuˈæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pansexual",
+        "ptDefinition": "o estado ou qualidade de ser pansexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pansexuality.",
+            "ptExample": "Todos notaram sua pansexualidade."
+          }
+        ]
+      },
+      {
+        "word": "paradoxicality",
+        "phonetics": "/ˌpɛrəˈdɑksɪkələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being paradoxical",
+        "ptDefinition": "o estado ou qualidade de ser paradoxal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paradoxicality.",
+            "ptExample": "Todos notaram sua paradoxalidade."
+          }
+        ]
+      },
+      {
+        "word": "paranormality",
+        "phonetics": "/pɛrəˈnɔrmələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being paranormal",
+        "ptDefinition": "o estado ou qualidade de ser paranormal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paranormality.",
+            "ptExample": "Todos notaram sua paranormalidade."
+          }
+        ]
+      },
+      {
+        "word": "parasexuality",
+        "phonetics": "/pˌɛrʌsˌɛkʃʌwˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being parasexual",
+        "ptDefinition": "o estado ou qualidade de ser parassexual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her parasexuality.",
+            "ptExample": "Todos notaram sua parassexualidade."
+          }
+        ]
+      },
+      {
+        "word": "parfocality",
+        "phonetics": "/pˌɑrkʌfˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being parfocal",
+        "ptDefinition": "o estado ou qualidade de ser parfocal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her parfocality.",
+            "ptExample": "Todos notaram sua parfocalidade."
+          }
+        ]
+      },
+      {
+        "word": "parity",
+        "phonetics": "/ˈpærɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(obstetrics) the number of liveborn children a woman has delivered",
+        "ptDefinition": "(obstetrícia) o número de filhos nascidos vivos que uma mulher deu à luz",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her parity.",
+            "ptExample": "Todos notaram sua paridade."
+          }
+        ]
+      },
+      {
+        "word": "partiality",
+        "phonetics": "/pɑrʃiˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a predisposition to like something",
+        "ptDefinition": "uma predisposição para gostar de algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her partiality.",
+            "ptExample": "Todos notaram sua parcialidade."
+          }
+        ]
+      },
+      {
+        "word": "partibility",
+        "phonetics": "/pɑrtˈɪbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being partible",
+        "ptDefinition": "o estado ou qualidade de ser partível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her partibility.",
+            "ptExample": "Todos notaram sua partibilidade."
+          }
+        ]
+      },
+      {
+        "word": "particularity",
+        "phonetics": "/pəˌtɪkjʊˈlærɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being particular and pertaining to a specific case or instance",
+        "ptDefinition": "a qualidade de ser particular e pertencente a um caso ou instância específica",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her particularity.",
+            "ptExample": "Todos notaram sua particularidade."
+          }
+        ]
+      },
+      {
+        "word": "passivity",
+        "phonetics": "/pæˈsɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of remaining inactive; a lack of initiative",
+        "ptDefinition": "a característica de permanecer inativo; falta de iniciativa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her passivity.",
+            "ptExample": "Todos notaram sua passividade."
+          }
+        ]
+      },
+      {
+        "word": "patentability",
+        "phonetics": "/ˈpætəntəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being patentable",
+        "ptDefinition": "o estado ou qualidade de ser patenteável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her patentability.",
+            "ptExample": "Todos notaram sua patenteabilidade."
+          }
+        ]
+      },
+      {
+        "word": "paternity",
+        "phonetics": "/pəˈtɜːnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being a father",
+        "ptDefinition": "o estado de ser pai",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paternity.",
+            "ptExample": "Todos notaram sua paternidade."
+          }
+        ]
+      },
+      {
+        "word": "pathogenicity",
+        "phonetics": "/ˌpæθədʒəˈnɪsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pathogenic",
+        "ptDefinition": "o estado ou qualidade de ser patogênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pathogenicity.",
+            "ptExample": "Todos notaram sua patogenicidade."
+          }
+        ]
+      },
+      {
+        "word": "paucity",
+        "phonetics": "/ˈpɒs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an insufficient quantity or number",
+        "ptDefinition": "uma quantidade ou número insuficiente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her paucity.",
+            "ptExample": "Todos notaram sua escassez."
+          }
+        ]
+      },
+      {
+        "word": "peculiarity",
+        "phonetics": "/pɪˌkjuliˈɛrɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an odd or unusual characteristic",
+        "ptDefinition": "uma característica estranha ou incomum",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her peculiarity.",
+            "ptExample": "Todos notaram sua peculiaridade."
+          }
+        ]
+      },
+      {
+        "word": "penality",
+        "phonetics": "/ˈpinələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being penal",
+        "ptDefinition": "o estado ou qualidade de ser penal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her penality.",
+            "ptExample": "Todos notaram sua penalidade."
+          }
+        ]
+      },
+      {
+        "word": "penetrability",
+        "phonetics": "/pˌɛnʌtrˈæbʌtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being penetrable (by people or light or missiles etc.)",
+        "ptDefinition": "a qualidade de ser penetrável (por pessoas, luz ou mísseis, etc.)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her penetrability.",
+            "ptExample": "Todos notaram sua penetrabilidade."
+          }
+        ]
+      },
+      {
+        "word": "perceptibility",
+        "phonetics": "/pərˈsɛptəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being perceptible by the mind or the senses",
+        "ptDefinition": "a propriedade de ser perceptível pela mente ou pelos sentidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perceptibility.",
+            "ptExample": "Todos notaram sua perceptibilidade."
+          }
+        ]
+      },
+      {
+        "word": "perceptivity",
+        "phonetics": "/pɝsæptˈɪsɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of understanding",
+        "ptDefinition": "um sentimento de compreensão",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perceptivity.",
+            "ptExample": "Todos notaram sua perceptividade."
+          }
+        ]
+      },
+      {
+        "word": "perdurability",
+        "phonetics": "/pɝdɝʌzˈɪbʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being extremely durable",
+        "ptDefinition": "a propriedade de ser extremamente durável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perdurability.",
+            "ptExample": "Todos notaram sua perdurabilidade."
+          }
+        ]
+      },
+      {
+        "word": "perfectibility",
+        "phonetics": "/pɝfˌɛktˈɝbʌtʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the capability of becoming perfect",
+        "ptDefinition": "a capacidade de se tornar perfeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perfectibility.",
+            "ptExample": "Todos notaram sua perfectibilidade."
+          }
+        ]
+      },
+      {
+        "word": "perfectivity",
+        "phonetics": "/pɝfˈɛktʌvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being perfectiv",
+        "ptDefinition": "o estado ou qualidade de ser perfeito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perfectivity.",
+            "ptExample": "Todos notaram sua perfeição."
+          }
+        ]
+      },
+      {
+        "word": "performability",
+        "phonetics": "/pɝfˌɔrmʌfˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being performable",
+        "ptDefinition": "o estado ou qualidade de ser executável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her performability.",
+            "ptExample": "Todos notaram sua performance."
+          }
+        ]
+      },
+      {
+        "word": "periodicity",
+        "phonetics": "/ˌpɪriˈɑdɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of recurring at regular intervals",
+        "ptDefinition": "a qualidade da recorrência em intervalos regulares",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her periodicity.",
+            "ptExample": "Todos notaram sua periodicidade."
+          }
+        ]
+      },
+      {
+        "word": "perishability",
+        "phonetics": "/ˈpɛrɪʃəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unsatisfactoriness by virtue of being subject to decay or spoilage or destruction",
+        "ptDefinition": "insatisfação em virtude de estar sujeito a deterioração, deterioração ou destruição",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perishability.",
+            "ptExample": "Todos notaram sua perecibilidade."
+          }
+        ]
+      },
+      {
+        "word": "permeability",
+        "phonetics": "/ˌpɝmi.əˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of something that can be pervaded by a liquid (as by osmosis or diffusion)",
+        "ptDefinition": "a propriedade de algo que pode ser permeado por um líquido (como por osmose ou difusão)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her permeability.",
+            "ptExample": "Todos notaram sua permeabilidade."
+          }
+        ]
+      },
+      {
+        "word": "permissibility",
+        "phonetics": "/pərˈmɪsəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "admissibility as a consequence of being permitted",
+        "ptDefinition": "admissibilidade como consequência de ser permitido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her permissibility.",
+            "ptExample": "Todos notaram sua permissibilidade."
+          }
+        ]
+      },
+      {
+        "word": "permittivity",
+        "phonetics": "/pɝmˈɪtʌpɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a property of a dielectric medium that determines the forces that electric charges placed in the medium exert on each other",
+        "ptDefinition": "propriedade de um meio dielétrico que determina as forças que as cargas elétricas colocadas no meio exercem umas sobre as outras",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her permittivity.",
+            "ptExample": "Todos notaram sua permissividade."
+          }
+        ]
+      },
+      {
+        "word": "perpetuity",
+        "phonetics": "/ˌpɜː(r)pɪˈtjuːɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being perpetual (seemingly ceaseless)",
+        "ptDefinition": "a propriedade de ser perpétuo (aparentemente incessante)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perpetuity.",
+            "ptExample": "Todos notaram sua perpetuidade."
+          }
+        ]
+      },
+      {
+        "word": "perplexity",
+        "phonetics": "/pəˈplɛksɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "trouble or confusion resulting from complexity",
+        "ptDefinition": "problemas ou confusão resultantes da complexidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perplexity.",
+            "ptExample": "Todos notaram sua perplexidade."
+          }
+        ]
+      },
+      {
+        "word": "perspicacity",
+        "phonetics": "/ˌpɜː.spɪˈkæs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intelligence manifested by being astute (as in business dealings)",
+        "ptDefinition": "inteligência manifestada por ser astuto (como em negociações comerciais)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perspicacity.",
+            "ptExample": "Todos notaram sua perspicácia."
+          }
+        ]
+      },
+      {
+        "word": "perspicuity",
+        "phonetics": "/ˌpəːspɪˈkjuːɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "clarity as a consequence of being perspicuous",
+        "ptDefinition": "clareza como consequência de ser perspícuo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perspicuity.",
+            "ptExample": "Todos notaram sua perspicuidade."
+          }
+        ]
+      },
+      {
+        "word": "pertinacity",
+        "phonetics": "/pɝtʌnˈæsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "persistent determination",
+        "ptDefinition": "determinação persistente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pertinacity.",
+            "ptExample": "Todos notaram sua pertinácia."
+          }
+        ]
+      },
+      {
+        "word": "perversity",
+        "phonetics": "/pə(r)ˈvɜː(r)sɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "deliberate and stubborn unruliness and resistance to guidance or discipline",
+        "ptDefinition": "indisciplina deliberada e teimosa e resistência à orientação ou disciplina",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her perversity.",
+            "ptExample": "Todos notaram sua perversidade."
+          }
+        ]
+      },
+      {
+        "word": "phototoxicity",
+        "phonetics": "/fˌoʊtoʊkʌstˈɛkɪtiːz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being phototoxic",
+        "ptDefinition": "o estado ou qualidade de ser fototóxico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her phototoxicity.",
+            "ptExample": "Todos notaram sua fototoxicidade."
+          }
+        ]
+      },
+      {
+        "word": "physicality",
+        "phonetics": "/ˈfɪz.ɪ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "preoccupation with satisfaction of physical drives and appetites",
+        "ptDefinition": "preocupação com a satisfação de impulsos físicos e apetites",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her physicality.",
+            "ptExample": "Todos notaram sua fisicalidade."
+          }
+        ]
+      },
+      {
+        "word": "phytotoxicity",
+        "phonetics": "/fʌtˌoʊʌktɪsˈɪkɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being phytotoxic",
+        "ptDefinition": "o estado ou qualidade de ser fitotóxico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her phytotoxicity.",
+            "ptExample": "Todos notaram sua fitotoxicidade."
+          }
+        ]
+      },
+      {
+        "word": "pilosity",
+        "phonetics": "/pʌlˈɔsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of having hair",
+        "ptDefinition": "a qualidade de ter cabelo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pilosity.",
+            "ptExample": "Todos notaram sua pilosidade."
+          }
+        ]
+      },
+      {
+        "word": "piosity",
+        "phonetics": "/ˈpaɪəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pious",
+        "ptDefinition": "o estado ou qualidade de ser piedoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her piosity.",
+            "ptExample": "Todos notaram sua piedade."
+          }
+        ]
+      },
+      {
+        "word": "placability",
+        "phonetics": "/pˌælʌkʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being placable",
+        "ptDefinition": "o estado ou qualidade de ser plausível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her placability.",
+            "ptExample": "Todos notaram sua placilidade."
+          }
+        ]
+      },
+      {
+        "word": "placidity",
+        "phonetics": "/pləˈsɪdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of calmness; a quiet and undisturbed feeling",
+        "ptDefinition": "uma sensação de calma; uma sensação tranquila e imperturbável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her placidity.",
+            "ptExample": "Todos notaram sua placidez."
+          }
+        ]
+      },
+      {
+        "word": "planarity",
+        "phonetics": "/ˈpleɪnərəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being planar",
+        "ptDefinition": "o estado ou qualidade de ser planar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her planarity.",
+            "ptExample": "Todos notaram sua planaridade."
+          }
+        ]
+      },
+      {
+        "word": "plasticity",
+        "phonetics": "/ˌplæs.ˈtɪs.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being physically malleable; the property of something that can be worked or hammered or shaped without breaking",
+        "ptDefinition": "a propriedade de ser fisicamente maleável; a propriedade de algo que pode ser trabalhado, martelado ou modelado sem quebrar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plasticity.",
+            "ptExample": "Todos notaram sua plasticidade."
+          }
+        ]
+      },
+      {
+        "word": "plausibility",
+        "phonetics": "/ˌplɔzɪˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "apparent validity",
+        "ptDefinition": "validade aparente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plausibility.",
+            "ptExample": "Todos notaram sua plausibilidade."
+          }
+        ]
+      },
+      {
+        "word": "playability",
+        "phonetics": "/plˌaɪʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being playable",
+        "ptDefinition": "o estado ou qualidade de ser jogável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her playability.",
+            "ptExample": "Todos notaram sua jogabilidade."
+          }
+        ]
+      },
+      {
+        "word": "pleasurability",
+        "phonetics": "/ˈplɛʒərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pleasurable",
+        "ptDefinition": "o estado ou qualidade de ser prazeroso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pleasurability.",
+            "ptExample": "Todos notaram seu prazer."
+          }
+        ]
+      },
+      {
+        "word": "pliability",
+        "phonetics": "/ˈplaɪəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being easily bent without breaking",
+        "ptDefinition": "a propriedade de ser facilmente dobrado sem quebrar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pliability.",
+            "ptExample": "Todos notaram sua flexibilidade."
+          }
+        ]
+      },
+      {
+        "word": "plurality",
+        "phonetics": "/plʊˈræləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being plural",
+        "ptDefinition": "o estado de ser plural",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her plurality.",
+            "ptExample": "Todos notaram sua pluralidade."
+          }
+        ]
+      },
+      {
+        "word": "pneumaticity",
+        "phonetics": "/nuˈmætɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pneumatic",
+        "ptDefinition": "o estado ou qualidade de ser pneumático",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pneumaticity.",
+            "ptExample": "Todos notaram sua pneumaticidade."
+          }
+        ]
+      },
+      {
+        "word": "polarity",
+        "phonetics": "/pəˈlærɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a relation between two opposite attributes or tendencies",
+        "ptDefinition": "uma relação entre dois atributos ou tendências opostas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her polarity.",
+            "ptExample": "Todos notaram sua polaridade."
+          }
+        ]
+      },
+      {
+        "word": "polarizability",
+        "phonetics": "/pˌoʊlɝʌzʌtˈæbɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being polarizable",
+        "ptDefinition": "o estado ou qualidade de ser polarizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her polarizability.",
+            "ptExample": "Todos notaram sua polarizabilidade."
+          }
+        ]
+      },
+      {
+        "word": "polity",
+        "phonetics": "/ˈpɒl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the form of government of a social organization",
+        "ptDefinition": "a forma de governo de uma organização social",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her polity.",
+            "ptExample": "Todos notaram sua política."
+          }
+        ]
+      },
+      {
+        "word": "polydispersity",
+        "phonetics": "/pˌɑlɪdˈɪspɝɪts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being polydispers",
+        "ptDefinition": "o estado ou qualidade de ser polidisperso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her polydispersity.",
+            "ptExample": "Todos notaram sua polidispersidade."
+          }
+        ]
+      },
+      {
+        "word": "polytonality",
+        "phonetics": "/pˌɑlɪtʌnˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "music that uses two or more different keys at the same time",
+        "ptDefinition": "música que usa duas ou mais tonalidades diferentes ao mesmo tempo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her polytonality.",
+            "ptExample": "Todos notaram sua politonalidade."
+          }
+        ]
+      },
+      {
+        "word": "pomposity",
+        "phonetics": "/ˌpɑmˈpɑsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of elegance as a consequence of being pompous and puffed up with vanity",
+        "ptDefinition": "falta de elegância por ser pomposo e cheio de vaidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pomposity.",
+            "ptExample": "Todos notaram sua pomposidade."
+          }
+        ]
+      },
+      {
+        "word": "porosity",
+        "phonetics": "/ˈpɔrəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being porous; being able to absorb fluids",
+        "ptDefinition": "a propriedade de ser poroso; ser capaz de absorver fluidos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her porosity.",
+            "ptExample": "Todos notaram sua porosidade."
+          }
+        ]
+      },
+      {
+        "word": "portability",
+        "phonetics": "/ˌpɔrtəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being light enough to be carried",
+        "ptDefinition": "a qualidade de ser leve o suficiente para ser transportado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her portability.",
+            "ptExample": "Todos notaram sua portabilidade."
+          }
+        ]
+      },
+      {
+        "word": "positivity",
+        "phonetics": "/ˌpɒz.ɪˈtɪv.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the character of the positive electric pole",
+        "ptDefinition": "o caráter do pólo elétrico positivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her positivity.",
+            "ptExample": "Todos notaram sua positividade."
+          }
+        ]
+      },
+      {
+        "word": "posteriority",
+        "phonetics": "/ˌpɔˈstɪrjərəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being toward the back or toward the rear end",
+        "ptDefinition": "a qualidade de estar voltado para trás ou para trás",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her posteriority.",
+            "ptExample": "Todos notaram sua posterioridade."
+          }
+        ]
+      },
+      {
+        "word": "posterity",
+        "phonetics": "/pɒˈstɛ.rɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "all of the offspring of a given progenitor",
+        "ptDefinition": "todos os descendentes de um determinado progenitor",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the posterity.",
+            "ptExample": "Todos falaram sobre a posteridade."
+          }
+        ]
+      },
+      {
+        "word": "potability",
+        "phonetics": "/ˈpoʊtəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being potable",
+        "ptDefinition": "o estado ou qualidade de ser potável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her potability.",
+            "ptExample": "Todos notaram sua potabilidade."
+          }
+        ]
+      },
+      {
+        "word": "potentiality",
+        "phonetics": "/pəˌtɛnʃiˈælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the inherent capacity for coming into being",
+        "ptDefinition": "a capacidade inerente de vir a existir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her potentiality.",
+            "ptExample": "Todos notaram seu potencial."
+          }
+        ]
+      },
+      {
+        "word": "practicability",
+        "phonetics": "/ˈpræktəkəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being usable",
+        "ptDefinition": "a qualidade do que é utilizável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her practicability.",
+            "ptExample": "Todos notaram sua praticidade."
+          }
+        ]
+      },
+      {
+        "word": "practicality",
+        "phonetics": "/ˈpræk.tɪ.kələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "concerned with actual use rather than theoretical possibilities",
+        "ptDefinition": "preocupado com o uso real e não com possibilidades teóricas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her practicality.",
+            "ptExample": "Todos notaram sua praticidade."
+          }
+        ]
+      },
+      {
+        "word": "preciosity",
+        "phonetics": "/ˌprɛʃiˈɒsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being fastidious or excessively refined",
+        "ptDefinition": "qualidade de ser meticuloso ou excessivamente refinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preciosity.",
+            "ptExample": "Todos notaram sua preciosidade."
+          }
+        ]
+      },
+      {
+        "word": "precocity",
+        "phonetics": "/prəˈkɒsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intelligence achieved far ahead of normal developmental schedules",
+        "ptDefinition": "inteligência alcançada muito antes dos cronogramas normais de desenvolvimento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her precocity.",
+            "ptExample": "Todos notaram sua precocidade."
+          }
+        ]
+      },
+      {
+        "word": "predacity",
+        "phonetics": "/prʌdˈæsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being predaceous",
+        "ptDefinition": "qualidade do que é predador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her predacity.",
+            "ptExample": "Todos notaram sua predacidade."
+          }
+        ]
+      },
+      {
+        "word": "predictability",
+        "phonetics": "/prəˌdɪktəˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being predictable",
+        "ptDefinition": "qualidade do que é previsível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her predictability.",
+            "ptExample": "Todos notaram sua previsibilidade."
+          }
+        ]
+      },
+      {
+        "word": "preferability",
+        "phonetics": "/ˈprɛfərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being preferable",
+        "ptDefinition": "o estado ou qualidade de ser preferível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preferability.",
+            "ptExample": "Todos notaram sua preferência."
+          }
+        ]
+      },
+      {
+        "word": "pregnability",
+        "phonetics": "/prˌɛɡnʌbˈɪlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pregnable",
+        "ptDefinition": "o estado ou qualidade de estar grávida",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pregnability.",
+            "ptExample": "Todos notaram sua gravidez."
+          }
+        ]
+      },
+      {
+        "word": "prehensility",
+        "phonetics": "/prˌiːhɛnsˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prehensil",
+        "ptDefinition": "o estado ou qualidade de ser preênsil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prehensility.",
+            "ptExample": "Todos notaram sua preensibilidade."
+          }
+        ]
+      },
+      {
+        "word": "prematurity",
+        "phonetics": "/prˌɛmʌtʃˈʊrɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being premature",
+        "ptDefinition": "o estado de ser prematuro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prematurity.",
+            "ptExample": "Todos notaram sua prematuridade."
+          }
+        ]
+      },
+      {
+        "word": "presentability",
+        "phonetics": "/prəˈzɛntəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being presentable",
+        "ptDefinition": "o estado ou qualidade de estar apresentável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her presentability.",
+            "ptExample": "Todos notaram sua apresentabilidade."
+          }
+        ]
+      },
+      {
+        "word": "preservability",
+        "phonetics": "/prˌɛzɝvˈæbɪtʌlɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being preservable",
+        "ptDefinition": "o estado ou qualidade de ser preservável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preservability.",
+            "ptExample": "Todos notaram sua preservabilidade."
+          }
+        ]
+      },
+      {
+        "word": "preuniversity",
+        "phonetics": "/prˌiːuːnʌsˈɪrtɪv/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "prior to university",
+        "ptDefinition": "pré-universitário",
+        "examples": [
+          {
+            "enExample": "She completed a preuniversity course in science.",
+            "ptExample": "Ela concluiu um curso pré-universitário de ciências."
+          }
+        ]
+      },
+      {
+        "word": "preventability",
+        "phonetics": "/prɪˈvɛntəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being preventable",
+        "ptDefinition": "o estado ou qualidade de ser evitável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her preventability.",
+            "ptExample": "Todos notaram sua evitabilidade."
+          }
+        ]
+      },
+      {
+        "word": "primality",
+        "phonetics": "/ˈpraɪmələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being a prime number",
+        "ptDefinition": "a propriedade de ser um número primo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her primality.",
+            "ptExample": "Todos notaram sua primalidade."
+          }
+        ]
+      },
+      {
+        "word": "primitivity",
+        "phonetics": "/prˌɪmʌtˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being primitiv",
+        "ptDefinition": "o estado ou qualidade de ser primitivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her primitivity.",
+            "ptExample": "Todos notaram sua primitividade."
+          }
+        ]
+      },
+      {
+        "word": "principality",
+        "phonetics": "/prɪnsɪˈpælɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "territory ruled by a prince",
+        "ptDefinition": "território governado por um príncipe",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the principality.",
+            "ptExample": "Todos falavam sobre o principado."
+          }
+        ]
+      },
+      {
+        "word": "printability",
+        "phonetics": "/ˈprɪntəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being printable",
+        "ptDefinition": "o estado ou qualidade de ser imprimível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her printability.",
+            "ptExample": "Todos notaram sua capacidade de impressão."
+          }
+        ]
+      },
+      {
+        "word": "privity",
+        "phonetics": "/ˈprɪvɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a divine mystery; something known only to God, or revealed only in holy scriptures. .defdate{font-size:smaller}",
+        "ptDefinition": "um mistério divino; algo conhecido apenas por Deus, ou revelado apenas nas sagradas escrituras. .defdate{tamanho da fonte:menor}",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the privity.",
+            "ptExample": "Todo mundo falou sobre a privacidade."
+          }
+        ]
+      },
+      {
+        "word": "probity",
+        "phonetics": "/ˈproʊbəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "complete and confirmed integrity; having strong moral principles",
+        "ptDefinition": "integridade completa e confirmada; ter fortes princípios morais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her probity.",
+            "ptExample": "Todos notaram sua probidade."
+          }
+        ]
+      },
+      {
+        "word": "processability",
+        "phonetics": "/prˌoʊsˌɛsʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being processable",
+        "ptDefinition": "o estado ou qualidade de ser processável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her processability.",
+            "ptExample": "Todos notaram sua processabilidade."
+          }
+        ]
+      },
+      {
+        "word": "processibility",
+        "phonetics": "/prˌoʊsɪsɪblˈaɪɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being processible",
+        "ptDefinition": "o estado ou qualidade de ser processável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her processibility.",
+            "ptExample": "Todos notaram sua processabilidade."
+          }
+        ]
+      },
+      {
+        "word": "proclivity",
+        "phonetics": "/prəʊˈklɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a natural inclination",
+        "ptDefinition": "uma inclinação natural",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her proclivity.",
+            "ptExample": "Todos notaram sua tendência."
+          }
+        ]
+      },
+      {
+        "word": "prodigality",
+        "phonetics": "/ˌprɒdɪˈɡælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of spending extravagantly",
+        "ptDefinition": "a característica de gastar extravagantemente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prodigality.",
+            "ptExample": "Todos notaram sua prodigalidade."
+          }
+        ]
+      },
+      {
+        "word": "profanity",
+        "phonetics": "/prəˈfænɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "vulgar or irreverent speech or action",
+        "ptDefinition": "discurso ou ação vulgar ou irreverente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her profanity.",
+            "ptExample": "Todos notaram seus palavrões."
+          }
+        ]
+      },
+      {
+        "word": "profitability",
+        "phonetics": "/ˌprɒf.ɪ.təˈbɪl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of affording gain or benefit or profit",
+        "ptDefinition": "a qualidade de proporcionar ganho ou benefício ou lucro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her profitability.",
+            "ptExample": "Todos notaram sua lucratividade."
+          }
+        ]
+      },
+      {
+        "word": "profundity",
+        "phonetics": "/prəˈfʌndɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "wisdom that is recondite and abstruse and profound",
+        "ptDefinition": "sabedoria que é recôndita, abstrusa e profunda",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her profundity.",
+            "ptExample": "Todos notaram sua profundidade."
+          }
+        ]
+      },
+      {
+        "word": "programmability",
+        "phonetics": "/ˈproʊˌgræməbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being programmable",
+        "ptDefinition": "o estado ou qualidade de ser programável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her programmability.",
+            "ptExample": "Todos notaram sua programabilidade."
+          }
+        ]
+      },
+      {
+        "word": "progressivity",
+        "phonetics": "/ˌprɑgrɛˈsɪvəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "advancement toward better conditions or policies or methods",
+        "ptDefinition": "avanço em direção a melhores condições, políticas ou métodos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her progressivity.",
+            "ptExample": "Todos notaram sua progressividade."
+          }
+        ]
+      },
+      {
+        "word": "prolificity",
+        "phonetics": "/proʊˈlɪfɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being prolific",
+        "ptDefinition": "o estado ou qualidade de ser prolífico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prolificity.",
+            "ptExample": "Todos notaram sua prolificidade."
+          }
+        ]
+      },
+      {
+        "word": "prolixity",
+        "phonetics": "/prəˈlɪk.sɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "boring verbosity",
+        "ptDefinition": "verbosidade chata",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her prolixity.",
+            "ptExample": "Todos notaram sua prolixidade."
+          }
+        ]
+      },
+      {
+        "word": "promiscuity",
+        "phonetics": "/ˌprɒm.ɪˈskju.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "indulging in promiscuous (casual and indiscriminate) sexual relations",
+        "ptDefinition": "entregando-se a relações sexuais promíscuas (casuais e indiscriminadas)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her promiscuity.",
+            "ptExample": "Todos notaram sua promiscuidade."
+          }
+        ]
+      },
+      {
+        "word": "promotability",
+        "phonetics": "/prˌɑmʌtʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being promotable",
+        "ptDefinition": "o estado ou qualidade de ser promovível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her promotability.",
+            "ptExample": "Todos notaram sua capacidade de promoção."
+          }
+        ]
+      },
+      {
+        "word": "propensity",
+        "phonetics": "/prəˈpɛnsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an inclination to do something",
+        "ptDefinition": "uma inclinação para fazer algo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her propensity.",
+            "ptExample": "Todos notaram sua propensão."
+          }
+        ]
+      },
+      {
+        "word": "propinquity",
+        "phonetics": "/prəˈpɪŋ.kwɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being close together",
+        "ptDefinition": "a propriedade de estar próximos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her propinquity.",
+            "ptExample": "Todos notaram sua proximidade."
+          }
+        ]
+      },
+      {
+        "word": "proportionality",
+        "phonetics": "/prəpɔrʃəˈnæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a ratio of two quantities that is constant",
+        "ptDefinition": "uma razão entre duas quantidades que é constante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her proportionality.",
+            "ptExample": "Todos notaram sua proporcionalidade."
+          }
+        ]
+      },
+      {
+        "word": "provinciality",
+        "phonetics": "/prəˈvɪn.ʃələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being provincial",
+        "ptDefinition": "o estado ou qualidade de ser provincial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her provinciality.",
+            "ptExample": "Todos notaram sua provinciana."
+          }
+        ]
+      },
+      {
+        "word": "proximity",
+        "phonetics": "/prɒkˈsɪm.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being close together",
+        "ptDefinition": "a propriedade de estar próximos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her proximity.",
+            "ptExample": "Todos notaram sua proximidade."
+          }
+        ]
+      },
+      {
+        "word": "pseudonymity",
+        "phonetics": "/ˈsudəˌnɪməti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pseudonym",
+        "ptDefinition": "o estado ou qualidade de ser pseudônimo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pseudonymity.",
+            "ptExample": "Todos notaram seu pseudônimo."
+          }
+        ]
+      },
+      {
+        "word": "psychosexuality",
+        "phonetics": "/sʌɪkəʊsɛkʃʊˈalɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the mental representation of sexual activities",
+        "ptDefinition": "a representação mental das atividades sexuais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her psychosexuality.",
+            "ptExample": "Todos notaram sua psicossexualidade."
+          }
+        ]
+      },
+      {
+        "word": "puerility",
+        "phonetics": "/pjʊəˈrɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of a child between infancy and adolescence",
+        "ptDefinition": "o estado de uma criança entre a infância e a adolescência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her puerility.",
+            "ptExample": "Todos notaram sua puerilidade."
+          }
+        ]
+      },
+      {
+        "word": "pugnacity",
+        "phonetics": "/pʌɡˈnæsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a natural disposition to be hostile",
+        "ptDefinition": "uma disposição natural para ser hostil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pugnacity.",
+            "ptExample": "Todos notaram sua combatividade."
+          }
+        ]
+      },
+      {
+        "word": "punctuality",
+        "phonetics": "/pʌŋktjʊˈæləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality or habit of adhering to an appointed time",
+        "ptDefinition": "a qualidade ou hábito de cumprir um horário determinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her punctuality.",
+            "ptExample": "Todos notaram sua pontualidade."
+          }
+        ]
+      },
+      {
+        "word": "punishability",
+        "phonetics": "/ˈpənɪʃəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being punishable",
+        "ptDefinition": "o estado ou qualidade de ser punível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her punishability.",
+            "ptExample": "Todos notaram sua punibilidade."
+          }
+        ]
+      },
+      {
+        "word": "purity",
+        "phonetics": "/ˈpjʊərɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being undiluted or unmixed with extraneous material",
+        "ptDefinition": "sendo não diluído ou não misturado com material estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her purity.",
+            "ptExample": "Todos notaram sua pureza."
+          }
+        ]
+      },
+      {
+        "word": "pusillanimity",
+        "phonetics": "/pjuːsɪləˈnɪmɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "contemptible fearfulness",
+        "ptDefinition": "medo desprezível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pusillanimity.",
+            "ptExample": "Todos notaram sua pusilanimidade."
+          }
+        ]
+      },
+      {
+        "word": "putridity",
+        "phonetics": "/ˈpjutrɪdəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being putrid",
+        "ptDefinition": "o estado de ser pútrido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her putridity.",
+            "ptExample": "Todos notaram sua podridão."
+          }
+        ]
+      },
+      {
+        "word": "pyroelectricity",
+        "phonetics": "/pˌaɪrʌlˌɛtrɪsˈɪtɪkliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "generation of an electric charge on certain crystals (such as tourmaline) as a result of a change in temperature",
+        "ptDefinition": "geração de uma carga elétrica em certos cristais (como a turmalina) como resultado de uma mudança na temperatura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pyroelectricity.",
+            "ptExample": "Todos notaram sua piroeletricidade."
+          }
+        ]
+      },
+      {
+        "word": "pyrogenicity",
+        "phonetics": "/pˌɪrʌdʒʌnˈɪstiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being pyrogenic",
+        "ptDefinition": "o estado ou qualidade de ser pirogênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her pyrogenicity.",
+            "ptExample": "Todos notaram sua pirogenicidade."
+          }
+        ]
       }
     ]
   },

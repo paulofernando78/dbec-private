@@ -197,8 +197,10 @@ export const newZealandAdventure = {
         {
           segments: [
             { text: "At the airport,", start: 0 },
-            { text: "the girls look", start: 1.28 },
-            { text: "for a taxi.", start: 2.31 },
+            { text: "the", start: 1.5 },
+            { text: "girls look", start: 3.2 },
+            { text: "for a", start: 5.3 },
+            { text: "taxi.", start: 6.8 },
           ],
           translation: "No aeroporto, as meninas procuram um táxi.",
         },

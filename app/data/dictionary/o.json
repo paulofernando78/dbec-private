@@ -3815,6 +3815,1476 @@
           }
         ],
         "seeAlso": ["ovary", "inflammation", "infection", "pain"]
+      },
+      {
+        "word": "odorful",
+        "phonetics": "/ˈoʊ.dɚ.fəl/",
+        "partOfSpeech": "adjective",
+        "ukSpelling": {
+          "word": "odourful",
+          "phonetics": "/ˈoʊ.də.fəl/"
+        },
+        "enDefinition": "full of odor; odorous",
+        "ptDefinition": "cheiroso; odorífico",
+        "examples": [
+          {
+            "enExample": "The kitchen was odorful with fresh bread.",
+            "ptExample": "A cozinha estava perfumada com pão fresco."
+          }
+        ]
+      },
+      {
+        "word": "odourful",
+        "phonetics": "/ˈoʊdərfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "British spelling of odorful",
+        "ptDefinition": "cheiroso; odorífico",
+        "examples": [
+          {
+            "enExample": "The garden was odourful after the rain.",
+            "ptExample": "O jardim estava perfumado depois da chuva."
+          }
+        ]
+      },
+      {
+        "word": "overcareful",
+        "phonetics": "/ˌoʊvərˈkɛr.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "excessively careful",
+        "ptDefinition": "cuidadoso demais",
+        "examples": [
+          {
+            "enExample": "The overcareful driver checked the mirror every second.",
+            "ptExample": "O motorista cuidadoso demais olhava o retrovisor a cada segundo."
+          }
+        ]
+      },
+      {
+        "word": "oafishness",
+        "phonetics": "/ˈoʊfɪnʃʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oafish",
+        "ptDefinition": "o estado ou qualidade de ser idiota",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oafishness.",
+            "ptExample": "Todos notaram sua estupidez"
+          }
+        ]
+      },
+      {
+        "word": "obdurateness",
+        "phonetics": "/ˈɑbdərətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being obdurate",
+        "ptDefinition": "o estado ou qualidade de ser obstinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obdurateness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "objectiveness",
+        "phonetics": "/əbˈdʒek.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "judgment based on observable phenomena and uninfluenced by emotions or personal prejudices",
+        "ptDefinition": "julgamento baseado em fenômenos observáveis e não influenciado por emoções ou preconceitos pessoais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her objectiveness.",
+            "ptExample": "Todos notaram sua objetividade"
+          }
+        ]
+      },
+      {
+        "word": "objectlessness",
+        "phonetics": "/ʌbdʒˈɛktʌlsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being objectless",
+        "ptDefinition": "o estado ou qualidade de estar sem objeto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her objectlessness.",
+            "ptExample": "Todos notaram sua falta de objeto"
+          }
+        ]
+      },
+      {
+        "word": "oblateness",
+        "phonetics": "/ˈɑbleɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property possessed by a round shape that is flattened at the poles",
+        "ptDefinition": "a propriedade possuída por uma forma redonda que é achatada nos pólos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oblateness.",
+            "ptExample": "Todos notaram seu achatamento"
+          }
+        ]
+      },
+      {
+        "word": "obligingness",
+        "phonetics": "/əˈblaɪdʒɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a disposition or tendency to yield to the will of others",
+        "ptDefinition": "uma disposição ou tendência para ceder à vontade dos outros",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obligingness.",
+            "ptExample": "Todos notaram sua gentileza"
+          }
+        ]
+      },
+      {
+        "word": "obliqueness",
+        "phonetics": "/əˈbliknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being neither parallel nor perpendicular, but at a slanting angle",
+        "ptDefinition": "a propriedade de não ser nem paralelo nem perpendicular, mas em um ângulo inclinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obliqueness.",
+            "ptExample": "Todos notaram sua obliquidade"
+          }
+        ]
+      },
+      {
+        "word": "obliviousness",
+        "phonetics": "/əˈblɪviəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "total forgetfulness",
+        "ptDefinition": "esquecimento total",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obliviousness.",
+            "ptExample": "Todos notaram seu esquecimento"
+          }
+        ]
+      },
+      {
+        "word": "obnoxiousness",
+        "phonetics": "/əbˈnɑːk.ʃəs/ (US), /əbˈnɒk.ʃəs/ (UK)nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being hateful",
+        "ptDefinition": "qualidade do que é odioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obnoxiousness.",
+            "ptExample": "Todos notaram sua detestabilidade"
+          }
+        ]
+      },
+      {
+        "word": "obscureness",
+        "phonetics": "/əbˈskjʊrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being humble and unimportant",
+        "ptDefinition": "o estado de ser humilde e sem importância",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obscureness.",
+            "ptExample": "Todos notaram sua obscuridade"
+          }
+        ]
+      },
+      {
+        "word": "obsequiousness",
+        "phonetics": "/əbˈsikwiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "abject or cringing submissiveness",
+        "ptDefinition": "submissão abjeta ou envergonhada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obsequiousness.",
+            "ptExample": "Todos notaram sua subserviência"
+          }
+        ]
+      },
+      {
+        "word": "obsessiveness",
+        "phonetics": "/əbˈsɛsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme compulsiveness",
+        "ptDefinition": "extrema compulsividade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obsessiveness.",
+            "ptExample": "Todos notaram sua obsessão"
+          }
+        ]
+      },
+      {
+        "word": "obsoleteness",
+        "phonetics": "/ˌɑbsəˈlitnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being out of date and not current",
+        "ptDefinition": "a propriedade de estar desatualizado e não atual",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obsoleteness.",
+            "ptExample": "Todos notaram sua obsolescência"
+          }
+        ]
+      },
+      {
+        "word": "obstinateness",
+        "phonetics": "/ˈɑbstənətnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being obstinate",
+        "ptDefinition": "o estado ou qualidade de ser obstinado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obstinateness.",
+            "ptExample": "Todos notaram sua obstinação"
+          }
+        ]
+      },
+      {
+        "word": "obstructiveness",
+        "phonetics": "/əbˈstrəktɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being obstructive",
+        "ptDefinition": "o estado ou qualidade de ser obstrutivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obstructiveness.",
+            "ptExample": "Todos notaram sua obstrutividade"
+          }
+        ]
+      },
+      {
+        "word": "obtrusiveness",
+        "phonetics": "/əbˈtrusɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an unwelcome conspicuousness",
+        "ptDefinition": "uma visibilidade indesejada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obtrusiveness.",
+            "ptExample": "Todos notaram sua intromissão"
+          }
+        ]
+      },
+      {
+        "word": "obtuseness",
+        "phonetics": "/ɑbˈtusnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being slow to understand",
+        "ptDefinition": "qualidade de ser lento para entender",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obtuseness.",
+            "ptExample": "Todos notaram sua obtusidade"
+          }
+        ]
+      },
+      {
+        "word": "obviousness",
+        "phonetics": "/ˈɑːb.vi.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being easy to see and understand",
+        "ptDefinition": "a propriedade de ser fácil de ver e entender",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obviousness.",
+            "ptExample": "Todos notaram sua obviedade"
+          }
+        ]
+      },
+      {
+        "word": "oddness",
+        "phonetics": "/ˈɑːdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the parity of odd numbers (not divisible by two)",
+        "ptDefinition": "a paridade dos números ímpares (não divisíveis por dois)",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oddness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "odiousness",
+        "phonetics": "/ˈoʊdiəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being offensive",
+        "ptDefinition": "qualidade do que é ofensivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her odiousness.",
+            "ptExample": "Todos notaram sua odiosidade"
+          }
+        ]
+      },
+      {
+        "word": "odoriferousness",
+        "phonetics": "/ʌdˈɔrʌfɝʌsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being odoriferous",
+        "ptDefinition": "o estado ou qualidade de ser odorífero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her odoriferousness.",
+            "ptExample": "Todos notaram seu odor"
+          }
+        ]
+      },
+      {
+        "word": "odorousness",
+        "phonetics": "/ˈoʊdərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being odorous",
+        "ptDefinition": "o estado ou qualidade de ser odorífero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her odorousness.",
+            "ptExample": "Todos notaram seu odor"
+          }
+        ]
+      },
+      {
+        "word": "offensiveness",
+        "phonetics": "/əˈfen.sɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being offensive",
+        "ptDefinition": "qualidade do que é ofensivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her offensiveness.",
+            "ptExample": "Todos notaram sua ofensiva"
+          }
+        ]
+      },
+      {
+        "word": "offhandedness",
+        "phonetics": "/ˌɑfˈhændədnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being offhanded",
+        "ptDefinition": "o estado ou qualidade de ser improvisado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her offhandedness.",
+            "ptExample": "Todos notaram sua espontaneidade"
+          }
+        ]
+      },
+      {
+        "word": "officiousness",
+        "phonetics": "/ʌfˈɪʃʌnsʌz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "aggressiveness as evidenced by intruding; by advancing yourself or your ideas without invitation",
+        "ptDefinition": "agressividade evidenciada pela intrusão; avançando você mesmo ou suas ideias sem convite",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her officiousness.",
+            "ptExample": "Todos notaram sua intromissão"
+          }
+        ]
+      },
+      {
+        "word": "offishness",
+        "phonetics": "/ˈɔfɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being offish",
+        "ptDefinition": "o estado ou qualidade de ser peixe",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her offishness.",
+            "ptExample": "Todos notaram sua indiferença"
+          }
+        ]
+      },
+      {
+        "word": "oiliness",
+        "phonetics": "/ˈɔɪlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "consisting of or covered with oil",
+        "ptDefinition": "consistindo ou coberto com óleo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oiliness.",
+            "ptExample": "Todos notaram sua oleosidade"
+          }
+        ]
+      },
+      {
+        "word": "oldness",
+        "phonetics": "/ˈoʊldnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the opposite of youngness",
+        "ptDefinition": "o oposto da juventude",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oldness.",
+            "ptExample": "Todos notaram sua velhice"
+          }
+        ]
+      },
+      {
+        "word": "oleaginousness",
+        "phonetics": "/ˌoʊliˈædʒənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "consisting of or covered with oil",
+        "ptDefinition": "consistindo ou coberto com óleo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oleaginousness.",
+            "ptExample": "Todos notaram sua oleosidade"
+          }
+        ]
+      },
+      {
+        "word": "ominousness",
+        "phonetics": "/ˈɑmənəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ominous",
+        "ptDefinition": "o estado ou qualidade de ser ameaçador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ominousness.",
+            "ptExample": "Todos notaram sua ameaça"
+          }
+        ]
+      },
+      {
+        "word": "oneness",
+        "phonetics": "/ˈwʌnnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being united into one",
+        "ptDefinition": "a qualidade de estar unido em um",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oneness.",
+            "ptExample": "Todos notaram sua unidade"
+          }
+        ]
+      },
+      {
+        "word": "onerousness",
+        "phonetics": "/ˈoʊnərəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "unwelcome burdensome difficulty",
+        "ptDefinition": "dificuldade pesada e indesejável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her onerousness.",
+            "ptExample": "Todos notaram sua onerosidade"
+          }
+        ]
+      },
+      {
+        "word": "ongoingness",
+        "phonetics": "/ˈɑːnˌɡoʊ.ɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ongoing",
+        "ptDefinition": "o estado ou qualidade de estar em andamento",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ongoingness.",
+            "ptExample": "Todos notaram sua continuidade"
+          }
+        ]
+      },
+      {
+        "word": "ooziness",
+        "phonetics": "/ˈuːziːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oozy",
+        "ptDefinition": "o estado ou qualidade de estar úmido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ooziness.",
+            "ptExample": "Todos notaram sua umidade"
+          }
+        ]
+      },
+      {
+        "word": "opaqueness",
+        "phonetics": "/oʊˈpeɪknəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "incomprehensibility resulting from obscurity of meaning",
+        "ptDefinition": "incompreensibilidade resultante da obscuridade do significado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her opaqueness.",
+            "ptExample": "Todos notaram sua opacidade"
+          }
+        ]
+      },
+      {
+        "word": "openhandedness",
+        "phonetics": "/ˈɑpʌnhˌɛdʌnts/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "liberality in bestowing gifts; extremely liberal and generous of spirit",
+        "ptDefinition": "liberalidade na concessão de presentes; extremamente liberal e generoso de espírito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her openhandedness.",
+            "ptExample": "Todos notaram sua generosidade"
+          }
+        ]
+      },
+      {
+        "word": "openheartedness",
+        "phonetics": "/ˈoʊpʌnhˌɛtrʌntˌaɪzd/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being openhearted",
+        "ptDefinition": "o estado ou qualidade de ser sincero",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her openheartedness.",
+            "ptExample": "Todos notaram sua abertura de coração"
+          }
+        ]
+      },
+      {
+        "word": "openmouthedness",
+        "phonetics": "/ˈoʊpʌndˌaʊmʌntwɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being openmouthed",
+        "ptDefinition": "o estado ou qualidade de estar de boca aberta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her openmouthedness.",
+            "ptExample": "Todos notaram sua boca aberta"
+          }
+        ]
+      },
+      {
+        "word": "openness",
+        "phonetics": "/ˈoʊ.pənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "without obstructions to passage or view",
+        "ptDefinition": "sem obstruções à passagem ou visualização",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her openness.",
+            "ptExample": "Todos notaram sua abertura"
+          }
+        ]
+      },
+      {
+        "word": "operativeness",
+        "phonetics": "/ˈɑpərətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being operative",
+        "ptDefinition": "o estado ou qualidade de estar operacional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her operativeness.",
+            "ptExample": "Todos notaram sua operatividade"
+          }
+        ]
+      },
+      {
+        "word": "operoseness",
+        "phonetics": "/ˈoʊpɝʌsˌiːnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of requiring extended effort",
+        "ptDefinition": "a qualidade de exigir esforço prolongado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her operoseness.",
+            "ptExample": "Todos notaram sua operosidade"
+          }
+        ]
+      },
+      {
+        "word": "opinionatedness",
+        "phonetics": "/əˈpɪnjəˌneɪtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being opinionated",
+        "ptDefinition": "o estado ou qualidade de ser opinativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her opinionatedness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "opportuneness",
+        "phonetics": "/ˌɑpərˈtunnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "timely convenience",
+        "ptDefinition": "conveniência oportuna",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her opportuneness.",
+            "ptExample": "Todos notaram sua oportunidade"
+          }
+        ]
+      },
+      {
+        "word": "oppositeness",
+        "phonetics": "/ˈɑː.pə.zɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the relation between opposed entities",
+        "ptDefinition": "a relação entre entidades opostas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oppositeness.",
+            "ptExample": "Todos notaram sua oposição"
+          }
+        ]
+      },
+      {
+        "word": "oppressiveness",
+        "phonetics": "/əˈprɛsɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a feeling of being oppressed",
+        "ptDefinition": "uma sensação de ser oprimido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oppressiveness.",
+            "ptExample": "Todos notaram sua opressão"
+          }
+        ]
+      },
+      {
+        "word": "opprobriousness",
+        "phonetics": "/ʌprˈoʊbriːʌsnɪs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being opprobrious",
+        "ptDefinition": "o estado ou qualidade de ser opróbrio",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her opprobriousness.",
+            "ptExample": "Todos notaram seu desprezo"
+          }
+        ]
+      },
+      {
+        "word": "orderliness",
+        "phonetics": "/ˈɔrdərlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of appreciating method and system",
+        "ptDefinition": "a qualidade de apreciar método e sistema",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her orderliness.",
+            "ptExample": "Todos notaram sua ordem"
+          }
+        ]
+      },
+      {
+        "word": "ordinariness",
+        "phonetics": "/ˈɔːr.dən.er.inəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being commonplace and ordinary",
+        "ptDefinition": "qualidade do que é comum e comum",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ordinariness.",
+            "ptExample": "Todos notaram sua normalidade"
+          }
+        ]
+      },
+      {
+        "word": "ornateness",
+        "phonetics": "/ɔrˈneɪtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "high-flown style; excessive use of verbal ornamentation",
+        "ptDefinition": "estilo alto; uso excessivo de ornamentação verbal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ornateness.",
+            "ptExample": "Todos notaram sua ornamentação"
+          }
+        ]
+      },
+      {
+        "word": "orneriness",
+        "phonetics": "/ˈɔrnərinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "meanspirited disagreeable contrariness",
+        "ptDefinition": "contrariedade desagradável e mesquinha",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her orneriness.",
+            "ptExample": "Todos notaram sua teimosia"
+          }
+        ]
+      },
+      {
+        "word": "otherness",
+        "phonetics": "/ˈʌð.ɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being not alike; being distinct or different from that otherwise experienced or known",
+        "ptDefinition": "a qualidade de não ser igual; sendo distinto ou diferente daquele de outra forma experimentado ou conhecido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her otherness.",
+            "ptExample": "Todos notaram sua alteridade"
+          }
+        ]
+      },
+      {
+        "word": "otioseness",
+        "phonetics": "/oʊtiːˈoʊsiːnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being otiose",
+        "ptDefinition": "o estado ou qualidade de ser ocioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her otioseness.",
+            "ptExample": "Todos notaram sua ociosidade"
+          }
+        ]
+      },
+      {
+        "word": "outdatedness",
+        "phonetics": "/ˈaʊtˌdeɪtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being outdated",
+        "ptDefinition": "o estado ou qualidade de estar desatualizado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her outdatedness.",
+            "ptExample": "Todos notaram sua desatualização"
+          }
+        ]
+      },
+      {
+        "word": "outgoingness",
+        "phonetics": "/ˈaʊtˌgoʊɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being outgoing",
+        "ptDefinition": "o estado ou qualidade de ser extrovertido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her outgoingness.",
+            "ptExample": "Todos notaram sua extroversão"
+          }
+        ]
+      },
+      {
+        "word": "outlandishness",
+        "phonetics": "/aʊˈtlændɪʃnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "strikingly out of the ordinary",
+        "ptDefinition": "surpreendentemente fora do comum",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her outlandishness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "outrageousness",
+        "phonetics": "/aʊˈtreɪdʒəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive excess",
+        "ptDefinition": "excesso excessivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her outrageousness.",
+            "ptExample": "Todos notaram sua ousadia"
+          }
+        ]
+      },
+      {
+        "word": "outsiderness",
+        "phonetics": "/ˌaʊtˈsaɪ.dɚnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being outsider",
+        "ptDefinition": "o estado ou qualidade de ser estranho",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her outsiderness.",
+            "ptExample": "Todos notaram sua estranheza"
+          }
+        ]
+      },
+      {
+        "word": "outspokenness",
+        "phonetics": "/ˈaʊtˈspoʊkənnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of being blunt and outspoken",
+        "ptDefinition": "a característica de ser franco e franco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her outspokenness.",
+            "ptExample": "Todos notaram sua franqueza"
+          }
+        ]
+      },
+      {
+        "word": "outwardness",
+        "phonetics": "/ˈaʊtwərdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "concern with outward things or material objects as opposed to the mind and spirit",
+        "ptDefinition": "preocupação com coisas externas ou objetos materiais em oposição à mente e ao espírito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her outwardness.",
+            "ptExample": "Todos notaram sua exterioridade"
+          }
+        ]
+      },
+      {
+        "word": "ovalness",
+        "phonetics": "/ˈoʊvəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oval",
+        "ptDefinition": "o estado ou qualidade de ser oval",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ovalness.",
+            "ptExample": "Todos notaram sua ovalidade"
+          }
+        ]
+      },
+      {
+        "word": "overeagerness",
+        "phonetics": "/ˈoʊvərˌigərnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being overeager",
+        "ptDefinition": "o estado ou qualidade de ser excessivamente ansioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overeagerness.",
+            "ptExample": "Todos notaram seu excesso de ansiedade"
+          }
+        ]
+      },
+      {
+        "word": "oversweetness",
+        "phonetics": "/ˈoʊvɝswˌiːtnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oversweet",
+        "ptDefinition": "o estado ou qualidade de ser excessivamente doce",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oversweetness.",
+            "ptExample": "Todos notaram sua doçura excessiva"
+          }
+        ]
+      },
+      {
+        "word": "overtness",
+        "phonetics": "/ˈoʊvərtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being overt",
+        "ptDefinition": "o estado ou qualidade de ser evidente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overtness.",
+            "ptExample": "Todos notaram sua franqueza"
+          }
+        ]
+      },
+      {
+        "word": "overzealousness",
+        "phonetics": "/ˌoʊvərˈzɛləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being overzealous",
+        "ptDefinition": "o estado ou qualidade de ser excessivamente zeloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overzealousness.",
+            "ptExample": "Todos notaram seu excesso de zelo"
+          }
+        ]
+      },
+      {
+        "word": "owlishness",
+        "phonetics": "/ˈaʊlɪʃnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being owlish",
+        "ptDefinition": "o estado ou qualidade de ser uma coruja",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her owlishness.",
+            "ptExample": "Todos notaram sua aparência de coruja"
+          }
+        ]
+      },
+      {
+        "word": "objectivity",
+        "phonetics": "/ˌɒbdʒɛkˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "judgment based on observable phenomena and uninfluenced by emotions or personal prejudices",
+        "ptDefinition": "julgamento baseado em fenômenos observáveis e não influenciado por emoções ou preconceitos pessoais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her objectivity.",
+            "ptExample": "Todos notaram sua objetividade."
+          }
+        ]
+      },
+      {
+        "word": "obliquity",
+        "phonetics": "/əˈblɪkwɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the presentation during labor of the head of the fetus at an abnormal angle",
+        "ptDefinition": "a apresentação durante o trabalho de parto da cabeça do feto em um ângulo anormal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obliquity.",
+            "ptExample": "Todos notaram sua obliquidade."
+          }
+        ]
+      },
+      {
+        "word": "obscenity",
+        "phonetics": "/əbˈsɛnɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of behaving in an obscene manner",
+        "ptDefinition": "a característica de se comportar de maneira obscena",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obscenity.",
+            "ptExample": "Todos notaram sua obscenidade."
+          }
+        ]
+      },
+      {
+        "word": "obscurity",
+        "phonetics": "/əbˈskjʊərɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being unclear or abstruse and hard to understand",
+        "ptDefinition": "a qualidade de ser obscuro ou obscuro e difícil de entender",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obscurity.",
+            "ptExample": "Todos notaram sua obscuridade."
+          }
+        ]
+      },
+      {
+        "word": "observability",
+        "phonetics": "/əbˈzərvəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being observable",
+        "ptDefinition": "o estado ou qualidade de ser observável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her observability.",
+            "ptExample": "Todos notaram sua observabilidade."
+          }
+        ]
+      },
+      {
+        "word": "obtainability",
+        "phonetics": "/əbˈteɪnəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being obtainable",
+        "ptDefinition": "o estado ou qualidade de ser obtido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obtainability.",
+            "ptExample": "Todos notaram sua acessibilidade."
+          }
+        ]
+      },
+      {
+        "word": "obtusity",
+        "phonetics": "/ʌbtˈuːsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being obtus",
+        "ptDefinition": "o estado ou qualidade de ser obtuso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her obtusity.",
+            "ptExample": "Todos notaram sua obtusidade."
+          }
+        ]
+      },
+      {
+        "word": "oddity",
+        "phonetics": "/ˈɒdɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "eccentricity that is not easily explained",
+        "ptDefinition": "excentricidade que não é facilmente explicada",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oddity.",
+            "ptExample": "Todos notaram sua estranheza."
+          }
+        ]
+      },
+      {
+        "word": "oncogenicity",
+        "phonetics": "/ˌɑŋkoʊdʒˌɛnsʌtˈɪŋɪk/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oncogenic",
+        "ptDefinition": "o estado ou qualidade de ser oncogênico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oncogenicity.",
+            "ptExample": "Todos notaram sua oncogenicidade."
+          }
+        ]
+      },
+      {
+        "word": "opacity",
+        "phonetics": "/oʊˈpæsɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the phenomenon of not permitting the passage of electromagnetic radiation",
+        "ptDefinition": "o fenômeno de não permitir a passagem de radiação eletromagnética",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her opacity.",
+            "ptExample": "Todos notaram sua opacidade."
+          }
+        ]
+      },
+      {
+        "word": "openability",
+        "phonetics": "/ˌɑpʌnʌtʌbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being openable",
+        "ptDefinition": "o estado ou qualidade de ser aberto",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her openability.",
+            "ptExample": "Todos notaram sua abertura."
+          }
+        ]
+      },
+      {
+        "word": "operability",
+        "phonetics": "/ˈɑpərəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being operable",
+        "ptDefinition": "o estado ou qualidade de ser operável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her operability.",
+            "ptExample": "Todos notaram sua operabilidade."
+          }
+        ]
+      },
+      {
+        "word": "opposability",
+        "phonetics": "/ʌpˌɑzʌtˈɪlʌbiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being opposable",
+        "ptDefinition": "o estado ou qualidade de ser oponível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her opposability.",
+            "ptExample": "Todos notaram sua oposibilidade."
+          }
+        ]
+      },
+      {
+        "word": "optimality",
+        "phonetics": "/ˈɑptɪmələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being optimal",
+        "ptDefinition": "o estado ou qualidade de ser ótimo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her optimality.",
+            "ptExample": "Todos notaram sua otimização."
+          }
+        ]
+      },
+      {
+        "word": "optionality",
+        "phonetics": "/ˈɔpʃənələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being optional",
+        "ptDefinition": "o estado ou qualidade de ser opcional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her optionality.",
+            "ptExample": "Todos notaram sua opcionalidade."
+          }
+        ]
+      },
+      {
+        "word": "oracularity",
+        "phonetics": "/ˌɔrʌkɔrjʌlˈeɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oracular",
+        "ptDefinition": "o estado ou qualidade de ser oracular",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oracularity.",
+            "ptExample": "Todos notaram sua oracularidade."
+          }
+        ]
+      },
+      {
+        "word": "orality",
+        "phonetics": "/ˈɔːr.ələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oral",
+        "ptDefinition": "o estado ou qualidade de ser oral",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her orality.",
+            "ptExample": "Todos notaram sua oralidade."
+          }
+        ]
+      },
+      {
+        "word": "organicity",
+        "phonetics": "/ɔːrˈɡæn.ɪkəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being organic",
+        "ptDefinition": "o estado ou qualidade de ser orgânico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her organicity.",
+            "ptExample": "Todos notaram sua organicidade."
+          }
+        ]
+      },
+      {
+        "word": "originality",
+        "phonetics": "/əˌrɪdʒɪˈnælɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the ability to think and act independently",
+        "ptDefinition": "a capacidade de pensar e agir de forma independente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her originality.",
+            "ptExample": "Todos notaram sua originalidade."
+          }
+        ]
+      },
+      {
+        "word": "orotundity",
+        "phonetics": "/ɒrəˈtʌndɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being orotund",
+        "ptDefinition": "o estado ou qualidade de ser orotund",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her orotundity.",
+            "ptExample": "Todos notaram sua orotundidade."
+          }
+        ]
+      },
+      {
+        "word": "orthogonality",
+        "phonetics": "/ɔːˌθɒɡ.əˈnæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the relation of opposition between things at right angles",
+        "ptDefinition": "a relação de oposição entre coisas em ângulos retos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her orthogonality.",
+            "ptExample": "Todos notaram sua ortogonalidade."
+          }
+        ]
+      },
+      {
+        "word": "osmolality",
+        "phonetics": "/ˌɑsmoʊlˈætʌliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being osmolal",
+        "ptDefinition": "o estado ou qualidade de ser osmolal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her osmolality.",
+            "ptExample": "Todos notaram sua osmolalidade."
+          }
+        ]
+      },
+      {
+        "word": "osmolarity",
+        "phonetics": "/ˌɒz.mə(ʊ)ˈlar.ɪt.i/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being osmolar",
+        "ptDefinition": "o estado ou qualidade de ser osmolar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her osmolarity.",
+            "ptExample": "Todos notaram sua osmolaridade."
+          }
+        ]
+      },
+      {
+        "word": "otiosity",
+        "phonetics": "/ˌəʊ.ʃi(ː)ˈɒs.ə.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being otiose",
+        "ptDefinition": "o estado ou qualidade de ser ocioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her otiosity.",
+            "ptExample": "Todos notaram sua otiosidade."
+          }
+        ]
+      },
+      {
+        "word": "ototoxicity",
+        "phonetics": "/ˌoʊtoʊtˌɑksɪkˈaɪɪtsiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being ototoxic",
+        "ptDefinition": "o estado ou qualidade de ser ototóxico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ototoxicity.",
+            "ptExample": "Todos notaram sua ototoxicidade."
+          }
+        ]
+      },
+      {
+        "word": "outpity",
+        "phonetics": "/ˈaʊtpˌɪtiː/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to surpass in pitying; to pity more than another",
+        "ptDefinition": "superar em compaixão",
+        "examples": [
+          {
+            "enExample": "She did not want anyone to outpity her.",
+            "ptExample": "Ela não queria que ninguém sentisse mais pena dela do que os outros."
+          }
+        ]
+      },
+      {
+        "word": "ovality",
+        "phonetics": "/ˈoʊvələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oval",
+        "ptDefinition": "o estado ou qualidade de ser oval",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her ovality.",
+            "ptExample": "Todos notaram sua ovalidade."
+          }
+        ]
+      },
+      {
+        "word": "overactivity",
+        "phonetics": "/ˌoʊvɝˈæktʌvˌɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive activity",
+        "ptDefinition": "atividade excessiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overactivity.",
+            "ptExample": "Todos notaram sua hiperatividade."
+          }
+        ]
+      },
+      {
+        "word": "overcapacity",
+        "phonetics": "/ˈoʊvərkəˈpæsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a capacity for the production of a commodity or product that is in excess of what is needed",
+        "ptDefinition": "capacidade de produção de uma mercadoria ou produto que excede o necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overcapacity.",
+            "ptExample": "Todos notaram seu excesso de capacidade."
+          }
+        ]
+      },
+      {
+        "word": "overdiversity",
+        "phonetics": "/ˌoʊvɝdɝˈɪvɪstiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive diversity",
+        "ptDefinition": "diversidade excessiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overdiversity.",
+            "ptExample": "Todos notaram sua superdiversidade."
+          }
+        ]
+      },
+      {
+        "word": "overfamiliarity",
+        "phonetics": "/ˌoʊvɝfˌæmjʌlˈætɪriː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being overfamiliar",
+        "ptDefinition": "o estado ou qualidade de ser excessivamente familiar",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overfamiliarity.",
+            "ptExample": "Todos notaram seu excesso de familiaridade."
+          }
+        ]
+      },
+      {
+        "word": "overgenerosity",
+        "phonetics": "/ˈoʊvərˌdʒɛnərəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being overgenerous",
+        "ptDefinition": "o estado ou qualidade de ser excessivamente generoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overgenerosity.",
+            "ptExample": "Todos notaram sua generosidade excessiva."
+          }
+        ]
+      },
+      {
+        "word": "overingenuity",
+        "phonetics": "/ˌoʊvɝɪndʒʌntˈɪŋʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "excessive ingenuity",
+        "ptDefinition": "engenhosidade excessiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overingenuity.",
+            "ptExample": "Todos notaram sua engenhosidade excessiva."
+          }
+        ]
+      },
+      {
+        "word": "overintensity",
+        "phonetics": "/ˌoʊvɝɪntˈɛnɪtɪstiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being overintens",
+        "ptDefinition": "o estado ou qualidade de ser excessivamente intenso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overintensity.",
+            "ptExample": "Todos notaram sua intensidade excessiva."
+          }
+        ]
+      },
+      {
+        "word": "overmaturity",
+        "phonetics": "/ˌoʊvɝmˌɑrtjˈuːtɝiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being overmatur",
+        "ptDefinition": "o estado ou qualidade de ser supermatur",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overmaturity.",
+            "ptExample": "Todos notaram sua supermaturidade."
+          }
+        ]
+      },
+      {
+        "word": "oversensitivity",
+        "phonetics": "/ˌoʊvərsɛnsəˈtɪvɪti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being oversensitiv",
+        "ptDefinition": "o estado ou qualidade de ser hipersensível",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her oversensitivity.",
+            "ptExample": "Todos notaram sua hipersensibilidade."
+          }
+        ]
+      },
+      {
+        "word": "overstability",
+        "phonetics": "/ˌoʊvɝstˈæbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a condition in which oscillation increases due to excessive feedback",
+        "ptDefinition": "uma condição na qual a oscilação aumenta devido ao feedback excessivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her overstability.",
+            "ptExample": "Todos notaram sua estabilidade excessiva."
+          }
+        ]
       }
     ]
   },

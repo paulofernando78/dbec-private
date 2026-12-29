@@ -3719,6 +3719,1422 @@
           }
         ],
         "seeAlso": ["nerve", "inflammation", "pain", "numbness"]
+      },
+      {
+        "word": "needful",
+        "phonetics": "/ˈniːdfl̩/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "necessary; needed",
+        "ptDefinition": "necessário; indispensável",
+        "examples": [
+          {
+            "enExample": "Water is needful for all living things.",
+            "ptExample": "A água é indispensável para todos os seres vivos."
+          }
+        ]
+      },
+      {
+        "word": "neglectful",
+        "phonetics": "/nɪˈglɛktfəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "failing to care for something",
+        "ptDefinition": "negligente; descuidado",
+        "examples": [
+          {
+            "enExample": "The neglectful landlord never fixed the roof.",
+            "ptExample": "O locatário negligente nunca consertou o telhado."
+          }
+        ]
+      },
+      {
+        "word": "nonmeaningful",
+        "phonetics": "/ˌnɑnˈminɪŋ.fəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not meaningful",
+        "ptDefinition": "sem significado; sem sentido",
+        "examples": [
+          {
+            "enExample": "The random symbols were nonmeaningful to the reader.",
+            "ptExample": "Os símbolos aleatórios não tinham significado para o leitor."
+          }
+        ]
+      },
+      {
+        "word": "naiveness",
+        "phonetics": "/ˈnaɪivnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of sophistication or worldliness",
+        "ptDefinition": "falta de sofisticação ou mundanismo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her naiveness.",
+            "ptExample": "Todos notaram sua ingenuidade"
+          }
+        ]
+      },
+      {
+        "word": "nakedness",
+        "phonetics": "/ˈneɪ.kɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being without clothing or covering of any kind",
+        "ptDefinition": "o estado de estar sem roupa ou cobertura de qualquer tipo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nakedness.",
+            "ptExample": "Todos notaram sua nudez"
+          }
+        ]
+      },
+      {
+        "word": "namelessness",
+        "phonetics": "/ˈneɪmləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being anonymous",
+        "ptDefinition": "o estado de ser anônimo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her namelessness.",
+            "ptExample": "Todos notaram seu anonimato"
+          }
+        ]
+      },
+      {
+        "word": "narrowness",
+        "phonetics": "/ˈner.oʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the property of being narrow; having little width",
+        "ptDefinition": "a propriedade de ser estreito; tendo pouca largura",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her narrowness.",
+            "ptExample": "Todos notaram sua estreiteza"
+          }
+        ]
+      },
+      {
+        "word": "nastiness",
+        "phonetics": "/ˈnæs.tinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state characterized by foul or disgusting dirt and refuse",
+        "ptDefinition": "um estado caracterizado por sujeira e lixo nojentos ou nojentos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nastiness.",
+            "ptExample": "Todos notaram sua maldade"
+          }
+        ]
+      },
+      {
+        "word": "nativeness",
+        "phonetics": "/ˈneɪ.tɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of belonging to or being connected with a certain place or region by virtue of birth or origin",
+        "ptDefinition": "a qualidade de pertencer ou estar ligado a um determinado lugar ou região em virtude de nascimento ou origem",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nativeness.",
+            "ptExample": "Todos notaram sua natureza nativa"
+          }
+        ]
+      },
+      {
+        "word": "nattiness",
+        "phonetics": "/ˈnætinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "stylishness as evidenced by a smart appearance",
+        "ptDefinition": "estilo evidenciado por uma aparência inteligente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nattiness.",
+            "ptExample": "Todos notaram sua elegância"
+          }
+        ]
+      },
+      {
+        "word": "naturalness",
+        "phonetics": "/ˈnætʃ.ɚ.əlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being natural or based on natural principles",
+        "ptDefinition": "a qualidade de ser natural ou baseado em princípios naturais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her naturalness.",
+            "ptExample": "Todos notaram sua naturalidade"
+          }
+        ]
+      },
+      {
+        "word": "naughtiness",
+        "phonetics": "/ˈnɔtinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "an attribute of mischievous children",
+        "ptDefinition": "um atributo de crianças travessas",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her naughtiness.",
+            "ptExample": "Todos notaram sua safadeza"
+          }
+        ]
+      },
+      {
+        "word": "nauseousness",
+        "phonetics": "/ˈnɔʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nauseous",
+        "ptDefinition": "o estado ou qualidade de estar enjoado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nauseousness.",
+            "ptExample": "Todos notaram sua náusea"
+          }
+        ]
+      },
+      {
+        "word": "nearness",
+        "phonetics": "/ˈnɪrnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the spatial property resulting from a relatively small distance",
+        "ptDefinition": "a propriedade espacial resultante de uma distância relativamente pequena",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nearness.",
+            "ptExample": "Todos notaram sua proximidade"
+          }
+        ]
+      },
+      {
+        "word": "nearsightedness",
+        "phonetics": "/ˈnirˌsaɪtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "(ophthalmology) eyesight abnormality resulting from the eye’s faulty refractive ability; distant objects appear blurred",
+        "ptDefinition": "(oftalmologia) anormalidade visual resultante de falha na capacidade de refração do olho; objetos distantes parecem desfocados",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nearsightedness.",
+            "ptExample": "Todos notaram sua miopia"
+          }
+        ]
+      },
+      {
+        "word": "neatness",
+        "phonetics": "/ˈniːtnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being neat and smart and trim",
+        "ptDefinition": "o estado de ser limpo, inteligente e elegante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her neatness.",
+            "ptExample": "Todos notaram sua limpeza"
+          }
+        ]
+      },
+      {
+        "word": "nebulousness",
+        "phonetics": "/ˈnɛbjələsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nebulous",
+        "ptDefinition": "o estado ou qualidade de ser nebuloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nebulousness.",
+            "ptExample": "Todos notaram sua nebulosidade"
+          }
+        ]
+      },
+      {
+        "word": "necessitousness",
+        "phonetics": "/nʌsˈɛstʌsʌnz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being necessitous",
+        "ptDefinition": "o estado ou qualidade de ser necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her necessitousness.",
+            "ptExample": "Todos notaram sua necessidade"
+          }
+        ]
+      },
+      {
+        "word": "needfulness",
+        "phonetics": "/ˈniːdfl̩nəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being needful",
+        "ptDefinition": "o estado ou qualidade de ser necessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her needfulness.",
+            "ptExample": "Todos notaram sua necessidade"
+          }
+        ]
+      },
+      {
+        "word": "neediness",
+        "phonetics": "/ˈnidinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a state of extreme poverty",
+        "ptDefinition": "um estado de extrema pobreza",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her neediness.",
+            "ptExample": "Todos notaram sua carência"
+          }
+        ]
+      },
+      {
+        "word": "needlessness",
+        "phonetics": "/ˈnidləsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being needless",
+        "ptDefinition": "o estado ou qualidade de ser desnecessário",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her needlessness.",
+            "ptExample": "Todos notaram sua inutilidade"
+          }
+        ]
+      },
+      {
+        "word": "negativeness",
+        "phonetics": "/ˈneɡ.ə.t̬ɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the character of the negative electric pole",
+        "ptDefinition": "o caráter do poste elétrico negativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her negativeness.",
+            "ptExample": "Todos notaram sua negatividade"
+          }
+        ]
+      },
+      {
+        "word": "neglectfulness",
+        "phonetics": "/nɪˈglɛktfəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the trait of neglecting responsibilities and lacking concern",
+        "ptDefinition": "a característica de negligenciar responsabilidades e falta de preocupação",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her neglectfulness.",
+            "ptExample": "Todos notaram sua negligência"
+          }
+        ]
+      },
+      {
+        "word": "neighborliness",
+        "phonetics": "/ˈneɪbərlinəs/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "neighbourliness"
+        },
+        "uncountable": true,
+        "enDefinition": "a disposition to be friendly and helpful to neighbors",
+        "ptDefinition": "disposição para ser amigável e prestativo com os vizinhos",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her neighborliness.",
+            "ptExample": "Todos notaram sua boa vizinhança"
+          }
+        ]
+      },
+      {
+        "word": "nervelessness",
+        "phonetics": "/nˈɝvʌlʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "fearless self-possession in the face of danger",
+        "ptDefinition": "autocontrole destemido diante do perigo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nervelessness.",
+            "ptExample": "Todos notaram sua falta de nervosismo"
+          }
+        ]
+      },
+      {
+        "word": "nerviness",
+        "phonetics": "/ˈnərvinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nervy",
+        "ptDefinition": "o estado ou qualidade de estar nervoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nerviness.",
+            "ptExample": "Todos notaram seu nervosismo"
+          }
+        ]
+      },
+      {
+        "word": "nervousness",
+        "phonetics": "/ˈnɜːrvəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the anxious feeling you have when you have the jitters",
+        "ptDefinition": "a sensação de ansiedade que você tem quando está nervoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nervousness.",
+            "ptExample": "Todos notaram seu nervosismo"
+          }
+        ]
+      },
+      {
+        "word": "ness",
+        "phonetics": "/nes/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a headland or promontory (in place names)",
+        "ptDefinition": "promontório; cabo",
+        "examples": [
+          {
+            "enExample": "The ness overlooked the cold sea.",
+            "ptExample": "O promontório dominava o mar frio."
+          }
+        ]
+      },
+      {
+        "word": "neutralness",
+        "phonetics": "/ˈnuː.trəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being neutral",
+        "ptDefinition": "o estado ou qualidade de ser neutro",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her neutralness.",
+            "ptExample": "Todos notaram sua neutralidade"
+          }
+        ]
+      },
+      {
+        "word": "newfangledness",
+        "phonetics": "/ˌnuˈfæŋgəldnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being newfangled",
+        "ptDefinition": "o estado ou qualidade de ser inovador",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her newfangledness.",
+            "ptExample": "Todos notaram sua novidade"
+          }
+        ]
+      },
+      {
+        "word": "newness",
+        "phonetics": "/ˈnuːnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being new; the opposite of oldness",
+        "ptDefinition": "a qualidade de ser novo; o oposto da velhice",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her newness.",
+            "ptExample": "Todos notaram sua novidade"
+          }
+        ]
+      },
+      {
+        "word": "newsiness",
+        "phonetics": "/ˈnuzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being newsy",
+        "ptDefinition": "o estado ou qualidade de ser noticioso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her newsiness.",
+            "ptExample": "Todos notaram sua novidade"
+          }
+        ]
+      },
+      {
+        "word": "newsworthiness",
+        "phonetics": "/ˈnuzˌwərðinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being sufficiently interesting to be reported in news bulletins",
+        "ptDefinition": "a qualidade de ser suficientemente interessante para ser relatado em boletins de notícias",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her newsworthiness.",
+            "ptExample": "Todos notaram seu interesse jornalístico"
+          }
+        ]
+      },
+      {
+        "word": "niceness",
+        "phonetics": "/ˈnaɪsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a courteous manner that respects accepted social usage",
+        "ptDefinition": "uma maneira cortês que respeita o uso social aceito",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her niceness.",
+            "ptExample": "Todos notaram sua gentileza"
+          }
+        ]
+      },
+      {
+        "word": "niggardliness",
+        "phonetics": "/ˈnɪgərdlinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "extreme stinginess",
+        "ptDefinition": "extrema mesquinhez",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her niggardliness.",
+            "ptExample": "Todos notaram sua mesquinhez"
+          }
+        ]
+      },
+      {
+        "word": "nighness",
+        "phonetics": "/ˈnaɪnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nigh",
+        "ptDefinition": "o estado ou qualidade de estar próximo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nighness.",
+            "ptExample": "Todos notaram sua proximidade"
+          }
+        ]
+      },
+      {
+        "word": "nimbleness",
+        "phonetics": "/ˈnɪmbəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "intelligence as revealed by quickness and alertness of mind",
+        "ptDefinition": "inteligência revelada pela rapidez e agilidade da mente",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nimbleness.",
+            "ptExample": "Todos notaram sua agilidade"
+          }
+        ]
+      },
+      {
+        "word": "nippiness",
+        "phonetics": "/ˈnɪpinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nippy",
+        "ptDefinition": "o estado ou qualidade de ser nippy",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nippiness.",
+            "ptExample": "Todos notaram sua mordacidade"
+          }
+        ]
+      },
+      {
+        "word": "nobleness",
+        "phonetics": "/ˈnoʊ.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of elevation of mind and exaltation of character or ideals or conduct",
+        "ptDefinition": "a qualidade de elevação da mente e exaltação de caráter, ideais ou conduta",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nobleness.",
+            "ptExample": "Todos notaram sua nobreza"
+          }
+        ]
+      },
+      {
+        "word": "noisiness",
+        "phonetics": "/ˈnɔɪ.zinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the auditory effect characterized by loud and constant noise",
+        "ptDefinition": "o efeito auditivo caracterizado por ruído alto e constante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her noisiness.",
+            "ptExample": "Todos notaram seu barulho"
+          }
+        ]
+      },
+      {
+        "word": "noisomeness",
+        "phonetics": "/nˈɔɪzmʌnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being noxious",
+        "ptDefinition": "qualidade do que é nocivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her noisomeness.",
+            "ptExample": "Todos notaram sua nocividade"
+          }
+        ]
+      },
+      {
+        "word": "nonbusiness",
+        "phonetics": "/ˌnɑnˈbɪz.nəs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not related to business or commercial activity",
+        "ptDefinition": "não empresarial; não comercial",
+        "examples": [
+          {
+            "enExample": "They met in a nonbusiness setting to talk.",
+            "ptExample": "Eles se encontraram num ambiente não comercial para conversar."
+          }
+        ]
+      },
+      {
+        "word": "nonrandomness",
+        "phonetics": "/nɑnrˈændʌmʌnzɪz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonrandom",
+        "ptDefinition": "o estado ou qualidade de ser não aleatório",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonrandomness.",
+            "ptExample": "Todos notaram sua não aleatoriedade"
+          }
+        ]
+      },
+      {
+        "word": "nonsensicalness",
+        "phonetics": "/nɑnˈsɛnsɪkəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonsensical",
+        "ptDefinition": "o estado ou qualidade de ser absurdo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonsensicalness.",
+            "ptExample": "Todos notaram sua insensatez"
+          }
+        ]
+      },
+      {
+        "word": "nonuniqueness",
+        "phonetics": "/nˌɑnʌnjˈuːznʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonunique",
+        "ptDefinition": "o estado ou qualidade de ser não único",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonuniqueness.",
+            "ptExample": "Todos notaram sua não singularidade"
+          }
+        ]
+      },
+      {
+        "word": "normativeness",
+        "phonetics": "/ˈnɔrmətɪvnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being normative",
+        "ptDefinition": "o estado ou qualidade de ser normativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her normativeness.",
+            "ptExample": "Todos notaram sua normatividade"
+          }
+        ]
+      },
+      {
+        "word": "nosiness",
+        "phonetics": "/ˈnoʊzinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "offensive inquisitiveness",
+        "ptDefinition": "curiosidade ofensiva",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nosiness.",
+            "ptExample": "Todos notaram sua intromissão"
+          }
+        ]
+      },
+      {
+        "word": "notableness",
+        "phonetics": "/ˈnoʊ.tə.bəlnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being notable",
+        "ptDefinition": "o estado ou qualidade de ser notável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her notableness.",
+            "ptExample": "Todos notaram sua notabilidade"
+          }
+        ]
+      },
+      {
+        "word": "notedness",
+        "phonetics": "/ˈnoʊtɪdnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being noted",
+        "ptDefinition": "o estado ou qualidade de ser notado",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her notedness.",
+            "ptExample": "Todos notaram sua notoriedade"
+          }
+        ]
+      },
+      {
+        "word": "noteworthiness",
+        "phonetics": "/ˈnoʊtˌwərðinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being noteworthy",
+        "ptDefinition": "o estado ou qualidade de ser digno de nota",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her noteworthiness.",
+            "ptExample": "Todos notaram sua notabilidade"
+          }
+        ]
+      },
+      {
+        "word": "nothingness",
+        "phonetics": "/ˈnʌθ.ɪŋnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of nonexistence",
+        "ptDefinition": "o estado de inexistência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nothingness.",
+            "ptExample": "Todos notaram seu nada"
+          }
+        ]
+      },
+      {
+        "word": "nowness",
+        "phonetics": "/ˈnaʊnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being the present; - R.E.Spiller",
+        "ptDefinition": "a qualidade de ser o presente; -R.E.Spiller",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nowness.",
+            "ptExample": "Todos notaram seu agora"
+          }
+        ]
+      },
+      {
+        "word": "noxiousness",
+        "phonetics": "/ˈnɑkʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being noxious",
+        "ptDefinition": "qualidade do que é nocivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her noxiousness.",
+            "ptExample": "Todos notaram sua nocividade"
+          }
+        ]
+      },
+      {
+        "word": "nudeness",
+        "phonetics": "/ˈnudnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being without clothing or covering of any kind",
+        "ptDefinition": "o estado de estar sem roupa ou cobertura de qualquer tipo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nudeness.",
+            "ptExample": "Todos notaram sua nudez"
+          }
+        ]
+      },
+      {
+        "word": "numbness",
+        "phonetics": "/ˈnʌmnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "partial or total lack of sensation in a part of the body; a symptom of nerve damage or dysfunction",
+        "ptDefinition": "falta parcial ou total de sensibilidade em alguma parte do corpo; um sintoma de dano ou disfunção nervosa",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her numbness.",
+            "ptExample": "Todos notaram seu entorpecimento"
+          }
+        ]
+      },
+      {
+        "word": "numerousness",
+        "phonetics": "/ˈnuː.mɚ.əsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a large number",
+        "ptDefinition": "um grande número",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her numerousness.",
+            "ptExample": "Todos notaram sua numerosa"
+          }
+        ]
+      },
+      {
+        "word": "numinousness",
+        "phonetics": "/nˈuːmʌnʌsnʌs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being numinous",
+        "ptDefinition": "o estado ou qualidade de ser numinoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her numinousness.",
+            "ptExample": "Todos notaram sua numinidade"
+          }
+        ]
+      },
+      {
+        "word": "nutritiousness",
+        "phonetics": "/nuˈtrɪʃəsnəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being nourishing and promoting healthy growth",
+        "ptDefinition": "a qualidade de ser nutritivo e promover um crescimento saudável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nutritiousness.",
+            "ptExample": "Todos notaram sua nutritividade"
+          }
+        ]
+      },
+      {
+        "word": "nuttiness",
+        "phonetics": "/ˈnətinəs/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nutty",
+        "ptDefinition": "o estado ou qualidade de ser maluco",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nuttiness.",
+            "ptExample": "Todos notaram sua loucura"
+          }
+        ]
+      },
+      {
+        "word": "nasality",
+        "phonetics": "/neɪˈzælɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a quality of the voice that is produced by nasal resonators",
+        "ptDefinition": "uma qualidade da voz produzida por ressonadores nasais",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nasality.",
+            "ptExample": "Todos notaram sua nasalidade."
+          }
+        ]
+      },
+      {
+        "word": "natality",
+        "phonetics": "/ˈneɪtələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the ratio of live births in an area to the population of that area; expressed per 1000 population per year",
+        "ptDefinition": "a proporção de nascidos vivos numa área em relação à população dessa área; expresso por 1000 habitantes por ano",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her natality.",
+            "ptExample": "Todos notaram sua natalidade."
+          }
+        ]
+      },
+      {
+        "word": "nationality",
+        "phonetics": "/ˌnæʃ.əˈnæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "people having common origins or traditions and often comprising a nation",
+        "ptDefinition": "pessoas que têm origens ou tradições comuns e muitas vezes constituem uma nação",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the nationality.",
+            "ptExample": "Todos falaram sobre a nacionalidade."
+          }
+        ]
+      },
+      {
+        "word": "nativity",
+        "phonetics": "/nəˈtɪv.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the event of being born",
+        "ptDefinition": "o evento de nascer",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the nativity.",
+            "ptExample": "Todos falaram sobre o presépio."
+          }
+        ]
+      },
+      {
+        "word": "navigability",
+        "phonetics": "/ˈnævəgəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being suitable for the passage of a ship or aircraft",
+        "ptDefinition": "a qualidade de ser adequado para a passagem de um navio ou aeronave",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her navigability.",
+            "ptExample": "Todos notaram sua navegabilidade."
+          }
+        ]
+      },
+      {
+        "word": "nebulosity",
+        "phonetics": "/ˈnɛbjələsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nebulous",
+        "ptDefinition": "o estado ou qualidade de ser nebuloso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nebulosity.",
+            "ptExample": "Todos notaram sua nebulosidade."
+          }
+        ]
+      },
+      {
+        "word": "negativity",
+        "phonetics": "/ˌnɛɡ.əˈtɪ.vɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the character of the negative electric pole",
+        "ptDefinition": "o caráter do poste elétrico negativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her negativity.",
+            "ptExample": "Todos notaram sua negatividade."
+          }
+        ]
+      },
+      {
+        "word": "negligibility",
+        "phonetics": "/ˈnɛglɪdʒəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being negligible",
+        "ptDefinition": "o estado ou qualidade de ser insignificante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her negligibility.",
+            "ptExample": "Todos notaram sua negligência."
+          }
+        ]
+      },
+      {
+        "word": "negotiability",
+        "phonetics": "/nəˈgoʊʃəbələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being negotiable",
+        "ptDefinition": "o estado ou qualidade de ser negociável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her negotiability.",
+            "ptExample": "Todos notaram sua negociabilidade."
+          }
+        ]
+      },
+      {
+        "word": "nephrotoxicity",
+        "phonetics": "/nˌɛfrʌkʌtˈɛsɪkʌsiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nephrotoxic",
+        "ptDefinition": "o estado ou qualidade de ser nefrotóxico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nephrotoxicity.",
+            "ptExample": "Todos notaram sua nefrotoxicidade."
+          }
+        ]
+      },
+      {
+        "word": "nervosity",
+        "phonetics": "/ˈnɜːrvəsəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nervous",
+        "ptDefinition": "o estado ou qualidade de estar nervoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nervosity.",
+            "ptExample": "Todos notaram seu nervosismo."
+          }
+        ]
+      },
+      {
+        "word": "neurotoxicity",
+        "phonetics": "/nˌʊrʌtrʌkˈæsɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being neurotoxic",
+        "ptDefinition": "o estado ou qualidade de ser neurotóxico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her neurotoxicity.",
+            "ptExample": "Todos notaram sua neurotoxicidade."
+          }
+        ]
+      },
+      {
+        "word": "neutrality",
+        "phonetics": "/njuːˈtræləti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "nonparticipation in a dispute or war",
+        "ptDefinition": "não participação em uma disputa ou guerra",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her neutrality.",
+            "ptExample": "Todos notaram sua neutralidade."
+          }
+        ]
+      },
+      {
+        "word": "nihility",
+        "phonetics": "/nɪhˈiːlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of nonexistence",
+        "ptDefinition": "o estado de inexistência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nihility.",
+            "ptExample": "Todos notaram sua niilidade."
+          }
+        ]
+      },
+      {
+        "word": "nobility",
+        "phonetics": "/noʊˈbɪlɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a privileged class holding hereditary titles",
+        "ptDefinition": "uma classe privilegiada detentora de títulos hereditários",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the nobility.",
+            "ptExample": "Todos falavam sobre a nobreza."
+          }
+        ]
+      },
+      {
+        "word": "nodality",
+        "phonetics": "/noʊdˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nodal",
+        "ptDefinition": "o estado ou qualidade de ser nodal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nodality.",
+            "ptExample": "Todos notaram sua nodalidade."
+          }
+        ]
+      },
+      {
+        "word": "nodosity",
+        "phonetics": "/noʊdˈɑsʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nodous",
+        "ptDefinition": "o estado ou qualidade de ser nodoso",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nodosity.",
+            "ptExample": "Todos notaram sua nodosidade."
+          }
+        ]
+      },
+      {
+        "word": "nonadditivity",
+        "phonetics": "/nˌɑnʌdʌtˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonadditiv",
+        "ptDefinition": "o estado ou qualidade de ser não aditivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonadditivity.",
+            "ptExample": "Todos notaram sua não aditividade."
+          }
+        ]
+      },
+      {
+        "word": "nonavailability",
+        "phonetics": "/nˌɑnˌævʌtʌlˈɪdʒʌbiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "a lack of availability",
+        "ptDefinition": "falta de disponibilidade",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonavailability.",
+            "ptExample": "Todos notaram sua indisponibilidade."
+          }
+        ]
+      },
+      {
+        "word": "noncelebrity",
+        "phonetics": "/nɑnsʌlˈɪbrɪtiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "someone who is not a celebrity",
+        "ptDefinition": "alguém que não é uma celebridade",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the noncelebrity.",
+            "ptExample": "Todo mundo falou sobre a não-celebridade."
+          }
+        ]
+      },
+      {
+        "word": "noncommunity",
+        "phonetics": "/nɑnkˈʌmʌntiː/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not of or pertaining to a community",
+        "ptDefinition": "não comunitário",
+        "examples": [
+          {
+            "enExample": "The noncommunity project was managed by a private firm.",
+            "ptExample": "O projeto não comunitário era gerido por uma empresa privada."
+          }
+        ]
+      },
+      {
+        "word": "nonconformity",
+        "phonetics": "/nɑnkənˈfɔrmɪdi/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "lack of harmony or correspondence",
+        "ptDefinition": "falta de harmonia ou correspondência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonconformity.",
+            "ptExample": "Todos notaram seu inconformismo."
+          }
+        ]
+      },
+      {
+        "word": "noncreativity",
+        "phonetics": "/nˌɑnkriːʌtˈɪvɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being noncreativ",
+        "ptDefinition": "o estado ou qualidade de ser não criativo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her noncreativity.",
+            "ptExample": "Todos notaram sua falta de criatividade."
+          }
+        ]
+      },
+      {
+        "word": "nonentity",
+        "phonetics": "/nɑˈnɛntəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of not existing",
+        "ptDefinition": "o estado de não existir",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonentity.",
+            "ptExample": "Todos notaram sua inexistência."
+          }
+        ]
+      },
+      {
+        "word": "nonflammability",
+        "phonetics": "/nˌɑnfʌlmˈæʃʌbʌtliː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonflammable",
+        "ptDefinition": "o estado ou qualidade de ser não inflamável",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonflammability.",
+            "ptExample": "Todos notaram sua não inflamabilidade."
+          }
+        ]
+      },
+      {
+        "word": "nonidentity",
+        "phonetics": "/nˌɑnɪdˈɛntɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "difference, distinction; failure to be identical",
+        "ptDefinition": "diferença, distinção; falha em ser idêntico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonidentity.",
+            "ptExample": "Todos notaram sua não-identidade."
+          }
+        ]
+      },
+      {
+        "word": "nonlinearity",
+        "phonetics": "/nɑnˈlɪˌniərəti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonlinear",
+        "ptDefinition": "o estado ou qualidade de ser não linear",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonlinearity.",
+            "ptExample": "Todos notaram sua não linearidade."
+          }
+        ]
+      },
+      {
+        "word": "nonminority",
+        "phonetics": "/nɑnmʌnˈɛrtiːɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "one who is not part of a (sociopolitical) minority",
+        "ptDefinition": "aquele que não faz parte de uma minoria (sociopolítica)",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the nonminority.",
+            "ptExample": "Todo mundo falou sobre a não minoria."
+          }
+        ]
+      },
+      {
+        "word": "nonmotility",
+        "phonetics": "/nɑnmʌtˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonmotil",
+        "ptDefinition": "o estado ou qualidade de ser imóvel",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonmotility.",
+            "ptExample": "Todos notaram sua não-motilidade."
+          }
+        ]
+      },
+      {
+        "word": "nonnecessity",
+        "phonetics": "/nˌɑnʌsˈɛstiː/",
+        "partOfSpeech": "noun",
+        "enDefinition": "that which is not a necessity",
+        "ptDefinition": "aquilo que não é uma necessidade",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the nonnecessity.",
+            "ptExample": "Todo mundo falou sobre a desnecessidade."
+          }
+        ]
+      },
+      {
+        "word": "nonobjectivity",
+        "phonetics": "/nˌɑbʌnɪtsvɪtɪdɪkiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonobjectiv",
+        "ptDefinition": "o estado ou qualidade de ser não-objetivo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonobjectivity.",
+            "ptExample": "Todos notaram sua não objetividade."
+          }
+        ]
+      },
+      {
+        "word": "nonuniformity",
+        "phonetics": "/nˌɑnʌnjˌuːmʌntrˈaɪfɪt/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the quality of being diverse and interesting",
+        "ptDefinition": "qualidade do que é diverso e interessante",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonuniformity.",
+            "ptExample": "Todos notaram sua não uniformidade."
+          }
+        ]
+      },
+      {
+        "word": "nonuniversity",
+        "phonetics": "/nˌɑnjʌvˈɝʌntiːs/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "not of or pertaining to a university",
+        "ptDefinition": "não universitário",
+        "examples": [
+          {
+            "enExample": "The nonuniversity research centre opened last year.",
+            "ptExample": "O centro de pesquisa não universitário abriu no ano passado."
+          }
+        ]
+      },
+      {
+        "word": "nonutility",
+        "phonetics": "/ˌnɑnjuˈtɪlɪti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a company, etc. that is not a utility",
+        "ptDefinition": "uma empresa, etc. que não é uma concessionária",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the nonutility.",
+            "ptExample": "Todo mundo falou sobre a não utilidade."
+          }
+        ]
+      },
+      {
+        "word": "nonvalidity",
+        "phonetics": "/nɑnvʌlˈɪdɪtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nonvalid",
+        "ptDefinition": "o estado ou qualidade de ser inválido",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nonvalidity.",
+            "ptExample": "Todos notaram sua invalidez."
+          }
+        ]
+      },
+      {
+        "word": "normality",
+        "phonetics": "/nɔːˈmæl.ɪ.ti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "being within certain limits that define the range of normal functioning",
+        "ptDefinition": "estar dentro de certos limites que definem a faixa de funcionamento normal",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her normality.",
+            "ptExample": "Todos notaram sua normalidade."
+          }
+        ]
+      },
+      {
+        "word": "notability",
+        "phonetics": "/ˌnoʊ.təˈbɪl.ə.ti/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a celebrity who is an inspiration to others",
+        "ptDefinition": "uma celebridade que é uma inspiração para outras pessoas",
+        "examples": [
+          {
+            "enExample": "Everyone talked about the notability.",
+            "ptExample": "Todos falaram sobre a notabilidade."
+          }
+        ]
+      },
+      {
+        "word": "notionality",
+        "phonetics": "/nˌoʊʃiːʌnˈælʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being notional",
+        "ptDefinition": "o estado ou qualidade de ser nocional",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her notionality.",
+            "ptExample": "Todos notaram sua noção."
+          }
+        ]
+      },
+      {
+        "word": "nubility",
+        "phonetics": "/nuːbˈɪlʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nubil",
+        "ptDefinition": "o estado ou qualidade de ser núbil",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nubility.",
+            "ptExample": "Todos notaram sua nubilidade."
+          }
+        ]
+      },
+      {
+        "word": "nucleophilicity",
+        "phonetics": "/nˌuːkliːʌfˈɪkʃʌtiː/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nucleophilic",
+        "ptDefinition": "o estado ou qualidade de ser nucleofílico",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nucleophilicity.",
+            "ptExample": "Todos notaram sua nucleofilicidade."
+          }
+        ]
+      },
+      {
+        "word": "nudity",
+        "phonetics": "/ˈnjudɪˌti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of being without clothing or covering of any kind",
+        "ptDefinition": "o estado de estar sem roupa ou cobertura de qualquer tipo",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nudity.",
+            "ptExample": "Todos notaram sua nudez."
+          }
+        ]
+      },
+      {
+        "word": "nullity",
+        "phonetics": "/ˈnələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state of nonexistence",
+        "ptDefinition": "o estado de inexistência",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nullity.",
+            "ptExample": "Todos notaram sua nulidade."
+          }
+        ]
+      },
+      {
+        "word": "nuptiality",
+        "phonetics": "/ˈnəptʃələti/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the state or quality of being nuptial",
+        "ptDefinition": "o estado ou qualidade de ser nupcial",
+        "examples": [
+          {
+            "enExample": "Everyone noticed her nuptiality.",
+            "ptExample": "Todos notaram sua nupcialidade."
+          }
+        ]
       }
     ]
   },
