@@ -2730,6 +2730,44 @@
         ]
       },
       {
+        "word": "whatnot",
+        "phonetics": "/ˈwʌt.nɑːt/",
+        "partOfSpeech": "pronoun (informal)",
+        "enDefinition": "used at the end of a list to mean “and other things of the same kind”",
+        "ptDefinition": "e outras coisas do tipo; etc.; e afins",
+        "examples": [
+          {
+            "enExample": "She brought chips, dip, napkins, and whatnot to the party.",
+            "ptExample": "Ela levou salgadinhos, molho, guardanapos e outras coisas do tipo para a festa."
+          },
+          {
+            "enExample": "The garage is full of old tools, paint cans, and whatnot.",
+            "ptExample": "A garagem está cheia de ferramentas velhas, latas de tinta e coisas do tipo."
+          }
+        ],
+        "synonyms": ["and so on", "and such", "etc."],
+        "seeAlso": ["whatsoever", "whatever"]
+      },
+      {
+        "word": "whatnot",
+        "phonetics": "/ˈwʌt.nɑːt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a piece of furniture with open shelves used for displaying small ornaments or objects",
+        "ptDefinition": "estante decorativa; aparador com prateleiras para pequenos objetos",
+        "examples": [
+          {
+            "enExample": "She keeps her collection of small vases on the whatnot in the hallway.",
+            "ptExample": "Ela guarda sua coleção de vasinhos na estante decorativa do corredor."
+          },
+          {
+            "enExample": "The antique whatnot in the living room is made of dark wood.",
+            "ptExample": "A estante antiga da sala é feita de madeira escura."
+          }
+        ],
+        "synonyms": ["shelf", "display stand", "étagère"],
+        "seeAlso": ["shelf", "cabinet"]
+      },
+      {
         "word": "wheel",
         "phonetics": "/wiːl/",
         "partOfSpeech": "noun",

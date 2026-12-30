@@ -2734,6 +2734,59 @@
         "antonyms": ["bad", "ill"]
       },
       {
+        "word": "finesse",
+        "phonetics": "/fɪˈnes/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "great skill and style in dealing with a difficult situation or in doing something delicate",
+            "ptDefinition": "habilidade refinada; destreza; elegância ao lidar com algo delicado",
+            "examples": [
+              {
+                "enExample": "She handled the tense negotiation with great finesse.",
+                "ptExample": "Ela conduziu a negociação tensa com muita habilidade."
+              },
+              {
+                "enExample": "The pianist played the passage with remarkable finesse.",
+                "ptExample": "O pianista tocou o trecho com uma delicadeza notável."
+              }
+            ]
+          },
+          {
+            "enDefinition": "refinement and elegance of manner, taste, or style",
+            "ptDefinition": "refinamento; elegância; sofisticação",
+            "examples": [
+              {
+                "enExample": "The restaurant is known for the finesse of its service.",
+                "ptExample": "O restaurante é conhecido pelo refinamento do seu atendimento."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["skill", "tact", "refinement", "elegance"],
+        "antonyms": ["clumsiness", "awkwardness"],
+        "seeAlso": ["skill", "tact", "elegance"]
+      },
+      {
+        "word": "finesse",
+        "phonetics": "/fɪˈnes/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to achieve something or deal with a situation using skill and cleverness, often without force or direct confrontation",
+        "ptDefinition": "conseguir algo com habilidade e sutileza; contornar com jeito",
+        "examples": [
+          {
+            "enExample": "He managed to finesse the deal without upsetting anyone.",
+            "ptExample": "Ele conseguiu fechar o acordo com jeito, sem incomodar ninguém."
+          },
+          {
+            "enExample": "She finessed her way past the security guard.",
+            "ptExample": "Ela passou pelo segurança na lábia, com muita sutileza."
+          }
+        ],
+        "synonyms": ["maneuver", "negotiate", "handle"],
+        "seeAlso": ["tact", "skill", "negotiate"]
+      },
+      {
         "word": "finely",
         "phonetics": "/ˈfaɪn.li/",
         "partOfSpeech": "adverb",

@@ -3,6 +3,7 @@ import { useSession } from "@/hooks/useSession";
 import {
   chunkTtsFolder,
   chunkTtsKind,
+  dictionaryTtsFolder,
   ttsAudioName,
   ttsAudioUrl,
 } from "@/utils/tts-audio-url";
@@ -34,9 +35,10 @@ const chunkWord = (value: string) => {
 
 /**
  * Chunks clicáveis de uma frase ou texto. Cada botão toca só aquele trecho:
- * palavras isoladas usam o MP3 do dicionário quando existir (ou são gravadas
- * nele); frases combinadas vão para `dictionary/chunks/{letra}`. Quando o MP3
- * ainda não existe ou a sessão não permite TTS, o navegador fala o trecho.
+ * palavras isoladas são verbetes normais do dicionário (reaproveitam o MP3
+ * existente ou são sintetizadas nele); frases com duas ou mais palavras vão
+ * para a pasta manual `dictionary/chunks/{letra}`. Quando o MP3 da frase ainda
+ * não existe ou a sessão não permite TTS, o navegador fala o trecho.
  */
 export function AudioChunks({
   chunks,
@@ -59,6 +61,12 @@ export function AudioChunks({
         const text = chunk.text.trim();
         const word = chunkWord(text);
         const spoken = word ?? text;
+        // Palavra isolada é uma entrada normal do dicionário (sintetizada sob
+        // demanda em `dictionary/{letra}`); só frases com duas ou mais palavras
+        // ficam na pasta manual `dictionary/chunks`.
+        const folder = word
+          ? dictionaryTtsFolder(word)
+          : chunkTtsFolder(spoken);
 
         return (
           <Audio
@@ -66,10 +74,9 @@ export function AudioChunks({
             src={
               session
                 ? ttsAudioUrl(spoken, {
-                    folder: chunkTtsFolder(spoken),
+                    folder,
                     name: ttsAudioName(spoken),
                     kind: chunkTtsKind(spoken),
-                    reuseDictionary: Boolean(word),
                   })
                 : ""
             }
