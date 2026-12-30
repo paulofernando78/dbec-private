@@ -38,37 +38,103 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-1", [
         // Sentence 1
         {
-          text: "Gisela is going home to Rio de Janeiro after a month’s vacation in London.",
+          segments: [
+            { word: "Gisela" },
+            { word: "is" },
+            { word: "going" },
+            { word: "home" },
+            { word: "to" },
+            { word: "Rio" },
+            { word: "de" },
+            { word: "Janeiro" },
+            { word: "after" },
+            { word: "a" },
+            { word: "month’s" },
+            { word: "vacation" },
+            { word: "in" },
+            { word: "London." },
+          ],
           translation: "Gisela está voltando para casa, no Rio de Janeiro, depois de um mês de férias em Londres.",
         },
         // Sentence 2
         {
-          text: "She lives in an apartment in Rio with two friends.",
+          segments: [
+            { word: "She" },
+            { word: "lives" },
+            { word: "in" },
+            { word: "an" },
+            { word: "apartment" },
+            { word: "in" },
+            { word: "Rio" },
+            { word: "with" },
+            { word: "two" },
+            { word: "friends." },
+          ],
           translation: "Ela mora em um apartamento no Rio com duas amigas.",
         },
         // Sentence 3
         {
-          text: "Her airplane leaves at five o’clock.",
+          segments: [
+            { word: "Her" },
+            { word: "airplane" },
+            { word: "leaves" },
+            { word: "at" },
+            { word: "five" },
+            { word: "o’clock." },
+          ],
           translation: "O avião dela sai às cinco horas.",
         },
         // Sentence 4
         {
-          text: "It is one o’clock now.",
+          segments: [
+            { word: "It" },
+            { word: "is" },
+            { word: "one" },
+            { word: "o’clock" },
+            { word: "now." },
+          ],
           translation: "Agora é uma hora.",
         },
         // Sentence 5
         {
-          text: "Gisela puts her clothes and a manuscript into a travel bag.",
+          segments: [
+            { word: "Gisela" },
+            { word: "puts" },
+            { word: "her" },
+            { word: "clothes" },
+            { word: "and" },
+            { word: "a" },
+            { word: "manuscript" },
+            { word: "into" },
+            { word: "a" },
+            { word: "travel" },
+            { word: "bag." },
+          ],
           translation: "Gisela coloca as roupas e um manuscrito em uma bolsa de viagem.",
         },
         // Sentence 6
         {
-          text: "This manuscript is very important to her.",
+          segments: [
+            { word: "This" },
+            { word: "manuscript" },
+            { word: "is" },
+            { word: "very" },
+            { word: "important" },
+            { word: "to" },
+            { word: "her." },
+          ],
           translation: "Esse manuscrito é muito importante para ela.",
         },
         // Sentence 7
         {
-          text: "She is writing her first book.",
+          segments: [
+            { word: "She" },
+            { word: "is" },
+            { word: "writing" },
+            { word: "her" },
+            { word: "first" },
+            { word: "book." },
+          ],
           translation: "Ela está escrevendo o primeiro livro.",
         },
       ]),
@@ -122,47 +188,120 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-2", [
         // Sentence 1
         {
-          text: "Ricardo is a student.",
+          segments: [
+            { word: "Ricardo" },
+            { word: "is" },
+            { word: "a" },
+            { word: "student." },
+          ],
           translation: "Ricardo é estudante.",
         },
         // Sentence 2
         {
-          text: "He lives in Rio de Janeiro.",
+          segments: [
+            { word: "He" },
+            { word: "lives" },
+            { word: "in" },
+            { word: "Rio" },
+            { word: "de" },
+            { word: "Janeiro." },
+          ],
           translation: "Ele mora no Rio de Janeiro.",
         },
         // Sentence 3
         {
-          text: "After two months in England, he is going home.",
+          segments: [
+            { word: "After" },
+            { word: "two" },
+            { word: "months" },
+            { word: "in" },
+            { word: "England," },
+            { word: "he" },
+            { word: "is" },
+            { word: "going" },
+            { word: "home." },
+          ],
           translation: "Depois de dois meses na Inglaterra, ele está voltando para casa.",
         },
         // Sentence 4
         {
-          text: "He finds his seat on the airplane.",
+          segments: [
+            { word: "He" },
+            { word: "finds" },
+            { word: "his" },
+            { word: "seat" },
+            { word: "on" },
+            { word: "the" },
+            { word: "airplane." },
+          ],
           translation: "Ele encontra o lugar dele no avião.",
         },
         // Sentence 5
         {
-          text: "A pretty girl is sitting in the seat near him.",
+          segments: [
+            { word: "A" },
+            { word: "pretty" },
+            { word: "girl" },
+            { word: "is" },
+            { word: "sitting" },
+            { word: "in" },
+            { word: "the" },
+            { word: "seat" },
+            { word: "near" },
+            { word: "him." },
+          ],
           translation: "Uma garota bonita está sentada no lugar ao lado dele.",
         },
         // Sentence 6
         {
-          text: "“Hi!” Ricardo says to the girl.",
+          segments: [
+            { word: "“Hi!”" },
+            { word: "Ricardo" },
+            { word: "says" },
+            { word: "to" },
+            { word: "the" },
+            { word: "girl." },
+          ],
           translation: "“Oi!” Ricardo diz para a garota.",
         },
         // Sentence 7
         {
-          text: "He smiles at her.",
+          segments: [
+            { word: "He" },
+            { word: "smiles" },
+            { word: "at" },
+            { word: "her." },
+          ],
           translation: "Ele sorri para ela.",
         },
         // Sentence 8
         {
-          text: "Gisela looks up, but she doesn’t smile.",
+          segments: [
+            { word: "Gisela" },
+            { word: "looks" },
+            { word: "up," },
+            { word: "but" },
+            { word: "she" },
+            { word: "doesn’t" },
+            { word: "smile." },
+          ],
           translation: "Gisela levanta os olhos, mas não sorri.",
         },
         // Sentence 9
         {
-          text: "“Hello,” she says, and she looks down at her book again.",
+          segments: [
+            { word: "“Hello,”" },
+            { word: "she" },
+            { word: "says," },
+            { word: "and" },
+            { word: "she" },
+            { word: "looks" },
+            { word: "down" },
+            { word: "at" },
+            { word: "her" },
+            { word: "book" },
+            { word: "again." },
+          ],
           translation: "“Olá”, ela diz, e volta a olhar para o livro.",
         },
       ]),
@@ -216,52 +355,109 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-3", [
         // Sentence 1
         {
-          text: "Suddenly, Ricardo’s bag falls on the girl.",
+          segments: [
+            { word: "Suddenly," },
+            { word: "Ricardo’s" },
+            { word: "bag" },
+            { word: "falls" },
+            { word: "on" },
+            { word: "the" },
+            { word: "girl." },
+          ],
           translation: "De repente, a bolsa de Ricardo cai em cima da garota.",
         },
         // Sentence 2
         {
-          text: "It knocks the book from her hands.",
+          segments: [
+            { word: "It" },
+            { word: "knocks" },
+            { word: "the" },
+            { word: "book" },
+            { word: "from" },
+            { word: "her" },
+            { word: "hands." },
+          ],
           translation: "A bolsa tira o livro das mãos dela.",
         },
         // Sentence 3
         {
-          text: "“Oh!” Gisela says.",
+          segments: [
+            { word: "“Oh!”" },
+            { word: "Gisela" },
+            { word: "says." },
+          ],
           translation: "“Ah!” Gisela diz.",
         },
         // Sentence 4
         {
-          text: "“Sorry!” Ricardo says.",
+          segments: [
+            { word: "“Sorry!”" },
+            { word: "Ricardo" },
+            { word: "says." },
+          ],
           translation: "“Desculpa!” Ricardo diz.",
         },
         // Sentence 5
         {
-          text: "“I’m sorry!”",
+          segments: [
+            { word: "“I’m" },
+            { word: "sorry!”" },
+          ],
           translation: "“Desculpe!”",
         },
         // Sentence 6
         {
-          text: "He quickly gets her book from the floor and looks at it.",
+          segments: [
+            { word: "He" },
+            { word: "quickly" },
+            { word: "gets" },
+            { word: "her" },
+            { word: "book" },
+            { word: "from" },
+            { word: "the" },
+            { word: "floor" },
+            { word: "and" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "it." },
+          ],
           translation: "Ele rapidamente pega o livro dela no chão e olha para ele.",
         },
         // Sentence 7
         {
-          text: "“Interesting,” he says.",
+          segments: [
+            { word: "“Interesting,”" },
+            { word: "he" },
+            { word: "says." },
+          ],
           translation: "“Interessante”, ele diz.",
         },
         // Sentence 8
         {
-          text: "“Here you are.”",
+          segments: [
+            { word: "“Here" },
+            { word: "you" },
+            { word: "are.”" },
+          ],
           translation: "“Aqui está.”",
         },
         // Sentence 9
         {
-          text: "“Thank you,” she says.",
+          segments: [
+            { word: "“Thank" },
+            { word: "you,”" },
+            { word: "she" },
+            { word: "says." },
+          ],
           translation: "“Obrigada”, ela diz.",
         },
         // Sentence 10
         {
-          text: "She is annoyed.",
+          segments: [
+            { word: "She" },
+            { word: "is" },
+            { word: "annoyed." },
+          ],
           translation: "Ela está irritada.",
         },
       ]),
@@ -315,42 +511,94 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-4", [
         // Sentence 1
         {
-          text: "“My name’s Ricardo,” Ricardo says.",
+          segments: [
+            { word: "“My" },
+            { word: "name’s" },
+            { word: "Ricardo,”" },
+            { word: "Ricardo" },
+            { word: "says." },
+          ],
           translation: "“Meu nome é Ricardo”, Ricardo diz.",
         },
         // Sentence 2
         {
-          text: "Gisela looks up at him.",
+          segments: [
+            { word: "Gisela" },
+            { word: "looks" },
+            { word: "up" },
+            { word: "at" },
+            { word: "him." },
+          ],
           translation: "Gisela levanta os olhos para ele.",
         },
         // Sentence 3
         {
-          text: "“Is it?” she says.",
+          segments: [
+            { word: "“Is" },
+            { word: "it?”" },
+            { word: "she" },
+            { word: "says." },
+          ],
           translation: "“Ah, é?” ela diz.",
         },
         // Sentence 4
         {
-          text: "Then she looks at her book again.",
+          segments: [
+            { word: "Then" },
+            { word: "she" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "her" },
+            { word: "book" },
+            { word: "again." },
+          ],
           translation: "Depois ela volta a olhar para o livro.",
         },
         // Sentence 5
         {
-          text: "“What’s your name?” he asks.",
+          segments: [
+            { word: "“What’s" },
+            { word: "your" },
+            { word: "name?”" },
+            { word: "he" },
+            { word: "asks." },
+          ],
           translation: "“Qual é o seu nome?” ele pergunta.",
         },
         // Sentence 6
         {
-          text: "Gisela doesn’t look up from her book this time.",
+          segments: [
+            { word: "Gisela" },
+            { word: "doesn’t" },
+            { word: "look" },
+            { word: "up" },
+            { word: "from" },
+            { word: "her" },
+            { word: "book" },
+            { word: "this" },
+            { word: "time." },
+          ],
           translation: "Desta vez, Gisela não levanta os olhos do livro.",
         },
         // Sentence 7
         {
-          text: "“Gisela,” she says.",
+          segments: [
+            { word: "“Gisela,”" },
+            { word: "she" },
+            { word: "says." },
+          ],
           translation: "“Gisela”, ela diz.",
         },
         // Sentence 8
         {
-          text: "“That’s a pretty name,” Ricardo says.",
+          segments: [
+            { word: "“That’s" },
+            { word: "a" },
+            { word: "pretty" },
+            { word: "name,”" },
+            { word: "Ricardo" },
+            { word: "says." },
+          ],
           translation: "“Que nome bonito”, Ricardo diz.",
         },
       ]),
@@ -404,52 +652,116 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-5", [
         // Sentence 1
         {
-          text: "Ricardo is talking about his time in England.",
+          segments: [
+            { word: "Ricardo" },
+            { word: "is" },
+            { word: "talking" },
+            { word: "about" },
+            { word: "his" },
+            { word: "time" },
+            { word: "in" },
+            { word: "England." },
+          ],
           translation: "Ricardo está falando sobre o tempo que passou na Inglaterra.",
         },
         // Sentence 2
         {
-          text: "“I like London,” he says.",
+          segments: [
+            { word: "“I" },
+            { word: "like" },
+            { word: "London,”" },
+            { word: "he" },
+            { word: "says." },
+          ],
           translation: "“Eu gosto de Londres”, ele diz.",
         },
         // Sentence 3
         {
-          text: "“I like the noise, the lights, the people, the red buses.”",
+          segments: [
+            { word: "“I" },
+            { word: "like" },
+            { word: "the" },
+            { word: "noise," },
+            { word: "the" },
+            { word: "lights," },
+            { word: "the" },
+            { word: "people," },
+            { word: "the" },
+            { word: "red" },
+            { word: "buses.”" },
+          ],
           translation: "“Gosto do barulho, das luzes, das pessoas, dos ônibus vermelhos.”",
         },
         // Sentence 4
         {
-          text: "“Do you like London, Gisela?”",
+          segments: [
+            { word: "“Do" },
+            { word: "you" },
+            { word: "like" },
+            { word: "London," },
+            { word: "Gisela?”" },
+          ],
           translation: "“Você gosta de Londres, Gisela?”",
         },
         // Sentence 5
         {
-          text: "“Do you like England?”",
+          segments: [
+            { word: "“Do" },
+            { word: "you" },
+            { word: "like" },
+            { word: "England?”" },
+          ],
           translation: "“Você gosta da Inglaterra?”",
         },
         // Sentence 6
         {
-          text: "Gisela puts down her book and sighs.",
+          segments: [
+            { word: "Gisela" },
+            { word: "puts" },
+            { word: "down" },
+            { word: "her" },
+            { word: "book" },
+            { word: "and" },
+            { word: "sighs." },
+          ],
           translation: "Gisela coloca o livro de lado e suspira.",
         },
         // Sentence 7
         {
-          text: "“Yes,” she says.",
+          segments: [
+            { word: "“Yes,”" },
+            { word: "she" },
+            { word: "says." },
+          ],
           translation: "“Sim”, ela diz.",
         },
         // Sentence 8
         {
-          text: "“I like London.”",
+          segments: [
+            { word: "“I" },
+            { word: "like" },
+            { word: "London.”" },
+          ],
           translation: "“Eu gosto de Londres.”",
         },
         // Sentence 9
         {
-          text: "“I like England.”",
+          segments: [
+            { word: "“I" },
+            { word: "like" },
+            { word: "England.”" },
+          ],
           translation: "“Eu gosto da Inglaterra.”",
         },
         // Sentence 10
         {
-          text: "“And I like quiet people!”",
+          segments: [
+            { word: "“And" },
+            { word: "I" },
+            { word: "like" },
+            { word: "quiet" },
+            { word: "people!”" },
+          ],
           translation: "“E eu gosto de gente quieta!”",
         },
       ]),
@@ -492,42 +804,109 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-6", [
         // Sentence 1
         {
-          text: "Later, there is a movie.",
+          segments: [
+            { word: "Later," },
+            { word: "there" },
+            { word: "is" },
+            { word: "a" },
+            { word: "movie." },
+          ],
           translation: "Mais tarde, tem um filme.",
         },
         // Sentence 2
         {
-          text: "Ricardo is watching the movie, but after a time he sleeps.",
+          segments: [
+            { word: "Ricardo" },
+            { word: "is" },
+            { word: "watching" },
+            { word: "the" },
+            { word: "movie," },
+            { word: "but" },
+            { word: "after" },
+            { word: "a" },
+            { word: "time" },
+            { word: "he" },
+            { word: "sleeps." },
+          ],
           translation: "Ricardo está assistindo ao filme, mas depois de um tempo adormece.",
         },
         // Sentence 3
         {
-          text: "Very slowly, his head falls onto Gisela’s shoulder.",
+          segments: [
+            { word: "Very" },
+            { word: "slowly," },
+            { word: "his" },
+            { word: "head" },
+            { word: "falls" },
+            { word: "onto" },
+            { word: "Gisela’s" },
+            { word: "shoulder." },
+          ],
           translation: "Bem devagar, a cabeça dele cai no ombro de Gisela.",
         },
         // Sentence 4
         {
-          text: "Gisela looks at Ricardo and sighs.",
+          segments: [
+            { word: "Gisela" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "Ricardo" },
+            { word: "and" },
+            { word: "sighs." },
+          ],
           translation: "Gisela olha para Ricardo e suspira.",
         },
         // Sentence 5
         {
-          text: "“I don’t want his head on my shoulder,” she thinks.",
+          segments: [
+            { word: "“I" },
+            { word: "don’t" },
+            { word: "want" },
+            { word: "his" },
+            { word: "head" },
+            { word: "on" },
+            { word: "my" },
+            { word: "shoulder,”" },
+            { word: "she" },
+            { word: "thinks." },
+          ],
           translation: "“Não quero a cabeça dele no meu ombro”, ela pensa.",
         },
         // Sentence 6
         {
-          text: "“But he is quiet now.”",
+          segments: [
+            { word: "“But" },
+            { word: "he" },
+            { word: "is" },
+            { word: "quiet" },
+            { word: "now.”" },
+          ],
           translation: "“Mas agora ele está quieto.”",
         },
         // Sentence 7
         {
-          text: "She thinks about her manuscript.",
+          segments: [
+            { word: "She" },
+            { word: "thinks" },
+            { word: "about" },
+            { word: "her" },
+            { word: "manuscript." },
+          ],
           translation: "Ela pensa no manuscrito.",
         },
         // Sentence 8
         {
-          text: "“I can finish the story in Rio,” she thinks.",
+          segments: [
+            { word: "“I" },
+            { word: "can" },
+            { word: "finish" },
+            { word: "the" },
+            { word: "story" },
+            { word: "in" },
+            { word: "Rio,”" },
+            { word: "she" },
+            { word: "thinks." },
+          ],
           translation: "“Posso terminar a história no Rio”, ela pensa.",
         },
       ]),
@@ -581,42 +960,107 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-7", [
         // Sentence 1
         {
-          text: "Many hours later, the airplane arrives at Rio de Janeiro airport.",
+          segments: [
+            { word: "Many" },
+            { word: "hours" },
+            { word: "later," },
+            { word: "the" },
+            { word: "airplane" },
+            { word: "arrives" },
+            { word: "at" },
+            { word: "Rio" },
+            { word: "de" },
+            { word: "Janeiro" },
+            { word: "airport." },
+          ],
           translation: "Muitas horas depois, o avião chega ao aeroporto do Rio de Janeiro.",
         },
         // Sentence 2
         {
-          text: "Gisela and Ricardo go into the building and wait for their bags.",
+          segments: [
+            { word: "Gisela" },
+            { word: "and" },
+            { word: "Ricardo" },
+            { word: "go" },
+            { word: "into" },
+            { word: "the" },
+            { word: "building" },
+            { word: "and" },
+            { word: "wait" },
+            { word: "for" },
+            { word: "their" },
+            { word: "bags." },
+          ],
           translation: "Gisela e Ricardo entram no prédio e esperam as bolsas.",
         },
         // Sentence 3
         {
-          text: "Gisela’s bag is blue.",
+          segments: [
+            { word: "Gisela’s" },
+            { word: "bag" },
+            { word: "is" },
+            { word: "blue." },
+          ],
           translation: "A bolsa de Gisela é azul.",
         },
         // Sentence 4
         {
-          text: "Suddenly, she sees a blue travel bag.",
+          segments: [
+            { word: "Suddenly," },
+            { word: "she" },
+            { word: "sees" },
+            { word: "a" },
+            { word: "blue" },
+            { word: "travel" },
+            { word: "bag." },
+          ],
           translation: "De repente, ela vê uma bolsa de viagem azul.",
         },
         // Sentence 5
         {
-          text: "“Here it is!” she thinks.",
+          segments: [
+            { word: "“Here" },
+            { word: "it" },
+            { word: "is!”" },
+            { word: "she" },
+            { word: "thinks." },
+          ],
           translation: "“Aqui está ela!” ela pensa.",
         },
         // Sentence 6
         {
-          text: "“Good.”",
+          segments: [
+            { word: "“Good.”" },
+          ],
           translation: "“Ótimo.”",
         },
         // Sentence 7
         {
-          text: "“Now I can go—and Ricardo can’t follow me.”",
+          segments: [
+            { word: "“Now" },
+            { word: "I" },
+            { word: "can" },
+            { word: "go—and" },
+            { word: "Ricardo" },
+            { word: "can’t" },
+            { word: "follow" },
+            { word: "me.”" },
+          ],
           translation: "“Agora eu posso ir — e Ricardo não pode me seguir.”",
         },
         // Sentence 8
         {
-          text: "She quickly takes the bag and leaves the airport.",
+          segments: [
+            { word: "She" },
+            { word: "quickly" },
+            { word: "takes" },
+            { word: "the" },
+            { word: "bag" },
+            { word: "and" },
+            { word: "leaves" },
+            { word: "the" },
+            { word: "airport." },
+          ],
           translation: "Ela pega a bolsa rapidamente e sai do aeroporto.",
         },
       ]),
@@ -659,42 +1103,102 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-8", [
         // Sentence 1
         {
-          text: "Ricardo watches Gisela.",
+          segments: [
+            { word: "Ricardo" },
+            { word: "watches" },
+            { word: "Gisela." },
+          ],
           translation: "Ricardo observa Gisela.",
         },
         // Sentence 2
         {
-          text: "“Wait for me, Gisela!” he thinks.",
+          segments: [
+            { word: "“Wait" },
+            { word: "for" },
+            { word: "me," },
+            { word: "Gisela!”" },
+            { word: "he" },
+            { word: "thinks." },
+          ],
           translation: "“Espera por mim, Gisela!” ele pensa.",
         },
         // Sentence 3
         {
-          text: "But he doesn’t have his bag.",
+          segments: [
+            { word: "But" },
+            { word: "he" },
+            { word: "doesn’t" },
+            { word: "have" },
+            { word: "his" },
+            { word: "bag." },
+          ],
           translation: "Mas ele não está com a bolsa dele.",
         },
         // Sentence 4
         {
-          text: "He can’t leave the airport.",
+          segments: [
+            { word: "He" },
+            { word: "can’t" },
+            { word: "leave" },
+            { word: "the" },
+            { word: "airport." },
+          ],
           translation: "Ele não pode sair do aeroporto.",
         },
         // Sentence 5
         {
-          text: "Then, suddenly, he sees a blue travel bag.",
+          segments: [
+            { word: "Then," },
+            { word: "suddenly," },
+            { word: "he" },
+            { word: "sees" },
+            { word: "a" },
+            { word: "blue" },
+            { word: "travel" },
+            { word: "bag." },
+          ],
           translation: "Então, de repente, ele vê uma bolsa de viagem azul.",
         },
         // Sentence 6
         {
-          text: "“That’s my bag!” he thinks.",
+          segments: [
+            { word: "“That’s" },
+            { word: "my" },
+            { word: "bag!”" },
+            { word: "he" },
+            { word: "thinks." },
+          ],
           translation: "“Essa é a minha bolsa!” ele pensa.",
         },
         // Sentence 7
         {
-          text: "“Maybe I can catch Gisela!”",
+          segments: [
+            { word: "“Maybe" },
+            { word: "I" },
+            { word: "can" },
+            { word: "catch" },
+            { word: "Gisela!”" },
+          ],
           translation: "“Talvez eu consiga alcançar Gisela!”",
         },
         // Sentence 8
         {
-          text: "He quickly takes the blue bag and runs from the airport into the street.",
+          segments: [
+            { word: "He" },
+            { word: "quickly" },
+            { word: "takes" },
+            { word: "the" },
+            { word: "blue" },
+            { word: "bag" },
+            { word: "and" },
+            { word: "runs" },
+            { word: "from" },
+            { word: "the" },
+            { word: "airport" },
+            { word: "into" },
+            { word: "the" },
+            { word: "street." },
+          ],
           translation: "Ele pega a bolsa azul rapidamente e corre do aeroporto para a rua.",
         },
       ]),
@@ -737,32 +1241,86 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-9", [
         // Sentence 1
         {
-          text: "And there is Gisela, on a bus!",
+          segments: [
+            { word: "And" },
+            { word: "there" },
+            { word: "is" },
+            { word: "Gisela," },
+            { word: "on" },
+            { word: "a" },
+            { word: "bus!" },
+          ],
           translation: "E lá está Gisela, em um ônibus!",
         },
         // Sentence 2
         {
-          text: "“Wait!” Ricardo calls.",
+          segments: [
+            { word: "“Wait!”" },
+            { word: "Ricardo" },
+            { word: "calls." },
+          ],
           translation: "“Espera!” Ricardo grita.",
         },
         // Sentence 3
         {
-          text: "He runs after the bus, but the bus doesn’t stop for him.",
+          segments: [
+            { word: "He" },
+            { word: "runs" },
+            { word: "after" },
+            { word: "the" },
+            { word: "bus," },
+            { word: "but" },
+            { word: "the" },
+            { word: "bus" },
+            { word: "doesn’t" },
+            { word: "stop" },
+            { word: "for" },
+            { word: "him." },
+          ],
           translation: "Ele corre atrás do ônibus, mas o ônibus não para para ele.",
         },
         // Sentence 4
         {
-          text: "Gisela sees Ricardo from the window of the bus, and she smiles.",
+          segments: [
+            { word: "Gisela" },
+            { word: "sees" },
+            { word: "Ricardo" },
+            { word: "from" },
+            { word: "the" },
+            { word: "window" },
+            { word: "of" },
+            { word: "the" },
+            { word: "bus," },
+            { word: "and" },
+            { word: "she" },
+            { word: "smiles." },
+          ],
           translation: "Gisela vê Ricardo pela janela do ônibus e sorri.",
         },
         // Sentence 5
         {
-          text: "But now Ricardo is looking down at the blue bag.",
+          segments: [
+            { word: "But" },
+            { word: "now" },
+            { word: "Ricardo" },
+            { word: "is" },
+            { word: "looking" },
+            { word: "down" },
+            { word: "at" },
+            { word: "the" },
+            { word: "blue" },
+            { word: "bag." },
+          ],
           translation: "Mas agora Ricardo está olhando para baixo, para a bolsa azul.",
         },
         // Sentence 6
         {
-          text: "“Something’s wrong,” he thinks.",
+          segments: [
+            { word: "“Something’s" },
+            { word: "wrong,”" },
+            { word: "he" },
+            { word: "thinks." },
+          ],
           translation: "“Tem alguma coisa errada”, ele pensa.",
         },
       ]),
@@ -805,32 +1363,92 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-10", [
         // Sentence 1
         {
-          text: "The bus is very hot and Gisela’s eyes close.",
+          segments: [
+            { word: "The" },
+            { word: "bus" },
+            { word: "is" },
+            { word: "very" },
+            { word: "hot" },
+            { word: "and" },
+            { word: "Gisela’s" },
+            { word: "eyes" },
+            { word: "close." },
+          ],
           translation: "O ônibus está muito quente e os olhos de Gisela se fecham.",
         },
         // Sentence 2
         {
-          text: "She sleeps after the long journey from London.",
+          segments: [
+            { word: "She" },
+            { word: "sleeps" },
+            { word: "after" },
+            { word: "the" },
+            { word: "long" },
+            { word: "journey" },
+            { word: "from" },
+            { word: "London." },
+          ],
           translation: "Ela dorme depois da longa viagem de Londres.",
         },
         // Sentence 3
         {
-          text: "A man on the bus is looking at the blue travel bag.",
+          segments: [
+            { word: "A" },
+            { word: "man" },
+            { word: "on" },
+            { word: "the" },
+            { word: "bus" },
+            { word: "is" },
+            { word: "looking" },
+            { word: "at" },
+            { word: "the" },
+            { word: "blue" },
+            { word: "travel" },
+            { word: "bag." },
+          ],
           translation: "Um homem no ônibus está olhando para a bolsa de viagem azul.",
         },
         // Sentence 4
         {
-          text: "“Maybe there’s money in that bag, or some expensive clothes,” he thinks.",
+          segments: [
+            { word: "“Maybe" },
+            { word: "there’s" },
+            { word: "money" },
+            { word: "in" },
+            { word: "that" },
+            { word: "bag," },
+            { word: "or" },
+            { word: "some" },
+            { word: "expensive" },
+            { word: "clothes,”" },
+            { word: "he" },
+            { word: "thinks." },
+          ],
           translation: "“Talvez tenha dinheiro naquela bolsa, ou algumas roupas caras”, ele pensa.",
         },
         // Sentence 5
         {
-          text: "The bus is stopping now.",
+          segments: [
+            { word: "The" },
+            { word: "bus" },
+            { word: "is" },
+            { word: "stopping" },
+            { word: "now." },
+          ],
           translation: "O ônibus está parando agora.",
         },
         // Sentence 6
         {
-          text: "Quickly, the man takes the bag and runs.",
+          segments: [
+            { word: "Quickly," },
+            { word: "the" },
+            { word: "man" },
+            { word: "takes" },
+            { word: "the" },
+            { word: "bag" },
+            { word: "and" },
+            { word: "runs." },
+          ],
           translation: "Rapidamente, o homem pega a bolsa e corre.",
         },
       ]),
@@ -884,37 +1502,97 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-11", [
         // Sentence 1
         {
-          text: "The bus stops and Gisela opens her eyes.",
+          segments: [
+            { word: "The" },
+            { word: "bus" },
+            { word: "stops" },
+            { word: "and" },
+            { word: "Gisela" },
+            { word: "opens" },
+            { word: "her" },
+            { word: "eyes." },
+          ],
           translation: "O ônibus para e Gisela abre os olhos.",
         },
         // Sentence 2
         {
-          text: "Then the bus moves again and she sees the man.",
+          segments: [
+            { word: "Then" },
+            { word: "the" },
+            { word: "bus" },
+            { word: "moves" },
+            { word: "again" },
+            { word: "and" },
+            { word: "she" },
+            { word: "sees" },
+            { word: "the" },
+            { word: "man." },
+          ],
           translation: "Depois o ônibus volta a andar e ela vê o homem.",
         },
         // Sentence 3
         {
-          text: "He is running down the street with the blue bag.",
+          segments: [
+            { word: "He" },
+            { word: "is" },
+            { word: "running" },
+            { word: "down" },
+            { word: "the" },
+            { word: "street" },
+            { word: "with" },
+            { word: "the" },
+            { word: "blue" },
+            { word: "bag." },
+          ],
           translation: "Ele está correndo pela rua com a bolsa azul.",
         },
         // Sentence 4
         {
-          text: "“Stop! Stop the bus!” Gisela says.",
+          segments: [
+            { word: "“Stop!" },
+            { word: "Stop" },
+            { word: "the" },
+            { word: "bus!”" },
+            { word: "Gisela" },
+            { word: "says." },
+          ],
           translation: "“Pare! Pare o ônibus!” Gisela diz.",
         },
         // Sentence 5
         {
-          text: "“That man has my bag!”",
+          segments: [
+            { word: "“That" },
+            { word: "man" },
+            { word: "has" },
+            { word: "my" },
+            { word: "bag!”" },
+          ],
           translation: "“Aquele homem está com a minha bolsa!”",
         },
         // Sentence 6
         {
-          text: "The bus stops again and Gisela runs after the man.",
+          segments: [
+            { word: "The" },
+            { word: "bus" },
+            { word: "stops" },
+            { word: "again" },
+            { word: "and" },
+            { word: "Gisela" },
+            { word: "runs" },
+            { word: "after" },
+            { word: "the" },
+            { word: "man." },
+          ],
           translation: "O ônibus para de novo e Gisela corre atrás do homem.",
         },
         // Sentence 7
         {
-          text: "But where is he?",
+          segments: [
+            { word: "But" },
+            { word: "where" },
+            { word: "is" },
+            { word: "he?" },
+          ],
           translation: "Mas onde ele está?",
         },
       ]),
@@ -957,42 +1635,101 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-12", [
         // Sentence 1
         {
-          text: "Gisela runs up and down the streets of Rio, but she can’t see the thief.",
+          segments: [
+            { word: "Gisela" },
+            { word: "runs" },
+            { word: "up" },
+            { word: "and" },
+            { word: "down" },
+            { word: "the" },
+            { word: "streets" },
+            { word: "of" },
+            { word: "Rio," },
+            { word: "but" },
+            { word: "she" },
+            { word: "can’t" },
+            { word: "see" },
+            { word: "the" },
+            { word: "thief." },
+          ],
           translation: "Gisela corre para cima e para baixo pelas ruas do Rio, mas não consegue ver o ladrão.",
         },
         // Sentence 2
         {
-          text: "She is angry and unhappy.",
+          segments: [
+            { word: "She" },
+            { word: "is" },
+            { word: "angry" },
+            { word: "and" },
+            { word: "unhappy." },
+          ],
           translation: "Ela está com raiva e infeliz.",
         },
         // Sentence 3
         {
-          text: "“My manuscript!” she thinks.",
+          segments: [
+            { word: "“My" },
+            { word: "manuscript!”" },
+            { word: "she" },
+            { word: "thinks." },
+          ],
           translation: "“Meu manuscrito!” ela pensa.",
         },
         // Sentence 4
         {
-          text: "“It’s in that bag!”",
+          segments: [
+            { word: "“It’s" },
+            { word: "in" },
+            { word: "that" },
+            { word: "bag!”" },
+          ],
           translation: "“Está naquela bolsa!”",
         },
         // Sentence 5
         {
-          text: "“Months and months of work!”",
+          segments: [
+            { word: "“Months" },
+            { word: "and" },
+            { word: "months" },
+            { word: "of" },
+            { word: "work!”" },
+          ],
           translation: "“Meses e meses de trabalho!”",
         },
         // Sentence 6
         {
-          text: "“What can I do now?”",
+          segments: [
+            { word: "“What" },
+            { word: "can" },
+            { word: "I" },
+            { word: "do" },
+            { word: "now?”" },
+          ],
           translation: "“O que eu faço agora?”",
         },
         // Sentence 7
         {
-          text: "“I can’t start again.”",
+          segments: [
+            { word: "“I" },
+            { word: "can’t" },
+            { word: "start" },
+            { word: "again.”" },
+          ],
           translation: "“Não posso começar de novo.”",
         },
         // Sentence 8
         {
-          text: "Then, slowly, Gisela walks home to her apartment building.",
+          segments: [
+            { word: "Then," },
+            { word: "slowly," },
+            { word: "Gisela" },
+            { word: "walks" },
+            { word: "home" },
+            { word: "to" },
+            { word: "her" },
+            { word: "apartment" },
+            { word: "building." },
+          ],
           translation: "Então, devagar, Gisela vai a pé até o prédio onde mora.",
         },
       ]),
@@ -1035,52 +1772,111 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-13", [
         // Sentence 1
         {
-          text: "Ricardo is waiting for her at the door!",
+          segments: [
+            { word: "Ricardo" },
+            { word: "is" },
+            { word: "waiting" },
+            { word: "for" },
+            { word: "her" },
+            { word: "at" },
+            { word: "the" },
+            { word: "door!" },
+          ],
           translation: "Ricardo está esperando por ela na porta!",
         },
         // Sentence 2
         {
-          text: "“What do you want, Ricardo?” Gisela says.",
+          segments: [
+            { word: "“What" },
+            { word: "do" },
+            { word: "you" },
+            { word: "want," },
+            { word: "Ricardo?”" },
+            { word: "Gisela" },
+            { word: "says." },
+          ],
           translation: "“O que você quer, Ricardo?” Gisela diz.",
         },
         // Sentence 3
         {
-          text: "“Oh! Is that my bag?”",
+          segments: [
+            { word: "“Oh!" },
+            { word: "Is" },
+            { word: "that" },
+            { word: "my" },
+            { word: "bag?”" },
+          ],
           translation: "“Ah! Essa é a minha bolsa?”",
         },
         // Sentence 4
         {
-          text: "Ricardo smiles.",
+          segments: [
+            { word: "Ricardo" },
+            { word: "smiles." },
+          ],
           translation: "Ricardo sorri.",
         },
         // Sentence 5
         {
-          text: "“I have your bag and you have—” He stops.",
+          segments: [
+            { word: "“I" },
+            { word: "have" },
+            { word: "your" },
+            { word: "bag" },
+            { word: "and" },
+            { word: "you" },
+            { word: "have—”" },
+            { word: "He" },
+            { word: "stops." },
+          ],
           translation: "“Eu estou com a sua bolsa e você está com—” Ele para.",
         },
         // Sentence 6
         {
-          text: "“Where is it?”",
+          segments: [
+            { word: "“Where" },
+            { word: "is" },
+            { word: "it?”" },
+          ],
           translation: "“Onde está?”",
         },
         // Sentence 7
         {
-          text: "“Where’s my bag?”",
+          segments: [
+            { word: "“Where’s" },
+            { word: "my" },
+            { word: "bag?”" },
+          ],
           translation: "“Onde está a minha bolsa?”",
         },
         // Sentence 8
         {
-          text: "“Your bag?” Gisela says.",
+          segments: [
+            { word: "“Your" },
+            { word: "bag?”" },
+            { word: "Gisela" },
+            { word: "says." },
+          ],
           translation: "“A sua bolsa?” Gisela diz.",
         },
         // Sentence 9
         {
-          text: "“Oh! I’m sorry.”",
+          segments: [
+            { word: "“Oh!" },
+            { word: "I’m" },
+            { word: "sorry.”" },
+          ],
           translation: "“Ah! Desculpa.”",
         },
         // Sentence 10
         {
-          text: "“A thief has your bag!”",
+          segments: [
+            { word: "“A" },
+            { word: "thief" },
+            { word: "has" },
+            { word: "your" },
+            { word: "bag!”" },
+          ],
           translation: "“Um ladrão está com a sua bolsa!”",
         },
       ]),
@@ -1123,42 +1919,105 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-14", [
         // Sentence 1
         {
-          text: "The thief is looking at the things in Ricardo’s bag.",
+          segments: [
+            { word: "The" },
+            { word: "thief" },
+            { word: "is" },
+            { word: "looking" },
+            { word: "at" },
+            { word: "the" },
+            { word: "things" },
+            { word: "in" },
+            { word: "Ricardo’s" },
+            { word: "bag." },
+          ],
           translation: "O ladrão está olhando para as coisas na bolsa de Ricardo.",
         },
         // Sentence 2
         {
-          text: "He doesn’t understand.",
+          segments: [
+            { word: "He" },
+            { word: "doesn’t" },
+            { word: "understand." },
+          ],
           translation: "Ele não entende.",
         },
         // Sentence 3
         {
-          text: "They aren’t the clothes of a pretty young woman.",
+          segments: [
+            { word: "They" },
+            { word: "aren’t" },
+            { word: "the" },
+            { word: "clothes" },
+            { word: "of" },
+            { word: "a" },
+            { word: "pretty" },
+            { word: "young" },
+            { word: "woman." },
+          ],
           translation: "Aquelas não são as roupas de uma jovem bonita.",
         },
         // Sentence 4
         {
-          text: "“What’s this?” he thinks.",
+          segments: [
+            { word: "“What’s" },
+            { word: "this?”" },
+            { word: "he" },
+            { word: "thinks." },
+          ],
           translation: "“O que é isso?” ele pensa.",
         },
         // Sentence 5
         {
-          text: "“Dirty shirts!”",
+          segments: [
+            { word: "“Dirty" },
+            { word: "shirts!”" },
+          ],
           translation: "“Camisas sujas!”",
         },
         // Sentence 6
         {
-          text: "“Dirty old jeans!”",
+          segments: [
+            { word: "“Dirty" },
+            { word: "old" },
+            { word: "jeans!”" },
+          ],
           translation: "“Jeans velhos e sujos!”",
         },
         // Sentence 7
         {
-          text: "He looks for some money or an expensive dress, but he doesn’t find them.",
+          segments: [
+            { word: "He" },
+            { word: "looks" },
+            { word: "for" },
+            { word: "some" },
+            { word: "money" },
+            { word: "or" },
+            { word: "an" },
+            { word: "expensive" },
+            { word: "dress," },
+            { word: "but" },
+            { word: "he" },
+            { word: "doesn’t" },
+            { word: "find" },
+            { word: "them." },
+          ],
           translation: "Ele procura algum dinheiro ou um vestido caro, mas não encontra.",
         },
         // Sentence 8
         {
-          text: "He leaves the clothes in the street and walks away.",
+          segments: [
+            { word: "He" },
+            { word: "leaves" },
+            { word: "the" },
+            { word: "clothes" },
+            { word: "in" },
+            { word: "the" },
+            { word: "street" },
+            { word: "and" },
+            { word: "walks" },
+            { word: "away." },
+          ],
           translation: "Ele deixa as roupas na rua e vai embora.",
         },
       ]),
@@ -1201,62 +2060,131 @@ export const theBigBagMistake = {
       sentences: sentenceTracks("page-15", [
         // Sentence 1
         {
-          text: "“I have my manuscript!” Gisela says.",
+          segments: [
+            { word: "“I" },
+            { word: "have" },
+            { word: "my" },
+            { word: "manuscript!”" },
+            { word: "Gisela" },
+            { word: "says." },
+          ],
           translation: "“Estou com o meu manuscrito!” Gisela diz.",
         },
         // Sentence 2
         {
-          text: "“Thank you.”",
+          segments: [
+            { word: "“Thank" },
+            { word: "you.”" },
+          ],
           translation: "“Obrigada.”",
         },
         // Sentence 3
         {
-          text: "Ricardo laughs.",
+          segments: [
+            { word: "Ricardo" },
+            { word: "laughs." },
+          ],
           translation: "Ricardo ri.",
         },
         // Sentence 4
         {
-          text: "“And the thief can have my old shirts and jeans!” he says.",
+          segments: [
+            { word: "“And" },
+            { word: "the" },
+            { word: "thief" },
+            { word: "can" },
+            { word: "have" },
+            { word: "my" },
+            { word: "old" },
+            { word: "shirts" },
+            { word: "and" },
+            { word: "jeans!”" },
+            { word: "he" },
+            { word: "says." },
+          ],
           translation: "“E o ladrão pode ficar com as minhas camisas velhas e os meus jeans!” ele diz.",
         },
         // Sentence 5
         {
-          text: "“A big mistake!”",
+          segments: [
+            { word: "“A" },
+            { word: "big" },
+            { word: "mistake!”" },
+          ],
           translation: "“Um erro enorme!”",
         },
         // Sentence 6
         {
-          text: "She smiles at him.",
+          segments: [
+            { word: "She" },
+            { word: "smiles" },
+            { word: "at" },
+            { word: "him." },
+          ],
           translation: "Ela sorri para ele.",
         },
         // Sentence 7
         {
-          text: "“A lucky mistake for me,” she says.",
+          segments: [
+            { word: "“A" },
+            { word: "lucky" },
+            { word: "mistake" },
+            { word: "for" },
+            { word: "me,”" },
+            { word: "she" },
+            { word: "says." },
+          ],
           translation: "“Um erro de sorte para mim”, ela diz.",
         },
         // Sentence 8
         {
-          text: "“But how—?”",
+          segments: [
+            { word: "“But" },
+            { word: "how—?”" },
+          ],
           translation: "“Mas como—?”",
         },
         // Sentence 9
         {
-          text: "“How do I know your address?” Ricardo says.",
+          segments: [
+            { word: "“How" },
+            { word: "do" },
+            { word: "I" },
+            { word: "know" },
+            { word: "your" },
+            { word: "address?”" },
+            { word: "Ricardo" },
+            { word: "says." },
+          ],
           translation: "“Como eu sei o seu endereço?” Ricardo diz.",
         },
         // Sentence 10
         {
-          text: "“It’s on the label.”",
+          segments: [
+            { word: "“It’s" },
+            { word: "on" },
+            { word: "the" },
+            { word: "label.”" },
+          ],
           translation: "“Está na etiqueta.”",
         },
         // Sentence 11
         {
-          text: "“You read books, Gisela.”",
+          segments: [
+            { word: "“You" },
+            { word: "read" },
+            { word: "books," },
+            { word: "Gisela.”" },
+          ],
           translation: "“Você lê livros, Gisela.”",
         },
         // Sentence 12
         {
-          text: "“I read labels!”",
+          segments: [
+            { word: "“I" },
+            { word: "read" },
+            { word: "labels!”" },
+          ],
           translation: "“Eu leio etiquetas!”",
         },
       ]),

@@ -1,4 +1,9 @@
-const immutableCache = "public, max-age=31536000, immutable";
+// O navegador pode guardar a resposta, mas precisa revalidar sempre com o
+// Worker antes de usar; a validação é pelo ETag atual do objeto no R2.
+const browserCacheControl = "public, max-age=0, must-revalidate";
+// O cache do Worker só guarda o corpo depois de conferir o ETag com o R2, então
+// a cópia interna pode durar bastante sem risco de servir um arquivo trocado.
+const cacheStorageControl = "public, max-age=31536000, immutable";
 
 const getObjectKey = (path) =>
   (Array.isArray(path) ? path : [path])
@@ -27,14 +32,28 @@ const getPreviousMediaKey = (key) => {
   return match ? match[1] + key.slice(match[0].length) : null;
 };
 
-const createHeaders = (object) => {
+const createHeaders = (object, cacheControl = browserCacheControl) => {
   const headers = new Headers();
   object.writeHttpMetadata(headers);
   headers.set("Accept-Ranges", "bytes");
-  headers.set("Cache-Control", immutableCache);
+  headers.set("Cache-Control", cacheControl);
   headers.set("ETag", object.httpEtag);
   return headers;
 };
+
+const normalizeEtag = (value) => value.trim().replace(/^W\//, "");
+
+const matchesIfNoneMatch = (header, etag) => {
+  if (!header) return false;
+  if (header.trim() === "*") return true;
+  const current = normalizeEtag(etag);
+  return header
+    .split(",")
+    .some((candidate) => normalizeEtag(candidate) === current);
+};
+
+const matchesIfRange = (header, etag) =>
+  Boolean(header) && header.trim() === etag;
 
 const privatePrefixes = ["game-saves/", "tts-cache/"];
 
@@ -42,6 +61,17 @@ const getKeyFromContext = (context) => {
   const key = getObjectKey(context.params.path);
   const isPrivate = privatePrefixes.some((prefix) => key.startsWith(prefix));
   return key && !key.includes("..") && !isPrivate ? key : null;
+};
+
+const resolveObject = async (bucket, key) => {
+  const current = await bucket.head(key);
+  if (current) return { object: current, objectKey: key };
+
+  const previousKey = getPreviousMediaKey(key);
+  if (!previousKey) return null;
+
+  const previous = await bucket.head(previousKey);
+  return previous ? { object: previous, objectKey: previousKey } : null;
 };
 
 export async function onRequestHead(context) {
@@ -52,13 +82,26 @@ export async function onRequestHead(context) {
   const key = getKeyFromContext(context);
   if (!key) return new Response(null, { status: 400 });
 
-  const current = await context.env.MEDIA.head(key);
-  const previousKey = current ? null : getPreviousMediaKey(key);
-  const object = previousKey ? await context.env.MEDIA.head(previousKey) : current;
-  if (!object) return new Response(null, { status: 404 });
+  const resolved = await resolveObject(context.env.MEDIA, key);
+  if (!resolved) return new Response(null, { status: 404 });
 
-  const headers = createHeaders(object);
-  if (previousKey) headers.set("Cache-Control", "no-store");
+  const { object, objectKey } = resolved;
+  const isCurrentKey = objectKey === key;
+  const headers = createHeaders(
+    object,
+    isCurrentKey ? browserCacheControl : "no-store",
+  );
+
+  if (
+    isCurrentKey &&
+    matchesIfNoneMatch(
+      context.request.headers.get("If-None-Match"),
+      object.httpEtag,
+    )
+  ) {
+    return new Response(null, { status: 304, headers });
+  }
+
   headers.set("Content-Length", String(object.size));
   return new Response(null, { status: 200, headers });
 }
@@ -73,58 +116,96 @@ export async function onRequestGet(context) {
     return new Response("Invalid media path.", { status: 400 });
   }
 
-  const rangeRequested = context.request.headers.has("Range");
+  const { MEDIA } = context.env;
+  const request = context.request;
   const cache = caches.default;
 
-  if (!rangeRequested) {
-    const cached = await cache.match(context.request);
-    if (cached) return cached;
+  const resolved = await resolveObject(MEDIA, key);
+  if (!resolved) return new Response("Media not found.", { status: 404 });
+
+  const { object: metadata, objectKey } = resolved;
+  const isCurrentKey = objectKey === key;
+  const cacheControl = isCurrentKey ? browserCacheControl : "no-store";
+
+  if (
+    isCurrentKey &&
+    matchesIfNoneMatch(request.headers.get("If-None-Match"), metadata.httpEtag)
+  ) {
+    return new Response(null, { status: 304, headers: createHeaders(metadata) });
   }
 
-  let object;
-  let objectKey = key;
-  const options = rangeRequested ? { range: context.request.headers } : undefined;
+  const ifRange = request.headers.get("If-Range");
+  const useRange =
+    request.headers.has("Range") &&
+    (!ifRange || matchesIfRange(ifRange, metadata.httpEtag));
 
-  try {
-    object = await context.env.MEDIA.get(key, options);
-    const previousKey = object ? null : getPreviousMediaKey(key);
-    if (previousKey) {
-      objectKey = previousKey;
-      object = await context.env.MEDIA.get(objectKey, options);
-    }
-  } catch (error) {
-    const message = error instanceof Error ? error.message : String(error);
-    if (!message.includes("InvalidRange") && !message.includes("10039")) {
-      throw error;
+  if (useRange) {
+    let object;
+
+    try {
+      object = await MEDIA.get(objectKey, { range: request.headers });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      if (!message.includes("InvalidRange") && !message.includes("10039")) {
+        throw error;
+      }
+
+      const headers = createHeaders(metadata, cacheControl);
+      headers.set("Content-Range", `bytes */${metadata.size}`);
+      return new Response("Requested range is not satisfiable.", {
+        status: 416,
+        headers,
+      });
     }
 
-    const metadata = await context.env.MEDIA.head(objectKey);
-    const headers = new Headers({ "Accept-Ranges": "bytes" });
-    if (metadata) headers.set("Content-Range", `bytes */${metadata.size}`);
-    return new Response("Requested range is not satisfiable.", {
-      status: 416,
-      headers,
-    });
+    if (!object) return new Response("Media not found.", { status: 404 });
+
+    const headers = createHeaders(object, cacheControl);
+
+    if (object.range) {
+      const { offset, length } = object.range;
+      const end = offset + length - 1;
+      headers.set("Content-Range", `bytes ${offset}-${end}/${object.size}`);
+      headers.set("Content-Length", String(length));
+      return new Response(object.body, { status: 206, headers });
+    }
+
+    headers.set("Content-Length", String(object.size));
+    return new Response(object.body, { status: 200, headers });
   }
 
+  // Antes de usar o corpo guardado no cache do Worker, confere o ETag atual no
+  // R2. Assim um arquivo substituído com o mesmo nome/URL é lido na hora.
+  if (isCurrentKey) {
+    const cached = await cache.match(request);
+    if (
+      cached &&
+      cached.status === 200 &&
+      !cached.headers.has("Content-Range") &&
+      cached.headers.get("ETag") === metadata.httpEtag
+    ) {
+      const headers = createHeaders(metadata, browserCacheControl);
+      headers.set("Content-Length", String(metadata.size));
+      return new Response(cached.body, { status: 200, headers });
+    }
+  }
+
+  const object = await MEDIA.get(objectKey);
   if (!object) return new Response("Media not found.", { status: 404 });
 
-  const headers = createHeaders(object);
-
-  if (objectKey !== key) headers.set("Cache-Control", "no-store");
-
-  if (rangeRequested && object.range) {
-    const { offset, length } = object.range;
-    const end = offset + length - 1;
-    headers.set("Content-Range", `bytes ${offset}-${end}/${object.size}`);
-    headers.set("Content-Length", String(length));
-
-    return new Response(object.body, { status: 206, headers });
-  }
-
+  const headers = createHeaders(object, cacheControl);
   headers.set("Content-Length", String(object.size));
   const response = new Response(object.body, { status: 200, headers });
-  if (objectKey === key) context.waitUntil(cache.put(context.request, response.clone()));
+
+  if (isCurrentKey) {
+    const cacheHeaders = createHeaders(object, cacheStorageControl);
+    cacheHeaders.set("Content-Length", String(object.size));
+    const cacheResponse = new Response(response.clone().body, {
+      status: 200,
+      headers: cacheHeaders,
+    });
+    context.waitUntil(cache.put(request, cacheResponse));
+  }
 
   return response;
 }

@@ -39,83 +39,125 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "Simon Simple is", start: 0 },
-            { text: "at the station.", start: 1.83 },
+            { word: "Simon" },
+            { word: "Simple" },
+            { word: "is" },
+            { word: "at" },
+            { word: "the" },
+            { word: "station." },
           ],
           translation: "Simon Simple está na estação.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "He is going", start: 0 },
-            { text: "on a train.", start: 1.59 },
+            { word: "He" },
+            { word: "is" },
+            { word: "going" },
+            { word: "on" },
+            { word: "a" },
+            { word: "train." },
           ],
           translation: "Ele vai viajar de trem.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "There are policemen", start: 0 },
-            { text: "at the station.", start: 2.07 },
+            { word: "There" },
+            { word: "are" },
+            { word: "policemen" },
+            { word: "at" },
+            { word: "the" },
+            { word: "station." },
           ],
           translation: "Tem policiais na estação.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "There are policemen", start: 0 },
-            { text: "on the trains.", start: 2.07 },
+            { word: "There" },
+            { word: "are" },
+            { word: "policemen" },
+            { word: "on" },
+            { word: "the" },
+            { word: "trains." },
           ],
           translation: "Tem policiais nos trens.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "They are all", start: 0 },
-            { text: "working very hard.", start: 1.65 },
+            { word: "They" },
+            { word: "are" },
+            { word: "all" },
+            { word: "working" },
+            { word: "very" },
+            { word: "hard." },
           ],
           translation: "Todos eles estão trabalhando muito.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“Why are the", start: 0 },
-            { text: "police here?” Simon", start: 1.59 },
-            { text: "asks a man.", start: 3.54 },
+            { word: "“Why" },
+            { word: "are" },
+            { word: "the" },
+            { word: "police" },
+            { word: "here?”" },
+            { word: "Simon" },
+            { word: "asks" },
+            { word: "a" },
+            { word: "man." },
           ],
           translation: "“Por que a polícia está aqui?” Simon pergunta a um homem.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“Look,” the man", start: 0 },
-            { text: "says.", start: 1.65 },
+            { word: "“Look,”" },
+            { word: "the" },
+            { word: "man" },
+            { word: "says." },
           ],
           translation: "“Olha só”, diz o homem.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "Simon looks at", start: 0 },
-            { text: "the man’s newspaper.", start: 1.77 },
+            { word: "Simon" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "the" },
+            { word: "man’s" },
+            { word: "newspaper." },
           ],
           translation: "Simon olha para o jornal do homem.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“Do you know", start: 0 },
-            { text: "this man?” he", start: 1.59 },
-            { text: "reads.", start: 3.18 },
+            { word: "“Do" },
+            { word: "you" },
+            { word: "know" },
+            { word: "this" },
+            { word: "man?”" },
+            { word: "he" },
+            { word: "reads." },
           ],
           translation: "“Você conhece este homem?”, ele lê.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "“He’s a spy!", start: 0 },
-            { text: "Find him! Stop", start: 1.82 },
-            { text: "him! Catch him!”", start: 3.53 },
+            { word: "“He’s" },
+            { word: "a" },
+            { word: "spy!" },
+            { word: "Find" },
+            { word: "him!" },
+            { word: "Stop" },
+            { word: "him!" },
+            { word: "Catch" },
+            { word: "him!”" },
           ],
           translation: "“Ele é um espião! Encontre-o! Pare-o! Pegue-o!”",
         },
@@ -158,87 +200,128 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "Simon looks at", start: 0 },
-            { text: "the people in", start: 1.77 },
-            { text: "the station.", start: 3.48 },
+            { word: "Simon" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "the" },
+            { word: "people" },
+            { word: "in" },
+            { word: "the" },
+            { word: "station." },
           ],
           translation: "Simon olha para as pessoas na estação.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "He can see", start: 0 },
-            { text: "students in jeans,", start: 1.53 },
-            { text: "and men in", start: 3.88 },
-            { text: "suits.", start: 5.41 },
+            { word: "He" },
+            { word: "can" },
+            { word: "see" },
+            { word: "students" },
+            { word: "in" },
+            { word: "jeans," },
+            { word: "and" },
+            { word: "men" },
+            { word: "in" },
+            { word: "suits." },
           ],
           translation: "Ele vê estudantes de jeans e homens de terno.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "He can see", start: 0 },
-            { text: "families and children.", start: 1.53 },
+            { word: "He" },
+            { word: "can" },
+            { word: "see" },
+            { word: "families" },
+            { word: "and" },
+            { word: "children." },
           ],
           translation: "Ele vê famílias e crianças.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "He can’t see", start: 0 },
-            { text: "any spies.", start: 1.59 },
+            { word: "He" },
+            { word: "can’t" },
+            { word: "see" },
+            { word: "any" },
+            { word: "spies." },
           ],
           translation: "Ele não vê nenhum espião.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "Simon’s train goes", start: 0 },
-            { text: "at 11.00, and", start: 1.95 },
-            { text: "it is 10.57", start: 4.74 },
-            { text: "now.", start: 7.47 },
+            { word: "Simon’s" },
+            { word: "train" },
+            { word: "goes" },
+            { word: "at" },
+            { word: "11.00," },
+            { word: "and" },
+            { word: "it" },
+            { word: "is" },
+            { word: "10.57" },
+            { word: "now." },
           ],
           translation: "O trem de Simon parte às 11h, e agora são 10h57.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "Simon runs to", start: 0 },
-            { text: "the train.", start: 1.71 },
+            { word: "Simon" },
+            { word: "runs" },
+            { word: "to" },
+            { word: "the" },
+            { word: "train." },
           ],
           translation: "Simon corre para o trem.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "There is an", start: 0 },
-            { text: "old woman with", start: 1.59 },
-            { text: "an umbrella near", start: 3.36 },
-            { text: "Simon.", start: 5.25 },
+            { word: "There" },
+            { word: "is" },
+            { word: "an" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "with" },
+            { word: "an" },
+            { word: "umbrella" },
+            { word: "near" },
+            { word: "Simon." },
           ],
           translation: "Tem uma velhinha com um guarda-chuva perto de Simon.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "She is walking", start: 0 },
-            { text: "very fast.", start: 1.77 },
+            { word: "She" },
+            { word: "is" },
+            { word: "walking" },
+            { word: "very" },
+            { word: "fast." },
           ],
           translation: "Ela está andando muito rápido.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Simon doesn’t see", start: 0 },
-            { text: "her.", start: 1.89 },
+            { word: "Simon" },
+            { word: "doesn’t" },
+            { word: "see" },
+            { word: "her." },
           ],
           translation: "Simon não a vê.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "He doesn’t see", start: 0 },
-            { text: "her bag.", start: 1.71 },
+            { word: "He" },
+            { word: "doesn’t" },
+            { word: "see" },
+            { word: "her" },
+            { word: "bag." },
           ],
           translation: "Ele não vê a bolsa dela.",
         },
@@ -284,92 +367,133 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "The old woman’s", start: 0 },
-            { text: "bag hits Simon’s", start: 1.77 },
-            { text: "foot.", start: 3.6 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "bag" },
+            { word: "hits" },
+            { word: "Simon’s" },
+            { word: "foot." },
           ],
           translation: "A bolsa da velhinha bate no pé de Simon.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "Simon falls.", start: 0 },
+            { word: "Simon" },
+            { word: "falls." },
           ],
           translation: "Simon cai.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "His bag opens.", start: 0 },
+            { word: "His" },
+            { word: "bag" },
+            { word: "opens." },
           ],
           translation: "A bolsa dele se abre.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "His things fall", start: 0 },
-            { text: "to the ground.", start: 1.83 },
+            { word: "His" },
+            { word: "things" },
+            { word: "fall" },
+            { word: "to" },
+            { word: "the" },
+            { word: "ground." },
           ],
           translation: "As coisas dele caem no chão.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "The old woman’s", start: 0 },
-            { text: "bag is open,", start: 1.77 },
-            { text: "too.", start: 3.76 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "bag" },
+            { word: "is" },
+            { word: "open," },
+            { word: "too." },
           ],
           translation: "A bolsa da velhinha também está aberta.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "A letter falls", start: 0 },
-            { text: "out.", start: 1.77 },
+            { word: "A" },
+            { word: "letter" },
+            { word: "falls" },
+            { word: "out." },
           ],
           translation: "Uma carta cai para fora.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "Simon puts his", start: 0 },
-            { text: "things into his", start: 1.77 },
-            { text: "bag.", start: 3.6 },
+            { word: "Simon" },
+            { word: "puts" },
+            { word: "his" },
+            { word: "things" },
+            { word: "into" },
+            { word: "his" },
+            { word: "bag." },
           ],
           translation: "Simon guarda as coisas dele na bolsa.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "The old woman’s", start: 0 },
-            { text: "letter is with", start: 1.77 },
-            { text: "Simon’s things.", start: 3.54 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "letter" },
+            { word: "is" },
+            { word: "with" },
+            { word: "Simon’s" },
+            { word: "things." },
           ],
           translation: "A carta da velhinha está junto com as coisas de Simon.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Simon does not", start: 0 },
-            { text: "see it.", start: 1.77 },
+            { word: "Simon" },
+            { word: "does" },
+            { word: "not" },
+            { word: "see" },
+            { word: "it." },
           ],
           translation: "Simon não percebe.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "He puts the", start: 0 },
-            { text: "old woman’s letter", start: 1.59 },
-            { text: "in his bag.", start: 3.54 },
+            { word: "He" },
+            { word: "puts" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "letter" },
+            { word: "in" },
+            { word: "his" },
+            { word: "bag." },
           ],
           translation: "Ele guarda a carta da velhinha na bolsa.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "He closes his", start: 0 },
-            { text: "bag and runs", start: 1.71 },
-            { text: "to the train.", start: 3.36 },
+            { word: "He" },
+            { word: "closes" },
+            { word: "his" },
+            { word: "bag" },
+            { word: "and" },
+            { word: "runs" },
+            { word: "to" },
+            { word: "the" },
+            { word: "train." },
           ],
           translation: "Ele fecha a bolsa e corre para o trem.",
         },
@@ -416,90 +540,129 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "Simon sits down", start: 0 },
-            { text: "in the train.", start: 1.83 },
+            { word: "Simon" },
+            { word: "sits" },
+            { word: "down" },
+            { word: "in" },
+            { word: "the" },
+            { word: "train." },
           ],
           translation: "Simon se senta no trem.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "There is a", start: 0 },
-            { text: "beautiful girl beside", start: 1.53 },
-            { text: "him.", start: 3.72 },
+            { word: "There" },
+            { word: "is" },
+            { word: "a" },
+            { word: "beautiful" },
+            { word: "girl" },
+            { word: "beside" },
+            { word: "him." },
           ],
           translation: "Tem uma garota linda ao lado dele.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Hello,” Simon says.", start: 0 },
+            { word: "“Hello,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Oi”, Simon diz.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Hello,” the girl", start: 0 },
-            { text: "says.", start: 1.77 },
+            { word: "“Hello,”" },
+            { word: "the" },
+            { word: "girl" },
+            { word: "says." },
           ],
           translation: "“Oi”, a garota diz.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "The old woman", start: 0 },
-            { text: "is on the", start: 1.71 },
-            { text: "train, too.", start: 3.18 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "is" },
+            { word: "on" },
+            { word: "the" },
+            { word: "train," },
+            { word: "too." },
           ],
           translation: "A velhinha também está no trem.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "She is looking", start: 0 },
-            { text: "at Simon’s bag.", start: 1.77 },
+            { word: "She" },
+            { word: "is" },
+            { word: "looking" },
+            { word: "at" },
+            { word: "Simon’s" },
+            { word: "bag." },
           ],
           translation: "Ela está olhando para a bolsa de Simon.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "She wants her", start: 0 },
-            { text: "letter.", start: 1.71 },
+            { word: "She" },
+            { word: "wants" },
+            { word: "her" },
+            { word: "letter." },
           ],
           translation: "Ela quer a carta dela.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "There are policemen", start: 0 },
-            { text: "on the train.", start: 2.07 },
+            { word: "There" },
+            { word: "are" },
+            { word: "policemen" },
+            { word: "on" },
+            { word: "the" },
+            { word: "train." },
           ],
           translation: "Tem policiais no trem.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "They can’t find", start: 0 },
-            { text: "the spy.", start: 1.77 },
+            { word: "They" },
+            { word: "can’t" },
+            { word: "find" },
+            { word: "the" },
+            { word: "spy." },
           ],
           translation: "Eles não conseguem encontrar o espião.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "The old woman", start: 0 },
-            { text: "sees the policemen.", start: 1.71 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "sees" },
+            { word: "the" },
+            { word: "policemen." },
           ],
           translation: "A velhinha vê os policiais.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "She turns and", start: 0 },
-            { text: "walks quickly down", start: 1.71 },
-            { text: "the train.", start: 3.72 },
+            { word: "She" },
+            { word: "turns" },
+            { word: "and" },
+            { word: "walks" },
+            { word: "quickly" },
+            { word: "down" },
+            { word: "the" },
+            { word: "train." },
           ],
           translation: "Ela se vira e sai andando rápido pelo trem.",
         },
@@ -542,83 +705,117 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "Simon likes the", start: 0 },
-            { text: "girl.", start: 1.83 },
+            { word: "Simon" },
+            { word: "likes" },
+            { word: "the" },
+            { word: "girl." },
           ],
           translation: "Simon gosta da garota.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "She likes him.", start: 0 },
+            { word: "She" },
+            { word: "likes" },
+            { word: "him." },
           ],
           translation: "Ela gosta dele.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“There’s a restaurant", start: 0 },
-            { text: "on the train,”", start: 2.07 },
-            { text: "Simon says.", start: 3.72 },
+            { word: "“There’s" },
+            { word: "a" },
+            { word: "restaurant" },
+            { word: "on" },
+            { word: "the" },
+            { word: "train,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Tem um restaurante no trem”, Simon diz.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Do you want", start: 0 },
-            { text: "a cup of", start: 1.59 },
-            { text: "coffee?”", start: 3 },
+            { word: "“Do" },
+            { word: "you" },
+            { word: "want" },
+            { word: "a" },
+            { word: "cup" },
+            { word: "of" },
+            { word: "coffee?”" },
           ],
           translation: "“Você quer uma xícara de café?”",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“Yes, please,” the", start: 0 },
-            { text: "girl says.", start: 1.77 },
+            { word: "“Yes," },
+            { word: "please,”" },
+            { word: "the" },
+            { word: "girl" },
+            { word: "says." },
           ],
           translation: "“Sim, por favor”, a garota diz.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“OK, wait here,”", start: 0 },
-            { text: "Simon says.", start: 1.65 },
+            { word: "“OK," },
+            { word: "wait" },
+            { word: "here,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Tá bom, espera aqui”, Simon diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "Simon takes his", start: 0 },
-            { text: "bag and goes", start: 1.83 },
-            { text: "to the restaurant.", start: 3.48 },
+            { word: "Simon" },
+            { word: "takes" },
+            { word: "his" },
+            { word: "bag" },
+            { word: "and" },
+            { word: "goes" },
+            { word: "to" },
+            { word: "the" },
+            { word: "restaurant." },
           ],
           translation: "Simon pega a bolsa e vai para o restaurante.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "The old woman", start: 0 },
-            { text: "is waiting for", start: 1.71 },
-            { text: "him.", start: 3.48 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "is" },
+            { word: "waiting" },
+            { word: "for" },
+            { word: "him." },
           ],
           translation: "A velhinha está esperando por ele.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Simon doesn’t see", start: 0 },
-            { text: "her.", start: 1.89 },
+            { word: "Simon" },
+            { word: "doesn’t" },
+            { word: "see" },
+            { word: "her." },
           ],
           translation: "Simon não a vê.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "He doesn’t see", start: 0 },
-            { text: "her foot.", start: 1.71 },
+            { word: "He" },
+            { word: "doesn’t" },
+            { word: "see" },
+            { word: "her" },
+            { word: "foot." },
           ],
           translation: "Ele não vê o pé dela.",
         },
@@ -658,83 +855,121 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "The train is", start: 0 },
-            { text: "going fast.", start: 1.65 },
+            { word: "The" },
+            { word: "train" },
+            { word: "is" },
+            { word: "going" },
+            { word: "fast." },
           ],
           translation: "O trem está andando rápido.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "Simon falls.", start: 0 },
+            { word: "Simon" },
+            { word: "falls." },
           ],
           translation: "Simon cai.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "The old woman", start: 0 },
-            { text: "falls, too.", start: 1.71 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "falls," },
+            { word: "too." },
           ],
           translation: "A velhinha cai também.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "She sits down", start: 0 },
-            { text: "on the floor.", start: 1.71 },
+            { word: "She" },
+            { word: "sits" },
+            { word: "down" },
+            { word: "on" },
+            { word: "the" },
+            { word: "floor." },
           ],
           translation: "Ela se senta no chão.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“Oh, I’m sorry,”", start: 0 },
-            { text: "Simon says.", start: 1.59 },
+            { word: "“Oh," },
+            { word: "I’m" },
+            { word: "sorry,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Ah, desculpa”, Simon diz.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "He helps the", start: 0 },
-            { text: "old woman.", start: 1.65 },
+            { word: "He" },
+            { word: "helps" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman." },
           ],
           translation: "Ele ajuda a velhinha.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "Simon sees the", start: 0 },
-            { text: "old woman’s shoes.", start: 1.77 },
+            { word: "Simon" },
+            { word: "sees" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "shoes." },
           ],
           translation: "Simon vê os sapatos da velhinha.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "He looks at", start: 0 },
-            { text: "her shoes, and", start: 1.59 },
-            { text: "he looks at", start: 3.3 },
-            { text: "her face.", start: 4.89 },
+            { word: "He" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "her" },
+            { word: "shoes," },
+            { word: "and" },
+            { word: "he" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "her" },
+            { word: "face." },
           ],
           translation: "Ele olha para os sapatos dela e depois para o rosto dela.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“They’re not women’s", start: 0 },
-            { text: "shoes,” Simon thinks.", start: 1.95 },
+            { word: "“They’re" },
+            { word: "not" },
+            { word: "women’s" },
+            { word: "shoes,”" },
+            { word: "Simon" },
+            { word: "thinks." },
           ],
           translation: "“Esses não são sapatos de mulher”, Simon pensa.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "Simon buys the", start: 0 },
-            { text: "coffee and goes", start: 1.77 },
-            { text: "back to the", start: 3.6 },
-            { text: "girl.", start: 5.19 },
+            { word: "Simon" },
+            { word: "buys" },
+            { word: "the" },
+            { word: "coffee" },
+            { word: "and" },
+            { word: "goes" },
+            { word: "back" },
+            { word: "to" },
+            { word: "the" },
+            { word: "girl." },
           ],
           translation: "Simon compra o café e volta para a garota.",
         },
@@ -769,105 +1004,147 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "The train stops.", start: 0 },
+            { word: "The" },
+            { word: "train" },
+            { word: "stops." },
           ],
           translation: "O trem para.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "Simon and the", start: 0 },
-            { text: "girl are going", start: 1.71 },
-            { text: "on a boat", start: 3.48 },
-            { text: "now.", start: 4.95 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "the" },
+            { word: "girl" },
+            { word: "are" },
+            { word: "going" },
+            { word: "on" },
+            { word: "a" },
+            { word: "boat" },
+            { word: "now." },
           ],
           translation: "Agora Simon e a garota vão andar de barco.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "They walk from", start: 0 },
-            { text: "the train to", start: 1.77 },
-            { text: "the boat.", start: 3.42 },
+            { word: "They" },
+            { word: "walk" },
+            { word: "from" },
+            { word: "the" },
+            { word: "train" },
+            { word: "to" },
+            { word: "the" },
+            { word: "boat." },
           ],
           translation: "Eles vão do trem até o barco a pé.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "There are policemen", start: 0 },
-            { text: "here, too.", start: 2.07 },
+            { word: "There" },
+            { word: "are" },
+            { word: "policemen" },
+            { word: "here," },
+            { word: "too." },
           ],
           translation: "Tem policiais aqui também.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“What do they", start: 0 },
-            { text: "want?” the girl", start: 1.65 },
-            { text: "asks.", start: 3.36 },
+            { word: "“What" },
+            { word: "do" },
+            { word: "they" },
+            { word: "want?”" },
+            { word: "the" },
+            { word: "girl" },
+            { word: "asks." },
           ],
           translation: "“O que eles querem?” a garota pergunta.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“There’s a spy,”", start: 0 },
-            { text: "Simon says.", start: 1.65 },
+            { word: "“There’s" },
+            { word: "a" },
+            { word: "spy,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Tem um espião”, Simon diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“A spy?” the", start: 0 },
-            { text: "girl says.", start: 1.47 },
+            { word: "“A" },
+            { word: "spy?”" },
+            { word: "the" },
+            { word: "girl" },
+            { word: "says." },
           ],
           translation: "“Um espião?” a garota diz.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“I can’t see", start: 0 },
-            { text: "any spies.”", start: 1.53 },
+            { word: "“I" },
+            { word: "can’t" },
+            { word: "see" },
+            { word: "any" },
+            { word: "spies.”" },
           ],
           translation: "“Não vejo espião nenhum.”",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Simon looks, too.", start: 0 },
+            { word: "Simon" },
+            { word: "looks," },
+            { word: "too." },
           ],
           translation: "Simon também olha.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "He sees families", start: 0 },
-            { text: "and students.", start: 1.89 },
+            { word: "He" },
+            { word: "sees" },
+            { word: "families" },
+            { word: "and" },
+            { word: "students." },
           ],
           translation: "Ele vê famílias e estudantes.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "He sees the", start: 0 },
-            { text: "old woman.", start: 1.59 },
+            { word: "He" },
+            { word: "sees" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman." },
           ],
           translation: "Ele vê a velhinha.",
         },
         // Sentence 12
         {
           segments: [
-            { text: "“No,” Simon says.", start: 0 },
+            { word: "“No,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Não”, Simon diz.",
         },
         // Sentence 13
         {
           segments: [
-            { text: "“I can’t see", start: 0 },
-            { text: "any spies.”", start: 1.53 },
+            { word: "“I" },
+            { word: "can’t" },
+            { word: "see" },
+            { word: "any" },
+            { word: "spies.”" },
           ],
           translation: "“Não vejo espião nenhum.”",
         },
@@ -907,91 +1184,130 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "It is a", start: 0 },
-            { text: "beautiful day.", start: 1.35 },
+            { word: "It" },
+            { word: "is" },
+            { word: "a" },
+            { word: "beautiful" },
+            { word: "day." },
           ],
           translation: "É um dia lindo.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "The sun is", start: 0 },
-            { text: "shining and the", start: 1.53 },
-            { text: "water is blue.", start: 3.36 },
+            { word: "The" },
+            { word: "sun" },
+            { word: "is" },
+            { word: "shining" },
+            { word: "and" },
+            { word: "the" },
+            { word: "water" },
+            { word: "is" },
+            { word: "blue." },
           ],
           translation: "O sol está brilhando e a água está azul.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "Simon and the", start: 0 },
-            { text: "girl sit near", start: 1.71 },
-            { text: "the water and", start: 3.42 },
-            { text: "wait.", start: 5.13 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "the" },
+            { word: "girl" },
+            { word: "sit" },
+            { word: "near" },
+            { word: "the" },
+            { word: "water" },
+            { word: "and" },
+            { word: "wait." },
           ],
           translation: "Simon e a garota se sentam perto da água e esperam.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "The boat is", start: 0 },
-            { text: "coming.", start: 1.59 },
+            { word: "The" },
+            { word: "boat" },
+            { word: "is" },
+            { word: "coming." },
           ],
           translation: "O barco está chegando.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“What’s your name?”", start: 0 },
-            { text: "Simon asks.", start: 1.83 },
+            { word: "“What’s" },
+            { word: "your" },
+            { word: "name?”" },
+            { word: "Simon" },
+            { word: "asks." },
           ],
           translation: "“Qual é o seu nome?” Simon pergunta.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“Samantha,” the girl", start: 0 },
-            { text: "says.", start: 1.95 },
+            { word: "“Samantha,”" },
+            { word: "the" },
+            { word: "girl" },
+            { word: "says." },
           ],
           translation: "“Samantha”, a garota diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“Oh,” Simon says.", start: 0 },
+            { word: "“Oh,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Ah”, Simon diz.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“My name’s Simon.", start: 0 },
-            { text: "Simon and Samantha.", start: 2.12 },
-            { text: "That’s nice.”", start: 4.48 },
+            { word: "“My" },
+            { word: "name’s" },
+            { word: "Simon." },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "Samantha." },
+            { word: "That’s" },
+            { word: "nice.”" },
           ],
           translation: "“Meu nome é Simon. Simon e Samantha. Que legal.”",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Simon and Samantha", start: 0 },
-            { text: "are talking.", start: 2.01 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "Samantha" },
+            { word: "are" },
+            { word: "talking." },
           ],
           translation: "Simon e Samantha estão conversando.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "They don’t see", start: 0 },
-            { text: "the old woman.", start: 1.71 },
+            { word: "They" },
+            { word: "don’t" },
+            { word: "see" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman." },
           ],
           translation: "Eles não veem a velhinha.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "They don’t see", start: 0 },
-            { text: "her umbrella.", start: 1.71 },
+            { word: "They" },
+            { word: "don’t" },
+            { word: "see" },
+            { word: "her" },
+            { word: "umbrella." },
           ],
           translation: "Eles não veem o guarda-chuva dela.",
         },
@@ -1031,81 +1347,115 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "“Look out!” a", start: 0 },
-            { text: "man shouts.", start: 1.53 },
+            { word: "“Look" },
+            { word: "out!”" },
+            { word: "a" },
+            { word: "man" },
+            { word: "shouts." },
           ],
           translation: "“Cuidado!” um homem grita.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "“There’s a lorry!”", start: 0 },
+            { word: "“There’s" },
+            { word: "a" },
+            { word: "lorry!”" },
           ],
           translation: "“Tem um caminhão!”",
         },
         // Sentence 3
         {
           segments: [
-            { text: "Simon and Samantha", start: 0 },
-            { text: "look.", start: 2.01 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "Samantha" },
+            { word: "look." },
           ],
           translation: "Simon e Samantha olham.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "A lorry is", start: 0 },
-            { text: "coming down the", start: 1.53 },
-            { text: "road very fast.", start: 3.36 },
+            { word: "A" },
+            { word: "lorry" },
+            { word: "is" },
+            { word: "coming" },
+            { word: "down" },
+            { word: "the" },
+            { word: "road" },
+            { word: "very" },
+            { word: "fast." },
           ],
           translation: "Um caminhão vem descendo a rua muito rápido.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "They jump back.", start: 0 },
+            { word: "They" },
+            { word: "jump" },
+            { word: "back." },
           ],
           translation: "Eles pulam para trás.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "The old woman", start: 0 },
-            { text: "jumps back, too.", start: 1.71 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "jumps" },
+            { word: "back," },
+            { word: "too." },
           ],
           translation: "A velhinha pula para trás também.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "Simon sees her", start: 0 },
-            { text: "trousers.", start: 1.77 },
+            { word: "Simon" },
+            { word: "sees" },
+            { word: "her" },
+            { word: "trousers." },
           ],
           translation: "Simon vê as calças dela.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“They’re not women’s", start: 0 },
-            { text: "trousers,” Simon thinks.", start: 1.95 },
+            { word: "“They’re" },
+            { word: "not" },
+            { word: "women’s" },
+            { word: "trousers,”" },
+            { word: "Simon" },
+            { word: "thinks." },
           ],
           translation: "“Essas não são calças de mulher”, Simon pensa.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“Come on, Simon,", start: 0 },
-            { text: "the boat’s here,”", start: 2.11 },
-            { text: "Samantha says.", start: 3.88 },
+            { word: "“Come" },
+            { word: "on," },
+            { word: "Simon," },
+            { word: "the" },
+            { word: "boat’s" },
+            { word: "here,”" },
+            { word: "Samantha" },
+            { word: "says." },
           ],
           translation: "“Vem, Simon, o barco chegou”, Samantha diz.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "Simon and Samantha", start: 0 },
-            { text: "get on the", start: 2.01 },
-            { text: "boat.", start: 3.54 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "Samantha" },
+            { word: "get" },
+            { word: "on" },
+            { word: "the" },
+            { word: "boat." },
           ],
           translation: "Simon e Samantha entram no barco.",
         },
@@ -1149,79 +1499,120 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "Simon opens his", start: 0 },
-            { text: "bag and takes", start: 1.83 },
-            { text: "his lunch out.", start: 3.54 },
+            { word: "Simon" },
+            { word: "opens" },
+            { word: "his" },
+            { word: "bag" },
+            { word: "and" },
+            { word: "takes" },
+            { word: "his" },
+            { word: "lunch" },
+            { word: "out." },
           ],
           translation: "Simon abre a bolsa e tira o lanche.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "He takes the", start: 0 },
-            { text: "old woman’s letter", start: 1.65 },
-            { text: "out, too, but", start: 3.6 },
-            { text: "he doesn’t see", start: 5.19 },
-            { text: "it.", start: 6.9 },
+            { word: "He" },
+            { word: "takes" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "letter" },
+            { word: "out," },
+            { word: "too," },
+            { word: "but" },
+            { word: "he" },
+            { word: "doesn’t" },
+            { word: "see" },
+            { word: "it." },
           ],
           translation: "Ele também tira a carta da velhinha, mas não a vê.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Do you want", start: 0 },
-            { text: "a sandwich?” Simon", start: 1.59 },
-            { text: "asks Samantha.", start: 3.48 },
+            { word: "“Do" },
+            { word: "you" },
+            { word: "want" },
+            { word: "a" },
+            { word: "sandwich?”" },
+            { word: "Simon" },
+            { word: "asks" },
+            { word: "Samantha." },
           ],
           translation: "“Você quer um sanduíche?” Simon pergunta a Samantha.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Yes, please,” Samantha", start: 0 },
-            { text: "says.", start: 2.07 },
+            { word: "“Yes," },
+            { word: "please,”" },
+            { word: "Samantha" },
+            { word: "says." },
           ],
           translation: "“Sim, por favor”, Samantha diz.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "She takes her", start: 0 },
-            { text: "lunch out of", start: 1.71 },
-            { text: "her bag.", start: 3.36 },
+            { word: "She" },
+            { word: "takes" },
+            { word: "her" },
+            { word: "lunch" },
+            { word: "out" },
+            { word: "of" },
+            { word: "her" },
+            { word: "bag." },
           ],
           translation: "Ela tira o lanche da bolsa.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“Do you want", start: 0 },
-            { text: "an apple?” she", start: 1.59 },
-            { text: "says.", start: 3.24 },
+            { word: "“Do" },
+            { word: "you" },
+            { word: "want" },
+            { word: "an" },
+            { word: "apple?”" },
+            { word: "she" },
+            { word: "says." },
           ],
           translation: "“Você quer uma maçã?” ela diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "The old woman", start: 0 },
-            { text: "is behind them.", start: 1.71 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "is" },
+            { word: "behind" },
+            { word: "them." },
           ],
           translation: "A velhinha está atrás deles.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "Simon and Samantha", start: 0 },
-            { text: "don’t see her.", start: 2.01 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "Samantha" },
+            { word: "don’t" },
+            { word: "see" },
+            { word: "her." },
           ],
           translation: "Simon e Samantha não a veem.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "They don’t see", start: 0 },
-            { text: "her hand.", start: 1.71 },
+            { word: "They" },
+            { word: "don’t" },
+            { word: "see" },
+            { word: "her" },
+            { word: "hand." },
           ],
           translation: "Eles não veem a mão dela.",
         },
@@ -1269,96 +1660,131 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "The boat is", start: 0 },
-            { text: "going fast now.", start: 1.59 },
+            { word: "The" },
+            { word: "boat" },
+            { word: "is" },
+            { word: "going" },
+            { word: "fast" },
+            { word: "now." },
           ],
           translation: "O barco está indo rápido agora.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "The wind is", start: 0 },
-            { text: "strong.", start: 1.59 },
+            { word: "The" },
+            { word: "wind" },
+            { word: "is" },
+            { word: "strong." },
           ],
           translation: "O vento está forte.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "Samantha’s hair goes", start: 0 },
-            { text: "in her eyes.", start: 2.07 },
+            { word: "Samantha’s" },
+            { word: "hair" },
+            { word: "goes" },
+            { word: "in" },
+            { word: "her" },
+            { word: "eyes." },
           ],
           translation: "O cabelo de Samantha cai nos olhos dela.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "The wind takes", start: 0 },
-            { text: "the old woman’s", start: 1.77 },
-            { text: "letter.", start: 3.54 },
+            { word: "The" },
+            { word: "wind" },
+            { word: "takes" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "letter." },
           ],
           translation: "O vento leva a carta da velhinha.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "The letter flies", start: 0 },
-            { text: "along the boat.", start: 1.89 },
+            { word: "The" },
+            { word: "letter" },
+            { word: "flies" },
+            { word: "along" },
+            { word: "the" },
+            { word: "boat." },
           ],
           translation: "A carta voa pelo barco.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“What’s that paper?”", start: 0 },
-            { text: "Samantha says.", start: 1.89 },
+            { word: "“What’s" },
+            { word: "that" },
+            { word: "paper?”" },
+            { word: "Samantha" },
+            { word: "says." },
           ],
           translation: "“Que papel é esse?” Samantha diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“Is it your", start: 0 },
-            { text: "boat ticket?”", start: 1.53 },
+            { word: "“Is" },
+            { word: "it" },
+            { word: "your" },
+            { word: "boat" },
+            { word: "ticket?”" },
           ],
           translation: "“É o seu bilhete do barco?”",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“I don’t know,”", start: 0 },
-            { text: "Simon says.", start: 1.59 },
+            { word: "“I" },
+            { word: "don’t" },
+            { word: "know,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Não sei”, Simon diz.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Simon runs.", start: 0 },
+            { word: "Simon" },
+            { word: "runs." },
           ],
           translation: "Simon corre.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "He wants his", start: 0 },
-            { text: "ticket.", start: 1.65 },
+            { word: "He" },
+            { word: "wants" },
+            { word: "his" },
+            { word: "ticket." },
           ],
           translation: "Ele quer o bilhete dele.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "The old woman", start: 0 },
-            { text: "runs, too.", start: 1.71 },
+            { word: "The" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "runs," },
+            { word: "too." },
           ],
           translation: "A velhinha corre também.",
         },
         // Sentence 12
         {
           segments: [
-            { text: "She wants her", start: 0 },
-            { text: "letter.", start: 1.71 },
+            { word: "She" },
+            { word: "wants" },
+            { word: "her" },
+            { word: "letter." },
           ],
           translation: "Ela quer a carta dela.",
         },
@@ -1402,90 +1828,128 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "Simon and the", start: 0 },
-            { text: "old woman run", start: 1.71 },
-            { text: "fast.", start: 3.42 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "run" },
+            { word: "fast." },
           ],
           translation: "Simon e a velhinha correm rápido.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "They are near", start: 0 },
-            { text: "the paper now.", start: 1.71 },
+            { word: "They" },
+            { word: "are" },
+            { word: "near" },
+            { word: "the" },
+            { word: "paper" },
+            { word: "now." },
           ],
           translation: "Eles estão perto do papel agora.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Woof!”", start: 0 },
+            { word: "“Woof!”" },
           ],
           translation: "“Au!”",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“What is that?", start: 0 },
-            { text: "It’s a dog!”", start: 2 },
+            { word: "“What" },
+            { word: "is" },
+            { word: "that?" },
+            { word: "It’s" },
+            { word: "a" },
+            { word: "dog!”" },
           ],
           translation: "“O que é isso? É um cachorro!”",
         },
         // Sentence 5
         {
           segments: [
-            { text: "He’s running very", start: 0 },
-            { text: "fast.", start: 1.89 },
+            { word: "He’s" },
+            { word: "running" },
+            { word: "very" },
+            { word: "fast." },
           ],
           translation: "Ele está correndo muito rápido.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "He runs to", start: 0 },
-            { text: "the paper and", start: 1.53 },
-            { text: "catches it in", start: 3.24 },
-            { text: "his mouth.", start: 4.95 },
+            { word: "He" },
+            { word: "runs" },
+            { word: "to" },
+            { word: "the" },
+            { word: "paper" },
+            { word: "and" },
+            { word: "catches" },
+            { word: "it" },
+            { word: "in" },
+            { word: "his" },
+            { word: "mouth." },
           ],
           translation: "Ele corre até o papel e o pega com a boca.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“My ticket!” Simon", start: 0 },
-            { text: "says.", start: 1.83 },
+            { word: "“My" },
+            { word: "ticket!”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Meu bilhete!” Simon diz.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“My letter!” the", start: 0 },
-            { text: "old woman says.", start: 1.71 },
+            { word: "“My" },
+            { word: "letter!”" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "says." },
           ],
           translation: "“Minha carta!” a velhinha diz.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "The dog runs", start: 0 },
-            { text: "along the boat.", start: 1.65 },
+            { word: "The" },
+            { word: "dog" },
+            { word: "runs" },
+            { word: "along" },
+            { word: "the" },
+            { word: "boat." },
           ],
           translation: "O cachorro corre pelo barco.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "“Catch the dog!”", start: 0 },
-            { text: "Simon says.", start: 1.71 },
+            { word: "“Catch" },
+            { word: "the" },
+            { word: "dog!”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Pega o cachorro!” Simon diz.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "“Stop him!” says", start: 0 },
-            { text: "the old woman.", start: 1.71 },
+            { word: "“Stop" },
+            { word: "him!”" },
+            { word: "says" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman." },
           ],
           translation: "“Para ele!” diz a velhinha.",
         },
@@ -1535,98 +1999,138 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "The dog is", start: 0 },
-            { text: "happy.", start: 1.53 },
+            { word: "The" },
+            { word: "dog" },
+            { word: "is" },
+            { word: "happy." },
           ],
           translation: "O cachorro está feliz.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "He can run", start: 0 },
-            { text: "fast.", start: 1.53 },
+            { word: "He" },
+            { word: "can" },
+            { word: "run" },
+            { word: "fast." },
           ],
           translation: "Ele consegue correr rápido.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "He’s playing a", start: 0 },
-            { text: "game with Simon", start: 1.71 },
-            { text: "and the old", start: 3.54 },
-            { text: "woman.", start: 5.13 },
+            { word: "He’s" },
+            { word: "playing" },
+            { word: "a" },
+            { word: "game" },
+            { word: "with" },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman." },
           ],
           translation: "Ele está jogando um jogo com Simon e a velhinha.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "He doesn’t see", start: 0 },
-            { text: "Samantha.", start: 1.71 },
+            { word: "He" },
+            { word: "doesn’t" },
+            { word: "see" },
+            { word: "Samantha." },
           ],
           translation: "Ele não vê Samantha.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "Samantha jumps up", start: 0 },
-            { text: "and catches him.", start: 1.95 },
+            { word: "Samantha" },
+            { word: "jumps" },
+            { word: "up" },
+            { word: "and" },
+            { word: "catches" },
+            { word: "him." },
           ],
           translation: "Samantha pula e o pega.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“I’ve got him,", start: 0 },
-            { text: "Simon,” Samantha says.", start: 1.99 },
+            { word: "“I’ve" },
+            { word: "got" },
+            { word: "him," },
+            { word: "Simon,”" },
+            { word: "Samantha" },
+            { word: "says." },
           ],
           translation: "“Peguei ele, Simon”, Samantha diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "Simon and the", start: 0 },
-            { text: "old woman run", start: 1.71 },
-            { text: "to Samantha.", start: 3.42 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "run" },
+            { word: "to" },
+            { word: "Samantha." },
           ],
           translation: "Simon e a velhinha correm até Samantha.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "The paper’s in", start: 0 },
-            { text: "the dog’s mouth.", start: 1.71 },
+            { word: "The" },
+            { word: "paper’s" },
+            { word: "in" },
+            { word: "the" },
+            { word: "dog’s" },
+            { word: "mouth." },
           ],
           translation: "O papel está na boca do cachorro.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Simon looks at", start: 0 },
-            { text: "it.", start: 1.77 },
+            { word: "Simon" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "it." },
           ],
           translation: "Simon olha para o papel.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "“That’s not my", start: 0 },
-            { text: "ticket,” he says.", start: 1.65 },
+            { word: "“That’s" },
+            { word: "not" },
+            { word: "my" },
+            { word: "ticket,”" },
+            { word: "he" },
+            { word: "says." },
           ],
           translation: "“Esse não é o meu bilhete”, ele diz.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "“No,” the old", start: 0 },
-            { text: "woman says.", start: 1.53 },
+            { word: "“No,”" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman" },
+            { word: "says." },
           ],
           translation: "“Não”, a velhinha diz.",
         },
         // Sentence 12
         {
           segments: [
-            { text: "“It’s my letter.”", start: 0 },
+            { word: "“It’s" },
+            { word: "my" },
+            { word: "letter.”" },
           ],
           translation: "“É a minha carta.”",
         },
@@ -1669,93 +2173,136 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "The dog likes", start: 0 },
-            { text: "Simon and Samantha,", start: 1.71 },
-            { text: "but he doesn’t", start: 4.12 },
-            { text: "like the old", start: 5.83 },
-            { text: "woman.", start: 7.48 },
+            { word: "The" },
+            { word: "dog" },
+            { word: "likes" },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "Samantha," },
+            { word: "but" },
+            { word: "he" },
+            { word: "doesn’t" },
+            { word: "like" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman." },
           ],
           translation: "O cachorro gosta de Simon e Samantha, mas não gosta da velhinha.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "He takes her", start: 0 },
-            { text: "coat in his", start: 1.65 },
-            { text: "mouth and pulls", start: 3.24 },
-            { text: "it.", start: 5.07 },
+            { word: "He" },
+            { word: "takes" },
+            { word: "her" },
+            { word: "coat" },
+            { word: "in" },
+            { word: "his" },
+            { word: "mouth" },
+            { word: "and" },
+            { word: "pulls" },
+            { word: "it." },
           ],
           translation: "Ele pega o casaco dela com a boca e puxa.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "The coat falls", start: 0 },
-            { text: "to the ground.", start: 1.77 },
+            { word: "The" },
+            { word: "coat" },
+            { word: "falls" },
+            { word: "to" },
+            { word: "the" },
+            { word: "ground." },
           ],
           translation: "O casaco cai no chão.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "The wind takes", start: 0 },
-            { text: "the old woman’s", start: 1.77 },
-            { text: "hat.", start: 3.54 },
+            { word: "The" },
+            { word: "wind" },
+            { word: "takes" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman’s" },
+            { word: "hat." },
           ],
           translation: "O vento leva o chapéu da velhinha.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "It falls into", start: 0 },
-            { text: "the water.", start: 1.71 },
+            { word: "It" },
+            { word: "falls" },
+            { word: "into" },
+            { word: "the" },
+            { word: "water." },
           ],
           translation: "Ele cai na água.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "Her hair falls", start: 0 },
-            { text: "with the hat.", start: 1.77 },
+            { word: "Her" },
+            { word: "hair" },
+            { word: "falls" },
+            { word: "with" },
+            { word: "the" },
+            { word: "hat." },
           ],
           translation: "O cabelo dela cai junto com o chapéu.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "Simon and Samantha", start: 0 },
-            { text: "look at the", start: 2.01 },
-            { text: "old woman.", start: 3.6 },
+            { word: "Simon" },
+            { word: "and" },
+            { word: "Samantha" },
+            { word: "look" },
+            { word: "at" },
+            { word: "the" },
+            { word: "old" },
+            { word: "woman." },
           ],
           translation: "Simon e Samantha olham para a velhinha.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "It’s not an", start: 0 },
-            { text: "old woman!", start: 1.53 },
+            { word: "It’s" },
+            { word: "not" },
+            { word: "an" },
+            { word: "old" },
+            { word: "woman!" },
           ],
           translation: "Não é uma velhinha!",
         },
         // Sentence 9
         {
           segments: [
-            { text: "It’s a man!", start: 0 },
+            { word: "It’s" },
+            { word: "a" },
+            { word: "man!" },
           ],
           translation: "É um homem!",
         },
         // Sentence 10
         {
           segments: [
-            { text: "“The spy!” Simon", start: 0 },
-            { text: "says.", start: 1.71 },
+            { word: "“The" },
+            { word: "spy!”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“O espião!” Simon diz.",
         },
         // Sentence 11
         {
           segments: [
-            { text: "“Police! Come here!”", start: 0 },
+            { word: "“Police!" },
+            { word: "Come" },
+            { word: "here!”" },
           ],
           translation: "“Polícia! Venha aqui!”",
         },
@@ -1799,74 +2346,117 @@ export const simonAndTheSpy = {
         // Sentence 1
         {
           segments: [
-            { text: "The police are", start: 0 },
-            { text: "very happy.", start: 1.77 },
+            { word: "The" },
+            { word: "police" },
+            { word: "are" },
+            { word: "very" },
+            { word: "happy." },
           ],
           translation: "Os policiais ficam muito felizes.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "“Thank you, Simon,”", start: 0 },
-            { text: "they say.", start: 1.83 },
+            { word: "“Thank" },
+            { word: "you," },
+            { word: "Simon,”" },
+            { word: "they" },
+            { word: "say." },
           ],
           translation: "“Obrigado, Simon”, eles dizem.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Now we have", start: 0 },
-            { text: "the spy. But", start: 1.59 },
-            { text: "the spy has", start: 3.18 },
-            { text: "a letter. The", start: 4.77 },
-            { text: "letter has names", start: 6.42 },
-            { text: "and addresses on", start: 8.31 },
-            { text: "it. We want", start: 10.2 },
-            { text: "the letter but", start: 11.73 },
-            { text: "we can’t find", start: 13.5 },
-            { text: "it. Where is", start: 15.15 },
-            { text: "it? Do you", start: 16.74 },
-            { text: "know?”", start: 18.21 },
+            { word: "“Now" },
+            { word: "we" },
+            { word: "have" },
+            { word: "the" },
+            { word: "spy." },
+            { word: "But" },
+            { word: "the" },
+            { word: "spy" },
+            { word: "has" },
+            { word: "a" },
+            { word: "letter." },
+            { word: "The" },
+            { word: "letter" },
+            { word: "has" },
+            { word: "names" },
+            { word: "and" },
+            { word: "addresses" },
+            { word: "on" },
+            { word: "it." },
+            { word: "We" },
+            { word: "want" },
+            { word: "the" },
+            { word: "letter" },
+            { word: "but" },
+            { word: "we" },
+            { word: "can’t" },
+            { word: "find" },
+            { word: "it." },
+            { word: "Where" },
+            { word: "is" },
+            { word: "it?" },
+            { word: "Do" },
+            { word: "you" },
+            { word: "know?”" },
           ],
           translation: "“Agora temos o espião. Mas o espião tem uma carta. A carta tem nomes e endereços. Queremos a carta, mas não conseguimos encontrá-la. Onde ela está? Você sabe?”",
         },
         // Sentence 4
         {
           segments: [
-            { text: "Simon looks at", start: 0 },
-            { text: "the dog.", start: 1.77 },
+            { word: "Simon" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "the" },
+            { word: "dog." },
           ],
           translation: "Simon olha para o cachorro.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "The dog looks", start: 0 },
-            { text: "at Simon.", start: 1.71 },
+            { word: "The" },
+            { word: "dog" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "Simon." },
           ],
           translation: "O cachorro olha para Simon.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“There’s the letter,”", start: 0 },
-            { text: "Simon says.", start: 1.95 },
+            { word: "“There’s" },
+            { word: "the" },
+            { word: "letter,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“A carta está ali”, Simon diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“Where?” says the", start: 0 },
-            { text: "policeman.", start: 1.77 },
+            { word: "“Where?”" },
+            { word: "says" },
+            { word: "the" },
+            { word: "policeman." },
           ],
           translation: "“Onde?” diz o policial.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“It’s in the", start: 0 },
-            { text: "dog,” Simon says.", start: 1.53 },
+            { word: "“It’s" },
+            { word: "in" },
+            { word: "the" },
+            { word: "dog,”" },
+            { word: "Simon" },
+            { word: "says." },
           ],
           translation: "“Está no cachorro”, Simon diz.",
         },

@@ -425,13 +425,32 @@ export default function ListeningBookPage() {
   if (!current && !isFullAudioPage) return <Navigate to={basePath} replace />;
 
   const pageTitle = isFullAudioPage ? "Full Audio" : current!.title;
+  const hasSentenceLinkingSounds = (section: AudiobookSection) =>
+    (section.sentences ?? []).some(
+      (sentence) =>
+        (sentence.linkingSounds?.length ?? 0) > 0 ||
+        (sentence.segments ?? []).some((segment) => segment.kind === "linking"),
+    );
   const tableOfContentsItems = current
     ? [
         ...(sectionHasListenContent(current)
           ? [{ href: "listen", label: "Listen" }]
           : []),
         ...((current.sentences?.length ?? 0) > 0
-          ? [{ href: "sentence-by-sentence", label: "Sentence by Sentence" }]
+          ? [
+              { href: "sentence-by-sentence", label: "Sentence by Sentence" },
+              { href: "sentence-words", label: "Words", className: "pl-6" },
+              ...(hasSentenceLinkingSounds(current)
+                ? [
+                    {
+                      href: "sentence-linking-sounds",
+                      label: "Linking Sounds",
+                      className: "pl-6",
+                    },
+                  ]
+                : []),
+              { href: "sentence-listen", label: "Listen", className: "pl-6" },
+            ]
           : []),
         ...((current.questions?.length ?? 0) > 0
           ? [{ href: "answer", label: "Answer" }]

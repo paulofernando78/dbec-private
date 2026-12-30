@@ -1,5 +1,7 @@
 import { Audio } from "@/components/ui/Audio";
+import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { useSession } from "@/hooks/useSession";
+import type { ContentValue, RichContent } from "@/helpers/content";
 import {
   chunkTtsFolder,
   chunkTtsKind,
@@ -8,10 +10,12 @@ import {
   ttsAudioUrl,
 } from "@/utils/tts-audio-url";
 
+type AudioChunkText = string | RichContent;
+
 type AudioChunk =
   | string
   | {
-      text: string;
+      text: AudioChunkText;
       kind?: "word" | "linking";
     };
 
@@ -19,6 +23,15 @@ type AudioChunksProps = {
   chunks: readonly AudioChunk[];
   className?: string;
 };
+
+const plainText = (value: ContentValue): string => {
+  if (typeof value === "string") return value;
+  if (value.parts) return value.parts.map(plainText).join("");
+  return value.part ?? "";
+};
+
+const chunkPlainText = (value: AudioChunkText) =>
+  typeof value === "string" ? value : value.map(plainText).join("");
 
 /**
  * Palavra isolada (sem pontuação nas pontas e em minúsculas) para reaproveitar
@@ -48,8 +61,8 @@ export function AudioChunks({
   const items = chunks
     .map((chunk) =>
       typeof chunk === "string"
-        ? { text: chunk }
-        : { text: chunk.text, kind: chunk.kind },
+        ? { value: chunk, text: chunk }
+        : { value: chunk.text, text: chunkPlainText(chunk.text), kind: chunk.kind },
     )
     .filter((chunk) => chunk.text.trim());
 
@@ -58,6 +71,7 @@ export function AudioChunks({
   return (
     <div className={`flex flex-wrap items-center gap-2 ${className}`}>
       {items.map((chunk, index) => {
+        const value = chunk.value;
         const text = chunk.text.trim();
         const word = chunkWord(text);
         const spoken = word ?? text;
@@ -87,13 +101,15 @@ export function AudioChunks({
                 ? `Play linking sound: ${text}`
                 : `Play ${text}`
             }
-            wrapperClassName={`h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0! ${
-              chunk.kind === "linking"
-                ? "underline decoration-blue-400 decoration-dotted decoration-2 underline-offset-4"
-                : ""
-            }`}
+            wrapperClassName="h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0!"
           >
-            <span className="font-normal">{text}</span>
+            {typeof value === "string" ? (
+              <span className="font-normal">{value}</span>
+            ) : (
+              <span className="font-normal">
+                <InlineRichContent value={value} />
+              </span>
+            )}
           </Audio>
         );
       })}

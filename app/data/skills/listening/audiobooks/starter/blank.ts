@@ -56,9 +56,11 @@ export const aaa = {
       prose: ``,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
-        [
-          { text: "", start: 0 },
-        ],
+        {
+          segments: [
+            { word: "" },
+          ],
+        },
       ]),
       // ANSWER
       questions: ["",],

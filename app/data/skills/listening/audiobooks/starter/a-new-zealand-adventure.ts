@@ -1,5 +1,7 @@
 import type { AudiobookQuestion, AudiobookRetell } from "../index";
 
+import { underline } from "@/helpers/content";
+
 import { createSentenceTracks } from "../sentence-tracks";
 
 type AudiobookImage = {
@@ -64,101 +66,108 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "Sarah" },
-            { text: "and" },
-            { text: "Jessica" },
-            { text: "are" },
-            { text: "going" },
-            { text: "to" },
-            { text: "New" },
-            { text: "Zealand" },
-            { text: "for a" },
-            { text: "holiday." },
+            { word: "Sarah" },
+            { word: "and" },
+            { word: "Jessica" },
+            { word: "are" },
+            { word: "going" },
+            { word: "to" },
+            { word: "New" },
+            { word: "Zealand" },
+            { word: "for" },
+            { word: "a" },
+            { word: "holiday." },
+          ],
+          linkingSounds: [
+            { words: ["Sar", underline("ah a"), "nd"] },
+            { words: ["fo", underline("r a")] },
           ],
           translation: "Sarah e Jessica vão passar as férias na Nova Zelândia.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "They are" },
-            { text: "very" },
-            { text: "excited." },
+            { word: "They" },
+            { word: "are" },
+            { word: "very" },
+            { word: "excited." },
           ],
           translation: "Elas estão muito animadas.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "Jessica" },
-            { text: "is" },
-            { text: "near" },
-            { text: "the" },
-            { text: "window." },
+            { word: "Jessica" },
+            { word: "is" },
+            { word: "near" },
+            { word: "the" },
+            { word: "window." },
           ],
           translation: "Jessica está perto da janela.",
         },
         // Sentence 4
         {
-          segments: [
-            { text: "“Look!”" },
-            { text: "says" },
-            { text: "says" },
-          ],
+          segments: [{ word: "“Look!”" }, { word: "she" }, { word: "says," }],
           translation: "“Olha!”, ela diz",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“There’s" },
-            { text: "“TAuckland!" },
-            { text: "We’re" },
-            { text: "here!”" },
+            { word: "“There’s" },
+            { word: "Auckland!" },
+            { word: "We’re" },
+            { word: "here!”" },
           ],
           translation: "“Ali está Auckland! Chegamos!”",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“But”" },
-            { text: "“we’re" },
-            { text: "“late”" },
-            { text: "Sarah" },
-            { text: "answers" },
+            { word: "“But" },
+            { word: "we’re" },
+            { word: "late,”" },
+            { word: "Sarah" },
+            { word: "answers." },
           ],
           translation: "“Mas… estamos atrasadas”, diz Sarah.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“When’s" },
-            { text: "“our" },
-            { text: "“bus?”" },
+            { word: "“When’s" },
+            { word: "our" },
+            { word: "bus?”" }],
+          linkingSounds: [
+            { words: ["“When’", underline("s o"), "ur"] },
           ],
           translation: "“Que horas é o nosso ônibus?”",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“At" },
-            { text: "“one" },
-            { text: "“o’clock,”" },
-            { text: "Jessica" },
-            { text: "says." },
+            { word: "“At" },
+            { word: "one" },
+            { word: "o’clock,”" },
+            { word: "Jessica" },
+            { word: "says." },
           ],
           translation: "“À uma hora”, responde Jessica.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“We" },
-            { text: "“can" },
-            { text: "“get a" },
-            { text: "taxi" },
-            { text: "from" },
-            { text: "the airport" },
-            { text: "to" },
-            { text: "the" },
-            { text: "bus station.”" },
+            { word: "“We" },
+            { word: "can" },
+            { word: "get" },
+            { word: "a" },
+            { word: "taxi" },
+            { word: "from" },
+            { word: "the" },
+            { word: "airport" },
+            { word: "to" },
+            { word: "the" },
+            { word: "bus" },
+            { word: "station.”" },
           ],
           translation: "“Podemos pegar um táxi do aeroporto até a rodoviária.”",
         },
@@ -210,97 +219,105 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "At the airport," },
-            { text: "the" },
-            { text: "girls" },
-            { text: "look" },
-            { text: "for a" },
-            { text: "taxi." },
+            { word: "At" },
+            { word: "the" },
+            { word: "airport," },
+            { word: "the" },
+            { word: "girls" },
+            { word: "look" },
+            { word: "for" },
+            { word: "a" },
+            { word: "taxi." },
           ],
           translation: "No aeroporto, as meninas procuram um táxi.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "“Look!”" },
-            { text: "Jessica" },
-            { text: "says." },
-            { text: "“That" },
-            { text: "“boy’s" },
-            { text: "“waving" },
-            { text: "to" },
-            { text: "us!”" },
+            { word: "“Look!”" },
+            { word: "Jessica" },
+            { word: "says." },
+            { word: "“That" },
+            { word: "boy’s" },
+            { word: "waving" },
+            { word: "to" },
+            { word: "us!”" },
           ],
-          translation: "“Olha!”, diz Jessica. Aquele garoto está acenando para a gente!",
+          translation:
+            "“Olha!”, diz Jessica. Aquele garoto está acenando para a gente!",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Excuse me!" },
-            { text: "Are you late?”" },
-            { text: "the" },
-            { text: "boy" },
-            { text: "calls" },
-            { text: "to" },
-            { text: "them." },
+            { word: "“Excuse" },
+            { word: "me!" },
+            { word: "Are" },
+            { word: "you" },
+            { word: "late?”" },
+            { word: "the" },
+            { word: "boy" },
+            { word: "calls" },
+            { word: "to" },
+            { word: "them." },
           ],
           translation: "“Com licença! Vocês estão atrasadas?”, o garoto chama.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Do" },
-            { text: "“you" },
-            { text: "“want" },
-            { text: "this" },
-            { text: "taxi?" },
-            { text: "I" },
-            { text: "can" },
-            { text: "wait.”" },
+            { word: "“Do" },
+            { word: "you" },
+            { word: "want" },
+            { word: "this" },
+            { word: "taxi?" },
+            { word: "I" },
+            { word: "can" },
+            { word: "wait.”" },
           ],
           translation: "“Querem este táxi? Eu posso esperar.”",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“Thank" },
-            { text: "“you" },
-            { text: "“very" },
-            { text: "much!”" },
-            { text: "the" },
-            { text: "girls" },
-            { text: "answer." },
+            { word: "“Thank" },
+            { word: "you" },
+            { word: "very" },
+            { word: "much!”" },
+            { word: "the" },
+            { word: "girls" },
+            { word: "answer." },
           ],
           translation: "“Muito obrigada!”, respondem as meninas.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“To" },
-            { text: "“the" },
-            { text: "“bus" },
-            { text: "station," },
-            { text: "please,”" },
-            { text: "Sarah" },
-            { text: "says" },
-            { text: "to" },
-            { text: "the" },
-            { text: "driver." },
+            { word: "“To" },
+            { word: "the" },
+            { word: "bus" },
+            { word: "station," },
+            { word: "please,”" },
+            { word: "Sarah" },
+            { word: "says" },
+            { word: "to" },
+            { word: "the" },
+            { word: "driver." },
           ],
-          translation: "“Para a rodoviária, por favor”, diz Sarah ao motorista.",
+          translation:
+            "“Para a rodoviária, por favor”, diz Sarah ao motorista.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "She" },
-            { text: "smiles" },
-            { text: "at" },
-            { text: "the" },
-            { text: "boy" },
-            { text: "and" },
-            { text: "they" },
-            { text: "drive" },
-            { text: "away." },
+            { word: "She" },
+            { word: "smiles" },
+            { word: "at" },
+            { word: "the" },
+            { word: "boy" },
+            { word: "and" },
+            { word: "they" },
+            { word: "drive" },
+            { word: "away." },
           ],
           translation: "Ela sorri para o garoto e eles vão embora.",
         },
@@ -347,88 +364,114 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "The taxi", start: 0 },
-            { text: "stops at", start: 0.64 },
-            { text: "the bus station.", start: 1.71 },
+            { word: "The" },
+            { word: "taxi" },
+            { word: "stops" },
+            { word: "at" },
+            { word: "the" },
+            { word: "bus" },
+            { word: "station." },
           ],
           translation: "O táxi para na rodoviária.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "Suddenly, Jessica", start: 0 },
-            { text: "sees a mobile", start: 1.01 },
-            { text: "phone on the", start: 2.06 },
-            { text: "taxi floor.", start: 3.01 },
+            { word: "Suddenly," },
+            { word: "Jessica" },
+            { word: "sees" },
+            { word: "a" },
+            { word: "mobile" },
+            { word: "phone" },
+            { word: "on" },
+            { word: "the" },
+            { word: "taxi" },
+            { word: "floor." },
           ],
           translation: "De repente, Jessica vê um celular no chão do táxi.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Is that", start: 0 },
-            { text: "your mobile", start: 0.45 },
-            { text: "phone?”", start: 1.33 },
-            { text: "she asks", start: 2.12 },
-            { text: "the driver.", start: 2.57 },
+            { word: "“Is" },
+            { word: "that" },
+            { word: "your" },
+            { word: "mobile" },
+            { word: "phone?”" },
+            { word: "she" },
+            { word: "asks" },
+            { word: "the" },
+            { word: "driver." },
           ],
           translation: "“Esse celular é seu?”, ela pergunta ao motorista.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "He looks", start: 0.12 },
-            { text: "at it.", start: 0.52 },
+            { word: "He" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "it." },
           ],
           translation: "Ele olha para o aparelho.",
         },
         // Sentence 5
         {
-          segments: [
-            { text: "“No,”", start: 0 },
-            { text: "he", start: 1.12 },
-            { text: "answers.", start: 1.69 },
-          ],
+          segments: [{ word: "“No,”" }, { word: "he" }, { word: "answers." }],
           translation: "“Não”, ele responde.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“It’s the", start: 0 },
-            { text: "boy’s mobile.”", start: 0.48 },
+            { word: "“It’s" },
+            { word: "the" },
+            { word: "boy’s" },
+            { word: "mobile.”" },
           ],
           translation: "“É o celular do garoto.”",
         },
         // Sentence 7
         {
-          segments: [
-            { text: "Sarah takes it.", start: 0 },
-          ],
+          segments: [{ word: "Sarah" }, { word: "takes" }, { word: "it." }],
           translation: "Sarah o pega.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“Perhaps I can", start: 0 },
-            { text: "find his address,”", start: 0.81 },
-            { text: "she", start: 2.35 },
-            { text: "says.", start: 2.8 },
+            { word: "“Perhaps" },
+            { word: "I" },
+            { word: "can" },
+            { word: "find" },
+            { word: "his" },
+            { word: "address,”" },
+            { word: "she" },
+            { word: "says." },
           ],
           translation: "“Talvez eu consiga achar o endereço dele”, ela diz.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“Yes! His", start: 0 },
-            { text: "name’s Michael. Tomorrow", start: 0.88 },
-            { text: "he’s at Ninety", start: 2.22 },
-            { text: "Mile Beach. We", start: 3.1 },
-            { text: "can", start: 3.97 },
-            { text: "give", start: 4.87 },
-            { text: "it to", start: 5.32 },
-            { text: "him there.”", start: 5.66 },
+            { word: "“Yes!" },
+            { word: "His" },
+            { word: "name’s" },
+            { word: "Michael." },
+            { word: "Tomorrow" },
+            { word: "he’s" },
+            { word: "at" },
+            { word: "Ninety" },
+            { word: "Mile" },
+            { word: "Beach." },
+            { word: "We" },
+            { word: "can" },
+            { word: "give" },
+            { word: "it" },
+            { word: "to" },
+            { word: "him" },
+            { word: "there.”" },
           ],
-          translation: "“Sim! O nome dele é Michael. Amanhã ele vai estar na Ninety Mile Beach. Podemos devolver para ele lá.”",
+          translation:
+            "“Sim! O nome dele é Michael. Amanhã ele vai estar na Ninety Mile Beach. Podemos devolver para ele lá.”",
         },
       ]),
       // ANSWER
@@ -484,82 +527,113 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "The girls wait", start: 0 },
-            { text: "at Ninety", start: 1.47 },
-            { text: "Mile Beach.", start: 2.32 },
+            { word: "The" },
+            { word: "girls" },
+            { word: "wait" },
+            { word: "at" },
+            { word: "Ninety" },
+            { word: "Mile" },
+            { word: "Beach." },
           ],
           translation: "As meninas esperam na Ninety Mile Beach.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "They eat", start: 0 },
-            { text: "and watch", start: 0.98 },
-            { text: "the buses.", start: 1.64 },
+            { word: "They" },
+            { word: "eat" },
+            { word: "and" },
+            { word: "watch" },
+            { word: "the" },
+            { word: "buses." },
           ],
           translation: "Elas comem e ficam observando os ônibus.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "The buses aren’t", start: 0 },
-            { text: "driving on a", start: 1.21 },
-            { text: "road", start: 2.14 },
-            { text: "— they are", start: 3 },
-            { text: "driving on the", start: 4.32 },
-            { text: "long beach.", start: 5.27 },
+            { word: "The" },
+            { word: "buses" },
+            { word: "aren’t" },
+            { word: "driving" },
+            { word: "on" },
+            { word: "a" },
+            { word: "road" },
+            { word: "—" },
+            { word: "they" },
+            { word: "are" },
+            { word: "driving" },
+            { word: "on" },
+            { word: "the" },
+            { word: "long" },
+            { word: "beach." },
           ],
-          translation: "Os ônibus não estão andando numa estrada — estão andando na praia comprida.",
+          translation:
+            "Os ônibus não estão andando numa estrada — estão andando na praia comprida.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Look for Michael!”", start: 0 },
-            { text: "Jessica says.", start: 1.59 },
+            { word: "“Look" },
+            { word: "for" },
+            { word: "Michael!”" },
+            { word: "Jessica" },
+            { word: "says." },
           ],
           translation: "“Procura o Michael!”, diz Jessica.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "But Sarah", start: 0 },
-            { text: "is looking at", start: 1.11 },
-            { text: "the sea.", start: 2.25 },
+            { word: "But" },
+            { word: "Sarah" },
+            { word: "is" },
+            { word: "looking" },
+            { word: "at" },
+            { word: "the" },
+            { word: "sea." },
           ],
           translation: "Mas Sarah está olhando para o mar.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "Suddenly,", start: 0 },
-            { text: "Jessica sees him.", start: 0.92 },
+            { word: "Suddenly," },
+            { word: "Jessica" },
+            { word: "sees" },
+            { word: "him." },
           ],
           translation: "De repente, Jessica o vê.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“He’s on", start: 0 },
-            { text: "that bus!”", start: 0.57 },
-            { text: "she says.", start: 1.65 },
+            { word: "“He’s" },
+            { word: "on" },
+            { word: "that" },
+            { word: "bus!”" },
+            { word: "she" },
+            { word: "says." },
           ],
           translation: "“Ele está naquele ônibus!”, ela diz.",
         },
         // Sentence 8
         {
-          segments: [
-            { text: "She waves.", start: 0 },
-          ],
+          segments: [{ word: "She" }, { word: "waves." }],
           translation: "Ela acena.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "Michael waves to", start: 0 },
-            { text: "her, but", start: 1.03 },
-            { text: "the", start: 2 },
-            { text: "bus", start: 2.46 },
-            { text: "doesn’t stop.", start: 3.21 },
+            { word: "Michael" },
+            { word: "waves" },
+            { word: "to" },
+            { word: "her," },
+            { word: "but" },
+            { word: "the" },
+            { word: "bus" },
+            { word: "doesn’t" },
+            { word: "stop." },
           ],
           translation: "Michael acena para ela, mas o ônibus não para.",
         },
@@ -611,87 +685,123 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "The girls get", start: 0 },
-            { text: "on a bus.", start: 1.71 },
+            { word: "The" },
+            { word: "girls" },
+            { word: "get" },
+            { word: "on" },
+            { word: "a" },
+            { word: "bus." },
           ],
           translation: "As meninas sobem num ônibus.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "“Can", start: 0 },
-            { text: "we catch", start: 0.49 },
-            { text: "him?” Jessica asks.", start: 1.52 },
+            { word: "“Can" },
+            { word: "we" },
+            { word: "catch" },
+            { word: "him?”" },
+            { word: "Jessica" },
+            { word: "asks." },
           ],
           translation: "“A gente consegue alcançar ele?”, pergunta Jessica.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“I don’t know,”", start: 0 },
-            { text: "Sarah answers.", start: 1.59 },
+            { word: "“I" },
+            { word: "don’t" },
+            { word: "know,”" },
+            { word: "Sarah" },
+            { word: "answers." },
           ],
           translation: "“Não sei”, responde Sarah.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“I can’t see", start: 0 },
-            { text: "his bus now.”", start: 1.53 },
+            { word: "“I" },
+            { word: "can’t" },
+            { word: "see" },
+            { word: "his" },
+            { word: "bus" },
+            { word: "now.”" },
           ],
           translation: "“Não consigo mais ver o ônibus dele.”",
         },
         // Sentence 5
         {
           segments: [
-            { text: "Suddenly, they hear", start: 0 },
-            { text: "a beep.", start: 2.01 },
+            { word: "Suddenly," },
+            { word: "they" },
+            { word: "hear" },
+            { word: "a" },
+            { word: "beep." },
           ],
           translation: "De repente, elas ouvem um bipe.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "Sarah looks at", start: 0 },
-            { text: "the mobile.", start: 1.77 },
+            { word: "Sarah" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "the" },
+            { word: "mobile." },
           ],
           translation: "Sarah olha para o celular.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“There’s a message", start: 0 },
-            { text: "for Michael,” she", start: 1.89 },
-            { text: "says.", start: 3.72 },
+            { word: "“There’s" },
+            { word: "a" },
+            { word: "message" },
+            { word: "for" },
+            { word: "Michael,”" },
+            { word: "she" },
+            { word: "says." },
           ],
           translation: "“Tem uma mensagem para o Michael”, ela diz.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "She reads the", start: 0 },
-            { text: "message.", start: 1.71 },
+            { word: "She" },
+            { word: "reads" },
+            { word: "the" },
+            { word: "message." },
           ],
           translation: "Ela lê a mensagem.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“It’s important,” she", start: 0 },
-            { text: "says.", start: 1.95 },
+            { word: "“It’s" },
+            { word: "important,”" },
+            { word: "she" },
+            { word: "says." },
           ],
           translation: "“É importante”, ela diz.",
         },
         // Sentence 10
         {
           segments: [
-            { text: "“Perhaps we can", start: 0 },
-            { text: "find him tomorrow", start: 1.04 },
-            { text: "at", start: 2.34 },
-            { text: "the Sky Tower", start: 2.83 },
-            { text: "in Auckland.”", start: 4.26 },
+            { word: "“Perhaps" },
+            { word: "we" },
+            { word: "can" },
+            { word: "find" },
+            { word: "him" },
+            { word: "tomorrow" },
+            { word: "at" },
+            { word: "the" },
+            { word: "Sky" },
+            { word: "Tower" },
+            { word: "in" },
+            { word: "Auckland.”" },
           ],
-          translation: "“Talvez a gente consiga encontrá-lo amanhã na Sky Tower, em Auckland.”",
+          translation:
+            "“Talvez a gente consiga encontrá-lo amanhã na Sky Tower, em Auckland.”",
         },
       ]),
       // ANSWER
@@ -739,79 +849,114 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "At the", start: 0 },
-            { text: "Sky Tower,", start: 0.46 },
-            { text: "the girls", start: 1.64 },
-            { text: "can’t see Michael.", start: 2.3 },
+            { word: "At" },
+            { word: "the" },
+            { word: "Sky" },
+            { word: "Tower," },
+            { word: "the" },
+            { word: "girls" },
+            { word: "can’t" },
+            { word: "see" },
+            { word: "Michael." },
           ],
           translation: "Na Sky Tower, as meninas não conseguem ver Michael.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "“He isn’t here,”", start: 0 },
-            { text: "Sarah says.", start: 1.65 },
+            { word: "“He" },
+            { word: "isn’t" },
+            { word: "here,”" },
+            { word: "Sarah" },
+            { word: "says." },
           ],
           translation: "“Ele não está aqui”, diz Sarah.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "A woman bungy", start: 0 },
-            { text: "jumps from the", start: 1.71 },
-            { text: "tower.", start: 3.48 },
+            { word: "A" },
+            { word: "woman" },
+            { word: "bungy" },
+            { word: "jumps" },
+            { word: "from" },
+            { word: "the" },
+            { word: "tower." },
           ],
           translation: "Uma mulher salta de bungee jump da torre.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“I can do", start: 0 },
-            { text: "that,” she says.", start: 1.41 },
+            { word: "“I" },
+            { word: "can" },
+            { word: "do" },
+            { word: "that,”" },
+            { word: "she" },
+            { word: "says." },
           ],
           translation: "“Eu consigo fazer isso”, ela diz.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“Are you coming,", start: 0 },
-            { text: "Jessica?”", start: 2.17 },
+            { word: "“Are" },
+            { word: "you" },
+            { word: "coming," },
+            { word: "Jessica?”" },
           ],
           translation: "“Você vem, Jessica?”",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“No,” Jessica answers.", start: 0 },
+            { word: "“No,”" },
+            { word: "Jessica" },
+            { word: "answers." },
           ],
           translation: "“Não”, responde Jessica.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“But I can", start: 0 },
-            { text: "watch you from", start: 1.47 },
-            { text: "here.”", start: 3.24 },
+            { word: "“But" },
+            { word: "I" },
+            { word: "can" },
+            { word: "watch" },
+            { word: "you" },
+            { word: "from" },
+            { word: "here.”" },
           ],
           translation: "“Mas posso ficar olhando você daqui.”",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“Please watch my", start: 0 },
-            { text: "bag, too,”", start: 1.16 },
-            { text: "Sarah says.", start: 1.96 },
+            { word: "“Please" },
+            { word: "watch" },
+            { word: "my" },
+            { word: "bag," },
+            { word: "too,”" },
+            { word: "Sarah" },
+            { word: "says." },
           ],
           translation: "“Olha a minha bolsa também, por favor”, diz Sarah.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "She gives her", start: 0 },
-            { text: "bag to Jessica", start: 0.84 },
-            { text: "and", start: 1.76 },
-            { text: "she goes up", start: 2.57 },
-            { text: "the tower.", start: 3.42 },
+            { word: "She" },
+            { word: "gives" },
+            { word: "her" },
+            { word: "bag" },
+            { word: "to" },
+            { word: "Jessica" },
+            { word: "and" },
+            { word: "she" },
+            { word: "goes" },
+            { word: "up" },
+            { word: "the" },
+            { word: "tower." },
           ],
           translation: "Ela entrega a bolsa para Jessica e sobe a torre.",
         },
@@ -854,76 +999,105 @@ export const newZealandAdventure = {
       sentences: sentenceTracks("page-7", [
         // Sentence 1
         {
-          segments: [
-            { text: "Sarah jumps.", start: 0 },
-          ],
+          segments: [{ word: "Sarah" }, { word: "jumps." }],
           translation: "Sarah pula.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "It is a", start: 0 },
-            { text: "very long jump.", start: 1.35 },
+            { word: "It" },
+            { word: "is" },
+            { word: "a" },
+            { word: "very" },
+            { word: "long" },
+            { word: "jump." },
           ],
           translation: "É um salto muito longo.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "She comes down", start: 0 },
-            { text: "near the street", start: 1.77 },
-            { text: "and she sees", start: 3.6 },
-            { text: "Michael.", start: 5.25 },
+            { word: "She" },
+            { word: "comes" },
+            { word: "down" },
+            { word: "near" },
+            { word: "the" },
+            { word: "street" },
+            { word: "and" },
+            { word: "she" },
+            { word: "sees" },
+            { word: "Michael." },
           ],
           translation: "Ela desce perto da rua e vê Michael.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "Jessica sees him,", start: 0 },
-            { text: "too.", start: 2.29 },
+            { word: "Jessica" },
+            { word: "sees" },
+            { word: "him," },
+            { word: "too." },
           ],
           translation: "Jessica também o vê.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“Michael! Come back!", start: 0 },
-            { text: "We’ve got your", start: 2.3 },
-            { text: "mobile!” she calls", start: 4.01 },
-            { text: "to him.", start: 5.9 },
+            { word: "“Michael!" },
+            { word: "Come" },
+            { word: "back!" },
+            { word: "We’ve" },
+            { word: "got" },
+            { word: "your" },
+            { word: "mobile!”" },
+            { word: "she" },
+            { word: "calls" },
+            { word: "to" },
+            { word: "him." },
           ],
-          translation: "“Michael! Volta! Estamos com o seu celular!”, ela grita para ele.",
+          translation:
+            "“Michael! Volta! Estamos com o seu celular!”, ela grita para ele.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "But Michael is", start: 0 },
-            { text: "walking away.", start: 1.77 },
+            { word: "But" },
+            { word: "Michael" },
+            { word: "is" },
+            { word: "walking" },
+            { word: "away." },
           ],
           translation: "Mas Michael está indo embora.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "She runs", start: 0 },
-            { text: "after him.", start: 0.76 },
+            { word: "She" },
+            { word: "runs" },
+            { word: "after" },
+            { word: "him." },
           ],
           translation: "Ela corre atrás dele.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "She doesn’t", start: 0 },
-            { text: "take Sarah’s bag.", start: 0.76 },
+            { word: "She" },
+            { word: "doesn’t" },
+            { word: "take" },
+            { word: "Sarah’s" },
+            { word: "bag." },
           ],
           translation: "Ela não leva a bolsa de Sarah.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“Jessica! My bag!”", start: 0 },
-            { text: "Sarah calls.", start: 1.77 },
+            { word: "“Jessica!" },
+            { word: "My" },
+            { word: "bag!”" },
+            { word: "Sarah" },
+            { word: "calls." },
           ],
           translation: "“Jessica! Minha bolsa!”, chama Sarah.",
         },
@@ -975,63 +1149,99 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "Jessica and Sarah", start: 0 },
-            { text: "are very unhappy.", start: 1.95 },
+            { word: "Jessica" },
+            { word: "and" },
+            { word: "Sarah" },
+            { word: "are" },
+            { word: "very" },
+            { word: "unhappy." },
           ],
           translation: "Jessica e Sarah estão muito chateadas.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "They can’t find", start: 0 },
-            { text: "Michael and they", start: 1.77 },
-            { text: "can’t find Sarah’s", start: 3.66 },
-            { text: "bag.", start: 5.55 },
+            { word: "They" },
+            { word: "can’t" },
+            { word: "find" },
+            { word: "Michael" },
+            { word: "and" },
+            { word: "they" },
+            { word: "can’t" },
+            { word: "find" },
+            { word: "Sarah’s" },
+            { word: "bag." },
           ],
-          translation: "Elas não conseguem encontrar Michael nem a bolsa de Sarah.",
+          translation:
+            "Elas não conseguem encontrar Michael nem a bolsa de Sarah.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "Sarah has no", start: 0 },
-            { text: "money now.", start: 1.65 },
+            { word: "Sarah" },
+            { word: "has" },
+            { word: "no" },
+            { word: "money" },
+            { word: "now." },
           ],
           translation: "Sarah está sem dinheiro agora.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Sorry,” Jessica says.", start: 0 },
+            { word: "“Sorry,”" },
+            { word: "Jessica" },
+            { word: "says." },
           ],
           translation: "“Desculpa”, diz Jessica.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“But I’ve got", start: 0 },
-            { text: "some money —", start: 1.59 },
-            { text: "and we’ve got", start: 3.18 },
-            { text: "tickets for the", start: 4.83 },
-            { text: "glow-worm caves.”", start: 6.66 },
+            { word: "“But" },
+            { word: "I’ve" },
+            { word: "got" },
+            { word: "some" },
+            { word: "money" },
+            { word: "—" },
+            { word: "and" },
+            { word: "we’ve" },
+            { word: "got" },
+            { word: "tickets" },
+            { word: "for" },
+            { word: "the" },
+            { word: "glow-worm" },
+            { word: "caves.”" },
           ],
-          translation: "“Mas eu tenho algum dinheiro — e temos ingressos para as cavernas dos vaga-lumes.”",
+          translation:
+            "“Mas eu tenho algum dinheiro — e temos ingressos para as cavernas dos vaga-lumes.”",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“OK. Let’s go", start: 0 },
-            { text: "there tomorrow,” Sarah", start: 1.53 },
-            { text: "says.", start: 3.66 },
+            { word: "“OK." },
+            { word: "Let’s" },
+            { word: "go" },
+            { word: "there" },
+            { word: "tomorrow,”" },
+            { word: "Sarah" },
+            { word: "says." },
           ],
           translation: "“Tudo bem. Vamos lá amanhã”, diz Sarah.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“Michael is going,", start: 0 },
-            { text: "too. We", start: 1.15 },
-            { text: "can look for", start: 2.09 },
-            { text: "him there.”", start: 2.81 },
+            { word: "“Michael" },
+            { word: "is" },
+            { word: "going," },
+            { word: "too." },
+            { word: "We" },
+            { word: "can" },
+            { word: "look" },
+            { word: "for" },
+            { word: "him" },
+            { word: "there.”" },
           ],
           translation: "“Michael também vai. Podemos procurá-lo lá.”",
         },
@@ -1079,81 +1289,120 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "The girls go", start: 0 },
-            { text: "on a boat", start: 1.65 },
-            { text: "into the dark", start: 3.12 },
-            { text: "cave.", start: 4.83 },
+            { word: "The" },
+            { word: "girls" },
+            { word: "go" },
+            { word: "on" },
+            { word: "a" },
+            { word: "boat" },
+            { word: "into" },
+            { word: "the" },
+            { word: "dark" },
+            { word: "cave." },
           ],
           translation: "As meninas entram de barco na caverna escura.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "The lights from", start: 0 },
-            { text: "the glow-worms are", start: 1.83 },
-            { text: "very beautiful and", start: 3.78 },
-            { text: "it is very", start: 5.79 },
-            { text: "quiet.", start: 7.32 },
+            { word: "The" },
+            { word: "lights" },
+            { word: "from" },
+            { word: "the" },
+            { word: "glow-worms" },
+            { word: "are" },
+            { word: "very" },
+            { word: "beautiful" },
+            { word: "and" },
+            { word: "it" },
+            { word: "is" },
+            { word: "very" },
+            { word: "quiet." },
           ],
-          translation: "As luzes dos vaga-lumes são muito bonitas e o lugar é muito silencioso.",
+          translation:
+            "As luzes dos vaga-lumes são muito bonitas e o lugar é muito silencioso.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "Suddenly, there is", start: 0 },
-            { text: "a beep from", start: 1.95 },
-            { text: "Michael’s mobile.", start: 3.54 },
+            { word: "Suddenly," },
+            { word: "there" },
+            { word: "is" },
+            { word: "a" },
+            { word: "beep" },
+            { word: "from" },
+            { word: "Michael’s" },
+            { word: "mobile." },
           ],
           translation: "De repente, toca um bipe no celular de Michael.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "The lights", start: 0 },
-            { text: "go dark.", start: 1.05 },
+            { word: "The" },
+            { word: "lights" },
+            { word: "go" },
+            { word: "dark." },
           ],
           translation: "As luzes se apagam.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "The people in", start: 0 },
-            { text: "the boat are", start: 1.71 },
-            { text: "angry.", start: 3.36 },
+            { word: "The" },
+            { word: "people" },
+            { word: "in" },
+            { word: "the" },
+            { word: "boat" },
+            { word: "are" },
+            { word: "angry." },
           ],
           translation: "As pessoas no barco ficam irritadas.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“No mobiles!” they", start: 0 },
-            { text: "say.", start: 1.83 },
+            { word: "“No" },
+            { word: "mobiles!”" },
+            { word: "they" },
+            { word: "say." },
           ],
           translation: "“Nada de celulares!”, elas dizem.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“We’re very sorry,”", start: 0 },
-            { text: "Sarah says.", start: 1.83 },
+            { word: "“We’re" },
+            { word: "very" },
+            { word: "sorry,”" },
+            { word: "Sarah" },
+            { word: "says." },
           ],
           translation: "“Sentimos muito”, diz Sarah.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "She sees a", start: 0 },
-            { text: "new message for", start: 1.53 },
-            { text: "Michael.", start: 3.36 },
+            { word: "She" },
+            { word: "sees" },
+            { word: "a" },
+            { word: "new" },
+            { word: "message" },
+            { word: "for" },
+            { word: "Michael." },
           ],
           translation: "Ela vê uma nova mensagem para Michael.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“Perhaps we can", start: 0 },
-            { text: "find him in", start: 1.77 },
-            { text: "Rotorua.”", start: 3.36 },
+            { word: "“Perhaps" },
+            { word: "we" },
+            { word: "can" },
+            { word: "find" },
+            { word: "him" },
+            { word: "in" },
+            { word: "Rotorua.”" },
           ],
           translation: "“Talvez a gente consiga encontrá-lo em Rotorua.”",
         },
@@ -1211,74 +1460,108 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "“Rotorua is very", start: 0 },
-            { text: "interesting,” Jessica says.", start: 1.83 },
+            { word: "“Rotorua" },
+            { word: "is" },
+            { word: "very" },
+            { word: "interesting,”" },
+            { word: "Jessica" },
+            { word: "says." },
           ],
           translation: "“Rotorua é muito interessante”, diz Jessica.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "“I like the", start: 0 },
-            { text: "hot water.”", start: 1.53 },
+            { word: "“I" },
+            { word: "like" },
+            { word: "the" },
+            { word: "hot" },
+            { word: "water.”" },
           ],
           translation: "“Eu gosto da água quente.”",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Yes,” Sarah answers,", start: 0 },
-            { text: "“but I can’t", start: 2.35 },
-            { text: "see Michael.”", start: 3.88 },
+            { word: "“Yes,”" },
+            { word: "Sarah" },
+            { word: "answers," },
+            { word: "“but" },
+            { word: "I" },
+            { word: "can’t" },
+            { word: "see" },
+            { word: "Michael.”" },
           ],
-          translation: "“Sim”, responde Sarah, “mas não consigo ver o Michael.”",
+          translation:
+            "“Sim”, responde Sarah, “mas não consigo ver o Michael.”",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Where is he", start: 0 },
-            { text: "tomorrow?” Jessica asks.", start: 1.59 },
+            { word: "“Where" },
+            { word: "is" },
+            { word: "he" },
+            { word: "tomorrow?”" },
+            { word: "Jessica" },
+            { word: "asks." },
           ],
           translation: "“Onde ele vai estar amanhã?”, pergunta Jessica.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "Sarah looks at", start: 0 },
-            { text: "the mobile.", start: 1.77 },
+            { word: "Sarah" },
+            { word: "looks" },
+            { word: "at" },
+            { word: "the" },
+            { word: "mobile." },
           ],
           translation: "Sarah olha para o celular.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“He’s in the", start: 0 },
-            { text: "South Island,” she", start: 1.53 },
-            { text: "says.", start: 3.42 },
+            { word: "“He’s" },
+            { word: "in" },
+            { word: "the" },
+            { word: "South" },
+            { word: "Island,”" },
+            { word: "she" },
+            { word: "says." },
           ],
           translation: "“Ele está na Ilha Sul”, ela diz.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“The boat’s very", start: 0 },
-            { text: "expensive. Can we", start: 1.77 },
-            { text: "go?”", start: 3.66 },
+            { word: "“The" },
+            { word: "boat’s" },
+            { word: "very" },
+            { word: "expensive." },
+            { word: "Can" },
+            { word: "we" },
+            { word: "go?”" },
           ],
           translation: "“O barco é muito caro. A gente pode ir?”",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“Yes,” Jessica says.", start: 0 },
+            { word: "“Yes,”" },
+            { word: "Jessica" },
+            { word: "says." },
           ],
           translation: "“Sim”, diz Jessica.",
         },
         // Sentence 9
         {
           segments: [
-            { text: "“I’ve got money", start: 0 },
-            { text: "for the tickets.”", start: 1.71 },
+            { word: "“I’ve" },
+            { word: "got" },
+            { word: "money" },
+            { word: "for" },
+            { word: "the" },
+            { word: "tickets.”" },
           ],
           translation: "“Eu tenho dinheiro para os ingressos.”",
         },
@@ -1333,60 +1616,101 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "Sarah and Jessica", start: 0 },
-            { text: "take a boat", start: 1.95 },
-            { text: "to the South", start: 3.54 },
-            { text: "Island.", start: 5.19 },
+            { word: "Sarah" },
+            { word: "and" },
+            { word: "Jessica" },
+            { word: "take" },
+            { word: "a" },
+            { word: "boat" },
+            { word: "to" },
+            { word: "the" },
+            { word: "South" },
+            { word: "Island." },
           ],
           translation: "Sarah e Jessica pegam um barco para a Ilha Sul.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "It is very", start: 0 },
-            { text: "cold, but the", start: 1.53 },
-            { text: "café is expensive.", start: 3.18 },
+            { word: "It" },
+            { word: "is" },
+            { word: "very" },
+            { word: "cold," },
+            { word: "but" },
+            { word: "the" },
+            { word: "café" },
+            { word: "is" },
+            { word: "expensive." },
           ],
           translation: "Está muito frio, mas o café é caro.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "Suddenly, there is", start: 0 },
-            { text: "a beep from", start: 1.95 },
-            { text: "Michael’s mobile phone.", start: 3.54 },
+            { word: "Suddenly," },
+            { word: "there" },
+            { word: "is" },
+            { word: "a" },
+            { word: "beep" },
+            { word: "from" },
+            { word: "Michael’s" },
+            { word: "mobile" },
+            { word: "phone." },
           ],
           translation: "De repente, toca um bipe no celular de Michael.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Oh, no! Not", start: 0 },
-            { text: "again!” Sarah says.", start: 1.47 },
+            { word: "“Oh," },
+            { word: "no!" },
+            { word: "Not" },
+            { word: "again!”" },
+            { word: "Sarah" },
+            { word: "says." },
           ],
           translation: "“Ah, não! De novo não!”, diz Sarah.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "She reads the", start: 0 },
-            { text: "message.", start: 1.71 },
+            { word: "She" },
+            { word: "reads" },
+            { word: "the" },
+            { word: "message." },
           ],
           translation: "Ela lê a mensagem.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "“Michael’s mother and", start: 0 },
-            { text: "father are worrying", start: 2.07 },
-            { text: "about him, and", start: 4.14 },
-            { text: "we can’t find", start: 5.85 },
-            { text: "him. Let’s take", start: 7.5 },
-            { text: "his mobile phone", start: 9.21 },
-            { text: "to the police", start: 11.1 },
-            { text: "station in Kaikoura.”", start: 12.81 },
+            { word: "“Michael’s" },
+            { word: "mother" },
+            { word: "and" },
+            { word: "father" },
+            { word: "are" },
+            { word: "worrying" },
+            { word: "about" },
+            { word: "him," },
+            { word: "and" },
+            { word: "we" },
+            { word: "can’t" },
+            { word: "find" },
+            { word: "him." },
+            { word: "Let’s" },
+            { word: "take" },
+            { word: "his" },
+            { word: "mobile" },
+            { word: "phone" },
+            { word: "to" },
+            { word: "the" },
+            { word: "police" },
+            { word: "station" },
+            { word: "in" },
+            { word: "Kaikoura.”" },
           ],
-          translation: "“A mãe e o pai do Michael estão preocupados com ele, e não conseguimos encontrá-lo. Vamos levar o celular dele para a delegacia de Kaikoura.”",
+          translation:
+            "“A mãe e o pai do Michael estão preocupados com ele, e não conseguimos encontrá-lo. Vamos levar o celular dele para a delegacia de Kaikoura.”",
         },
       ]),
       // ANSWER
@@ -1438,72 +1762,105 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "The girls take", start: 0 },
-            { text: "the phone to", start: 1.77 },
-            { text: "the police station.", start: 3.42 },
+            { word: "The" },
+            { word: "girls" },
+            { word: "take" },
+            { word: "the" },
+            { word: "phone" },
+            { word: "to" },
+            { word: "the" },
+            { word: "police" },
+            { word: "station." },
           ],
           translation: "As meninas levam o telefone para a delegacia.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "Then they go", start: 0 },
-            { text: "down to the", start: 1.65 },
-            { text: "sea.", start: 3.24 },
+            { word: "Then" },
+            { word: "they" },
+            { word: "go" },
+            { word: "down" },
+            { word: "to" },
+            { word: "the" },
+            { word: "sea." },
           ],
           translation: "Depois descem para o mar.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“Let’s go and", start: 0 },
-            { text: "see the whales,”", start: 1.59 },
-            { text: "Jessica says.", start: 3.36 },
+            { word: "“Let’s" },
+            { word: "go" },
+            { word: "and" },
+            { word: "see" },
+            { word: "the" },
+            { word: "whales,”" },
+            { word: "Jessica" },
+            { word: "says." },
           ],
           translation: "“Vamos ver as baleias”, diz Jessica.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“We can’t,” Sarah", start: 0 },
-            { text: "answers.", start: 1.71 },
+            { word: "“We" },
+            { word: "can’t,”" },
+            { word: "Sarah" },
+            { word: "answers." },
           ],
           translation: "“Não podemos”, responde Sarah.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“The tickets are", start: 0 },
-            { text: "expensive.”", start: 1.83 },
+            { word: "“The" },
+            { word: "tickets" },
+            { word: "are" },
+            { word: "expensive.”" },
           ],
           translation: "“Os ingressos são caros.”",
         },
         // Sentence 6
         {
           segments: [
-            { text: "Suddenly, Jessica sees", start: 0 },
-            { text: "Michael.", start: 2.19 },
+            { word: "Suddenly," },
+            { word: "Jessica" },
+            { word: "sees" },
+            { word: "Michael." },
           ],
           translation: "De repente, Jessica vê Michael.",
         },
         // Sentence 7
         {
           segments: [
-            { text: "She runs to", start: 0 },
-            { text: "him.", start: 1.59 },
+            { word: "She" },
+            { word: "runs" },
+            { word: "to" },
+            { word: "him." },
           ],
           translation: "Ela corre até ele.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“Your mobile’s at", start: 0 },
-            { text: "the police station,”", start: 1.83 },
-            { text: "she says, “and", start: 3.84 },
-            { text: "you’ve got messages", start: 5.49 },
-            { text: "from home.”", start: 7.5 },
+            { word: "“Your" },
+            { word: "mobile’s" },
+            { word: "at" },
+            { word: "the" },
+            { word: "police" },
+            { word: "station,”" },
+            { word: "she" },
+            { word: "says," },
+            { word: "“and" },
+            { word: "you’ve" },
+            { word: "got" },
+            { word: "messages" },
+            { word: "from" },
+            { word: "home.”" },
           ],
-          translation: "“Seu celular está na delegacia”, ela diz, “e você tem mensagens de casa.”",
+          translation:
+            "“Seu celular está na delegacia”, ela diz, “e você tem mensagens de casa.”",
         },
       ]),
       // ANSWER
@@ -1556,57 +1913,88 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "Michael quickly calls", start: 0 },
-            { text: "home.", start: 2.19 },
+            { word: "Michael" },
+            { word: "quickly" },
+            { word: "calls" },
+            { word: "home." },
           ],
           translation: "Michael liga rapidamente para casa.",
         },
         // Sentence 2
         {
-          segments: [
-            { text: "He smiles.", start: 0 },
-          ],
+          segments: [{ word: "He" }, { word: "smiles." }],
           translation: "Ele sorri.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "“My mother and", start: 0 },
-            { text: "father are well,”", start: 1.71 },
-            { text: "he says, “and", start: 3.54 },
-            { text: "they’ve got £100,000", start: 5.13 },
-            { text: "from the lottery!", start: 8.88 },
-            { text: "They’re sending some", start: 11.12 },
-            { text: "money to me", start: 13.19 },
-            { text: "for my holiday.", start: 14.78 },
-            { text: "Now I can", start: 16.9 },
-            { text: "give you a", start: 18.37 },
-            { text: "surprise.”", start: 19.9 },
+            { word: "“My" },
+            { word: "mother" },
+            { word: "and" },
+            { word: "father" },
+            { word: "are" },
+            { word: "well,”" },
+            { word: "he" },
+            { word: "says," },
+            { word: "“and" },
+            { word: "they’ve" },
+            { word: "got" },
+            { word: "£100,000" },
+            { word: "from" },
+            { word: "the" },
+            { word: "lottery!" },
+            { word: "They’re" },
+            { word: "sending" },
+            { word: "some" },
+            { word: "money" },
+            { word: "to" },
+            { word: "me" },
+            { word: "for" },
+            { word: "my" },
+            { word: "holiday." },
+            { word: "Now" },
+            { word: "I" },
+            { word: "can" },
+            { word: "give" },
+            { word: "you" },
+            { word: "a" },
+            { word: "surprise.”" },
           ],
-          translation: "“Meu pai e minha mãe estão bem”, ele diz, “e ganharam £100.000 na loteria! Vão me mandar um dinheiro para as minhas férias. Agora eu posso dar uma surpresa para vocês.”",
+          translation:
+            "“Meu pai e minha mãe estão bem”, ele diz, “e ganharam £100.000 na loteria! Vão me mandar um dinheiro para as minhas férias. Agora eu posso dar uma surpresa para vocês.”",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“What surprise?” Jessica", start: 0 },
-            { text: "asks.", start: 2.19 },
+            { word: "“What" },
+            { word: "surprise?”" },
+            { word: "Jessica" },
+            { word: "asks." },
           ],
           translation: "“Que surpresa?”, pergunta Jessica.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“Wait and see,”", start: 0 },
-            { text: "Michael says.", start: 1.65 },
+            { word: "“Wait" },
+            { word: "and" },
+            { word: "see,”" },
+            { word: "Michael" },
+            { word: "says." },
           ],
           translation: "“Espera e vai ver”, diz Michael.",
         },
         // Sentence 6
         {
           segments: [
-            { text: "He walks to", start: 0 },
-            { text: "the Whale Watch", start: 1.59 },
-            { text: "ticket office.", start: 3.42 },
+            { word: "He" },
+            { word: "walks" },
+            { word: "to" },
+            { word: "the" },
+            { word: "Whale" },
+            { word: "Watch" },
+            { word: "ticket" },
+            { word: "office." },
           ],
           translation: "Ele caminha até a bilheteria da Whale Watch.",
         },
@@ -1657,68 +2045,93 @@ export const newZealandAdventure = {
         // Sentence 1
         {
           segments: [
-            { text: "“Thank you for", start: 0 },
-            { text: "my mobile,” Michael", start: 1.71 },
-            { text: "says to the", start: 3.66 },
-            { text: "girls.", start: 5.25 },
+            { word: "“Thank" },
+            { word: "you" },
+            { word: "for" },
+            { word: "my" },
+            { word: "mobile,”" },
+            { word: "Michael" },
+            { word: "says" },
+            { word: "to" },
+            { word: "the" },
+            { word: "girls." },
           ],
           translation: "“Obrigado pelo meu celular”, diz Michael às meninas.",
         },
         // Sentence 2
         {
           segments: [
-            { text: "“Thank you for", start: 0 },
-            { text: "the surprise,” Jessica", start: 1.71 },
-            { text: "says.", start: 3.84 },
+            { word: "“Thank" },
+            { word: "you" },
+            { word: "for" },
+            { word: "the" },
+            { word: "surprise,”" },
+            { word: "Jessica" },
+            { word: "says." },
           ],
           translation: "“Obrigada pela surpresa”, diz Jessica.",
         },
         // Sentence 3
         {
           segments: [
-            { text: "She is very", start: 0 },
-            { text: "excited.", start: 1.59 },
+            { word: "She" },
+            { word: "is" },
+            { word: "very" },
+            { word: "excited." },
           ],
           translation: "Ela está muito animada.",
         },
         // Sentence 4
         {
           segments: [
-            { text: "“Do you like", start: 0 },
-            { text: "the whales?” Michael", start: 1.59 },
-            { text: "asks.", start: 3.6 },
+            { word: "“Do" },
+            { word: "you" },
+            { word: "like" },
+            { word: "the" },
+            { word: "whales?”" },
+            { word: "Michael" },
+            { word: "asks." },
           ],
           translation: "“Vocês gostam das baleias?”, pergunta Michael.",
         },
         // Sentence 5
         {
           segments: [
-            { text: "“I love them,”", start: 0 },
-            { text: "Jessica answers.", start: 1.59 },
+            { word: "“I" },
+            { word: "love" },
+            { word: "them,”" },
+            { word: "Jessica" },
+            { word: "answers." },
           ],
           translation: "“Eu adoro”, responde Jessica.",
         },
         // Sentence 6
         {
-          segments: [
-            { text: "“They’re beautiful.”", start: 0 },
-          ],
+          segments: [{ word: "“They’re" }, { word: "beautiful.”" }],
           translation: "“Elas são lindas.”",
         },
         // Sentence 7
         {
           segments: [
-            { text: "“Yes, and New", start: 0 },
-            { text: "Zealand is beautiful,", start: 1.59 },
-            { text: "too,” Sarah says.", start: 4.12 },
+            { word: "“Yes," },
+            { word: "and" },
+            { word: "New" },
+            { word: "Zealand" },
+            { word: "is" },
+            { word: "beautiful," },
+            { word: "too,”" },
+            { word: "Sarah" },
+            { word: "says." },
           ],
           translation: "“Sim, e a Nova Zelândia também é linda”, diz Sarah.",
         },
         // Sentence 8
         {
           segments: [
-            { text: "“This is an", start: 0 },
-            { text: "adventure!”", start: 1.53 },
+            { word: "“This" },
+            { word: "is" },
+            { word: "an" },
+            { word: "adventure!”" },
           ],
           translation: "“Isso é uma aventura!”",
         },

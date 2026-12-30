@@ -1,4 +1,8 @@
-import { type ContentToken, type ContentValue } from "@/helpers/content";
+import {
+  type ContentToken,
+  type ContentValue,
+  type RichContent,
+} from "@/helpers/content";
 
 export type AudiobookImage = {
   localMedia?: string;
@@ -36,7 +40,7 @@ export type AudiobookRetell = {
 /** Palavra ou grupo de linking sounds dentro da frase. */
 export type AudiobookSentenceSegment = {
   /** Texto falado: uma palavra ou um grupo, como "take a look". */
-  text: string;
+  word: string;
   /**
    * Transcrição fonética (IPA) opcional, exibida junto do texto no player de
    * repetição — por exemplo, "/ˈfiːlɪks/" para o nome "Felix".
@@ -52,6 +56,11 @@ export type AudiobookSentenceSegment = {
   kind?: "word" | "linking";
 };
 
+/** Grupo de linking sounds da frase, exibido com `underline(...)` do RichInlineContent. */
+export type AudiobookLinkingSound = {
+  words: string | RichContent;
+};
+
 /** Uma frase do parágrafo com o MP3 que o aluno repete. */
 export type AudiobookSentence = {
   text: string;
@@ -63,6 +72,8 @@ export type AudiobookSentence = {
   slowAudio?: string;
   /** Segmentos manuais para destacar palavras e linking sounds. */
   segments?: readonly AudiobookSentenceSegment[];
+  /** Linking sounds tocados em botões próprios, separados das palavras. */
+  linkingSounds?: readonly AudiobookLinkingSound[];
 };
 
 export type AudiobookSection = AudiobookImage & {

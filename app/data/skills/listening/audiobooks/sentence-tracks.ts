@@ -1,4 +1,8 @@
-import type { AudiobookSentence, AudiobookSentenceSegment } from "./index";
+import type {
+  AudiobookLinkingSound,
+  AudiobookSentence,
+  AudiobookSentenceSegment,
+} from "./index";
 
 export type AudiobookSentenceTrack = AudiobookSentence;
 
@@ -11,13 +15,15 @@ type SentenceInput =
     }
   | {
       segments: readonly AudiobookSentenceSegment[];
+      linkingSounds?: readonly AudiobookLinkingSound[];
       translation?: string;
     };
 
 /**
- * Versão dos MP3 de frase (narração e `cut/`). Suba o número quando os arquivos
- * forem regravados: a URL muda e o navegador e o CDN baixam o novo em vez de
- * continuar servindo o antigo.
+ * Versão dos MP3 de frase. O middleware de mídia revalida pelo ETag do R2, então
+ * regravar os arquivos não exige subir este número. Só use um bump para
+ * descartar cópias antigas que algum navegador ainda tenha guardado com o
+ * antigo Cache-Control `immutable`.
  */
 const sentenceAudioVersion = 5;
 
@@ -26,7 +32,7 @@ const isSegmentList = (
 ): sentence is readonly AudiobookSentenceSegment[] => Array.isArray(sentence);
 
 const joinSegments = (segments: readonly AudiobookSentenceSegment[]) =>
-  segments.map((segment) => segment.text).join(" ");
+  segments.map((segment) => segment.word).join(" ");
 
 /**
  * Cria o helper de frases de um audiobook a partir da pasta de áudio do livro.
@@ -71,6 +77,7 @@ export const createSentenceTracks =
           text: joinSegments(sentence.segments),
           translation: sentence.translation,
           segments: sentence.segments,
+          linkingSounds: sentence.linkingSounds,
           audio,
           slowAudio,
         };

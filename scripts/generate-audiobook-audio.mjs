@@ -118,18 +118,21 @@ const readSentences = (source) => {
     }
 
     const body = source.slice(bodyStart, index - 1);
-    const sentences = new Function(`return [${body}]`)();
+    const sentences = new Function(
+      "underline",
+      `return [${body}]`,
+    )((part) => ({ part, type: "underline" }));
     result.set(
       match[1],
       sentences
         .map((sentence) => {
           if (Array.isArray(sentence)) {
-            return sentence.map((segment) => segment.text).join(" ");
+            return sentence.map((segment) => segment.word).join(" ");
           }
           if (sentence && typeof sentence === "object") {
             if (Array.isArray(sentence.segments)) {
               return sentence.segments
-                .map((segment) => segment.text)
+                .map((segment) => segment.word)
                 .join(" ");
             }
             if (typeof sentence.text === "string") return sentence.text;
