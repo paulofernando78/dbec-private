@@ -6646,6 +6646,47 @@
         "seeAlso": ["spirit", "religious"]
       },
       {
+        "word": "spitball",
+        "phonetics": "/ˈspɪt.bɔːl/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "a small wad of chewed or moistened paper rolled into a ball and flicked, thrown, or shot through a straw",
+            "ptDefinition": "bolinha de papel mastigado ou umedecido, lançada com os dedos ou por um canudo",
+            "examples": [
+              {
+                "enExample": "The kids were shooting spitballs across the classroom.",
+                "ptExample": "As crianças estavam atirando bolinhas de papel pela sala de aula."
+              }
+            ]
+          },
+          {
+            "enDefinition": "also called a spitter, an illegal baseball pitch made by wetting or coating part of the ball (historically with saliva, sweat, or petroleum jelly) so it breaks unpredictably",
+            "ptDefinition": "arremesso ilegal no beisebol, feito molhando ou passando uma substância na bola (historicamente com saliva, suor ou vaselina) para que ela mude de direção de forma imprevisível",
+            "examples": [
+              {
+                "enExample": "The umpire ejected him for throwing a spitball.",
+                "ptExample": "O árbitro o expulsou por arremessar uma bola úmida (spitball)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "word": "spitball",
+        "phonetics": "/ˈspɪt.bɔːl/",
+        "partOfSpeech": "verb (informal)",
+        "enDefinition": "to suggest ideas quickly and casually without committing to them",
+        "ptDefinition": "dar palpites; sugerir ideias informalmente, sem compromisso",
+        "examples": [
+          {
+            "enExample": "We’re just spitballing here, so don’t treat that budget as final.",
+            "ptExample": "Estamos apenas jogando ideias no ar aqui, então não trate esse orçamento como definitivo."
+          }
+        ],
+        "synonyms": ["brainstorm", "suggest", "improvise"]
+      },
+      {
         "word": "spite",
         "phonetics": "/spaɪt/",
         "partOfSpeech": "noun",
