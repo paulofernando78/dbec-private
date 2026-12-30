@@ -1,5 +1,3 @@
-import { useEffect, useRef, useState } from "react";
-
 import { GameRoomHeader } from "@/components/games/GameRoomHeader";
 
 import type { ScrabbleRoomView } from "./types";
@@ -9,6 +7,9 @@ type ScrabbleHudProps = {
   myId: string;
   roomCode: string;
   onCopyCode: () => void;
+  isTimedTurn: boolean;
+  secondsLeft: number;
+  turnProgress: number;
 };
 
 export function ScrabbleHud({
@@ -16,41 +17,11 @@ export function ScrabbleHud({
   myId,
   roomCode,
   onCopyCode,
+  isTimedTurn,
+  secondsLeft,
+  turnProgress,
 }: ScrabbleHudProps) {
   const currentPlayer = room.players.find((player) => player.isCurrent);
-
-  // O relógio do countdown usa o horário do servidor (como no Draw & Guess):
-  // assim a barra fica igual em todos os navegadores, mesmo com relógios
-  // locais adiantados ou atrasados.
-  const [clock, setClock] = useState(() => Date.now());
-  const serverOffsetRef = useRef(0);
-  const turnEndsAt = room.game?.turnEndsAt ?? null;
-  const isTimedTurn = turnEndsAt !== null && room.game?.status === "playing";
-
-  useEffect(() => {
-    if (typeof room.now === "number") {
-      serverOffsetRef.current = room.now - Date.now();
-    }
-  }, [room.now]);
-
-  useEffect(() => {
-    if (!isTimedTurn) return;
-    setClock(Date.now());
-    const interval = window.setInterval(() => setClock(Date.now()), 250);
-    return () => window.clearInterval(interval);
-  }, [isTimedTurn]);
-
-  const remainingMs =
-    turnEndsAt !== null
-      ? Math.max(0, turnEndsAt - (clock + serverOffsetRef.current))
-      : 0;
-  const secondsLeft = Math.ceil(remainingMs / 1000);
-  const turnProgress = room.turnSeconds
-    ? Math.max(
-        0,
-        Math.min(100, (remainingMs / (room.turnSeconds * 1000)) * 100),
-      )
-    : 0;
   const timerColor =
     turnProgress > 50
       ? "bg-green-500"
@@ -60,6 +31,7 @@ export function ScrabbleHud({
 
   return (
     <GameRoomHeader
+      className="border border-gray-300 dark:border-gray-600"
       roomCode={roomCode}
       onCopyCode={onCopyCode}
     >

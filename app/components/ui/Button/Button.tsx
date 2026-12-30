@@ -4,6 +4,8 @@ import type { AriaAttributes } from "react";
 type ButtonProps = {
   ariaLabel?: string;
   ariaCurrent?: AriaAttributes["aria-current"];
+  /** Para botões que abrem/fecham um bloco (disclosure). */
+  ariaExpanded?: boolean;
   title?: string;
   icon?: ReactNode | string;
   children?: ReactNode;
@@ -51,6 +53,7 @@ export const Button = ({
   type = "button",
   ariaLabel,
   ariaCurrent,
+  ariaExpanded,
   title,
   icon,
   children,
@@ -139,6 +142,7 @@ export const Button = ({
       type={type}
       aria-label={ariaLabel}
       aria-current={ariaCurrent}
+      aria-expanded={ariaExpanded}
       title={title}
       aria-disabled={ariaDisabled}
       aria-pressed={pressed}

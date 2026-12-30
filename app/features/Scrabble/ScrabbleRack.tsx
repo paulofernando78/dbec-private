@@ -37,7 +37,7 @@ function DraggableRackTile({
         setDropRef(node);
       }}
       {...listeners}
-      className={`w-12 shrink-0 max-sm:w-10 ${
+      className={`w-12 shrink-0 max-[805px]:w-auto max-[805px]:min-w-0 max-[805px]:max-w-14 max-[805px]:flex-1 ${
         isOver
           ? `rounded-md ring-2 ${
               isDraggingBoardTile ? "ring-emerald-400" : "ring-blue-400"
@@ -77,6 +77,10 @@ type ScrabbleRackProps = {
   isDraggingBoardTile: boolean;
   canPlay: boolean;
   canExchange: boolean;
+  /** Segundos restantes do turno; `null` quando o turno não tem tempo. */
+  secondsLeft: number | null;
+  /** 0–100 restante, na mesma escala da barra do HUD. */
+  turnProgress: number;
   onSelectTile: (tileId: string) => void;
   onToggleExchangeTile: (tileId: string) => void;
   onShuffle: () => void;
@@ -105,6 +109,8 @@ export function ScrabbleRack({
   isDraggingBoardTile,
   canPlay,
   canExchange,
+  secondsLeft,
+  turnProgress,
   onSelectTile,
   onToggleExchangeTile,
   onShuffle,
@@ -123,6 +129,14 @@ export function ScrabbleRack({
   const disabled = !isMyTurn;
   // Mesmo tamanho das peças do rack: 48px no desktop e 40px no mobile.
   const actionClassName = "max-sm:size-10";
+  // Mesmas cores da barra do HUD (verde → âmbar → vermelho) aplicadas ao
+  // contador numérico que aparece no rack no mobile.
+  const timerTone =
+    turnProgress > 50
+      ? "text-green-600"
+      : turnProgress > 20
+        ? "text-amber-500"
+        : "text-red-600";
   const { setNodeRef: setRackDropRef, isOver: isRackOver } = useDroppable({
     id: "rack",
     data: { rackDrop: true },
@@ -131,7 +145,7 @@ export function ScrabbleRack({
 
   return (
     <div className="@container">
-      <div className="mx-auto w-fit flex flex-nowrap gap-3 rounded-2xl bg-[#e2e7f0] p-2 shadow-[inset_0_0_18px_rgba(0,0,0,0.08)] @max-[739px]:flex-wrap @max-[739px]:justify-center @max-[739px]:gap-2 @max-[739px]:p-1.5">
+      <div className="mx-auto flex w-fit flex-nowrap gap-3 rounded-2xl bg-[#e2e7f0] p-2 shadow-[inset_0_0_18px_rgba(0,0,0,0.08)] @max-[739px]:flex-wrap @max-[739px]:justify-center @max-[739px]:gap-2 @max-[739px]:p-1.5 max-[805px]:w-full">
         <div className="order-1 flex flex-wrap items-center justify-start gap-2 @max-[739px]:justify-center">
           <Button
             size="lg"
@@ -238,12 +252,21 @@ export function ScrabbleRack({
               <span
                 key={`empty-${index}`}
                 aria-hidden="true"
-                className="aspect-square w-12 shrink-0 rounded-md border border-dashed border-[#b7c0cf] max-sm:w-10"
+                className="aspect-square w-12 shrink-0 rounded-md border border-dashed border-[#b7c0cf] max-[805px]:w-auto max-[805px]:min-w-0 max-[805px]:max-w-14 max-[805px]:flex-1"
               />
             ),
           )}
         </div>
         <div className="order-2 flex items-center justify-center gap-2">
+          {secondsLeft !== null && (
+            <span
+              className={`hidden min-w-12 text-center text-2xl font-black tabular-nums max-[804px]:block ${timerTone}`}
+              role="timer"
+              aria-label={`${secondsLeft} seconds left in this turn`}
+            >
+              {secondsLeft}
+            </span>
+          )}
           {exchangeMode ? (
             <Button
               size="lg"

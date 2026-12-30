@@ -28,6 +28,7 @@ import { ScrabbleHud } from "./ScrabbleHud";
 import { ScrabbleLastMove } from "./ScrabbleLastMove";
 import { ScrabbleMoveSummary } from "./ScrabbleMoveSummary";
 import { ScrabbleRack } from "./ScrabbleRack";
+import { useTurnTimer } from "./useTurnTimer";
 import type {
   ScrabbleRoomView,
   TileView,
@@ -71,6 +72,7 @@ export function ScrabbleGame({
 }: ScrabbleGameProps) {
   const game = room.game;
   const myRack = game?.myRack ?? [];
+  const { isTimedTurn, secondsLeft, turnProgress } = useTurnTimer(room);
   // `game.myRack` chega como um array novo em cada mensagem do servidor. A
   // assinatura por IDs só reordena o rack quando as peças realmente mudam,
   // preservando o shuffle local entre broadcasts.
@@ -438,6 +440,8 @@ export function ScrabbleGame({
       <GameRoomLayout
         fill
         sidebarMobileGrid
+        collapsibleSidebar
+        playersClassName="border border-gray-300 dark:border-gray-600"
         onRemove={isHost ? (player) => setPlayerToRemove(player) : undefined}
         onLeave={onLeave}
         isHost={isHost}
@@ -461,6 +465,9 @@ export function ScrabbleGame({
             room={room}
             myId={myId}
             roomCode={roomCode}
+            isTimedTurn={isTimedTurn}
+            secondsLeft={secondsLeft}
+            turnProgress={turnProgress}
             onCopyCode={() => void navigator.clipboard.writeText(roomCode)}
           />
         }
@@ -500,9 +507,12 @@ export function ScrabbleGame({
 
           {/* A stage é um container de tamanho que inclui o rack: o tabuleiro
               usa o menor lado entre a largura e a altura disponível (descontando
-              a altura real do rack), e o rack fica sempre logo abaixo dele. */}
+              a altura real do rack), e o rack fica sempre logo abaixo dele.
+              No layout de coluna única (até 805px) a mesa ocupa a largura toda
+              da tela: as margens negativas anulam o padding lateral da página
+              (p-3 e sm:p-4 em ScrabblePage), sem encostar no cabeçalho. */}
           <div
-            className="flex min-h-0 flex-1 flex-col items-center gap-2 [container-type:size] max-[805px]:flex-none max-[805px]:h-auto max-[805px]:w-full max-[805px]:[container-type:normal]"
+            className="flex min-h-0 flex-1 flex-col items-center gap-2 [container-type:size] max-[805px]:-mx-3 max-[805px]:flex-none max-[805px]:h-auto max-[805px]:w-[calc(100%+1.5rem)] max-[805px]:[container-type:normal] min-[640px]:max-[805px]:-mx-4 min-[640px]:max-[805px]:w-[calc(100%+2rem)]"
             style={{ "--rack-height": `${rackHeight}px` } as CSSProperties}
           >
             <div
@@ -545,6 +555,8 @@ export function ScrabbleGame({
                 isDraggingBoardTile={isDraggingBoardTile}
                 canPlay={canPlay}
                 canExchange={canExchange}
+                secondsLeft={isTimedTurn ? secondsLeft : null}
+                turnProgress={turnProgress}
                 onSelectTile={handleSelectTile}
                 onToggleExchangeTile={handleToggleExchangeTile}
                 onShuffle={handleShuffle}

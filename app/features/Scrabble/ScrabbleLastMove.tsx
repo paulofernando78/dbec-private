@@ -15,7 +15,7 @@ export function ScrabbleLastMove({
   className = "",
 }: ScrabbleLastMoveProps) {
   return (
-    <Surface title="Last move" className={`bg-(--surface) shadow-sm ${className}`}>
+    <Surface title="Last move" className={`border border-gray-300 bg-(--surface) shadow-sm dark:border-gray-600 ${className}`}>
       {!lastMove ? (
         <p className="text-sm text-slate-500">No moves yet.</p>
       ) : lastMove.type === "play" ? (

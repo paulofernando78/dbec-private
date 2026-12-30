@@ -61,7 +61,7 @@ export function ScrabbleMoveSummary({
   className = "",
 }: ScrabbleMoveSummaryProps) {
   return (
-    <Surface title="Your move" className={`bg-(--surface) shadow-sm ${className}`}>
+    <Surface title="Your move" className={`border border-gray-300 bg-(--surface) shadow-sm dark:border-gray-600 ${className}`}>
       {!isLexiconReady ? (
         <p className="text-sm text-slate-500">Loading the word list…</p>
       ) : !hasPlacements ? (

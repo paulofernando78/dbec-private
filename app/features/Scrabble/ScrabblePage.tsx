@@ -36,6 +36,9 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
   const isHost = room?.hostId === myId;
 
   const isFullscreen = Boolean(room);
+  // Dentro da partida o cabeçalho grande da página sai no mobile: a mesa (tabuleiro
+  // + rack) precisa caber na tela sem rolar, e o HUD da sala já fica no menu.
+  const isInGame = Boolean(room) && room?.status !== "lobby";
 
   return (
     <div
@@ -56,11 +59,13 @@ export function ScrabblePage({ session }: ScrabblePageProps) {
             : "mx-auto w-full max-w-7xl"
         }
       >
-        <PageHeader
-          eyebrow="Online classroom game"
-          title="Scrabble"
-          showNavigationTrail={false}
-        />
+        <div className={isInGame ? "max-[804px]:hidden" : ""}>
+          <PageHeader
+            eyebrow="Online classroom game"
+            title="Scrabble"
+            showNavigationTrail={false}
+          />
+        </div>
 
         {room && connection === "reconnecting" && (
           <Surface className="mb-3 shrink-0 bg-amber-50! text-center shadow-sm">
