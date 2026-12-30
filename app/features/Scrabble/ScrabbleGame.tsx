@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { DndContext, DragOverlay, PointerSensor, pointerWithin, useSensor, useSensors, type DragEndEvent } from "@dnd-kit/core";
+import { arrayMove } from "@dnd-kit/sortable";
 
 import type {
   AnalyzePlayResult,
@@ -314,9 +315,12 @@ export function ScrabbleGame({
 
     const tileId = active.data.current?.tileId as string | undefined;
     const fromRack = active.data.current?.fromRack === true;
-    const overRackTileId = over.data.current?.rackTileId as string | undefined;
+    const overTileId =
+      over.data.current?.fromRack === true
+        ? (over.data.current?.tileId as string | undefined)
+        : undefined;
     const overRack =
-      over.data.current?.rackDrop === true || overRackTileId !== undefined;
+      over.data.current?.rackDrop === true || overTileId !== undefined;
     const draft = tileId
       ? placements.find((placement) => placement.tile.id === tileId)
       : undefined;
@@ -330,23 +334,20 @@ export function ScrabbleGame({
       return;
     }
 
-    if (
-      tileId &&
-      overRackTileId &&
-      fromRack &&
-      tileId !== overRackTileId
-    ) {
+    // Troca de lugar no rack: as peças já deslizaram durante o arrasto (o
+    // `useSortable` aplica o transform/transition); aqui só fechamos a ordem.
+    if (tileId && fromRack && overTileId && tileId !== overTileId) {
       setRackView((current) => {
         const from = current.findIndex((tile) => tile.id === tileId);
-        const to = current.findIndex((tile) => tile.id === overRackTileId);
-        if (from === -1 || to === -1) return current;
-        const next = [...current];
-        const [moved] = next.splice(from, 1);
-        next.splice(to, 0, moved);
-        return next;
+        const to = current.findIndex((tile) => tile.id === overTileId);
+        return from === -1 || to === -1
+          ? current
+          : arrayMove(current, from, to);
       });
       return;
     }
+
+    if (over.data.current?.fromRack === true) return;
 
     if (!isMyTurn || exchangeMode) return;
 

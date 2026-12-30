@@ -1,5 +1,12 @@
 import type { ReactNode } from "react";
-import { useDraggable, useDroppable } from "@dnd-kit/core";
+import { useMemo } from "react";
+import { useDroppable } from "@dnd-kit/core";
+import {
+  SortableContext,
+  rectSortingStrategy,
+  useSortable,
+} from "@dnd-kit/sortable";
+import { CSS } from "@dnd-kit/utilities";
 import { Flag, Play, Shuffle, X } from "lucide-react";
 
 import type { Placement } from "../../../shared/scrabble/index.mjs";
@@ -12,37 +19,33 @@ import type { TileView } from "./types";
 function DraggableRackTile({
   tileId,
   disabled,
-  isDraggingBoardTile,
   children,
 }: {
   tileId: string;
   disabled: boolean;
-  isDraggingBoardTile: boolean;
   children: ReactNode;
 }) {
-  const { setNodeRef: setDragRef, listeners } = useDraggable({
-    id: `tile:${tileId}`,
+  // `useSortable` dá o transform/transition que faz as outras peças deslizarem
+  // para o novo lugar enquanto a peça arrastada passa por cima delas.
+  const {
+    listeners,
+    setNodeRef,
+    transform,
+    transition,
+    isDragging,
+  } = useSortable({
+    id: tileId,
     data: { tileId, fromRack: true },
     disabled,
-  });
-  const { setNodeRef: setDropRef, isOver } = useDroppable({
-    id: `rack:${tileId}`,
-    data: { rackTileId: tileId },
   });
 
   return (
     <div
-      ref={(node) => {
-        setDragRef(node);
-        setDropRef(node);
-      }}
+      ref={setNodeRef}
       {...listeners}
+      style={{ transform: CSS.Transform.toString(transform), transition }}
       className={`w-12 shrink-0 max-[805px]:w-auto max-[805px]:min-w-0 max-[805px]:max-w-14 max-[805px]:flex-1 ${
-        isOver
-          ? `rounded-md ring-2 ${
-              isDraggingBoardTile ? "ring-emerald-400" : "ring-blue-400"
-            }`
-          : ""
+        isDragging ? "opacity-0" : ""
       } ${disabled ? "" : "touch-none cursor-grab active:cursor-grabbing"}`}
     >
       {children}
@@ -93,8 +96,8 @@ type ScrabbleRackProps = {
 
 /**
  * Rack + ações do turno. Fica sempre no rodapé da mesa, com o mesmo container
- * visual do tabuleiro: ações secundárias à esquerda, peças no centro e a ação
- * principal (Play) à direita.
+ * visual do tabuleiro: ações secundárias à esquerda, peças no centro e, à
+ * direita, a ação principal (Play) e o contador do turno (mobile).
  */
 export function ScrabbleRack({
   rack,
@@ -120,12 +123,28 @@ export function ScrabbleRack({
   onPass,
   onPlay,
 }: ScrabbleRackProps) {
-  const placedIds = new Set(placements.map((placement) => placement.tile.id));
-  const available = rack.filter((tile) => !placedIds.has(tile.id));
-  const slots = Array.from(
-    { length: 7 },
-    (_, index) => available[index] ?? null,
+  // A lista de peças disponíveis precisa manter a mesma identidade entre
+  // renders: o dnd-kit desativa a animação de deslize quando o array de `items`
+  // do `SortableContext` muda de referência a cada render.
+  const available = useMemo(
+    () =>
+      rack.filter(
+        (tile) =>
+          !placements.some((placement) => placement.tile.id === tile.id),
+      ),
+    [rack, placements],
   );
+  const sortableIds = useMemo(
+    () => available.map((tile) => tile.id),
+    [available],
+  );
+  const placedIds = new Set(placements.map((placement) => placement.tile.id));
+  const slots = Array.from({ length: 7 }, (_, index) => {
+    const tile = rack[index];
+    // Peça colocada no tabuleiro deixa a casa vazia no mesmo lugar do rack:
+    // as outras peças não deslizam para a esquerda.
+    return tile && !placedIds.has(tile.id) ? tile : null;
+  });
   const disabled = !isMyTurn;
   // Mesmo tamanho das peças do rack: 48px no desktop e 40px no mobile.
   const actionClassName = "max-sm:size-10";
@@ -145,7 +164,7 @@ export function ScrabbleRack({
 
   return (
     <div className="@container">
-      <div className="mx-auto flex w-fit flex-nowrap gap-3 rounded-2xl bg-[#e2e7f0] p-2 shadow-[inset_0_0_18px_rgba(0,0,0,0.08)] @max-[739px]:flex-wrap @max-[739px]:justify-center @max-[739px]:gap-2 @max-[739px]:p-1.5 max-[805px]:w-full">
+      <div className="mx-auto flex w-fit flex-nowrap gap-3 rounded-2xl bg-[#e2e7f0] p-2 shadow-[inset_0_0_18px_rgba(0,0,0,0.08)] @max-[739px]:flex-wrap @max-[739px]:justify-between @max-[739px]:gap-2 @max-[739px]:p-1.5 max-[805px]:w-full">
         <div className="order-1 flex flex-wrap items-center justify-start gap-2 @max-[739px]:justify-center">
           <Button
             size="lg"
@@ -200,73 +219,68 @@ export function ScrabbleRack({
               : ""
           }`}
         >
-          {slots.map((tile, index) =>
-            tile ? (
-              <DraggableRackTile
-                key={tile.id}
-                tileId={tile.id}
-                disabled={disabled || exchangeMode}
-                isDraggingBoardTile={isDraggingBoardTile}
-              >
-                <button
-                  type="button"
-                  disabled={disabled}
-                  onClick={() =>
-                    exchangeMode
-                      ? onToggleExchangeTile(tile.id)
-                      : onSelectTile(tile.id)
-                  }
-                  aria-pressed={
-                    exchangeMode
-                      ? exchangeSelection.has(tile.id)
-                      : selectedTileId === tile.id
-                  }
-                  aria-label={`Tile ${tile.isBlank ? "blank" : tile.letter}, value ${tile.value}`}
-                  className={[
-                    "relative grid @container aspect-square w-full min-w-0 place-items-center rounded-md border border-[#c9c0a5] bg-[#f5eedb] font-black text-[#145c3a] shadow-md transition-transform",
-                    selectedTileId === tile.id
-                      ? "-translate-y-1 ring-2 ring-emerald-500"
-                      : "",
-                    exchangeMode && exchangeSelection.has(tile.id)
-                      ? "-translate-y-1 ring-2 ring-rose-500"
-                      : "",
-                    disabled
-                      ? "cursor-default opacity-70"
-                      : "cursor-pointer hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500",
-                  ].join(" ")}
+          <SortableContext
+            items={sortableIds}
+            strategy={rectSortingStrategy}
+          >
+            {slots.map((tile, index) =>
+              tile ? (
+                <DraggableRackTile
+                  key={tile.id}
+                  tileId={tile.id}
+                  disabled={disabled || exchangeMode}
                 >
-                  <span className="text-[clamp(0.8rem,52cqw,1.5rem)] leading-none">
-                    {tile.isBlank ? "?" : tile.letter}
-                  </span>
-                  <span className="absolute bottom-0.5 right-1 text-[clamp(0.4rem,24cqw,0.6rem)] font-bold text-[#3c5a48]">
-                    {tile.value}
-                  </span>
-                  {exchangeMode && exchangeSelection.has(tile.id) && (
-                    <span className="absolute -right-1 -top-1 grid size-4 place-items-center rounded-full bg-rose-600 text-[0.55rem] text-white">
-                      ×
+                  <button
+                    type="button"
+                    disabled={disabled}
+                    onClick={() =>
+                      exchangeMode
+                        ? onToggleExchangeTile(tile.id)
+                        : onSelectTile(tile.id)
+                    }
+                    aria-pressed={
+                      exchangeMode
+                        ? exchangeSelection.has(tile.id)
+                        : selectedTileId === tile.id
+                    }
+                    aria-label={`Tile ${tile.isBlank ? "blank" : tile.letter}, value ${tile.value}`}
+                    className={[
+                      "relative grid @container aspect-square w-full min-w-0 place-items-center rounded-md border border-[#c9c0a5] bg-[#f5eedb] font-black text-[#145c3a] shadow-md transition-transform",
+                      selectedTileId === tile.id
+                        ? "-translate-y-1 ring-2 ring-emerald-500"
+                        : "",
+                      exchangeMode && exchangeSelection.has(tile.id)
+                        ? "-translate-y-1 ring-2 ring-rose-500"
+                        : "",
+                      disabled
+                        ? "cursor-default opacity-70"
+                        : "cursor-pointer hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500",
+                    ].join(" ")}
+                  >
+                    <span className="text-[clamp(0.8rem,52cqw,1.5rem)] leading-none">
+                      {tile.isBlank ? "?" : tile.letter}
                     </span>
-                  )}
-                </button>
-              </DraggableRackTile>
-            ) : (
-              <span
-                key={`empty-${index}`}
-                aria-hidden="true"
-                className="aspect-square w-12 shrink-0 rounded-md border border-dashed border-[#b7c0cf] max-[805px]:w-auto max-[805px]:min-w-0 max-[805px]:max-w-14 max-[805px]:flex-1"
-              />
-            ),
-          )}
+                    <span className="absolute bottom-0.5 right-1 text-[clamp(0.4rem,24cqw,0.6rem)] font-bold text-[#3c5a48]">
+                      {tile.value}
+                    </span>
+                    {exchangeMode && exchangeSelection.has(tile.id) && (
+                      <span className="absolute -right-1 -top-1 grid size-4 place-items-center rounded-full bg-rose-600 text-[0.55rem] text-white">
+                        ×
+                      </span>
+                    )}
+                  </button>
+                </DraggableRackTile>
+              ) : (
+                <span
+                  key={`empty-${index}`}
+                  aria-hidden="true"
+                  className="aspect-square w-12 shrink-0 rounded-md border border-dashed border-[#b7c0cf] max-[805px]:w-auto max-[805px]:min-w-0 max-[805px]:max-w-14 max-[805px]:flex-1"
+                />
+              ),
+            )}
+          </SortableContext>
         </div>
-        <div className="order-2 flex items-center justify-center gap-2">
-          {secondsLeft !== null && (
-            <span
-              className={`hidden min-w-12 text-center text-2xl font-black tabular-nums max-[804px]:block ${timerTone}`}
-              role="timer"
-              aria-label={`${secondsLeft} seconds left in this turn`}
-            >
-              {secondsLeft}
-            </span>
-          )}
+        <div className="order-2 ml-auto flex items-center justify-center gap-2">
           {exchangeMode ? (
             <Button
               size="lg"
@@ -292,6 +306,15 @@ export function ScrabbleRack({
                 onClick={onPlay}
               />
             </>
+          )}
+          {secondsLeft !== null && (
+            <span
+              className={`hidden h-10 w-11 place-items-center rounded-[12px] border border-gray-300 bg-(--white) text-lg font-black tabular-nums max-[804px]:grid sm:h-12 sm:w-12 sm:text-xl dark:border-gray-600 ${timerTone}`}
+              role="timer"
+              aria-label={`${secondsLeft} seconds left in this turn`}
+            >
+              {secondsLeft}
+            </span>
           )}
         </div>
       </div>

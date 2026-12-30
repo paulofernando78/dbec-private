@@ -179,7 +179,7 @@ export function ScrabbleBoard({
 
   return (
     <div
-      className="@container size-full rounded-2xl bg-[#e2e7f0] p-1.5 shadow-[inset_0_0_18px_rgba(0,0,0,0.08)] sm:p-2"
+      className="@container size-full rounded-2xl bg-[#e2e7f0] p-3 shadow-[inset_0_0_18px_rgba(0,0,0,0.08)]"
       aria-label="Scrabble board"
     >
       <div
