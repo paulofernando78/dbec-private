@@ -19,7 +19,7 @@ type SentenceInput =
  * forem regravados: a URL muda e o navegador e o CDN baixam o novo em vez de
  * continuar servindo o antigo.
  */
-const sentenceAudioVersion = 4;
+const sentenceAudioVersion = 5;
 
 const isSegmentList = (
   sentence: SentenceInput,
