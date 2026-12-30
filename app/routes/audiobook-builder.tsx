@@ -387,24 +387,26 @@ export default function ListeningBookPage() {
             />
           </div>
         )}
-        <div className="flex items-center gap-2 rounded-lg bg-(--white) p-3 text-left text-sm font-bold">
-          <Checkbox
-            ariaLabel={`${pageLabel} done`}
-            checked={Boolean(completedSections[section.id])}
-            onCheckedChange={(completed) => {
-              setCompletedSections((current) => ({
-                ...current,
-                [section.id]: completed,
-              }));
-              setAudiobookSectionCompleted(
-                audiobook.slug,
-                section.id,
-                completed,
-              );
-            }}
-          />
-          <span>{pageLabel} done</span>
-        </div>
+        <Surface>
+          <div className="flex items-center gap-2 rounded-lg bg-(--white) p-3 text-left text-sm font-bold">
+            <Checkbox
+              ariaLabel={`${pageLabel} done`}
+              checked={Boolean(completedSections[section.id])}
+              onCheckedChange={(completed) => {
+                setCompletedSections((current) => ({
+                  ...current,
+                  [section.id]: completed,
+                }));
+                setAudiobookSectionCompleted(
+                  audiobook.slug,
+                  section.id,
+                  completed,
+                );
+              }}
+            />
+            <span>{pageLabel} done</span>
+          </div>
+        </Surface>
       </article>
     );
   };
