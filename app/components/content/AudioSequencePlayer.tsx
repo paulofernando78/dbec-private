@@ -16,10 +16,9 @@ type AudioSequencePlayerProps = {
 };
 
 /**
- * Navega entre as frases como um slide. A frase atual aparece só como chunks
- * clicáveis (palavras isoladas do dicionário e frases de `dictionary/chunks`)
- * e o MP3 natural da frase fica no player abaixo dos botões. Não há player
- * lento/tartaruga acima dos chunks.
+ * Navega entre as frases como um slide. O MP3 natural da frase fica no player
+ * acima dos chunks clicáveis (palavras isoladas do dicionário e frases de
+ * `dictionary/chunks`). Não há player lento/tartaruga.
  */
 export function AudioSequencePlayer({
   sentences,
@@ -49,15 +48,6 @@ export function AudioSequencePlayer({
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
       />
       <White>
-        <div className="rounded-lg! text-lg leading-8">
-          {segments.length > 0 ? (
-            <AudioChunks key={sentence.text} chunks={segments} />
-          ) : (
-            sentence.text
-          )}
-        </div>
-      </White>
-      <White>
         <StopsPlayer
           key={`fast-${fastAudio}`}
           media={{ kind: "audio", src: fastAudio }}
@@ -67,6 +57,15 @@ export function AudioSequencePlayer({
           showPlaybackRate={false}
           placement="none"
         />
+      </White>
+      <White>
+        <div className="rounded-lg! text-lg leading-8">
+          {segments.length > 0 ? (
+            <AudioChunks key={sentence.text} chunks={segments} />
+          ) : (
+            sentence.text
+          )}
+        </div>
       </White>
       {sentence.translation && (
         <White>
