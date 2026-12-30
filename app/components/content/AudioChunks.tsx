@@ -17,7 +17,6 @@ type AudioChunk =
 type AudioChunksProps = {
   chunks: readonly AudioChunk[];
   className?: string;
-  showNumbers?: boolean;
 };
 
 /**
@@ -42,7 +41,6 @@ const chunkWord = (value: string) => {
 export function AudioChunks({
   chunks,
   className = "",
-  showNumbers = true,
 }: AudioChunksProps) {
   const session = useSession();
   const items = chunks
@@ -88,11 +86,6 @@ export function AudioChunks({
                 : ""
             }`}
           >
-            {showNumbers && (
-              <span className="grid size-4 shrink-0 place-items-center rounded-full bg-white text-[10px] font-bold leading-none text-slate-700 shadow-sm ring-1 ring-slate-300">
-                {index + 1}
-              </span>
-            )}
             <span className="font-normal">{text}</span>
           </Audio>
         );
