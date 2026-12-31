@@ -39,7 +39,7 @@ const linkingSoundMarkup: Record<string, RichContent> = {
   "looks at it": ["look", underline("s at i"), "t"],
   "takes it": ["take", underline("s i"), "t"],
   "“When’s our": ["“When’", underline("s o"), "ur"],
-  "on(e) o’clock”": ["o", underline("n(e) o"), "’clock”"],
+  "one o’clock”": ["o", underline("n(e) o"), "’clock”"],
 
   // Perguntas e contrações comuns
   "don’t you": ["don’", underline("t y"), "ou"],

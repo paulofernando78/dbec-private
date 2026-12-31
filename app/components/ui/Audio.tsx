@@ -42,8 +42,6 @@ type AudioProps = {
   allowSpeechFallback?: boolean;
   showPlayerControls?: boolean;
   locked?: boolean;
-  /** Usa o play/pause em contorno, como o botão do StopsPlayer. */
-  outlineIcon?: boolean;
   /** Ação extra disparada no clique do botão, sem mudar a reprodução. */
   onActivate?: () => void;
 };
@@ -137,7 +135,6 @@ export const Audio = ({
   speechRate = 1,
   initialPlaybackRate = 1,
   locked = false,
-  outlineIcon = false,
   onActivate,
 }: AudioProps) => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -758,21 +755,9 @@ export const Audio = ({
         color="var(--button-icon)"
       />
     ) : playing ? (
-      outlineIcon ? (
-        <Pause size={16} className={className} />
-      ) : (
-        <Pause size={16} className={className} fill="var(--button-icon)" />
-      )
-    ) : outlineIcon ? (
-      <Play size={16} className={className} />
+      <Pause size={16} className={className} />
     ) : (
-      <Play
-        size={16}
-        className={className}
-        fill="var(--button-icon)"
-        stroke="none"
-        style={{ stroke: "none" }}
-      />
+      <Play size={16} className={className} />
     );
 
   const audioElement = isAudioFile ? (

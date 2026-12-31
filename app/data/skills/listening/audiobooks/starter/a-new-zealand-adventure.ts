@@ -74,7 +74,7 @@ export const newZealandAdventure = {
             { text: "a" },
             { text: "holiday." },
           ],
-          linkingSounds: ["for a",],
+          linkingSounds: ["for a"],
           translation: "Sarah e Jessica vão passar as férias na Nova Zelândia.",
         },
         // Sentence 2
@@ -126,21 +126,20 @@ export const newZealandAdventure = {
         },
         // Sentence 7
         {
-          segments: [
-            { text: "“When’s" },
-            { text: "our" },
-            { text: "bus?”" }],
-          linkingSounds: ["When's our"],
+          segments: [{ text: "“When’s" }, { text: "our" }, { text: "bus?”" }],
+          linkingSounds: ["“When’s our"],
           translation: "“Que horas é o nosso ônibus?”",
         },
         // Sentence 8
         {
           segments: [
             { text: "“At" },
-            { text: "on(e) o’clock”" },
+            { text: "one" },
+            { text: "o’clock”" },
             { text: "Jessica" },
             { text: "says." },
           ],
+          linkingSounds: ["one o’clock”"],
           translation: "“À uma hora”, responde Jessica.",
         },
         // Sentence 9
@@ -164,9 +163,7 @@ export const newZealandAdventure = {
         {
           question: "Where are Sarah and Jessica going?",
           options: [
-            { option: "They are going to New Zealand.",
-              isCorrect: true
-            },
+            { option: "They are going to New Zealand.", isCorrect: true },
             { option: "They are going to Australia." },
             { option: "They are going to Japan." },
           ],
@@ -397,10 +394,7 @@ export const newZealandAdventure = {
         },
         // Sentence 5
         {
-          segments: [
-            { text: "He" },
-            { text: "looks at it" },
-          ],
+          segments: [{ text: "He" }, { text: "looks at it" }],
           translation: "Ele olha para o aparelho.",
         },
         // Sentence 6
@@ -417,10 +411,7 @@ export const newZealandAdventure = {
         },
         // Sentence 7
         {
-          segments: [
-            { text: "Sarah" },
-            { text: "takes it" },
-          ],
+          segments: [{ text: "Sarah" }, { text: "takes it" }],
           translation: "Sarah o pega.",
         },
         // Sentence 8
@@ -445,8 +436,7 @@ export const newZealandAdventure = {
             { text: "name’s" },
             { text: "Michael." },
           ],
-          translation:
-            "“Sim! O nome dele é Michael.",
+          translation: "“Sim! O nome dele é Michael.",
         },
         // Sentence 10
         {
@@ -456,10 +446,9 @@ export const newZealandAdventure = {
             { text: "at" },
             { text: "Ninety" },
             { text: "Mile" },
-            { text: "Beach." }
+            { text: "Beach." },
           ],
-          translation:
-            "Amanhã ele vai estar na Ninety Mile Beach.",
+          translation: "Amanhã ele vai estar na Ninety Mile Beach.",
         },
         // Sentence 11
         {
@@ -472,8 +461,7 @@ export const newZealandAdventure = {
             { text: "him" },
             { text: "there.”" },
           ],
-          translation:
-            "Podemos devolver para ele lá.”",
+          translation: "Podemos devolver para ele lá.”",
         },
       ]),
       // ANSWER

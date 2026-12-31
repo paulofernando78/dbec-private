@@ -37,14 +37,18 @@ const plainText = (value: ContentValue): string => {
 const chunkPlainText = (value: AudioChunkText) =>
   typeof value === "string" ? value : value.map(plainText).join("");
 
+/** Tira pontuação e aspas das pontas, sem mexer nas letras nem no miolo. */
+const stripEdgePunctuation = (value: string) =>
+  value
+    .trim()
+    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+
 /**
  * Palavra isolada (sem pontuação nas pontas e em minúsculas) para reaproveitar
  * o MP3 do dicionário; `null` para frases como “at the airport”.
  */
 const chunkWord = (value: string) => {
-  const word = value
-    .trim()
-    .replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+  const word = stripEdgePunctuation(value);
 
   if (!word || /\s/.test(word)) return null;
   return word.toLowerCase();
@@ -90,13 +94,16 @@ export function AudioChunks({
         const value = chunk.value;
         const text = chunk.text.trim();
         const word = chunkWord(text);
-        const spoken = word ?? text;
+        // Só a palavra é falada: vírgulas, aspas, apóstrofos e travessões nas
+        // pontas ficam de fora do áudio, do fallback e da busca no dicionário.
+        const spoken = stripEdgePunctuation(text) || text;
         // Palavra isolada é uma entrada normal do dicionário (sintetizada sob
         // demanda em `dictionary/{letra}`); só frases com duas ou mais palavras
         // ficam na pasta manual `dictionary/chunks`.
         const folder = word
           ? dictionaryTtsFolder(word)
           : chunkTtsFolder(spoken);
+        const meaning = word ?? spoken;
 
         return (
           <Audio
@@ -110,17 +117,16 @@ export function AudioChunks({
                   })
                 : ""
             }
-            fallbackText={text}
+            fallbackText={spoken}
             speechLang="en-US"
-            outlineIcon
             ariaLabel={
               chunk.kind === "linking"
-                ? `Play linking sound: ${text}`
-                : `Play ${text}`
+                ? `Play linking sound: ${spoken}`
+                : `Play ${spoken}`
             }
             onActivate={
               chunk.kind !== "linking"
-                ? () => openWordMeaning(text)
+                ? () => openWordMeaning(meaning)
                 : undefined
             }
             wrapperClassName="h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0!"
