@@ -194,9 +194,9 @@ export const links: NavItem[] = [
       },
     ],
   },
-  // CONTET
+  // EXTRA
   {
-    group: "content",
+    group: "extra",
     children: [
       // SONGS
       { href: "/songs", label: "songs", icon: Music2 },
