@@ -9538,6 +9538,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a water bird with a wide beak, short legs, and webbed feet",
         "ptDefinition": "pato",
+        "imgs": [
+          {
+            "src": "duck.avif",
+            "alt": "A mallard duck with a green head standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "The ducks swam across the pond.",
@@ -14015,6 +14021,30 @@
             "ptExample": "Todos notaram sua capacidade de tingimento."
           }
         ]
+      },
+      {
+        "word": "duckling",
+        "phonetics": "/ˈdʌklɪŋ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young duck",
+        "ptDefinition": "patinho",
+        "imgs": [
+          {
+            "src": "duckling.avif",
+            "alt": "A yellow duckling standing and looking forward."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The duckling followed its mother into the pond.",
+            "ptExample": "O patinho seguiu a mãe para dentro do lago."
+          },
+          {
+            "enExample": "Five ducklings swam in a line across the water.",
+            "ptExample": "Cinco patinhos nadaram em fila pela água."
+          }
+        ],
+        "seeAlso": ["duck", "chick", "bird"]
       }
     ]
   },

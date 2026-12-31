@@ -4204,6 +4204,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a farm animal with a fat body and a flat nose",
         "ptDefinition": "porco",
+        "imgs": [
+          {
+            "src": "pig.avif",
+            "alt": "A pink pig standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "The farmer keeps pigs and chickens behind the house.",
@@ -10377,6 +10383,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a brightly colored tropical bird with a curved beak",
         "ptDefinition": "papagaio",
+        "imgs": [
+          {
+            "src": "parrot.avif",
+            "alt": "A green and red parrot perched on a branch."
+          }
+        ],
         "examples": [
           {
             "enExample": "The parrot repeated everything we said.",
@@ -10429,6 +10441,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a black and white seabird that cannot fly and lives in cold places",
         "ptDefinition": "pinguim",
+        "imgs": [
+          {
+            "src": "penguin.avif",
+            "alt": "A penguin standing upright."
+          }
+        ],
         "examples": [
           {
             "enExample": "The penguin waddled across the ice.",
@@ -16669,6 +16687,80 @@
           "src": "porch.avif?v=1",
           "alt": "A covered wooden porch with a concrete pillar, two outdoor chairs, and steps leading to the garden."
         }
+      },
+      {
+        "word": "piglet",
+        "phonetics": "/ˈpɪɡlət/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young pig",
+        "ptDefinition": "leitão; leitãozinho",
+        "imgs": [
+          {
+            "src": "piglet.avif",
+            "alt": "A small pink piglet standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The piglet ran across the mud to its mother.",
+            "ptExample": "O leitão correu pela lama até a mãe."
+          },
+          {
+            "enExample": "The litter had eight healthy piglets.",
+            "ptExample": "A ninhada tinha oito leitões saudáveis."
+          }
+        ],
+        "seeAlso": ["pig", "hog"]
+      },
+      {
+        "word": "puma",
+        "phonetics": "/ˈpuːmə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild cat with a plain tawny coat that lives in the Americas",
+        "ptDefinition": "onça-parda; puma; suçuarana",
+        "imgs": [
+          {
+            "src": "puma.avif",
+            "alt": "A tawny puma standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "A puma was spotted near the edge of the forest.",
+            "ptExample": "Uma onça-parda foi avistada perto da beira da floresta."
+          },
+          {
+            "enExample": "Pumas are solitary animals that hunt mostly at dusk and dawn.",
+            "ptExample": "As onças-pardas são animais solitários que caçam principalmente ao amanhecer e ao anoitecer."
+          }
+        ],
+        "synonyms": ["cougar", "mountain lion"],
+        "seeAlso": ["jaguar", "lion", "leopard"]
+      },
+      {
+        "word": "puppy",
+        "phonetics": "/ˈpʌpi/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young dog",
+        "ptDefinition": "filhote de cachorro; cachorrinho",
+        "imgs": [
+          {
+            "src": "puppy.avif",
+            "alt": "A golden puppy sitting and looking forward."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The puppy wagged its tail when I came home.",
+            "ptExample": "O filhote abanou o rabo quando cheguei em casa."
+          },
+          {
+            "enExample": "She is training her puppy to sit and stay.",
+            "ptExample": "Ela está treinando o filhote para sentar e ficar."
+          }
+        ],
+        "synonyms": ["pup"],
+        "seeAlso": ["dog", "kitten", "pet"]
       }
     ]
   },

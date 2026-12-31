@@ -1865,6 +1865,30 @@
             "ptExample": "Todos notaram sua juvenilidade."
           }
         ]
+      },
+      {
+        "word": "jaguar",
+        "phonetics": "/ˈdʒæɡwɑːr/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild cat from Central and South America with a yellow-brown coat covered in dark spots",
+        "ptDefinition": "onça-pintada; jaguar",
+        "imgs": [
+          {
+            "src": "jaguar.avif",
+            "alt": "A jaguar standing in profile with a spotted coat."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The jaguar moved silently through the rainforest.",
+            "ptExample": "A onça-pintada se moveu silenciosamente pela floresta tropical."
+          },
+          {
+            "enExample": "Jaguars are strong swimmers and often hunt near rivers.",
+            "ptExample": "As onças-pintadas são excelentes nadadoras e costumam caçar perto de rios."
+          }
+        ],
+        "seeAlso": ["leopard", "cheetah", "puma", "tiger"]
       }
     ]
   },

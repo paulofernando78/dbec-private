@@ -2836,6 +2836,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large wild animal with thick fur that eats meat, fish, and plants",
         "ptDefinition": "urso",
+        "imgs": [
+          {
+            "src": "bear.avif",
+            "alt": "A brown bear standing on all fours."
+          }
+        ],
         "examples": [
           {
             "enExample": "We saw a brown bear near the river.",
@@ -3812,6 +3818,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "an animal with feathers and wings that usually can fly",
         "ptDefinition": "pássaro; ave",
+        "imgs": [
+          {
+            "src": "bird.avif",
+            "alt": "A small songbird with an orange breast perched on a branch."
+          }
+        ],
         "examples": [
           {
             "enExample": "A small bird landed on the fence.",
@@ -11107,6 +11119,62 @@
           "src": "banister.avif?v=1",
           "alt": "A staircase with a black metal banister and wooden steps in a bright modern interior."
         }
+      },
+      {
+        "word": "bull",
+        "phonetics": "/bʊl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an adult male cow",
+        "ptDefinition": "touro",
+        "imgs": [
+          {
+            "src": "bull.avif",
+            "alt": "A dark bull with curved horns standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The bull stood in the middle of the field.",
+            "ptExample": "O touro ficou parado no meio do campo."
+          },
+          {
+            "enExample": "A bull can be very strong and protective.",
+            "ptExample": "Um touro pode ser muito forte e protetor."
+          }
+        ],
+        "synonyms": ["male cow", "ox"],
+        "seeAlso": ["cow", "calf", "cattle", "horn"]
+      },
+      {
+        "word": "bunny",
+        "phonetics": "/ˈbʌni/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a rabbit, especially a small or young one, or an affectionate word for a pet rabbit",
+        "ptDefinition": "coelhinho; coelho (termo afetuoso)",
+        "imgs": [
+          {
+            "src": "bunny.avif",
+            "alt": "A small white and grey bunny sitting with its ears upright."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The bunny twitched its nose and looked at us.",
+            "ptExample": "O coelhinho mexeu o nariz e olhou para nós."
+          },
+          {
+            "enExample": "She keeps a white bunny in a hutch in the garden.",
+            "ptExample": "Ela cria um coelho branco numa gaiola no jardim."
+          }
+        ],
+        "synonyms": ["rabbit", "bun"],
+        "seeAlso": ["rabbit", "hare", "kitten", "puppy"],
+        "notes": [
+          {
+            "enNote": "Bunny is an informal and affectionate word for a rabbit, often used for pets and young rabbits.",
+            "ptNote": "Bunny é uma palavra informal e afetuosa para coelho, muito usada para animais de estimação e coelhos jovens."
+          }
+        ]
       }
     ]
   },

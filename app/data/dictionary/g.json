@@ -5651,6 +5651,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a tall African animal with a very long neck and long legs",
         "ptDefinition": "girafa",
+        "imgs": [
+          {
+            "src": "giraffe.avif",
+            "alt": "A giraffe standing in profile with its long neck."
+          }
+        ],
         "examples": [
           {
             "enExample": "The giraffe ate leaves from the top of the tree.",
@@ -8192,6 +8198,55 @@
           "src": "gutter.avif?v=1",
           "alt": "A dark rain gutter running along the edge of the roof of a modern wooden house."
         }
+      },
+      {
+        "word": "ghost crab",
+        "phonetics": "/ˈɡoʊst kræb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a pale crab with long eyestalks that lives on sandy beaches and moves quickly sideways",
+        "ptDefinition": "caranguejo-fantasma",
+        "imgs": [
+          {
+            "src": "ghost-crab.avif",
+            "alt": "A pale ghost crab with long eyestalks facing forward."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "A ghost crab ran across the sand and disappeared into its burrow.",
+            "ptExample": "Um caranguejo-fantasma correu pela areia e sumiu na toca."
+          },
+          {
+            "enExample": "Ghost crabs are often active at night along tropical beaches.",
+            "ptExample": "Os caranguejos-fantasma costumam ficar ativos à noite em praias tropicais."
+          }
+        ],
+        "synonyms": ["sand crab"],
+        "seeAlso": ["crab", "swimming crab", "beach"]
+      },
+      {
+        "word": "gorilla",
+        "phonetics": "/ɡəˈrɪlə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a very large ape with black fur and long arms that lives in the forests of Africa",
+        "ptDefinition": "gorila",
+        "imgs": [
+          {
+            "src": "gorilla.avif",
+            "alt": "A gorilla sitting and looking forward."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The gorilla sat quietly and watched the visitors.",
+            "ptExample": "O gorila ficou sentado em silêncio e observou os visitantes."
+          },
+          {
+            "enExample": "Gorillas live in family groups in the forest.",
+            "ptExample": "Os gorilas vivem em grupos familiares na floresta."
+          }
+        ],
+        "seeAlso": ["chimpanzee", "ape", "monkey"]
       }
     ]
   },

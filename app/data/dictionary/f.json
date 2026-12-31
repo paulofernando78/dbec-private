@@ -367,6 +367,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "an animal that lives in water, breathes through gills, and usually has fins and scales",
         "ptDefinition": "um animal que vive na água, respira por brânquias e geralmente tem nadadeiras e escamas",
+        "imgs": [
+          {
+            "src": "fish.avif",
+            "alt": "A silver fish swimming to the left."
+          }
+        ],
         "examples": [
           {
             "enExample": "They caught a big fish in the river.",
@@ -10145,6 +10151,37 @@
           "src": "foosball.avif?v=1",
           "alt": "Two men playing foosball at a wooden table football table with small player figures."
         }
+      },
+      {
+        "word": "fry",
+        "phonetics": "/fraɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young or newly hatched fish",
+        "ptDefinition": "alevino; filhote de peixe",
+        "imgs": [
+          {
+            "src": "fry-fish.avif",
+            "alt": "A small juvenile fish swimming to the left."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The pond is full of tiny fry in spring.",
+            "ptExample": "O lago fica cheio de alevinos na primavera."
+          },
+          {
+            "enExample": "The fish lay eggs that hatch into fry.",
+            "ptExample": "Os peixes põem ovos que eclodem em alevinos."
+          }
+        ],
+        "synonyms": ["young fish"],
+        "seeAlso": ["fish", "minnow"],
+        "notes": [
+          {
+            "enNote": "As a noun, fry is usually used for young fish; as a verb, fry means to cook food in hot oil.",
+            "ptNote": "Como substantivo, fry geralmente se refere a peixes jovens; como verbo, fry significa fritar comida em óleo quente."
+          }
+        ]
       }
     ]
   },

@@ -14910,6 +14910,37 @@
             "ptNote": "O plural “accolades” é especialmente comum ao falar de elogios e prêmios: “She received accolades for her work.”"
           }
         ]
+      },
+      {
+        "word": "alligator",
+        "phonetics": "/ˈælɪɡeɪtər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large reptile with a wide, rounded snout and strong jaws that lives in rivers and swamps in the Americas",
+        "ptDefinition": "jacaré",
+        "imgs": [
+          {
+            "src": "alligator.avif",
+            "alt": "An alligator standing with its mouth slightly open."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "An alligator was sunbathing on the muddy bank.",
+            "ptExample": "Um jacaré estava tomando sol na margem lamacenta."
+          },
+          {
+            "enExample": "Alligators can move quickly when they hunt.",
+            "ptExample": "Os jacarés podem se mover rapidamente quando caçam."
+          }
+        ],
+        "synonyms": ["gator"],
+        "seeAlso": ["crocodile", "reptile", "swamp"],
+        "notes": [
+          {
+            "enNote": "Alligators are native to the southeastern United States and China. They have a broader, rounder snout than most crocodiles.",
+            "ptNote": "Os jacarés são nativos do sudeste dos Estados Unidos e da China. Têm o focinho mais largo e arredondado do que a maioria dos crocodilos."
+          }
+        ]
       }
     ]
   },

@@ -6259,6 +6259,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "an animal with long arms and a long tail that climbs trees",
         "ptDefinition": "macaco",
+        "imgs": [
+          {
+            "src": "monkey.avif",
+            "alt": "A monkey sitting with a long tail curled beside it."
+          }
+        ],
         "examples": [
           {
             "enExample": "A monkey stole our sandwiches from the table.",

@@ -73,8 +73,7 @@ export const newZealandAdventure = {
             { text: "to" },
             { text: "New" },
             { text: "Zealand" },
-            { text: "for" },
-            { text: "a" },
+            { text: ["fo", underline("r a")] },
             { text: "holiday." },
           ],
           linkingSounds: [
@@ -168,7 +167,9 @@ export const newZealandAdventure = {
         {
           question: "Where are Sarah and Jessica going?",
           options: [
-            { option: "They are going to New Zealand.", isCorrect: true },
+            { option: "They are going to New Zealand.",
+              isCorrect: true
+            },
             { option: "They are going to Australia." },
             { option: "They are going to Japan." },
           ],

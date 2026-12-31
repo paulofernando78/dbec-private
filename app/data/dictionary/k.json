@@ -1666,6 +1666,31 @@
             "ptExample": "Ele recebeu o título de cavaleiro por seus serviços ao país."
           }
         ]
+      },
+      {
+        "word": "kitten",
+        "phonetics": "/ˈkɪtən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young cat",
+        "ptDefinition": "gatinho; filhote de gato",
+        "imgs": [
+          {
+            "src": "kitten.avif",
+            "alt": "A grey tabby kitten sitting and looking forward."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The kitten played with a ball of yarn.",
+            "ptExample": "O gatinho brincou com um novelo de lã."
+          },
+          {
+            "enExample": "We adopted two kittens from the animal shelter.",
+            "ptExample": "Adotamos dois gatinhos do abrigo de animais."
+          }
+        ],
+        "synonyms": ["kitty"],
+        "seeAlso": ["cat", "puppy", "pet"]
       }
     ]
   },

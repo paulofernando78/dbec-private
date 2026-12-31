@@ -4403,6 +4403,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large wild cat from Africa with yellow-brown fur",
         "ptDefinition": "leão",
+        "imgs": [
+          {
+            "src": "lion.avif",
+            "alt": "A male lion sitting with a full mane."
+          }
+        ],
         "examples": [
           {
             "enExample": "We saw a lion sleeping under a tree on the safari.",
@@ -7709,6 +7715,30 @@
           "src": "lamp-post.avif?v=1",
           "alt": "A tall dark metal lamp post with a curved arm and a lantern on a white background."
         }
+      },
+      {
+        "word": "lamb",
+        "phonetics": "/læm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young sheep",
+        "ptDefinition": "cordeiro",
+        "imgs": [
+          {
+            "src": "lamb.avif",
+            "alt": "A white lamb standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The lamb stayed close to its mother in the field.",
+            "ptExample": "O cordeiro ficou perto da mãe no pasto."
+          },
+          {
+            "enExample": "The farmer bottle-fed the orphan lamb.",
+            "ptExample": "O fazendeiro alimentou o cordeiro órfão com mamadeira."
+          }
+        ],
+        "seeAlso": ["sheep", "ewe", "ram"]
       }
     ]
   },

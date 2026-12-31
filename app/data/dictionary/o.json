@@ -3335,6 +3335,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large African bird with long legs and a long neck that cannot fly",
         "ptDefinition": "avestruz",
+        "imgs": [
+          {
+            "src": "ostrich.avif",
+            "alt": "An ostrich standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "The ostrich ran faster than the car.",
@@ -3362,6 +3368,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a bird with large eyes that hunts at night",
         "ptDefinition": "coruja",
+        "imgs": [
+          {
+            "src": "owl.avif",
+            "alt": "A brown owl perched on a branch."
+          }
+        ],
         "examples": [
           {
             "enExample": "An owl flew silently over the field.",

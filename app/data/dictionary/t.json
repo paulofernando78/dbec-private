@@ -8438,6 +8438,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large wild cat with orange fur and black stripes",
         "ptDefinition": "tigre",
+        "imgs": [
+          {
+            "src": "tiger.avif",
+            "alt": "A tiger standing in profile with orange and black stripes."
+          }
+        ],
         "examples": [
           {
             "enExample": "The tiger slept in the shade.",
@@ -8688,6 +8694,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a reptile with a hard shell that moves slowly",
         "ptDefinition": "tartaruga",
+        "imgs": [
+          {
+            "src": "turtle.avif",
+            "alt": "A sea turtle swimming to the left."
+          }
+        ],
         "examples": [
           {
             "enExample": "A turtle was resting on the log.",
@@ -12245,6 +12257,36 @@
           "src": "tv-antenna.avif?v=1",
           "alt": "A metal TV antenna mounted on the chimney of a tiled roof with trees behind it."
         }
+      },
+      {
+        "word": "tortoise",
+        "phonetics": "/ˈtɔːrtəs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a slow-moving reptile with a hard shell that lives on land and has sturdy, clawed legs",
+        "ptDefinition": "jabuti; tartaruga terrestre",
+        "imgs": [
+          {
+            "src": "tortoise.avif",
+            "alt": "A tortoise with a domed shell walking to the left."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The tortoise walked slowly across the garden.",
+            "ptExample": "O jabuti atravessou o jardim devagar."
+          },
+          {
+            "enExample": "A tortoise can live for many years.",
+            "ptExample": "Um jabuti pode viver muitos anos."
+          }
+        ],
+        "seeAlso": ["turtle", "shell", "reptile"],
+        "notes": [
+          {
+            "enNote": "Tortoises live on land, while turtles usually live in water or spend much of their time there.",
+            "ptNote": "Os jabutis vivem em terra firme, enquanto as tartarugas aquáticas geralmente vivem na água ou passam boa parte do tempo nela."
+          }
+        ]
       }
     ]
   },

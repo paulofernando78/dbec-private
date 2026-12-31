@@ -2753,6 +2753,12 @@
         "phonetics": "/ˌtʃɪm.pænˈziː/",
         "partOfSpeech": "noun",
         "ptDefinition": "chimpanzé",
+        "imgs": [
+          {
+            "src": "chimpanzee.avif",
+            "alt": "A chimpanzee sitting with its hands resting in front of it."
+          }
+        ],
         "examples": [
           {
             "enExample": "Chimpanzees are known for their ability to use tools, such as sticks to extract termites from holes.",
@@ -4991,6 +4997,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large farm animal kept for milk or meat",
         "ptDefinition": "vaca",
+        "imgs": [
+          {
+            "src": "cow.avif",
+            "alt": "A black-and-white cow standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "The farmer milks the cows every morning.",
@@ -17080,22 +17092,52 @@
       },
       {
         "word": "calf",
+        "phonetics": "/kæf/",
         "partOfSpeech": "noun",
-        "enDefinition": "the back part of your lower leg, between the knee and the ankle",
-        "ptDefinition": "panturrilha",
-        "examples": [
+        "senses": [
           {
-            "enExample": "He stretched his calf before running.",
-            "ptExample": "Ele alongou a panturrilha antes de correr."
+            "enDefinition": "a young cow",
+            "ptDefinition": "bezerro; bezerra",
+            "examples": [
+              {
+                "enExample": "The calf stays close to its mother in the field.",
+                "ptExample": "O bezerro fica perto da mãe no pasto."
+              },
+              {
+                "enExample": "The farmer feeds the newborn calf every morning.",
+                "ptExample": "O fazendeiro alimenta o bezerro recém-nascido todas as manhãs."
+              }
+            ]
+          },
+          {
+            "enDefinition": "the back part of your lower leg, between the knee and the ankle",
+            "ptDefinition": "panturrilha",
+            "examples": [
+              {
+                "enExample": "He stretched his calf before running.",
+                "ptExample": "Ele alongou a panturrilha antes de correr."
+              }
+            ]
           }
         ],
-        "phonetics": "/kæf/"
+        "imgs": [
+          {
+            "src": "calf.avif",
+            "alt": "A brown-and-white calf standing in profile."
+          }
+        ]
       },
       {
         "word": "camel",
         "partOfSpeech": "noun",
         "enDefinition": "a large animal with a long neck and one or two humps that lives in deserts",
         "ptDefinition": "camelo",
+        "imgs": [
+          {
+            "src": "camel.avif",
+            "alt": "A one-humped camel standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "The camel carried water across the desert.",
@@ -17463,6 +17505,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sea animal with a hard shell, ten legs, and large claws",
         "ptDefinition": "caranguejo",
+        "imgs": [
+          {
+            "src": "crab.avif",
+            "alt": "A reddish-brown crab with large claws."
+          }
+        ],
         "examples": [
           {
             "enExample": "A crab walked sideways across the sand.",
@@ -17529,6 +17577,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large reptile with a long body, strong tail, and powerful jaws, living in rivers",
         "ptDefinition": "crocodilo",
+        "imgs": [
+          {
+            "src": "crocodile.avif",
+            "alt": "A green crocodile standing with its long tail stretched out."
+          }
+        ],
         "examples": [
           {
             "enExample": "A crocodile was resting on the riverbank.",
@@ -23738,6 +23792,117 @@
             "ptExample": "O filósofo escreveu sobre a condição de criatura humana."
           }
         ]
+      },
+      {
+        "word": "cheetah",
+        "phonetics": "/ˈtʃiːtə/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large wild cat with a slender body, a spotted coat, and black lines on its face that can run faster than any other land animal",
+        "ptDefinition": "guepardo; chita",
+        "imgs": [
+          {
+            "src": "cheetah.avif",
+            "alt": "A cheetah standing in profile with its spotted coat and black facial lines visible."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The cheetah ran across the savanna at incredible speed.",
+            "ptExample": "O guepardo atravessou a savana a uma velocidade incrível."
+          },
+          {
+            "enExample": "Cheetahs hunt in the early morning or late afternoon.",
+            "ptExample": "Os guepardos caçam de manhã cedo ou no fim da tarde."
+          }
+        ],
+        "seeAlso": ["leopard", "jaguar", "lion", "tiger"],
+        "notes": [
+          {
+            "enNote": "The cheetah is the fastest land animal and can reach speeds of about 100 kilometres per hour in short bursts.",
+            "ptNote": "O guepardo é o animal terrestre mais rápido e pode atingir cerca de 100 quilômetros por hora em corridas curtas."
+          }
+        ]
+      },
+      {
+        "word": "chick",
+        "phonetics": "/tʃɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a baby bird, especially a young chicken",
+        "ptDefinition": "pintinho; filhote de ave",
+        "imgs": [
+          {
+            "src": "chick.avif",
+            "alt": "A small yellow chick standing and looking forward."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The chick hatched from its egg this morning.",
+            "ptExample": "O pintinho nasceu do ovo esta manhã."
+          },
+          {
+            "enExample": "The mother hen keeps her chicks close together.",
+            "ptExample": "A galinha mantém seus pintinhos bem juntos."
+          }
+        ],
+        "synonyms": ["baby bird"],
+        "seeAlso": ["hen", "rooster", "duckling", "bird", "egg"]
+      },
+      {
+        "word": "colt",
+        "phonetics": "/koʊlt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young male horse, usually less than four years old",
+        "ptDefinition": "potro",
+        "imgs": [
+          {
+            "src": "colt.avif",
+            "alt": "A young brown colt standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The colt stayed close to its mother in the paddock.",
+            "ptExample": "O potro ficou perto da mãe no cercado."
+          },
+          {
+            "enExample": "The young colt is learning to walk on a lead.",
+            "ptExample": "O potro jovem está aprendendo a andar com a guia."
+          }
+        ],
+        "synonyms": ["young horse"],
+        "seeAlso": ["horse", "foal", "mare", "stallion"],
+        "notes": [
+          {
+            "enNote": "A young female horse is called a filly, and a young horse of either sex can be called a foal.",
+            "ptNote": "Uma égua jovem é chamada de potra (filly), e um cavalo jovem de qualquer sexo pode ser chamado de potro jovem (foal)."
+          }
+        ]
+      },
+      {
+        "word": "cub",
+        "phonetics": "/kʌb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a young animal, especially a young bear, lion, tiger, or fox",
+        "ptDefinition": "filhote (de urso, leão, tigre etc.)",
+        "imgs": [
+          {
+            "src": "cub.avif",
+            "alt": "A lion cub sitting and looking forward."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The lion cub played with its brothers in the grass.",
+            "ptExample": "O filhote de leão brincava com os irmãos na grama."
+          },
+          {
+            "enExample": "A bear and her cub walked along the riverbank.",
+            "ptExample": "Uma ursa e seu filhote caminharam pela margem do rio."
+          }
+        ],
+        "synonyms": ["young animal"],
+        "seeAlso": ["lion", "bear", "tiger", "wolf"]
       }
     ]
   },

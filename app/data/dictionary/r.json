@@ -493,6 +493,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small mammal with long ears, soft fur, and a short tail, known for its ability to hop and burrow",
         "ptDefinition": "um pequeno mamífero com orelhas longas, pelo macio e cauda curta, conhecido por sua habilidade de saltar e cavar tocas",
+        "imgs": [
+          {
+            "src": "rabbit.avif",
+            "alt": "A brown rabbit crouching on the ground."
+          }
+        ],
         "examples": [
           {
             "enExample": "The rabbit hopped across the garden and disappeared into a hole.",
@@ -10350,6 +10356,31 @@
             "ptExample": "Todos notaram sua rusticidade."
           }
         ]
+      },
+      {
+        "word": "rooster",
+        "phonetics": "/ˈruːstər/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an adult male chicken",
+        "ptDefinition": "galo",
+        "imgs": [
+          {
+            "src": "rooster.avif",
+            "alt": "A colorful rooster standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The rooster crowed early in the morning.",
+            "ptExample": "O galo cantou de manhã cedo."
+          },
+          {
+            "enExample": "The rooster has a bright red comb and dark tail feathers.",
+            "ptExample": "O galo tem uma crista vermelha e penas escuras na cauda."
+          }
+        ],
+        "synonyms": ["cockerel"],
+        "seeAlso": ["hen", "chick", "chicken"]
       }
     ]
   },

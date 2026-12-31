@@ -3632,6 +3632,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large animal that people ride",
         "ptDefinition": "cavalo",
+        "imgs": [
+          {
+            "src": "horse.avif",
+            "alt": "A grey horse standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "They keep two horses on the farm.",
@@ -5407,6 +5413,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "an animal like a large rabbit with long ears and long back legs, which runs very fast",
         "ptDefinition": "lebre; animal parecido com um coelho grande, de orelhas e patas traseiras compridas, que corre muito rápido",
+        "imgs": [
+          {
+            "src": "hare.avif",
+            "alt": "A brown hare sitting with its long ears upright."
+          }
+        ],
         "examples": [
           {
             "enExample": "A hare ran across the field.",
@@ -7809,6 +7821,56 @@
           "src": "hallway.avif?v=1",
           "alt": "A bright modern hallway with a wooden floor, glass doors on the left, and a concrete wall with a framed picture."
         }
+      },
+      {
+        "word": "hen",
+        "phonetics": "/hen/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an adult female chicken",
+        "ptDefinition": "galinha",
+        "imgs": [
+          {
+            "src": "hen.avif",
+            "alt": "A brown hen standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The hen laid an egg in the nest this morning.",
+            "ptExample": "A galinha botou um ovo no ninho esta manhã."
+          },
+          {
+            "enExample": "The farmer keeps ten hens for fresh eggs.",
+            "ptExample": "O fazendeiro cria dez galinhas para ovos frescos."
+          }
+        ],
+        "synonyms": ["female chicken"],
+        "seeAlso": ["rooster", "chick", "chicken", "egg"]
+      },
+      {
+        "word": "hippopotamus",
+        "phonetics": "/ˌhɪpəˈpɑːtəməs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large, heavy African mammal with a broad snout, short legs, and almost hairless skin that lives near rivers and lakes",
+        "ptDefinition": "hipopótamo",
+        "imgs": [
+          {
+            "src": "hippopotamus.avif",
+            "alt": "A grey hippopotamus standing in profile."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "The hippopotamus spent most of the day in the water.",
+            "ptExample": "O hipopótamo passou a maior parte do dia na água."
+          },
+          {
+            "enExample": "Hippopotamuses can open their mouths very wide.",
+            "ptExample": "Os hipopótamos conseguem abrir a boca bem grande."
+          }
+        ],
+        "synonyms": ["hippo"],
+        "seeAlso": ["elephant", "rhinoceros", "river"]
       }
     ]
   },

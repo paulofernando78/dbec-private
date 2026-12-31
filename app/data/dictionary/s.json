@@ -9465,6 +9465,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a farm animal with thick wool that is kept for meat",
         "ptDefinition": "ovelha; ovelhas",
+        "imgs": [
+          {
+            "src": "sheep.avif",
+            "alt": "A white sheep with a thick fleece standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "The farmer moved the sheep to a field near the river.",
@@ -23192,6 +23198,30 @@
           "src": "streetlight.avif?v=1",
           "alt": "A modern black streetlight with a curved pole on a white background."
         }
+      },
+      {
+        "word": "swimming crab",
+        "phonetics": "/ˈswɪmɪŋ kræb/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a crab with flattened back legs that it uses like paddles for swimming, including the blue crab",
+        "ptDefinition": "siri; caranguejo-nadador",
+        "imgs": [
+          {
+            "src": "swimming-crab.avif",
+            "alt": "A blue swimming crab with wide claws and flattened back legs."
+          }
+        ],
+        "examples": [
+          {
+            "enExample": "A swimming crab glided through the shallow water.",
+            "ptExample": "Um siri deslizou pela água rasa."
+          },
+          {
+            "enExample": "Swimming crabs are common along the Atlantic coast.",
+            "ptExample": "Os siris são comuns ao longo da costa do Atlântico."
+          }
+        ],
+        "seeAlso": ["crab", "ghost crab", "beach"]
       }
     ]
   },

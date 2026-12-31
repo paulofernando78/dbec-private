@@ -235,6 +235,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a very large marine mammal that lives in the ocean",
         "ptDefinition": "um mamífero marinho muito grande que vive no oceano",
+        "imgs": [
+          {
+            "src": "whale.avif",
+            "alt": "A whale swimming to the left."
+          }
+        ],
         "examples": [
           {
             "enExample": "The whale swam gracefully near the surface of the water",
@@ -4772,6 +4778,12 @@
         "partOfSpeech": "noun",
         "enDefinition": "a wild animal like a large dog that lives and hunts in groups",
         "ptDefinition": "lobo",
+        "imgs": [
+          {
+            "src": "wolf.avif",
+            "alt": "A grey wolf standing in profile."
+          }
+        ],
         "examples": [
           {
             "enExample": "A wolf howled in the forest.",
