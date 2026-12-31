@@ -132,16 +132,16 @@ export const newZealandAdventure = {
         },
         // Sentence 7
         {
-          segments: [{ text: "“When’s" }, { text: "our" }, { text: "bus?”" }],
-          linkingSounds: [{ text: ["“When’", underline("s o"), "ur"] }],
+          segments: [
+            { text: ["“When’", underline("s o"), "ur"] },
+            { text: "bus?”" }],
           translation: "“Que horas é o nosso ônibus?”",
         },
         // Sentence 8
         {
           segments: [
             { text: "“At" },
-            { text: "one" },
-            { text: "o’clock,”" },
+            { text: ["o", underline("n(e) o"), "’clock”"] },
             { text: "Jessica" },
             { text: "says." },
           ],
@@ -152,16 +152,13 @@ export const newZealandAdventure = {
           segments: [
             { text: "“We" },
             { text: "can" },
-            { text: "get" },
-            { text: "a" },
+            { text: ["ge", underline("t a")] },
             { text: "taxi" },
             { text: "from" },
-            { text: "the" },
-            { text: "airport" },
+            { text: "the airport" },
             { text: "to" },
             { text: "the" },
-            { text: "bus" },
-            { text: "station.”" },
+            { text: ["bu", underline("s s"), "tation"] },
           ],
           translation: "“Podemos pegar um táxi do aeroporto até a rodoviária.”",
         },
@@ -1445,7 +1442,7 @@ export const newZealandAdventure = {
         },
       ],
     },
-    // Page
+    // Page 10
     {
       id: "page-10",
       title: "Page 10",
