@@ -39,7 +39,7 @@ export type AudiobookRetell = {
 
 /** Palavra ou grupo de linking sounds dentro da frase. */
 export type AudiobookSentenceSegment = {
-  /** Texto falado: uma palavra ou um grupo, como "take a look". Aceita RichContent para usar helpers como `underline`. */
+  /** Texto falado: uma palavra ou um grupo, como "take a look". O catálogo de linking sounds aplica `underline` automaticamente. */
   text: string | RichContent;
   /**
    * Transcrição fonética (IPA) opcional, exibida junto do texto no player de

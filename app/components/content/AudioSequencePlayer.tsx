@@ -14,9 +14,9 @@ type AudioSequencePlayerProps = {
 };
 
 /**
- * Navega entre as frases como um slide. O primeiro bloco mostra o player; as
- * palavras clicáveis ficam no bloco “Word by Word”, os linking sounds, quando
- * existem, no bloco seguinte e a tradução no último bloco. Não há player
+ * Navega entre as frases como um slide. O primeiro bloco mostra o player e,
+ * logo abaixo, as palavras clicáveis; os linking sounds, quando existem,
+ * ficam no bloco seguinte e a tradução no último bloco. Não há player
  * lento/tartaruga.
  */
 export function AudioSequencePlayer({
@@ -60,30 +60,29 @@ export function AudioSequencePlayer({
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
       />
       <White>
-        <StopsPlayer
-          key={`fast-${fastAudio}`}
-          media={{ kind: "audio", src: fastAudio }}
-          stopLabel="sentence"
-          showStopControls={false}
-          showStopNumber={false}
-          showPlaybackRate={false}
-          placement="none"
-        />
-      </White>
-      <White>
-        <h3 className="mb-3 text-base font-black uppercase">Word by Word</h3>
-        <div className="rounded-lg! text-lg leading-8">
-          {words.length > 0 ? (
-            <AudioChunks
-              key={sentence.text}
-              chunks={words.map((segment) => ({
-                text: segment.text,
-                kind: segment.kind,
-              }))}
-            />
-          ) : (
-            sentence.text
-          )}
+        <div className="grid gap-4">
+          <StopsPlayer
+            key={`fast-${fastAudio}`}
+            media={{ kind: "audio", src: fastAudio }}
+            stopLabel="sentence"
+            showStopControls={false}
+            showStopNumber={false}
+            showPlaybackRate={false}
+            placement="none"
+          />
+          <div className="rounded-lg! text-lg leading-8">
+            {words.length > 0 ? (
+              <AudioChunks
+                key={sentence.text}
+                chunks={words.map((segment) => ({
+                  text: segment.text,
+                  kind: segment.kind,
+                }))}
+              />
+            ) : (
+              sentence.text
+            )}
+          </div>
         </div>
       </White>
       {linkingSounds.length > 0 && (

@@ -1,7 +1,5 @@
 import type { AudiobookQuestion, AudiobookRetell } from "../index";
 
-import { underline } from "@/helpers/content";
-
 import { createSentenceTracks } from "../sentence-tracks";
 
 type AudiobookImage = {
@@ -72,14 +70,11 @@ export const newZealandAdventure = {
             { text: "going" },
             { text: "to" },
             { text: "New Zealand" },
-            { text: "Zealand" },
             { text: "for" },
             { text: "a" },
             { text: "holiday." },
           ],
-          linkingSounds: [
-            { text: ["fo", underline("r a")] },
-          ],
+          linkingSounds: ["for a",],
           translation: "Sarah e Jessica vão passar as férias na Nova Zelândia.",
         },
         // Sentence 2
@@ -132,15 +127,17 @@ export const newZealandAdventure = {
         // Sentence 7
         {
           segments: [
-            { text: ["“When’", underline("s o"), "ur"] },
+            { text: "“When’s" },
+            { text: "our" },
             { text: "bus?”" }],
+          linkingSounds: ["When's our"],
           translation: "“Que horas é o nosso ônibus?”",
         },
         // Sentence 8
         {
           segments: [
             { text: "“At" },
-            { text: ["o", underline("n(e) o"), "’clock”"] },
+            { text: "on(e) o’clock”" },
             { text: "Jessica" },
             { text: "says." },
           ],
@@ -151,13 +148,13 @@ export const newZealandAdventure = {
           segments: [
             { text: "“We" },
             { text: "can" },
-            { text: ["ge", underline("t a")] },
+            { text: "get a" },
             { text: "taxi" },
             { text: "from" },
             { text: "the airport" },
             { text: "to" },
             { text: "the" },
-            { text: ["bu", underline("s s"), "tation"] },
+            { text: "bus station" },
           ],
           translation: "“Podemos pegar um táxi do aeroporto até a rodoviária.”",
         },
@@ -356,9 +353,9 @@ export const newZealandAdventure = {
           segments: [
             { text: "The" },
             { text: "taxi" },
-            { text: ["stop", underline("s a"), "t"] },
+            { text: "stops at" },
             { text: "the" },
-            { text: ["bu", underline("s s"), "tation"] },
+            { text: "bus station" },
           ],
           translation: "O táxi para na rodoviária.",
         },
@@ -367,7 +364,7 @@ export const newZealandAdventure = {
           segments: [
             { text: "Suddenly," },
             { text: "Jessica" },
-            { text: ["see", underline("s a")] },
+            { text: "sees a" },
             { text: "mobile" },
             { text: "phone" },
             { text: "on" },
@@ -402,7 +399,7 @@ export const newZealandAdventure = {
         {
           segments: [
             { text: "He" },
-            { text: ["look", underline("s at i"), "t"] },
+            { text: "looks at it" },
           ],
           translation: "Ele olha para o aparelho.",
         },
@@ -422,7 +419,7 @@ export const newZealandAdventure = {
         {
           segments: [
             { text: "Sarah" },
-            { text: ["take", underline("s i"), "t"] },
+            { text: "takes it" },
           ],
           translation: "Sarah o pega.",
         },

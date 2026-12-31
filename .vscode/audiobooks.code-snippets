@@ -3,8 +3,8 @@
     "prefix": "linkingSounds",
     "scope": "typescript,typescriptreact",
     "body": [
-      "{ text: [\"\", underline(\"\"), \"\"] },",
+      "linkingSounds: [\"\",],",
     ],
-    "description": "Bloco de linkingSounds de uma frase do audiobook com underline do RichInlineContent"
+    "description": "Bloco de linkingSounds de uma frase do audiobook"
   }
 }

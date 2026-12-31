@@ -119,8 +119,8 @@ export function AudioChunks({
                 : `Play ${text}`
             }
             onActivate={
-              word && chunk.kind !== "linking"
-                ? () => openWordMeaning(word)
+              chunk.kind !== "linking"
+                ? () => openWordMeaning(text)
                 : undefined
             }
             wrapperClassName="h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0!"

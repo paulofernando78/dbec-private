@@ -4,6 +4,7 @@ import type {
   AudiobookSentence,
   AudiobookSentenceSegment,
 } from "./index";
+import { linkingSound, linkingText } from "./linking-sounds";
 
 export type AudiobookSentenceTrack = AudiobookSentence;
 
@@ -17,7 +18,7 @@ type SentenceInput =
     }
   | {
       segments: readonly AudiobookSentenceSegment[];
-      linkingSounds?: readonly AudiobookLinkingSound[];
+      linkingSounds?: readonly (string | AudiobookLinkingSound)[];
       translation?: string;
       newParagraph?: boolean;
     };
@@ -45,6 +46,23 @@ const segmentText = (text: string | RichContent) =>
 
 const joinSegments = (segments: readonly AudiobookSentenceSegment[]) =>
   segments.map((segment) => segmentText(segment.text)).join(" ");
+
+/**
+ * O texto plano de um segmento passa pelo catálogo de linking sounds: escrever
+ * `{ text: "for a" }` já vira `{ text: ["fo", underline("r a")] }` quando o
+ * termo está catalogado.
+ */
+const resolveSegment = (
+  segment: AudiobookSentenceSegment,
+): AudiobookSentenceSegment =>
+  typeof segment.text === "string"
+    ? { ...segment, text: linkingText(segment.text) }
+    : segment;
+
+const resolveLinkingSound = (
+  sound: string | AudiobookLinkingSound,
+): AudiobookLinkingSound =>
+  typeof sound === "string" ? linkingSound(sound) : sound;
 
 /**
  * Cria o helper de frases de um audiobook a partir da pasta de áudio do livro.
@@ -76,21 +94,23 @@ export const createSentenceTracks =
       }
 
       if (isSegmentList(sentence)) {
+        const segments = sentence.map(resolveSegment);
         return {
-          text: joinSegments(sentence),
-          segments: sentence,
+          text: joinSegments(segments),
+          segments,
           audio,
           slowAudio,
         };
       }
 
       if ("segments" in sentence) {
+        const segments = sentence.segments.map(resolveSegment);
         return {
-          text: joinSegments(sentence.segments),
+          text: joinSegments(segments),
           translation: sentence.translation,
           newParagraph: sentence.newParagraph,
-          segments: sentence.segments,
-          linkingSounds: sentence.linkingSounds,
+          segments,
+          linkingSounds: sentence.linkingSounds?.map(resolveLinkingSound),
           audio,
           slowAudio,
         };
