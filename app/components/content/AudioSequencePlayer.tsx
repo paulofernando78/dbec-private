@@ -14,9 +14,10 @@ type AudioSequencePlayerProps = {
 };
 
 /**
- * Navega entre as frases como um slide. O primeiro bloco mostra o player e as
- * palavras clicáveis; a tradução fica num bloco próprio abaixo e os linking
- * sounds, quando existem, no bloco seguinte. Não há player lento/tartaruga.
+ * Navega entre as frases como um slide. O primeiro bloco mostra o player; as
+ * palavras clicáveis ficam no bloco “Word by Word”, os linking sounds, quando
+ * existem, no bloco seguinte e a tradução no último bloco. Não há player
+ * lento/tartaruga.
  */
 export function AudioSequencePlayer({
   sentences,
@@ -59,44 +60,46 @@ export function AudioSequencePlayer({
         activeClassName="text-orange-700 [text-shadow:0_0_8px_rgba(234,88,12,0.55)]"
       />
       <White>
-        <div className="grid gap-3">
-          <StopsPlayer
-            key={`fast-${fastAudio}`}
-            media={{ kind: "audio", src: fastAudio }}
-            stopLabel="sentence"
-            showStopControls={false}
-            showStopNumber={false}
-            showPlaybackRate={false}
-            placement="none"
-          />
-          <div className="rounded-lg! text-lg leading-8">
-            {words.length > 0 ? (
-              <AudioChunks
-                key={sentence.text}
-                chunks={words.map((segment) => ({
-                  text: segment.text,
-                  kind: segment.kind,
-                }))}
-              />
-            ) : (
-              sentence.text
-            )}
-          </div>
+        <StopsPlayer
+          key={`fast-${fastAudio}`}
+          media={{ kind: "audio", src: fastAudio }}
+          stopLabel="sentence"
+          showStopControls={false}
+          showStopNumber={false}
+          showPlaybackRate={false}
+          placement="none"
+        />
+      </White>
+      <White>
+        <h3 className="mb-3 text-base font-black uppercase">Word by Word</h3>
+        <div className="rounded-lg! text-lg leading-8">
+          {words.length > 0 ? (
+            <AudioChunks
+              key={sentence.text}
+              chunks={words.map((segment) => ({
+                text: segment.text,
+                kind: segment.kind,
+              }))}
+            />
+          ) : (
+            sentence.text
+          )}
         </div>
       </White>
+      {linkingSounds.length > 0 && (
+        <White>
+          <h3 className="mb-3 text-base font-black uppercase">Sound by Sound</h3>
+          <AudioChunks
+            key={`linking-${sentence.text}`}
+            chunks={linkingSounds}
+          />
+        </White>
+      )}
       {sentence.translation && (
         <White>
           <p lang="pt-BR" className="text-lg font-normal leading-8">
             <InlineRichContent value={[portuguese(sentence.translation)]} />
           </p>
-        </White>
-      )}
-      {linkingSounds.length > 0 && (
-        <White>
-          <AudioChunks
-            key={`linking-${sentence.text}`}
-            chunks={linkingSounds}
-          />
         </White>
       )}
     </div>
