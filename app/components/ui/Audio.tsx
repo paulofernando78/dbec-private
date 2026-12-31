@@ -44,6 +44,8 @@ type AudioProps = {
   locked?: boolean;
   /** Usa o play/pause em contorno, como o botão do StopsPlayer. */
   outlineIcon?: boolean;
+  /** Ação extra disparada no clique do botão, sem mudar a reprodução. */
+  onActivate?: () => void;
 };
 
 let currentUtterance: SpeechSynthesisUtterance | null = null;
@@ -136,6 +138,7 @@ export const Audio = ({
   initialPlaybackRate = 1,
   locked = false,
   outlineIcon = false,
+  onActivate,
 }: AudioProps) => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
@@ -618,6 +621,19 @@ export const Audio = ({
     audioRef.current?.pause();
   };
 
+  const handleMainClick = (e?: React.MouseEvent<Element>) => {
+    onActivate?.();
+    if (loading) {
+      handleStop(e);
+      return;
+    }
+    if (playing) {
+      handlePauseButton(e);
+      return;
+    }
+    void handlePlay(e);
+  };
+
   const handleEnded = () => {
     void playNextSource();
   };
@@ -884,15 +900,7 @@ export const Audio = ({
           ariaLabel={ariaLabel}
           icon={locked ? <Lock /> : icon}
           ariaDisabled={locked || undefined}
-          onClick={
-            locked
-              ? undefined
-              : loading
-                ? handleStop
-                : playing
-                  ? handlePauseButton
-                  : handlePlay
-          }
+          onClick={locked ? undefined : handleMainClick}
         />
         {playerControls}
         {!locked && audioElement}
@@ -905,9 +913,7 @@ export const Audio = ({
       <Button
         ariaLabel={ariaLabel}
         className={wrapperClassName}
-        onClick={
-          loading ? handleStop : playing ? handlePauseButton : handlePlay
-        }
+        onClick={handleMainClick}
       >
         {content}
       </Button>
@@ -922,9 +928,7 @@ export const Audio = ({
             ariaLabel={ariaLabel}
             className="min-w-0 flex-1"
             icon={content}
-            onClick={
-              loading ? handleStop : playing ? handlePauseButton : handlePlay
-            }
+            onClick={handleMainClick}
           />
           <Button
             onClick={togglePlaybackRate}
@@ -940,9 +944,7 @@ export const Audio = ({
         ariaLabel={ariaLabel}
         className={wrapperClassName}
         icon={content}
-        onClick={
-          loading ? handleStop : playing ? handlePauseButton : handlePlay
-        }
+        onClick={handleMainClick}
       />
     );
   }
@@ -950,7 +952,7 @@ export const Audio = ({
   return (
     <span
       className={`inline-flex cursor-pointer ${wrapperClassName ?? ""}`}
-      onClick={loading ? handleStop : playing ? handlePauseButton : handlePlay}
+      onClick={handleMainClick}
     >
       {content}
     </span>

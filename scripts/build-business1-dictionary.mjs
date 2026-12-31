@@ -224,7 +224,7 @@ for (const lesson of lessons) for (const term of lesson.terms) {
 }
 const generated = [];
 const missingDefinitions = [];
-for (const [term, lessonNumbers] of termLessons) {
+for (const [term] of termLessons) {
   if (existingByWord.has(term) || skipTerms.has(term)) continue;
   const previousEntries = previousByWord.get(term) ?? [];
   for (const previous of previousEntries.length > 1 ? previousEntries : [previousEntries[0]]) {
@@ -247,7 +247,6 @@ for (const [term, lessonNumbers] of termLessons) {
       ...(previous?.synonyms ? { synonyms: previous.synonyms } : {}),
       ...(previous?.antonyms ? { antonyms: previous.antonyms } : {}),
       ...(previous?.seeAlso ? { seeAlso: previous.seeAlso } : {}),
-      notes: [{ enNote: `Used in Business 1, ${lessonNumbers.map((number) => `Lesson ${number}`).join(", ")}.` }],
     });
   }
 }

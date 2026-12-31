@@ -14,9 +14,9 @@ type AudioSequencePlayerProps = {
 };
 
 /**
- * Navega entre as frases como um slide. O bloco Listen mostra o player, as
- * palavras clicáveis e a tradução; os linking sounds, quando existem, ficam
- * no bloco seguinte. Não há player lento/tartaruga.
+ * Navega entre as frases como um slide. O primeiro bloco mostra o player e as
+ * palavras clicáveis; a tradução fica num bloco próprio abaixo e os linking
+ * sounds, quando existem, no bloco seguinte. Não há player lento/tartaruga.
  */
 export function AudioSequencePlayer({
   sentences,
@@ -82,13 +82,15 @@ export function AudioSequencePlayer({
               sentence.text
             )}
           </div>
-          {sentence.translation && (
-            <p lang="pt-BR" className="text-lg font-normal leading-8">
-              <InlineRichContent value={[portuguese(sentence.translation)]} />
-            </p>
-          )}
         </div>
       </White>
+      {sentence.translation && (
+        <White>
+          <p lang="pt-BR" className="text-lg font-normal leading-8">
+            <InlineRichContent value={[portuguese(sentence.translation)]} />
+          </p>
+        </White>
+      )}
       {linkingSounds.length > 0 && (
         <White>
           <AudioChunks

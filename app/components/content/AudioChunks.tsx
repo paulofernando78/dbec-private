@@ -1,7 +1,11 @@
+import { useRef } from "react";
+
 import { Audio } from "@/components/ui/Audio";
 import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { useSession } from "@/hooks/useSession";
 import type { ContentValue, RichContent } from "@/helpers/content";
+import { requestDictionarySearch } from "@/utils/dictionary-search";
+import { loadDictionaryWord } from "@/utils/loadDictionaryWord";
 import {
   chunkTtsFolder,
   chunkTtsKind,
@@ -58,6 +62,7 @@ export function AudioChunks({
   className = "",
 }: AudioChunksProps) {
   const session = useSession();
+  const dictionaryRequestRef = useRef(0);
   const items = chunks
     .map((chunk) =>
       typeof chunk === "string"
@@ -67,6 +72,17 @@ export function AudioChunks({
     .filter((chunk) => chunk.text.trim());
 
   if (items.length === 0) return null;
+
+  const openWordMeaning = (word: string) => {
+    const requestId = dictionaryRequestRef.current + 1;
+    dictionaryRequestRef.current = requestId;
+    void loadDictionaryWord(word)
+      .then((entry) => {
+        if (!entry || requestId !== dictionaryRequestRef.current) return;
+        requestDictionarySearch(word);
+      })
+      .catch(() => {});
+  };
 
   return (
     <div className={`flex flex-wrap items-center gap-2 ${className}`}>
@@ -101,6 +117,11 @@ export function AudioChunks({
               chunk.kind === "linking"
                 ? `Play linking sound: ${text}`
                 : `Play ${text}`
+            }
+            onActivate={
+              word && chunk.kind !== "linking"
+                ? () => openWordMeaning(word)
+                : undefined
             }
             wrapperClassName="h-10! w-auto! min-w-0! [&>span]:px-3! [&>span]:py-0!"
           >
