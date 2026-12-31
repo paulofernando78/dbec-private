@@ -88,7 +88,7 @@ export function AudioSequencePlayer({
       </White>
       {linkingSounds.length > 0 && (
         <White>
-          <h3 className="mb-3 text-base font-black uppercase">Sound by Sound</h3>
+          <h3 className="mb-3 text-base font-black uppercase">Linking Sounds</h3>
           <AudioChunks
             key={`linking-${sentence.text}`}
             chunks={linkingSounds}
