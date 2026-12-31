@@ -3570,6 +3570,33 @@
         "seeAlso": ["stick"]
       },
       {
+        "word": "gluttony",
+        "phonetics": "/ˈɡlʌt.ən.i/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the habit or sin of eating and drinking too much",
+        "ptDefinition": "gula; glutonaria; excesso no comer e no beber",
+        "examples": [
+          {
+            "enExample": "Gluttony is considered one of the seven deadly sins.",
+            "ptExample": "A gula é considerada um dos sete pecados capitais."
+          },
+          {
+            "enExample": "His constant gluttony at parties worried his family.",
+            "ptExample": "A gula constante dele nas festas preocupava a família."
+          }
+        ],
+        "synonyms": ["greed", "excess", "overindulgence"],
+        "antonyms": ["moderation", "temperance", "self-control"],
+        "seeAlso": ["greed", "lust", "pride", "envy"],
+        "notes": [
+          {
+            "enNote": "It is uncountable: say “a life of gluttony”, not “a gluttony”.",
+            "ptNote": "É incontável: diga “a life of gluttony”, e não “a gluttony”."
+          }
+        ]
+      },
+      {
         "word": "goal",
         "phonetics": "/ɡoʊl/",
         "partOfSpeech": "noun",
@@ -3904,6 +3931,73 @@
         "antonyms": ["go down"]
       },
       {
+        "word": "gospel",
+        "phonetics": "/ˈɡɑːs.pəl/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "the teaching of Jesus Christ and the Christian message of salvation",
+            "ptDefinition": "evangelho; os ensinamentos de Jesus Cristo e a mensagem cristã de salvação",
+            "examples": [
+              {
+                "enExample": "St. Paul preached the gospel throughout the region.",
+                "ptExample": "São Paulo pregou o evangelho por toda a região."
+              },
+              {
+                "enExample": "The church sends missionaries to share the gospel.",
+                "ptExample": "A igreja envia missionários para compartilhar o evangelho."
+              }
+            ]
+          },
+          {
+            "enDefinition": "one of the first four books of the New Testament that tell the life and teachings of Jesus",
+            "ptDefinition": "evangelho: um dos quatro primeiros livros do Novo Testamento que narram a vida e os ensinamentos de Jesus",
+            "examples": [
+              {
+                "enExample": "The Gospel of Luke tells the story of the Good Samaritan.",
+                "ptExample": "O Evangelho de Lucas conta a história do Bom Samaritano."
+              },
+              {
+                "enExample": "The four Gospels are Matthew, Mark, Luke, and John.",
+                "ptExample": "Os quatro Evangelhos são Mateus, Marcos, Lucas e João."
+              }
+            ]
+          },
+          {
+            "enDefinition": "something that is accepted as completely true and unquestionable",
+            "ptDefinition": "verdade absoluta; algo aceito como infalível e indiscutível",
+            "examples": [
+              {
+                "enExample": "Don’t take his advice as gospel.",
+                "ptExample": "Não tome o conselho dele como verdade absoluta."
+              },
+              {
+                "enExample": "In that office, the manager’s words were treated as gospel.",
+                "ptExample": "Naquele escritório, as palavras do gerente eram tratadas como verdade absoluta."
+              }
+            ]
+          },
+          {
+            "enDefinition": "a style of Christian music with African American roots, or a song in that style",
+            "ptDefinition": "gospel: estilo de música cristã de raízes afro-americanas, ou uma canção nesse estilo",
+            "examples": [
+              {
+                "enExample": "The choir performed a joyful gospel song at the service.",
+                "ptExample": "O coral apresentou uma canção gospel alegre no culto."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["Christian teaching", "good news", "doctrine", "truth"],
+        "seeAlso": ["bible", "church", "prayer", "hymn"],
+        "notes": [
+          {
+            "enNote": "When referring to a specific biblical book, it is often capitalized: the Gospel of Mark.",
+            "ptNote": "Quando se refere a um livro bíblico específico, costuma ser escrito com maiúscula: the Gospel of Mark."
+          }
+        ]
+      },
+      {
         "word": "govern",
         "phonetics": "/ˈɡʌv.ɚn/",
         "partOfSpeech": "verb",
@@ -4229,7 +4323,11 @@
             "enNote": "“Grass” is uncountable: say “the grass is wet”, not “the grasses”.",
             "ptNote": "“Grass” é incontável: diga “the grass is wet”, não “the grasses”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "grass.avif?v=1",
+          "alt": "A close-up of a green grassy lawn with blades of grass in bright sunlight."
+        }
       },
       {
         "word": "grave",
@@ -8065,6 +8163,35 @@
             "ptExample": "Eles celebraram a chegada dos netos com toda a família."
           }
         ]
+      },
+      {
+        "word": "gutter",
+        "phonetics": "/ˈɡʌt.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a narrow channel along the edge of a roof that collects rainwater and carries it away",
+        "ptDefinition": "calha; calha de telhado",
+        "examples": [
+          {
+            "enExample": "Leaves blocked the gutter, so rainwater ran down the wall.",
+            "ptExample": "Folhas entupiram a calha, então a água da chuva escorreu pela parede."
+          },
+          {
+            "enExample": "He climbed the ladder to clean the gutter.",
+            "ptExample": "Ele subiu a escada para limpar a calha."
+          }
+        ],
+        "synonyms": ["rain gutter"],
+        "seeAlso": ["roof", "drain", "rain", "pipe", "house"],
+        "notes": [
+          {
+            "enNote": "A gutter collects rainwater at the edge of a roof; a drainpipe carries it down to the ground.",
+            "ptNote": "A calha recolhe a água da chuva na beira do telhado; o tubo de queda a leva até o chão."
+          }
+        ],
+        "imgs": {
+          "src": "gutter.avif?v=1",
+          "alt": "A dark rain gutter running along the edge of the roof of a modern wooden house."
+        }
       }
     ]
   },

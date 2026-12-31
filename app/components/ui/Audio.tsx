@@ -42,6 +42,8 @@ type AudioProps = {
   allowSpeechFallback?: boolean;
   showPlayerControls?: boolean;
   locked?: boolean;
+  /** Usa o play/pause em contorno, como o botão do StopsPlayer. */
+  outlineIcon?: boolean;
 };
 
 let currentUtterance: SpeechSynthesisUtterance | null = null;
@@ -133,6 +135,7 @@ export const Audio = ({
   speechRate = 1,
   initialPlaybackRate = 1,
   locked = false,
+  outlineIcon = false,
 }: AudioProps) => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
@@ -739,7 +742,13 @@ export const Audio = ({
         color="var(--button-icon)"
       />
     ) : playing ? (
-      <Pause size={16} className={className} fill="var(--button-icon)" />
+      outlineIcon ? (
+        <Pause size={16} className={className} />
+      ) : (
+        <Pause size={16} className={className} fill="var(--button-icon)" />
+      )
+    ) : outlineIcon ? (
+      <Play size={16} className={className} />
     ) : (
       <Play
         size={16}

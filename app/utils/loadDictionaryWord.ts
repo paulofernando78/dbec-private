@@ -123,6 +123,8 @@ export type DictionaryDefinition = {
   partOfSpeech?: string;
   // Substantivo incontável no sentido do verbete: não gera plural.
   uncountable?: boolean;
+  // Verbo estativo (stative): não gera o present participle/progressive.
+  stative?: boolean;
   // Grafia ou pronúncia britânica quando difere da palavra principal,
   // exibida no card (“UK colour /ˈkʌl.ə/” ou “UK /ˈɡær.ɑːʒ/”).
   ukSpelling?: DictionaryUkSpelling;

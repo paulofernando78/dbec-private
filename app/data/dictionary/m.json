@@ -1853,6 +1853,33 @@
         ]
       },
       {
+        "word": "mammon",
+        "phonetics": "/ˈmæm.ən/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "wealth regarded as an evil influence or false object of worship, or the greedy pursuit of money",
+        "ptDefinition": "mammon: riqueza material vista como influência má ou objeto de adoração; busca gananciosa por dinheiro; avareza",
+        "examples": [
+          {
+            "enExample": "The sermon warned against serving mammon instead of God.",
+            "ptExample": "O sermão alertou contra servir a Mammon em vez de Deus."
+          },
+          {
+            "enExample": "He pursued mammon for years and neglected his family.",
+            "ptExample": "Ele perseguiu o dinheiro por anos e negligenciou a família."
+          }
+        ],
+        "synonyms": ["wealth", "money", "greed", "avarice"],
+        "antonyms": ["generosity", "charity"],
+        "seeAlso": ["greed", "wealth", "money"],
+        "notes": [
+          {
+            "enNote": "Often capitalized as “Mammon” when personified. It is uncountable: say “the pursuit of mammon”, not “a mammon”.",
+            "ptNote": "Muitas vezes é escrito com maiúscula, “Mammon”, quando personificado. É incontável: diga “the pursuit of mammon”, e não “a mammon”."
+          }
+        ]
+      },
+      {
         "word": "marching orders",
         "partOfSpeech": "noun phrase",
         "enDefinition": "Instructions about what you must do.",
@@ -6243,6 +6270,32 @@
           {
             "enNote": "A monkey has a tail; an ape, such as a gorilla, does not.",
             "ptNote": "O macaco tem cauda; um antropoide, como o gorila, não tem."
+          }
+        ]
+      },
+      {
+        "word": "monodemonism",
+        "phonetics": "/ˌmɑː.noʊˈdiː.mə.nɪ.zəm/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the belief in or worship of a single demon or devil, especially the tendency to attribute all evil to one devil figure",
+        "ptDefinition": "monodemonismo: crença em um único demônio ou diabo, especialmente a tendência de atribuir todo o mal a uma única figura diabólica",
+        "examples": [
+          {
+            "enExample": "The theologian argued that monodemonism developed alongside monotheism.",
+            "ptExample": "O teólogo argumentou que o monodemonismo se desenvolveu junto com o monoteísmo."
+          },
+          {
+            "enExample": "Some scholars use “monodemonism” to describe cultures that blame all evil on a single devil.",
+            "ptExample": "Alguns estudiosos usam “monodemonismo” para descrever culturas que culpam todo o mal em um único diabo."
+          }
+        ],
+        "synonyms": ["single-demon belief"],
+        "seeAlso": ["demon", "devil", "monotheism", "polytheism"],
+        "notes": [
+          {
+            "enNote": "A rare technical term in religious and anthropological studies; it is uncountable.",
+            "ptNote": "Termo técnico raro em estudos religiosos e antropológicos; é incontável."
           }
         ]
       },

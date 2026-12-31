@@ -96,6 +96,7 @@ export function AudioChunks({
             }
             fallbackText={text}
             speechLang="en-US"
+            outlineIcon
             ariaLabel={
               chunk.kind === "linking"
                 ? `Play linking sound: ${text}`

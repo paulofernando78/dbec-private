@@ -2393,6 +2393,44 @@
         "antonyms": ["wrong", "left"]
       },
       {
+        "word": "righteous",
+        "phonetics": "/ˈraɪ.tʃəs/",
+        "partOfSpeech": "adjective",
+        "senses": [
+          {
+            "enDefinition": "morally good, fair, and acting in accordance with what is morally right",
+            "ptDefinition": "justo; virtuoso; que age conforme a moral ou a justiça",
+            "examples": [
+              {
+                "enExample": "She dedicated her life to the righteous cause of helping the poor.",
+                "ptExample": "Ela dedicou a vida à causa justa de ajudar os pobres."
+              },
+              {
+                "enExample": "Many religions teach believers to live a righteous life.",
+                "ptExample": "Muitas religiões ensinam os fiéis a viver uma vida virtuosa."
+              }
+            ]
+          },
+          {
+            "enDefinition": "felt or shown because of a strong belief that something is morally right, especially anger at injustice",
+            "ptDefinition": "justificado por um forte senso de justiça; legítimo (especialmente raiva ou indignação)",
+            "examples": [
+              {
+                "enExample": "She felt righteous anger at the way the workers were treated.",
+                "ptExample": "Ela sentiu uma raiva justificada pela forma como os trabalhadores foram tratados."
+              },
+              {
+                "enExample": "His righteous indignation made everyone listen to him.",
+                "ptExample": "A indignação justificada dele fez todo mundo ouvi-lo."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["virtuous", "moral", "just", "upright"],
+        "antonyms": ["wicked", "immoral", "unjust"],
+        "seeAlso": ["virtuous", "moral", "just", "honest"]
+      },
+      {
         "word": "rightly",
         "phonetics": "/ˈraɪt.li/",
         "partOfSpeech": "adverb",
@@ -2549,7 +2587,17 @@
             "ptExample": "A chuva entrava pelo telhado da casa antiga."
           }
         ],
-        "seeAlso": ["ceiling", "house"]
+        "seeAlso": ["ceiling", "house"],
+        "imgs": [
+          {
+            "src": "roof-1.avif?v=1",
+            "alt": "A close-up of a red terracotta tiled roof on an old stone house."
+          },
+          {
+            "src": "roof-2.avif?v=1",
+            "alt": "A modern wooden house with a flat gray roof and a tall concrete chimney."
+          }
+        ]
       },
       {
         "word": "room",
@@ -4785,6 +4833,31 @@
           }
         ],
         "synonyms": ["again and again", "often"]
+      },
+      {
+        "word": "repent",
+        "phonetics": "/rɪˈpent/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to feel deep regret or remorse for something wrong that you have done, and to want to change your behavior",
+        "ptDefinition": "arrepender-se; arrepender-se de algo errado que fez",
+        "examples": [
+          {
+            "enExample": "He repented of his harsh words and apologized to her.",
+            "ptExample": "Ele se arrependeu das palavras duras e pediu desculpas a ela."
+          },
+          {
+            "enExample": "She lived to repent of the mistakes she made when she was young.",
+            "ptExample": "Ela viveu para se arrepender dos erros que cometeu quando jovem."
+          }
+        ],
+        "synonyms": ["regret", "feel remorse", "atone"],
+        "seeAlso": ["regret", "apologize", "forgive"],
+        "notes": [
+          {
+            "enNote": "Often used with “of”: “repent of your sins”. It can also be used without “of”: “repent your sins”.",
+            "ptNote": "Costuma ser usado com “of”: “repent of your sins”. Também pode aparecer sem “of”: “repent your sins”."
+          }
+        ]
       },
       {
         "word": "replace",

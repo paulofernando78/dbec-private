@@ -2119,6 +2119,77 @@
         "seeAlso": ["mother", "parent", "family"]
       },
       {
+        "word": "fathom",
+        "phonetics": "/ˈfæð.əm/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a unit used to measure the depth of water, equal to six feet (about 1.8 metres)",
+        "ptDefinition": "braça (medida de profundidade de água, equivalente a cerca de 1,8 metro)",
+        "examples": [
+          {
+            "enExample": "The water near the shore is only a few fathoms deep.",
+            "ptExample": "A água perto da costa tem apenas algumas braças de profundidade."
+          },
+          {
+            "enExample": "The ship dropped anchor in twelve fathoms of water.",
+            "ptExample": "O navio lançou âncora em doze braças de água."
+          }
+        ],
+        "seeAlso": ["depth", "sea", "ship"]
+      },
+      {
+        "word": "fathom",
+        "phonetics": "/ˈfæð.əm/",
+        "partOfSpeech": "verb",
+        "senses": [
+          {
+            "enDefinition": "to understand something deeply, especially something difficult or mysterious",
+            "ptDefinition": "compreender; entender algo difícil ou misterioso; sondar",
+            "examples": [
+              {
+                "enExample": "I can’t fathom why she left without saying goodbye.",
+                "ptExample": "Não consigo entender por que ela saiu sem se despedir."
+              },
+              {
+                "enExample": "He took time to fathom the meaning of her message.",
+                "ptExample": "Ele levou um tempo para compreender o significado da mensagem dela."
+              }
+            ]
+          },
+          {
+            "enDefinition": "to measure the depth of water with a sounding line",
+            "ptDefinition": "medir a profundidade da água com uma sonda",
+            "examples": [
+              {
+                "enExample": "The sailors fathomed the harbor before anchoring.",
+                "ptExample": "Os marinheiros mediram a profundidade do porto antes de ancorar."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["understand", "comprehend", "grasp", "measure"],
+        "seeAlso": ["understand", "comprehend", "depth"]
+      },
+      {
+        "word": "fathomable",
+        "phonetics": "/ˈfæð.ə.mə.bəl/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "possible to understand or explain; understandable",
+        "ptDefinition": "compreensível; possível de entender",
+        "examples": [
+          {
+            "enExample": "The instructions are simple and easily fathomable.",
+            "ptExample": "As instruções são simples e facilmente compreensíveis."
+          },
+          {
+            "enExample": "Her reasons became fathomable once we heard the whole story.",
+            "ptExample": "As razões dela ficaram compreensíveis depois que ouvimos a história toda."
+          }
+        ],
+        "synonyms": ["understandable", "comprehensible", "intelligible"],
+        "antonyms": ["unfathomable", "incomprehensible"],
+        "seeAlso": ["understand", "comprehensible", "unfathomable"]
+      },
+      {
         "word": "faucet",
         "phonetics": "/ˈfɑː.sɪt/",
         "partOfSpeech": "noun",
@@ -2214,6 +2285,90 @@
         "synonyms": ["terror", "fright"],
         "antonyms": ["courage"],
         "seeAlso": ["afraid", "scared"]
+      },
+      {
+        "word": "fear",
+        "phonetics": "/fɪr/",
+        "partOfSpeech": "verb",
+        "stative": true,
+        "enDefinition": "to be afraid of someone or something, or to worry that something bad might happen",
+        "ptDefinition": "temer; ter medo de; recear",
+        "examples": [
+          {
+            "enExample": "She fears that the storm will damage the roof.",
+            "ptExample": "Ela teme que a tempestade danifique o telhado."
+          },
+          {
+            "enExample": "Many people fear losing their jobs during a recession.",
+            "ptExample": "Muitas pessoas temem perder o emprego durante uma recessão."
+          }
+        ],
+        "synonyms": ["dread", "be afraid of", "worry about"],
+        "antonyms": ["hope", "welcome"],
+        "seeAlso": ["afraid", "scared", "frighten"],
+        "notes": [
+          {
+            "enNote": "You can say “fear something” or “fear that…”: “She fears the dark.” / “I fear that we are late.”",
+            "ptNote": "Você pode dizer “fear something” ou “fear that…”: “She fears the dark.” / “I fear that we are late.”"
+          },
+          {
+            "enNote": "“Fear” is a stative verb, so it is not normally used in the progressive: say “She fears the storm”, not “She is fearing the storm”.",
+            "ptNote": "“Fear” é um verbo estativo, então normalmente não é usado no progressive: diga “She fears the storm”, e não “She is fearing the storm”."
+          }
+        ]
+      },
+      {
+        "word": "fearing",
+        "baseWord": "fear",
+        "phonetics": "/ˈfɪr.ɪŋ/",
+        "partOfSpeech": "gerund / present participle of “fear”",
+        "senses": [
+          {
+            "enDefinition": "used as a gerund (a noun) to mean the act of feeling fear or worrying about something",
+            "ptDefinition": "gerúndio com valor de substantivo: o ato de temer ou de sentir medo de algo",
+            "examples": [
+              {
+                "enExample": "Fearing the unknown is completely natural.",
+                "ptExample": "Temer o desconhecido é completamente natural."
+              },
+              {
+                "enExample": "Fearing failure can stop you from trying new things.",
+                "ptExample": "Temer o fracasso pode impedir você de tentar coisas novas."
+              }
+            ]
+          },
+          {
+            "enDefinition": "used as a present participle in a reduced clause to show the reason for or a simultaneous action",
+            "ptDefinition": "particípio presente em oração reduzida, indicando causa ou ação simultânea",
+            "examples": [
+              {
+                "enExample": "Fearing the worst, she called the police.",
+                "ptExample": "Temendo o pior, ela ligou para a polícia."
+              },
+              {
+                "enExample": "Fearing another storm, the family stayed indoors.",
+                "ptExample": "Temendo outra tempestade, a família ficou em casa."
+              }
+            ]
+          },
+          {
+            "enDefinition": "used as an adjective only in compounds, meaning that someone fears something, especially God",
+            "ptDefinition": "adjetivo (raro, usado em compostos): que teme algo, especialmente Deus",
+            "examples": [
+              {
+                "enExample": "A God-fearing person tries to live honestly.",
+                "ptExample": "Uma pessoa temente a Deus procura viver com honestidade."
+              }
+            ]
+          }
+        ],
+        "seeAlso": ["fear", "afraid", "scared", "frightening"],
+        "notes": [
+          {
+            "enNote": "“Fearing” is not used in continuous tenses (“She is fearing…”), but it is normal as a gerund, a present participle in reduced clauses, and in compounds such as “God-fearing”.",
+            "ptNote": "“Fearing” não é usado em tempos contínuos (“She is fearing…”), mas é normal como gerúndio, como particípio presente em orações reduzidas e em compostos como “God-fearing”."
+          }
+        ]
       },
       {
         "word": "feature",
@@ -9935,6 +10090,61 @@
             "ptExample": "Ele levava a paternidade a sério e passava tempo com os filhos."
           }
         ]
+      },
+      {
+        "word": "flowerbed",
+        "phonetics": "/ˈflaʊ.ɚ.bed/",
+        "partOfSpeech": "noun",
+        "enDefinition": "an area of ground where flowers are planted, often in a garden or beside a path",
+        "ptDefinition": "canteiro de flores",
+        "examples": [
+          {
+            "enExample": "The flowerbed is full of purple and white flowers in summer.",
+            "ptExample": "O canteiro está cheio de flores roxas e brancas no verão."
+          },
+          {
+            "enExample": "She planted tulips along the edge of the flowerbed.",
+            "ptExample": "Ela plantou tulipas na beira do canteiro de flores."
+          }
+        ],
+        "synonyms": ["flower bed"],
+        "seeAlso": ["garden", "flower", "plant", "grass"],
+        "notes": [
+          {
+            "enNote": "Flowerbed is usually written as one word, though flower bed is also used.",
+            "ptNote": "Flowerbed geralmente é escrito como uma só palavra, embora flower bed também seja usado."
+          }
+        ],
+        "imgs": {
+          "src": "flowerbed.avif?v=1",
+          "alt": "A garden flowerbed filled with purple, pink, and white flowers beside a stone path and lawn."
+        }
+      },
+      {
+        "word": "foosball",
+        "phonetics": "/ˈfuːs.bɑːl/",
+        "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "table football"
+        },
+        "enDefinition": "a table game in which two players move small figures on rods to kick a ball into a goal",
+        "ptDefinition": "pebolim; totó; futebol de mesa",
+        "examples": [
+          {
+            "enExample": "They played foosball in the game room after dinner.",
+            "ptExample": "Eles jogaram pebolim na sala de jogos depois do jantar."
+          },
+          {
+            "enExample": "We spent the evening playing foosball at the café.",
+            "ptExample": "Passamos a noite jogando pebolim no café."
+          }
+        ],
+        "synonyms": ["table football"],
+        "seeAlso": ["game", "ball", "table", "soccer"],
+        "imgs": {
+          "src": "foosball.avif?v=1",
+          "alt": "Two men playing foosball at a wooden table football table with small player figures."
+        }
       }
     ]
   },

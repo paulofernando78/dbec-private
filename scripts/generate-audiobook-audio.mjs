@@ -92,6 +92,16 @@ const readQuotedValue = (source, from, field = "prose") => {
   return value;
 };
 
+const plainText = (value) => {
+  if (typeof value === "string") return value;
+  if (Array.isArray(value)) return value.map(plainText).join("");
+  if (value && typeof value === "object") {
+    if (Array.isArray(value.parts)) return value.parts.map(plainText).join("");
+    return typeof value.part === "string" ? value.part : "";
+  }
+  return "";
+};
+
 const readSentences = (source) => {
   const pattern = /sentences:\s*sentenceTracks\(\s*"([^"]+)"\s*,\s*\[/g;
   const result = new Map();
@@ -127,12 +137,12 @@ const readSentences = (source) => {
       sentences
         .map((sentence) => {
           if (Array.isArray(sentence)) {
-            return sentence.map((segment) => segment.word).join(" ");
+            return sentence.map((segment) => plainText(segment.text)).join(" ");
           }
           if (sentence && typeof sentence === "object") {
             if (Array.isArray(sentence.segments)) {
               return sentence.segments
-                .map((segment) => segment.word)
+                .map((segment) => plainText(segment.text))
                 .join(" ");
             }
             if (typeof sentence.text === "string") return sentence.text;

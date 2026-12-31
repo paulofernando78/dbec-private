@@ -1,4 +1,5 @@
 import { presentProgressiveExercises } from "../../verb-tenses/present-progressive";
+import { stativeDynamicVerbsExercises } from "../../verb-tenses/stative-dynamic-verbs";
 import { willGoingToExercises } from "../../verb-tenses/will-going-to";
 import { prefixesSuffixesExercises } from "../../word-formation/prefixes-suffixes";
 import { latinPluralsExercises } from "../../word-formation/latin-plurals";
@@ -22,6 +23,7 @@ import { pastPerfectProgressiveExercises } from "../../verb-tenses/past-perfect-
 
 export const grammarExercisesByTopicId = {
   "present-continuous": presentProgressiveExercises,
+  "stative-dynamic-verbs": stativeDynamicVerbsExercises,
   "future-forms": willGoingToExercises,
   "prefixes-suffixes": prefixesSuffixesExercises,
   "latin-plurals": latinPluralsExercises,

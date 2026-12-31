@@ -449,6 +449,30 @@
         ]
       },
       {
+        "word": "Jerusalem",
+        "phonetics": "/dʒəˈruː.səl.əm/",
+        "partOfSpeech": "proper noun",
+        "enDefinition": "an ancient city in the Middle East, holy to Judaism, Christianity, and Islam",
+        "ptDefinition": "Jerusalém: antiga cidade do Oriente Médio, sagrada para o judaísmo, o cristianismo e o islamismo",
+        "examples": [
+          {
+            "enExample": "Jerusalem is a holy city for Jews, Christians, and Muslims.",
+            "ptExample": "Jerusalém é uma cidade sagrada para judeus, cristãos e muçulmanos."
+          },
+          {
+            "enExample": "According to the New Testament, Jesus was crucified in Jerusalem.",
+            "ptExample": "Segundo o Novo Testamento, Jesus foi crucificado em Jerusalém."
+          }
+        ],
+        "seeAlso": ["Israel", "Nazareth", "Bethlehem", "temple"],
+        "notes": [
+          {
+            "enNote": "It is a proper name and is always capitalized.",
+            "ptNote": "É um nome próprio e é sempre escrito com inicial maiúscula."
+          }
+        ]
+      },
+      {
         "word": "jewellery",
         "phonetics": "/ˈdʒuː.əl.ri/",
         "partOfSpeech": "noun",

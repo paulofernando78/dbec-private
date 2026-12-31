@@ -12608,6 +12608,7 @@ beeline
 beelined
 beelines
 beelining
+beelzebub
 been
 beep
 beeped
@@ -35585,6 +35586,7 @@ damascene
 damascened
 damascenes
 damascening
+damascus
 damask
 damasked
 damasking
@@ -56427,6 +56429,8 @@ foolproof
 fools
 foolscap
 foolscaps
+foosball
+foosballs
 foot
 footage
 footages
@@ -77623,6 +77627,7 @@ jerrycans
 jersey
 jerseyed
 jerseys
+jerusalem
 jess
 jessamine
 jessamines
@@ -92299,6 +92304,7 @@ monocyclic
 monocyte
 monocytes
 monocytic
+monodemonism
 monodic
 monodical
 monodically
@@ -95181,6 +95187,7 @@ nay
 nays
 naysayer
 naysayers
+nazareth
 nazi
 nazification
 nazifications
@@ -111795,6 +111802,7 @@ pluralizes
 pluralizing
 plurally
 plurals
+pluridemonism
 pluripotent
 plus
 pluses
@@ -169457,4 +169465,4 @@ zymurgy
 zyzzyva
 zyzzyvas
 `;
-export const SCRABBLE_WORD_COUNT = 169454;
+export const SCRABBLE_WORD_COUNT = 169462;

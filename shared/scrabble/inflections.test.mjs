@@ -58,6 +58,18 @@ test("não flexiona expressões, frases e abreviações", () => {
   );
 });
 
+test("verbo estativo ainda gera gerúndio/present participle", () => {
+  assert.deepEqual(
+    inflectedForms("fear", "verb"),
+    ["fears", "fearing", "feared"],
+  );
+  assert.deepEqual(inflectedFormDetails("fear", "verb"), [
+    { form: "fears", kinds: ["third-person singular"] },
+    { form: "fearing", kinds: ["present participle"] },
+    { form: "feared", kinds: ["past", "past participle"] },
+  ]);
+});
+
 test("conhecer o singular evita plural em entrada já plural", () => {
   const knownWords = new Set(["arm", "clothes"]);
   assert.deepEqual(inflectedForms("arms", "noun", knownWords), []);

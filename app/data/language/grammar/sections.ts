@@ -24,6 +24,7 @@ export const grammarSections: readonly GrammarSection[] = [
       "simple-present",
       "future-forms",
       "present-continuous",
+      "stative-dynamic-verbs",
       "present-perfect",
       "present-perfect-progressive",
       "past-perfect",

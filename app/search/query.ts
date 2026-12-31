@@ -138,6 +138,12 @@ export const rankDictionaryMatches = (
   const resolveBase = (entry: DictionaryDefinition) => {
     if (!entry.baseWord) return entry;
 
+    // Flexões com conteúdo próprio (sentidos, exemplos ou notas) aparecem
+    // como card próprio; o card da palavra-base é acrescentado logo depois.
+    if (entry.senses?.length || entry.examples?.length || entry.notes?.length) {
+      return entry;
+    }
+
     const baseWord = normalizeDictionaryTerm(entry.baseWord);
     const word = normalizeDictionaryTerm(entry.word);
     const candidates = definitions.filter(

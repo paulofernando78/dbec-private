@@ -6074,7 +6074,11 @@
             "ptExample": "Meu primo joga beisebol no time da escola."
           }
         ],
-        "seeAlso": ["bat", "ball"]
+        "seeAlso": ["bat", "ball"],
+        "imgs": {
+          "src": "baseball.avif?v=1",
+          "alt": "A man in a gray T-shirt and dark shorts swinging a wooden baseball bat at a ball."
+        }
       },
       {
         "word": "basement",
@@ -6121,7 +6125,11 @@
             "ptExample": "Jogamos basquete no parque todo sábado."
           }
         ],
-        "seeAlso": ["ball", "court"]
+        "seeAlso": ["ball", "court"],
+        "imgs": {
+          "src": "basketball.avif?v=1",
+          "alt": "A man in a gray T-shirt and dark shorts dribbling an orange basketball."
+        }
       },
       {
         "word": "bass",
@@ -6243,6 +6251,45 @@
           }
         ],
         "seeAlso": ["honey", "insect"]
+      },
+      {
+        "word": "Beelzebub",
+        "phonetics": "/biˈel.zə.bʌb/",
+        "partOfSpeech": "proper noun",
+        "senses": [
+          {
+            "enDefinition": "in the Bible, a name for the prince of demons, often identified with Satan or the Devil",
+            "ptDefinition": "Belzebu: na Bíblia, um nome para o príncipe dos demônios, muitas vezes identificado com Satanás ou o Diabo",
+            "examples": [
+              {
+                "enExample": "In the New Testament, Jesus is accused of casting out demons by the power of Beelzebub.",
+                "ptExample": "No Novo Testamento, Jesus é acusado de expulsar demônios pelo poder de Belzebu."
+              },
+              {
+                "enExample": "Beelzebub is often identified with Satan in Christian tradition.",
+                "ptExample": "Belzebu é frequentemente identificado com Satanás na tradição cristã."
+              }
+            ]
+          },
+          {
+            "enDefinition": "an ancient Philistine god, whose name means “lord of the flies”",
+            "ptDefinition": "um antigo deus filisteu, cujo nome significa “senhor das moscas”",
+            "examples": [
+              {
+                "enExample": "The Philistines were accused of worshiping Beelzebub, the god of Ekron.",
+                "ptExample": "Os filisteus foram acusados de adorar Belzebu, o deus de Ecrom."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["Satan", "the Devil", "prince of demons"],
+        "seeAlso": ["devil", "demon", "Satan", "Lucifer"],
+        "notes": [
+          {
+            "enNote": "It is a proper name and is normally capitalized.",
+            "ptNote": "É um nome próprio e normalmente é escrito com inicial maiúscula."
+          }
+        ]
       },
       {
         "word": "beg",
@@ -6766,6 +6813,51 @@
         ]
       },
       {
+        "word": "booze",
+        "phonetics": "/buːz/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "alcohol or alcoholic drinks, especially in informal speech",
+        "ptDefinition": "bebida alcoólica; álcool; birita (informal)",
+        "examples": [
+          {
+            "enExample": "There was plenty of booze at the party.",
+            "ptExample": "Havia muita bebida alcoólica na festa."
+          },
+          {
+            "enExample": "He keeps a bottle of booze in the kitchen cabinet.",
+            "ptExample": "Ele guarda uma garrafa de bebida no armário da cozinha."
+          }
+        ],
+        "synonyms": ["alcohol", "liquor", "drink"],
+        "seeAlso": ["alcohol", "beer", "wine"],
+        "notes": [
+          {
+            "enNote": "Informal word for alcohol; it is uncountable, so say “some booze”, not “a booze”.",
+            "ptNote": "Palavra informal para álcool; é incontável, então diga “some booze”, e não “a booze”."
+          }
+        ]
+      },
+      {
+        "word": "booze",
+        "phonetics": "/buːz/",
+        "partOfSpeech": "verb (informal)",
+        "enDefinition": "to drink alcohol, especially in large amounts or for a long time",
+        "ptDefinition": "beber álcool; embebedar-se; encher a cara (informal)",
+        "examples": [
+          {
+            "enExample": "They boozed all night after the game.",
+            "ptExample": "Eles beberam a noite inteira depois do jogo."
+          },
+          {
+            "enExample": "He was still boozing at the bar when I left.",
+            "ptExample": "Ele ainda estava bebendo no bar quando eu saí."
+          }
+        ],
+        "synonyms": ["drink", "binge", "carouse"],
+        "seeAlso": ["drink", "alcohol"]
+      },
+      {
         "word": "bounce",
         "phonetics": "/baʊns/",
         "partOfSpeech": "verb",
@@ -7113,7 +7205,11 @@
             "ptExample": "Eles jogaram badminton no parque."
           }
         ],
-        "phonetics": "/ˈbædmɪntən/"
+        "phonetics": "/ˈbædmɪntən/",
+        "imgs": {
+          "src": "badminton.avif?v=1",
+          "alt": "A man in a gray T-shirt and dark shorts playing badminton, poised with a racket to hit a shuttlecock."
+        }
       },
       {
         "word": "baker",
@@ -10953,6 +11049,64 @@
             "ptExample": "Os dois soldados compartilhavam uma forte irmandade."
           }
         ]
+      },
+      {
+        "word": "baluster",
+        "phonetics": "/ˈbæl.ə.stɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a short vertical post or spindle that supports a handrail on a staircase or balcony",
+        "ptDefinition": "baluster; pequena coluna vertical que sustenta o corrimão de uma escada ou varanda",
+        "examples": [
+          {
+            "enExample": "The wooden staircase has dark metal balusters under the handrail.",
+            "ptExample": "A escada de madeira tem balaústres de metal escuro sob o corrimão."
+          },
+          {
+            "enExample": "One of the balusters on the balcony is loose.",
+            "ptExample": "Um dos balaústres da varanda está solto."
+          }
+        ],
+        "synonyms": ["spindle", "stair post"],
+        "seeAlso": ["banister", "staircase", "rail", "balcony"],
+        "notes": [
+          {
+            "enNote": "A baluster is one vertical post; the banister is the whole railing.",
+            "ptNote": "Um baluster é um poste vertical; o banister é o guarda-corpo inteiro."
+          }
+        ],
+        "imgs": {
+          "src": "baluster.avif?v=1",
+          "alt": "A wooden staircase with dark metal balusters supporting a wooden handrail."
+        }
+      },
+      {
+        "word": "banister",
+        "phonetics": "/ˈbæn.ə.stɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the railing along the side of a staircase, including the handrail and its supports",
+        "ptDefinition": "corrimão; guarda-corpo de escada",
+        "examples": [
+          {
+            "enExample": "She held the banister as she walked down the stairs.",
+            "ptExample": "Ela segurou o corrimão enquanto descia a escada."
+          },
+          {
+            "enExample": "The banister is made of black metal and has a wooden handrail.",
+            "ptExample": "O guarda-corpo é de metal preto e tem um corrimão de madeira."
+          }
+        ],
+        "synonyms": ["railing", "handrail", "balustrade"],
+        "seeAlso": ["staircase", "stair", "baluster", "rail"],
+        "notes": [
+          {
+            "enNote": "A banister is the whole railing of a staircase; each vertical post in it is a baluster.",
+            "ptNote": "Um banister é o guarda-corpo inteiro de uma escada; cada poste vertical dele é um baluster."
+          }
+        ],
+        "imgs": {
+          "src": "banister.avif?v=1",
+          "alt": "A staircase with a black metal banister and wooden steps in a bright modern interior."
+        }
       }
     ]
   },

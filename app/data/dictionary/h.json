@@ -1055,10 +1055,16 @@
             "ptNote": "Uma casa pode ser uma residência unifamiliar, uma casa geminada ou uma casa em banda."
           }
         ],
-        "imgs": {
-          "src": "house.avif?v=1",
-          "alt": "A small two-story cottage with a steep slate roof, dormer window, and a wooden front door."
-        }
+        "imgs": [
+          {
+            "src": "house.avif?v=1",
+            "alt": "A small two-story cottage with a steep slate roof, dormer window, and a wooden front door."
+          },
+          {
+            "src": "house-2.avif?v=1",
+            "alt": "A modern two-story wooden house with large windows, a low roof, and a stone path in front."
+          }
+        ]
       },
       {
         "word": "house",
@@ -7774,6 +7780,35 @@
             "ptExample": "A resistência do explorador impressionou seus companheiros."
           }
         ]
+      },
+      {
+        "word": "hallway",
+        "phonetics": "/ˈhɔːl.weɪ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a passage inside a building that connects rooms with each other or with the front door",
+        "ptDefinition": "corredor; hall",
+        "examples": [
+          {
+            "enExample": "The bathroom is at the end of the hallway.",
+            "ptExample": "O banheiro fica no fim do corredor."
+          },
+          {
+            "enExample": "She walked down the hallway to the living room.",
+            "ptExample": "Ela caminhou pelo corredor até a sala de estar."
+          }
+        ],
+        "synonyms": ["hall", "corridor"],
+        "seeAlso": ["corridor", "hall", "entrance", "staircase"],
+        "notes": [
+          {
+            "enNote": "In American English hallway is common; in British English hall or corridor is often used.",
+            "ptNote": "No inglês americano, hallway é comum; no inglês britânico, hall ou corridor é usado com frequência."
+          }
+        ],
+        "imgs": {
+          "src": "hallway.avif?v=1",
+          "alt": "A bright modern hallway with a wooden floor, glass doors on the left, and a concrete wall with a framed picture."
+        }
       }
     ]
   },

@@ -69,6 +69,23 @@ for (const entry of entries) {
   if (entry.uncountable === true && !/noun/i.test(entry.partOfSpeech ?? "")) {
     errors.push(`${label}: uncountable só se aplica a substantivos`);
   }
+  if (
+    /verb/i.test(entry.partOfSpeech ?? "") &&
+    /\bstative\b|not (?:normally |usually )?(?:used )?in (?:the )?(?:progressive|continuous)|não (?:se )?(?:usa|deve usar).*(?:ger[úu]ndio|progressivo)/i.test(
+      notesText,
+    ) &&
+    typeof entry.stative !== "boolean"
+  ) {
+    errors.push(
+      `${label}: a nota fala em verbo estativo/progressive, então declare "stative": true (estativo) ou false (admite progressive)`,
+    );
+  }
+  if (entry.stative !== undefined && typeof entry.stative !== "boolean") {
+    errors.push(`${label}: stative precisa ser true ou false`);
+  }
+  if (entry.stative === true && !/verb/i.test(entry.partOfSpeech ?? "")) {
+    errors.push(`${label}: stative só se aplica a verbos`);
+  }
 
   for (const example of entry.examples ?? []) {
     if (!example.enExample?.trim()) errors.push(`${label}: exemplo sem enExample`);

@@ -1614,7 +1614,11 @@
             "ptExample": "Eles jogam vôlei na praia."
           }
         ],
-        "phonetics": "/ˈvɑlibɔl/"
+        "phonetics": "/ˈvɑlibɔl/",
+        "imgs": {
+          "src": "volleyball.avif?v=1",
+          "alt": "A man in a gray T-shirt and dark shorts hitting a blue and yellow volleyball with both hands."
+        }
       },
       {
         "word": "vulture",

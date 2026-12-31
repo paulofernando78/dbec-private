@@ -29,8 +29,30 @@ type DictionaryWordCardProps = {
   entry: DictionaryDefinition;
 };
 
-const list = (value?: string[] | string) =>
-  Array.isArray(value) ? value.filter(Boolean).join(", ") : value;
+const toTerms = (value?: string[] | string): string[] => {
+  if (!value) return [];
+  const terms = Array.isArray(value) ? value : value.split(",");
+  return terms.map((term) => term.trim()).filter(Boolean);
+};
+
+function DictionaryRelatedTerms({ terms }: { terms: string[] }) {
+  return (
+    <>
+      {terms.map((term, index) => (
+        <span key={`${term}-${index}`}>
+          {index > 0 && ", "}
+          <button
+            type="button"
+            onClick={() => requestDictionarySearch(term)}
+            className="inline cursor-pointer text-left underline decoration-dotted underline-offset-2 transition-colors hover:text-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:hover:text-blue-400"
+          >
+            {term}
+          </button>
+        </span>
+      ))}
+    </>
+  );
+}
 
 function DictionaryImageGallery({
   images,
@@ -181,6 +203,8 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   const galleryImages = dictionaryImages(entry).filter((image) =>
     Boolean(image.src),
   );
+  const synonymTerms = toTerms(entry.synonyms);
+  const antonymTerms = toTerms(entry.antonyms);
   const seeAlsoTerms = dictionarySeeAlsoWords(entry);
   const seeAlsoGalleryImages = dictionarySeeAlsoImages(entry).filter((image) =>
     Boolean(image.src),
@@ -212,7 +236,7 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
   if (partsOfSpeech.includes("verb")) {
     if (inflections["present participle"]) {
       inflectionRows.push({
-        label: "progressive",
+        label: entry.stative ? "gerund / participle" : "progressive",
         value: inflections["present participle"],
       });
     }
@@ -385,15 +409,16 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
             </div>
 
             {/* partOFSpeech */}
-            <div className="flex gap-2">
+            <div className="leading-snug">
               {entry.partOfSpeech && (
                 <span className="font-serif italic text-slate-500">
                   {entry.partOfSpeech}
                 </span>
               )}
+              {entry.partOfSpeech && entry.phonetics && " "}
               {/* phonetics */}
               {entry.phonetics && (
-                <span className="font-serif text-blue-600 dark:text-blue-400">
+                <span className="whitespace-nowrap font-serif text-blue-600 dark:text-blue-400">
                   {entry.phonetics}
                 </span>
               )}
@@ -487,17 +512,17 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
         {/* synonyms / antonyms / see also / notes */}
         <div className="flex flex-col gap-2 text-sm">
           {/* synonyms */}
-          {list(entry.synonyms) && (
+          {synonymTerms.length > 0 && (
             <p>
               <span className="font-serif font-bold">synonyms:</span>{" "}
-              {list(entry.synonyms)}
+              <DictionaryRelatedTerms terms={synonymTerms} />
             </p>
           )}
           {/* antonyms */}
-          {list(entry.antonyms) && (
+          {antonymTerms.length > 0 && (
             <p>
               <span className="font-serif font-bold">antonyms:</span>{" "}
-              {list(entry.antonyms)}
+              <DictionaryRelatedTerms terms={antonymTerms} />
             </p>
           )}
           {/* see also */}
@@ -505,18 +530,7 @@ export function DictionaryWordCard({ entry }: DictionaryWordCardProps) {
             <div className="flex flex-col gap-2">
               <p>
                 <span className="font-serif font-bold">see also:</span>{" "}
-                {seeAlsoTerms.map((term, index) => (
-                  <span key={`${term}-${index}`}>
-                    {index > 0 && ", "}
-                    <button
-                      type="button"
-                      onClick={() => requestDictionarySearch(term)}
-                      className="inline cursor-pointer text-left underline decoration-dotted underline-offset-2 transition-colors hover:text-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 dark:hover:text-blue-400"
-                    >
-                      {term}
-                    </button>
-                  </span>
-                ))}
+                <DictionaryRelatedTerms terms={seeAlsoTerms} />
               </p>
               {seeAlsoGalleryImages.length > 0 && (
                 <div className="my-2">

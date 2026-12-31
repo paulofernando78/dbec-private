@@ -58,7 +58,7 @@ export const presentProgressive = {
     {
       title: "Verbos de estado",
       explanation:
-        "Verbos que descrevem estados, como know, want, need, believe e understand, normalmente não são usados na forma progressiva.",
+        "Verbos que descrevem estados, como know, want, need, believe e understand, normalmente não são usados na forma progressiva. Veja o tópico Stative and Dynamic Verbs para entender a diferença.",
       examples: [
         { english: "I understand the question.", portuguese: "Eu entendo a pergunta." },
         { english: "She wants a new phone.", portuguese: "Ela quer um celular novo." },

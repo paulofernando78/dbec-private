@@ -11079,7 +11079,7 @@
         ],
         "imgs": {
           "src": "pinch.avif?v=1",
-          "alt": "A hand pinching another person’s arm between thumb and finger."
+          "alt": "A hand pinching another person’s shoulder between thumb and finger."
         }
       },
       {
@@ -11197,6 +11197,45 @@
         ],
         "synonyms": ["global outbreak"],
         "seeAlso": ["epidemic", "outbreak", "disease", "vaccine"]
+      },
+      {
+        "word": "Pharisee",
+        "phonetics": "/ˈfer.ə.siː/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "a member of an ancient Jewish group known for its strict observance of the religious law and traditions",
+            "ptDefinition": "fariseu: membro de um antigo grupo judaico conhecido pela observância rigorosa da lei e das tradições religiosas",
+            "examples": [
+              {
+                "enExample": "The Pharisees were an influential religious group in ancient Judaism.",
+                "ptExample": "Os fariseus eram um grupo religioso influente no judaísmo antigo."
+              },
+              {
+                "enExample": "In the New Testament, Jesus often debated with the Pharisees.",
+                "ptExample": "No Novo Testamento, Jesus frequentemente debatia com os fariseus."
+              }
+            ]
+          },
+          {
+            "enDefinition": "sometimes lowercase: a person who is strict and self-righteous about rules and morals, or who pretends to be better than others",
+            "ptDefinition": "às vezes com minúscula: pessoa rígida e hipócrita em questões de regras e moral, ou que finge ser melhor que os outros",
+            "examples": [
+              {
+                "enExample": "Don’t be such a Pharisee about other people’s mistakes.",
+                "ptExample": "Não seja tão fariseu com os erros dos outros."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["hypocrite", "purist", "moralist"],
+        "seeAlso": ["temple", "Jerusalem", "gospel"],
+        "notes": [
+          {
+            "enNote": "The English word is “Pharisee” (plural “Pharisees”), normally capitalized for the historical Jewish group.",
+            "ptNote": "A palavra em inglês é “Pharisee” (plural “Pharisees”), normalmente com inicial maiúscula quando se refere ao grupo judaico histórico."
+          }
+        ]
       },
       {
         "word": "pharmacy",
@@ -15592,6 +15631,32 @@
         ]
       },
       {
+        "word": "pluridemonism",
+        "phonetics": "/ˌplʊr.ɪˈdiː.mə.nɪ.zəm/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "enDefinition": "the belief in or worship of multiple demons or evil spirits, especially the tendency to attribute evil to many demonic beings rather than to a single devil",
+        "ptDefinition": "pluridemonismo: crença em vários demônios ou espíritos maus, especialmente a tendência de atribuir o mal a muitas entidades demoníacas em vez de a um único diabo",
+        "examples": [
+          {
+            "enExample": "Pluridemonism is often contrasted with monodemonism, the belief in a single devil.",
+            "ptExample": "O pluridemonismo é frequentemente contrastado com o monodemonismo, a crença em um único diabo."
+          },
+          {
+            "enExample": "The ancient text reflects a form of pluridemonism, with different spirits blamed for different misfortunes.",
+            "ptExample": "O texto antigo reflete uma forma de pluridemonismo, com diferentes espíritos culpados por diferentes desgraças."
+          }
+        ],
+        "synonyms": ["poly-demonism", "belief in many demons"],
+        "seeAlso": ["demon", "devil", "polytheism", "monodemonism"],
+        "notes": [
+          {
+            "enNote": "A rare technical term in religious and anthropological studies, and the counterpart of “monodemonism”; it is uncountable.",
+            "ptNote": "Termo técnico raro em estudos religiosos e antropológicos, e o oposto de “monodemonism”; é incontável."
+          }
+        ]
+      },
+      {
         "word": "pneumaticity",
         "phonetics": "/nuˈmætɪkəti/",
         "partOfSpeech": "noun",
@@ -16552,6 +16617,58 @@
             "ptExample": "O cachorro era cheio de energia durante a fase de filhote."
           }
         ]
+      },
+      {
+        "word": "pillar",
+        "phonetics": "/ˈpɪl.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall vertical structure of stone, concrete, wood, or metal that supports a building or stands as a monument",
+        "ptDefinition": "pilar; coluna",
+        "examples": [
+          {
+            "enExample": "The concrete pillar supports the roof of the porch.",
+            "ptExample": "O pilar de concreto sustenta o telhado da varanda."
+          },
+          {
+            "enExample": "Flowers were carved into the old stone pillar.",
+            "ptExample": "Flores foram esculpidas no antigo pilar de pedra."
+          }
+        ],
+        "synonyms": ["column", "post", "support"],
+        "seeAlso": ["column", "porch", "concrete", "house"],
+        "imgs": {
+          "src": "pillar.avif?v=1",
+          "alt": "A thick gray concrete pillar supporting the roof of a modern wooden porch."
+        }
+      },
+      {
+        "word": "porch",
+        "phonetics": "/pɔːrtʃ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a covered area at the entrance of a house, usually with a roof and steps",
+        "ptDefinition": "varanda; alpendre",
+        "examples": [
+          {
+            "enExample": "We sat on the porch and watched the rain.",
+            "ptExample": "Sentamos na varanda e observamos a chuva."
+          },
+          {
+            "enExample": "The porch has a concrete pillar and two wooden chairs.",
+            "ptExample": "A varanda tem um pilar de concreto e duas cadeiras de madeira."
+          }
+        ],
+        "synonyms": ["veranda", "stoop"],
+        "seeAlso": ["house", "entrance", "pillar", "door", "roof"],
+        "notes": [
+          {
+            "enNote": "In American English porch is common for a covered entrance; in British English veranda is also used.",
+            "ptNote": "No inglês americano, porch é comum para uma entrada coberta; no inglês britânico, veranda também é usado."
+          }
+        ],
+        "imgs": {
+          "src": "porch.avif?v=1",
+          "alt": "A covered wooden porch with a concrete pillar, two outdoor chairs, and steps leading to the garden."
+        }
       }
     ]
   },

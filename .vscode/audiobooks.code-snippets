@@ -3,10 +3,7 @@
     "prefix": "linkingSounds",
     "scope": "typescript,typescriptreact",
     "body": [
-      "linkingSounds: [",
-      "  { words: [\"${1:Sar}\", underline(\"${2:rah a}\"), \"${3:nd}\"] },",
-      "  { words: [\"${4:fo}\", underline(\"${5:r a}\")] },",
-      "],"
+      "{ text: [\"\", underline(\"\"), \"\"] },",
     ],
     "description": "Bloco de linkingSounds de uma frase do audiobook com underline do RichInlineContent"
   }

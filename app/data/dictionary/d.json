@@ -1849,6 +1849,30 @@
         ]
       },
       {
+        "word": "Damascus",
+        "phonetics": "/dəˈmæs.kəs/",
+        "partOfSpeech": "proper noun",
+        "enDefinition": "the capital of Syria, one of the oldest continuously inhabited cities in the world",
+        "ptDefinition": "Damasco: capital da Síria, uma das cidades habitadas continuamente mais antigas do mundo",
+        "examples": [
+          {
+            "enExample": "Damascus is one of the oldest continuously inhabited cities in the world.",
+            "ptExample": "Damasco é uma das cidades habitadas continuamente mais antigas do mundo."
+          },
+          {
+            "enExample": "According to the Bible, Paul was converted on the road to Damascus.",
+            "ptExample": "Segundo a Bíblia, Paulo se converteu no caminho de Damasco."
+          }
+        ],
+        "seeAlso": ["Syria", "Jerusalem", "Nazareth"],
+        "notes": [
+          {
+            "enNote": "It is a proper name and is always capitalized.",
+            "ptNote": "É um nome próprio e é sempre escrito com inicial maiúscula."
+          }
+        ]
+      },
+      {
         "word": "damp",
         "phonetics": "/dæmp/",
         "partOfSpeech": "adjective",
@@ -4483,6 +4507,31 @@
         }
       },
       {
+        "word": "diocese",
+        "phonetics": "/ˈdaɪ.ə.sɪs/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a district or area of the Christian Church under the care of a bishop",
+        "ptDefinition": "diocese; circunscrição eclesiástica chefiada por um bispo",
+        "examples": [
+          {
+            "enExample": "The bishop visited every parish in the diocese.",
+            "ptExample": "O bispo visitou todas as paróquias da diocese."
+          },
+          {
+            "enExample": "The new church was built with support from the whole diocese.",
+            "ptExample": "A nova igreja foi construída com o apoio de toda a diocese."
+          }
+        ],
+        "synonyms": ["bishopric", "see"],
+        "seeAlso": ["church", "bishop", "parish"],
+        "notes": [
+          {
+            "enNote": "The plural is “dioceses”, pronounced /ˈdaɪ.ə.siːz/.",
+            "ptNote": "O plural é “dioceses”, pronunciado /ˈdaɪ.ə.siːz/."
+          }
+        ]
+      },
+      {
         "word": "duplex",
         "phonetics": "/ˈduː.pleks/",
         "partOfSpeech": "noun",
@@ -6197,7 +6246,7 @@
         ],
         "imgs": {
           "src": "drag.avif?v=1",
-          "alt": "A man pulling a woman along by the hand."
+          "alt": "A woman pulling a man along by the hand."
         }
       },
       {
@@ -9142,10 +9191,16 @@
             "ptNote": "Como verbo, “drain” significa escoar ou drenar; esse sentido tem uma entrada própria."
           }
         ],
-        "imgs": {
-          "src": "drain.avif?v=1",
-          "alt": "A round stainless steel sink drain with a slotted strainer and a small central stopper."
-        }
+        "imgs": [
+          {
+            "src": "drain-1.avif?v=1",
+            "alt": "A round stainless steel sink drain with a slotted strainer and a small central stopper."
+          },
+          {
+            "src": "drain-2.avif?v=1",
+            "alt": "A metal street drain grate set into the pavement beside a stone curb."
+          }
+        ]
       },
       {
         "word": "drain",
@@ -9167,7 +9222,7 @@
         "antonyms": ["fill"],
         "seeAlso": ["pipe"],
         "imgs": {
-          "src": "drain-2.avif?v=1",
+          "src": "drain-3.avif?v=1",
           "alt": "Hands pouring cooked pasta from a pot into a colander to drain the water."
         }
       },
@@ -9446,7 +9501,11 @@
           }
         ],
         "phonetics": "/ˈdɔrbɛl/",
-        "synonyms": ["bell"]
+        "synonyms": ["bell"],
+        "imgs": {
+          "src": "doorbell.avif?v=1",
+          "alt": "A brass doorbell with a round button mounted on a textured white wall."
+        }
       },
       {
         "word": "doormat",
@@ -10080,6 +10139,9 @@
         "word": "driveway",
         "phonetics": "/ˈdraɪv.weɪ/",
         "partOfSpeech": "noun",
+        "ukSpelling": {
+          "word": "drive"
+        },
         "enDefinition": "a private road or path that leads from a street to a house or garage",
         "ptDefinition": "entrada para carros; caminho de acesso à garagem",
         "examples": [

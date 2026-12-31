@@ -6170,16 +6170,59 @@
       {
         "word": "sore",
         "phonetics": "/sɔːr/",
-        "partOfSpeech": "adjective",
-        "enDefinition": "painful when you touch or use it",
-        "ptDefinition": "dolorido; doído",
+        "partOfSpeech": "noun",
+        "enDefinition": "a painful spot or injury on the body, especially an inflamed area of skin or a mouth ulcer",
+        "ptDefinition": "ferida; machucado; afta (na boca)",
         "examples": [
           {
-            "enExample": "My throat is sore, so I am drinking hot tea.",
-            "ptExample": "Minha garganta está doída, então estou tomando chá quente."
+            "enExample": "He has a sore on his lip that hurts when he eats.",
+            "ptExample": "Ele tem uma ferida no lábio que dói quando ele come."
+          },
+          {
+            "enExample": "The nurse cleaned the sore on her knee.",
+            "ptExample": "A enfermeira limpou o machucado no joelho dela."
           }
         ],
-        "synonyms": ["painful", "tender", "aching"]
+        "synonyms": ["wound", "lesion", "ulcer"],
+        "seeAlso": ["wound", "blister", "pain", "sore throat"]
+      },
+      {
+        "word": "sore",
+        "phonetics": "/sɔːr/",
+        "partOfSpeech": "adjective",
+        "senses": [
+          {
+            "enDefinition": "painful when you touch or use it",
+            "ptDefinition": "dolorido; doído",
+            "examples": [
+              {
+                "enExample": "My throat is sore, so I am drinking hot tea.",
+                "ptExample": "Minha garganta está doída, então estou tomando chá quente."
+              },
+              {
+                "enExample": "After the long hike, her legs were sore.",
+                "ptExample": "Depois da caminhada longa, as pernas dela estavam doloridas."
+              }
+            ]
+          },
+          {
+            "enDefinition": "informal: upset or angry, especially because of a defeat or because you feel treated unfairly",
+            "ptDefinition": "informal: magoado; ressentido; que não aceita bem uma derrota",
+            "examples": [
+              {
+                "enExample": "He is still sore about losing the final.",
+                "ptExample": "Ele ainda está magoado por ter perdido a final."
+              },
+              {
+                "enExample": "Don’t be a sore loser — congratulate the winner.",
+                "ptExample": "Não seja um mau perdedor — cumprimente o vencedor."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["painful", "tender", "aching", "upset"],
+        "antonyms": ["comfortable", "pain-free"],
+        "seeAlso": ["pain", "ache", "sore throat"]
       },
       {
         "word": "sorry",
@@ -6900,7 +6943,7 @@
         "imgs": [
           {
             "src": "squeeze.avif?v=1",
-            "alt": "Two hands squeezing half an orange over a glass bowl of juice, with the other half beside it."
+            "alt": "One hand squeezing half an orange over a glass citrus juicer, with the other half beside it."
           },
           {
             "src": "squeeze-shoulder.avif?v=1",
@@ -7223,6 +7266,82 @@
           }
         ],
         "synonyms": ["position", "rank"]
+      },
+      {
+        "word": "stave",
+        "phonetics": "/steɪv/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "one of the curved strips of wood that form the sides of a barrel",
+            "ptDefinition": "adas; ripas curvas de madeira que formam as laterais de um barril",
+            "examples": [
+              {
+                "enExample": "The cooper fitted the staves together to make the barrel watertight.",
+                "ptExample": "O tanoeiro encaixou as adas para deixar o barril à prova d’água."
+              }
+            ]
+          },
+          {
+            "enDefinition": "the set of five horizontal lines on which music is written; a staff",
+            "ptDefinition": "pauta musical; pentagrama",
+            "examples": [
+              {
+                "enExample": "Write the notes carefully on the stave.",
+                "ptExample": "Escreva as notas com cuidado na pauta musical."
+              }
+            ]
+          },
+          {
+            "enDefinition": "a strong wooden stick or pole used as a support or weapon (literary)",
+            "ptDefinition": "bastão; vara",
+            "examples": [
+              {
+                "enExample": "The old man walked slowly, leaning on a wooden stave.",
+                "ptExample": "O velho caminhava devagar, apoiado em um bastão de madeira."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["plank", "staff", "pole"],
+        "seeAlso": ["staff", "barrel"]
+      },
+      {
+        "word": "stave",
+        "phonetics": "/steɪv/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to break or smash a hole in something, especially a barrel or a boat",
+        "ptDefinition": "quebrar; abrir uma brecha em algo (especialmente barril ou barco)",
+        "examples": [
+          {
+            "enExample": "The impact staved the side of the boat.",
+            "ptExample": "O impacto abriu uma brecha na lateral do barco."
+          },
+          {
+            "enExample": "The workers staved in the old barrel.",
+            "ptExample": "Os trabalhadores quebraram o barril velho."
+          }
+        ],
+        "synonyms": ["break", "smash", "splinter"],
+        "seeAlso": ["stave off", "barrel"]
+      },
+      {
+        "word": "stave off",
+        "partOfSpeech": "phrasal verb",
+        "enDefinition": "to stop something bad from happening, or to delay it for a while",
+        "ptDefinition": "evitar; adiar; manter algo ruim à distância",
+        "examples": [
+          {
+            "enExample": "He drank hot tea to stave off the cold.",
+            "ptExample": "Ele tomou chá quente para espantar o frio."
+          },
+          {
+            "enExample": "The company made cuts to stave off bankruptcy.",
+            "ptExample": "A empresa fez cortes para evitar a falência."
+          }
+        ],
+        "synonyms": ["avert", "prevent", "hold off"],
+        "seeAlso": ["avoid", "prevent", "stave"]
       },
       {
         "word": "stay",
@@ -8901,7 +9020,11 @@
             "ptExample": "Nadamos no lago todo verão."
           }
         ],
-        "seeAlso": ["swimming", "pool"]
+        "seeAlso": ["swimming", "pool"],
+        "imgs": {
+          "src": "swim.avif?v=1",
+          "alt": "A man wearing goggles swimming through blue water with his arms outstretched."
+        }
       },
       {
         "word": "swimming",
@@ -8916,7 +9039,11 @@
             "ptExample": "Natação é um bom exercício para as costas."
           }
         ],
-        "seeAlso": ["swim", "pool"]
+        "seeAlso": ["swim", "pool"],
+        "imgs": {
+          "src": "swimming.avif?v=1",
+          "alt": "A man wearing goggles swimming through blue water with his arms outstretched."
+        }
       },
       {
         "word": "swimming pool",
@@ -10416,6 +10543,31 @@
         "seeAlso": ["measure", "shape"]
       },
       {
+        "word": "skepticism",
+        "phonetics": "/ˈskep.tə.sɪ.zəm/",
+        "partOfSpeech": "noun",
+        "uncountable": true,
+        "ukSpelling": {
+          "word": "scepticism",
+          "phonetics": "/ˈskep.tɪ.sɪ.zəm/"
+        },
+        "enDefinition": "a tendency to doubt that something is true or useful, or the habit of questioning claims and beliefs",
+        "ptDefinition": "ceticismo; descrença; dúvida",
+        "examples": [
+          {
+            "enExample": "She listened to his excuse with obvious skepticism.",
+            "ptExample": "Ela ouviu a desculpa dele com ceticismo evidente."
+          },
+          {
+            "enExample": "Scientific skepticism means asking for evidence before accepting a claim.",
+            "ptExample": "O ceticismo científico significa pedir evidências antes de aceitar uma afirmação."
+          }
+        ],
+        "synonyms": ["doubt", "disbelief", "questioning"],
+        "antonyms": ["belief", "trust", "credulity"],
+        "seeAlso": ["sceptical", "doubt", "doubtful"]
+      },
+      {
         "word": "skilful",
         "phonetics": "/ˈskɪl.fəl/",
         "partOfSpeech": "adjective",
@@ -10642,6 +10794,51 @@
           {
             "enExample": "The house stands on a steep slope above the river.",
             "ptExample": "A casa fica em uma ladeira íngreme acima do rio."
+          }
+        ]
+      },
+      {
+        "word": "sloth",
+        "phonetics": "/slɔːθ/",
+        "partOfSpeech": "noun",
+        "uncountable": false,
+        "senses": [
+          {
+            "enDefinition": "the habit of being extremely lazy and unwilling to work",
+            "ptDefinition": "preguiça; aversão ao trabalho; ociosidade",
+            "examples": [
+              {
+                "enExample": "Sloth is one of the seven deadly sins.",
+                "ptExample": "A preguiça é um dos sete pecados capitais."
+              },
+              {
+                "enExample": "His sloth kept him from finishing the project on time.",
+                "ptExample": "A preguiça dele o impediu de terminar o projeto a tempo."
+              }
+            ]
+          },
+          {
+            "enDefinition": "a slow-moving tropical animal that lives in trees and hangs upside down",
+            "ptDefinition": "bicho-preguiça: animal tropical de movimentos lentos que vive em árvores",
+            "examples": [
+              {
+                "enExample": "A sloth spends most of its life hanging upside down in trees.",
+                "ptExample": "Um bicho-preguiça passa a maior parte da vida pendurado de cabeça para baixo nas árvores."
+              },
+              {
+                "enExample": "We saw a sloth sleeping high in a tree at the zoo.",
+                "ptExample": "Vimos um bicho-preguiça dormindo no alto de uma árvore no zoológico."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["laziness", "idleness", "languor"],
+        "antonyms": ["diligence", "industry"],
+        "seeAlso": ["lazy", "laziness", "gluttony", "pride"],
+        "notes": [
+          {
+            "enNote": "The laziness sense is uncountable, but the animal sense is countable: “a sloth”, “two sloths”.",
+            "ptNote": "O sentido de preguiça é incontável, mas o sentido de animal é contável: “a sloth”, “two sloths”."
           }
         ]
       },
@@ -13338,7 +13535,11 @@
             "enNote": "“Soccer” is the usual American word; British English says “football”.",
             "ptNote": "“Soccer” é a palavra americana; o inglês britânico diz “football”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "soccer.avif?v=1",
+          "alt": "A man in a gray T-shirt and dark shorts kicking a soccer ball."
+        }
       },
       {
         "word": "socialist",
@@ -22933,6 +23134,64 @@
             "ptExample": "O território votou pela condição de estado numa eleição especial."
           }
         ]
+      },
+      {
+        "word": "shutter",
+        "phonetics": "/ˈʃʌt.ɚ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a wooden or metal panel fitted beside a window that can be closed to cover the glass or control sunlight",
+        "ptDefinition": "veneziana; postigo; persiana",
+        "examples": [
+          {
+            "enExample": "She closed the wooden shutters before the storm.",
+            "ptExample": "Ela fechou as venezianas de madeira antes da tempestade."
+          },
+          {
+            "enExample": "The brown shutter is open beside the window.",
+            "ptExample": "A veneziana marrom está aberta ao lado da janela."
+          }
+        ],
+        "synonyms": ["window shutter", "louver"],
+        "seeAlso": ["window", "door", "curtain", "house"],
+        "notes": [
+          {
+            "enNote": "Shutters are usually fixed outside a window, while curtains and blinds are inside.",
+            "ptNote": "As venezianas geralmente ficam fixadas do lado de fora da janela, enquanto cortinas e persianas ficam do lado de dentro."
+          }
+        ],
+        "imgs": {
+          "src": "shutter.avif?v=1",
+          "alt": "An open wooden louvered window shutter fixed to the outside wall of a wooden house."
+        }
+      },
+      {
+        "word": "streetlight",
+        "phonetics": "/ˈstriːt.laɪt/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a light on a tall pole beside a road that lights the street at night",
+        "ptDefinition": "poste de luz; luminária de rua",
+        "examples": [
+          {
+            "enExample": "The streetlights come on at dusk.",
+            "ptExample": "Os postes de luz acendem ao anoitecer."
+          },
+          {
+            "enExample": "A streetlight lit the empty road.",
+            "ptExample": "Um poste de luz iluminava a estrada vazia."
+          }
+        ],
+        "synonyms": ["street lamp", "streetlamp"],
+        "seeAlso": ["street", "light", "lamp", "pole", "lamp post"],
+        "notes": [
+          {
+            "enNote": "Streetlight is usually written as one word.",
+            "ptNote": "Streetlight geralmente é escrito como uma só palavra."
+          }
+        ],
+        "imgs": {
+          "src": "streetlight.avif?v=1",
+          "alt": "A modern black streetlight with a curved pole on a white background."
+        }
       }
     ]
   },

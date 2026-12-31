@@ -206,6 +206,15 @@ const pageItems: readonly SearchItem[] = [
     keywords: "frostbitten congelado frio lesão",
   },
   {
+    title: "Stative and Dynamic Verbs",
+    category: "Grammar",
+    description:
+      "Verbos de estado e verbos de ação: quando usar simple present ou present progressive.",
+    href: "/grammar/stative-dynamic-verbs",
+    keywords:
+      "stative dynamic verbs verbos de estado ação simple present present progressive",
+  },
+  {
     title: "Future Forms",
     category: "Grammar",
     description: "Will, be going to, and the present continuous.",

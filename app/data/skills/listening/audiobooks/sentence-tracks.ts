@@ -1,3 +1,4 @@
+import type { ContentValue, RichContent } from "@/helpers/content";
 import type {
   AudiobookLinkingSound,
   AudiobookSentence,
@@ -12,11 +13,13 @@ type SentenceInput =
   | {
       text: string;
       translation?: string;
+      newParagraph?: boolean;
     }
   | {
       segments: readonly AudiobookSentenceSegment[];
       linkingSounds?: readonly AudiobookLinkingSound[];
       translation?: string;
+      newParagraph?: boolean;
     };
 
 /**
@@ -31,8 +34,17 @@ const isSegmentList = (
   sentence: SentenceInput,
 ): sentence is readonly AudiobookSentenceSegment[] => Array.isArray(sentence);
 
+const plainText = (value: ContentValue): string => {
+  if (typeof value === "string") return value;
+  if (value.parts) return value.parts.map(plainText).join("");
+  return value.part ?? "";
+};
+
+const segmentText = (text: string | RichContent) =>
+  typeof text === "string" ? text : text.map(plainText).join("");
+
 const joinSegments = (segments: readonly AudiobookSentenceSegment[]) =>
-  segments.map((segment) => segment.word).join(" ");
+  segments.map((segment) => segmentText(segment.text)).join(" ");
 
 /**
  * Cria o helper de frases de um audiobook a partir da pasta de áudio do livro.
@@ -76,6 +88,7 @@ export const createSentenceTracks =
         return {
           text: joinSegments(sentence.segments),
           translation: sentence.translation,
+          newParagraph: sentence.newParagraph,
           segments: sentence.segments,
           linkingSounds: sentence.linkingSounds,
           audio,
@@ -86,6 +99,7 @@ export const createSentenceTracks =
       return {
         text: sentence.text,
         translation: sentence.translation,
+        newParagraph: sentence.newParagraph,
         audio,
         slowAudio,
       };

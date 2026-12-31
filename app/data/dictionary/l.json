@@ -7259,6 +7259,39 @@
         ]
       },
       {
+        "word": "leviathan",
+        "phonetics": "/ləˈvaɪ.ə.θən/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "a very large sea monster in the Bible, often identified with a whale or a crocodile",
+            "ptDefinition": "leviatã: monstro marinho gigantesco citado na Bíblia, muitas vezes associado à baleia ou ao crocodilo",
+            "examples": [
+              {
+                "enExample": "In the old story, a brave sailor faced the leviathan of the deep.",
+                "ptExample": "Na velha história, um marinheiro corajoso enfrentou o leviatã das profundezas."
+              }
+            ]
+          },
+          {
+            "enDefinition": "something very large and powerful, especially a huge company, organization, or system",
+            "ptDefinition": "leviatã: algo enorme e poderoso, especialmente uma empresa, organização ou sistema gigantesco",
+            "examples": [
+              {
+                "enExample": "The small startup was swallowed by a corporate leviathan.",
+                "ptExample": "A pequena startup foi engolida por um leviatã corporativo."
+              },
+              {
+                "enExample": "Citizens often feel powerless against the leviathan of modern bureaucracy.",
+                "ptExample": "Os cidadãos muitas vezes se sentem impotentes diante do leviatã da burocracia moderna."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["monster", "behemoth", "giant", "colossus"],
+        "seeAlso": ["behemoth", "monster", "whale", "giant"]
+      },
+      {
         "word": "levity",
         "phonetics": "/ˈlɛ.vɪ.ti/",
         "partOfSpeech": "noun",
@@ -7647,6 +7680,35 @@
             "ptExample": "O velho marinheiro falava com o vigor de sua juventude."
           }
         ]
+      },
+      {
+        "word": "lamp post",
+        "phonetics": "/ˈlæmp ˌpoʊst/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a tall pole with a light at the top, especially one beside a street or path",
+        "ptDefinition": "poste de luz; poste de iluminação",
+        "examples": [
+          {
+            "enExample": "A tall lamp post stood at the corner of the street.",
+            "ptExample": "Um poste de luz alto ficava na esquina da rua."
+          },
+          {
+            "enExample": "The old lamp post has a curved arm and a glass lantern.",
+            "ptExample": "O poste antigo tem um braço curvo e uma lanterna de vidro."
+          }
+        ],
+        "synonyms": ["lamppost", "street lamp"],
+        "seeAlso": ["streetlight", "lamp", "pole", "street", "light"],
+        "notes": [
+          {
+            "enNote": "Lamp post is also written as one word, lamppost.",
+            "ptNote": "Lamp post também é escrito como uma só palavra, lamppost."
+          }
+        ],
+        "imgs": {
+          "src": "lamp-post.avif?v=1",
+          "alt": "A tall dark metal lamp post with a curved arm and a lantern on a white background."
+        }
       }
     ]
   },

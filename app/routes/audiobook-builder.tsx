@@ -1,10 +1,11 @@
 import {
   type AudiobookBlock,
   type AudiobookSection,
+  type AudiobookSentence,
 } from "@/data/skills/listening/audiobooks/index";
 
 import { useSession } from "@/hooks/useSession";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState } from "react";
 
 import { Navigate, useNavigate, useParams } from "react-router";
 
@@ -12,6 +13,7 @@ import { MediaWrapper } from "@/components/content/MediaWrapper";
 import { AudiobookQuestions } from "@/components/content/AudiobookQuestions";
 import { AudioSequencePlayer } from "@/components/content/AudioSequencePlayer";
 import { FlipCards } from "@/components/content/FlipCards";
+import { InlineRichContent } from "@/components/content/InlineRichContent";
 import { PageHeader } from "@/components/content/PageHeader";
 import { StepPills } from "@/components/content/StepPills";
 import { TableOfContents } from "@/components/content/TableOfContents";
@@ -28,19 +30,8 @@ import {
 } from "@/utils/audiobook-progress";
 import { Checkbox } from "@/components/ui/Checkbox";
 
-import { type ContentToken } from "@/helpers/content";
+import { type ContentValue, type RichContent } from "@/helpers/content";
 import { Surface } from "@/components/ui/Surface";
-
-const TOKEN_TAG: Partial<
-  Record<NonNullable<ContentToken["type"]>, "em" | "strong" | "mark">
-> = {
-  italic: "em",
-  bold: "strong",
-  strong: "strong",
-  mark: "mark",
-  "bold-mark": "mark",
-  attentionMark: "mark",
-};
 
 const extractPlainText = (value: unknown): string => {
   if (typeof value === "string" || typeof value === "number") {
@@ -50,33 +41,19 @@ const extractPlainText = (value: unknown): string => {
     return value.map(extractPlainText).join("");
   }
   if (value && typeof value === "object") {
-    return (value as ContentToken).part ?? "";
+    const token = value as ContentValue & { parts?: unknown };
+    if (token.parts) return extractPlainText(token.parts);
+    if ("lineBreak" in token && token.lineBreak) return " ";
+    return typeof token === "object" ? (token.part ?? "") : "";
   }
   return "";
 };
 
-const renderContentPart = (
-  value: unknown,
-  key?: string | number,
-): ReactNode => {
-  if (typeof value === "string" || typeof value === "number") {
-    return <span key={key}>{value}</span>;
-  }
-  if (Array.isArray(value)) {
-    return value.map((item, idx) =>
-      renderContentPart(item, `${key ?? "p"}-${idx}`),
-    );
-  }
-  if (value && typeof value === "object") {
-    const token = value as ContentToken;
-    const Tag = token.type ? TOKEN_TAG[token.type] : undefined;
-    return Tag ? (
-      <Tag key={key}>{token.part}</Tag>
-    ) : (
-      <span key={key}>{token.part}</span>
-    );
-  }
-  return null;
+const inlineContent = (value: unknown): RichContent | string => {
+  if (typeof value === "string") return value;
+  if (Array.isArray(value)) return value as RichContent;
+  if (value && typeof value === "object") return [value as ContentValue];
+  return "";
 };
 
 function SectionImage({
@@ -118,14 +95,42 @@ function SectionImage({
 
 const chapterImageSize = "mx-auto sm:max-w-[calc(35%+16rem)]";
 
+const segmentContent = (text: string | RichContent): RichContent =>
+  typeof text === "string" ? [text] : [...text];
+
+const sentenceContent = (sentence: AudiobookSentence): RichContent =>
+  sentence.segments && sentence.segments.length > 0
+    ? sentence.segments.flatMap((segment, index) =>
+        index === 0
+          ? segmentContent(segment.text)
+          : [" ", ...segmentContent(segment.text)],
+      )
+    : [sentence.text];
+
+const sentencesToProse = (
+  sentences: readonly AudiobookSentence[],
+): RichContent =>
+  sentences.flatMap((sentence, index) => {
+    const content = sentenceContent(sentence);
+    if (index === 0) return content;
+    return [sentence.newParagraph ? "\n\n" : " ", ...content];
+  });
+
 const getSectionBlocks = (
   section: AudiobookSection,
-): readonly AudiobookBlock[] =>
-  section.prose === undefined
-    ? []
-    : typeof section.prose === "string"
+): readonly AudiobookBlock[] => {
+  // Seções com frases derivam o texto de "Listen" das próprias frases; `prose`
+  // fica só como override quando há formatação rica que não vem dos segmentos.
+  if (section.prose !== undefined) {
+    return typeof section.prose === "string"
       ? [{ text: section.prose }]
       : section.prose;
+  }
+
+  return section.sentences && section.sentences.length > 0
+    ? [{ text: sentencesToProse(section.sentences) }]
+    : [];
+};
 
 const sectionHasListenContent = (section: AudiobookSection) =>
   getSectionBlocks(section).length > 0 ||
@@ -322,7 +327,9 @@ export default function ListeningBookPage() {
 
                             return (
                               <p key={index} className="whitespace-pre-line">
-                                {renderContentPart(blockText, index)}
+                                <InlineRichContent
+                                  value={inlineContent(blockText)}
+                                />
                               </p>
                             );
                           },
@@ -425,32 +432,13 @@ export default function ListeningBookPage() {
   if (!current && !isFullAudioPage) return <Navigate to={basePath} replace />;
 
   const pageTitle = isFullAudioPage ? "Full Audio" : current!.title;
-  const hasSentenceLinkingSounds = (section: AudiobookSection) =>
-    (section.sentences ?? []).some(
-      (sentence) =>
-        (sentence.linkingSounds?.length ?? 0) > 0 ||
-        (sentence.segments ?? []).some((segment) => segment.kind === "linking"),
-    );
   const tableOfContentsItems = current
     ? [
         ...(sectionHasListenContent(current)
           ? [{ href: "listen", label: "Listen" }]
           : []),
         ...((current.sentences?.length ?? 0) > 0
-          ? [
-              { href: "sentence-by-sentence", label: "Sentence by Sentence" },
-              { href: "sentence-words", label: "Words", className: "pl-6" },
-              ...(hasSentenceLinkingSounds(current)
-                ? [
-                    {
-                      href: "sentence-linking-sounds",
-                      label: "Linking Sounds",
-                      className: "pl-6",
-                    },
-                  ]
-                : []),
-              { href: "sentence-listen", label: "Listen", className: "pl-6" },
-            ]
+          ? [{ href: "sentence-by-sentence", label: "Sentence by Sentence" }]
           : []),
         ...((current.questions?.length ?? 0) > 0
           ? [{ href: "answer", label: "Answer" }]

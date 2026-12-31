@@ -890,6 +890,40 @@
         "antonyms": ["fairly"]
       },
       {
+        "word": "unfathomable",
+        "phonetics": "/ʌnˈfæð.ə.mə.bəl/",
+        "partOfSpeech": "adjective",
+        "senses": [
+          {
+            "enDefinition": "impossible to understand or explain; completely mysterious",
+            "ptDefinition": "incompreensível; insondável; misterioso",
+            "examples": [
+              {
+                "enExample": "Her motives were utterly unfathomable to the rest of the team.",
+                "ptExample": "Os motivos dela eram completamente incompreensíveis para o resto da equipe."
+              },
+              {
+                "enExample": "The universe contains unfathomable distances between galaxies.",
+                "ptExample": "O universo contém distâncias insondáveis entre as galáxias."
+              }
+            ]
+          },
+          {
+            "enDefinition": "too deep to be measured with a sounding line",
+            "ptDefinition": "insondável: profundo demais para ser medido com uma sonda",
+            "examples": [
+              {
+                "enExample": "To the sailors, the dark ocean seemed unfathomable.",
+                "ptExample": "Para os marinheiros, o oceano escuro parecia insondável."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["incomprehensible", "mysterious", "inscrutable", "bottomless"],
+        "antonyms": ["fathomable", "understandable"],
+        "seeAlso": ["fathom", "fathomable", "mysterious", "incomprehensible"]
+      },
+      {
         "word": "unfortunate",
         "phonetics": "/ʌnˈfɔːr.tʃə.nət/",
         "partOfSpeech": "adjective",

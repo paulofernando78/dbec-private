@@ -6774,6 +6774,59 @@
         ]
       },
       {
+        "word": "cloak",
+        "phonetics": "/kloʊk/",
+        "partOfSpeech": "noun",
+        "senses": [
+          {
+            "enDefinition": "a loose outer garment without sleeves that hangs from the shoulders",
+            "ptDefinition": "capa; manto; capa sem mangas usada sobre a roupa",
+            "examples": [
+              {
+                "enExample": "The traveler wrapped himself in a heavy woolen cloak.",
+                "ptExample": "O viajante se envolveu em uma capa pesada de lã."
+              },
+              {
+                "enExample": "She wore a dark cloak over her dress to keep out the cold.",
+                "ptExample": "Ela usou uma capa escura sobre o vestido para se proteger do frio."
+              }
+            ]
+          },
+          {
+            "enDefinition": "something that hides or conceals the true nature of a situation",
+            "ptDefinition": "manto; disfarce; algo que esconde ou encobre a verdade",
+            "examples": [
+              {
+                "enExample": "The negotiations took place under a cloak of secrecy.",
+                "ptExample": "As negociações ocorreram sob um manto de sigilo."
+              }
+            ]
+          }
+        ],
+        "synonyms": ["cape", "mantle", "covering"],
+        "seeAlso": ["coat", "cape", "hide"]
+      },
+      {
+        "word": "cloak",
+        "phonetics": "/kloʊk/",
+        "partOfSpeech": "verb",
+        "enDefinition": "to hide or cover something, especially to conceal true feelings or intentions",
+        "ptDefinition": "encobrir; disfarçar; esconder sentimentos ou intenções",
+        "examples": [
+          {
+            "enExample": "He cloaked his disappointment behind a polite smile.",
+            "ptExample": "Ele escondeu a decepção atrás de um sorriso educado."
+          },
+          {
+            "enExample": "The mountains were cloaked in thick mist.",
+            "ptExample": "As montanhas estavam cobertas por uma névoa espessa."
+          }
+        ],
+        "synonyms": ["conceal", "hide", "cover", "disguise"],
+        "antonyms": ["reveal", "expose"],
+        "seeAlso": ["cover", "hide", "disguise"]
+      },
+      {
         "word": "clock",
         "phonetics": "/klɑːk/",
         "partOfSpeech": "noun",
@@ -17251,7 +17304,17 @@
             "ptExample": "Fumaça saía da chaminé."
           }
         ],
-        "phonetics": "/ˈtʃɪmni/"
+        "phonetics": "/ˈtʃɪmni/",
+        "imgs": [
+          {
+            "src": "chimney-1.avif?v=1",
+            "alt": "A red brick chimney rising from the tile roof of an old white cottage."
+          },
+          {
+            "src": "chimney-2.avif?v=1",
+            "alt": "A tall gray concrete chimney attached to the side of a modern wooden house."
+          }
+        ]
       },
       {
         "word": "chips",

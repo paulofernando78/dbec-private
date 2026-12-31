@@ -39,8 +39,8 @@ export type AudiobookRetell = {
 
 /** Palavra ou grupo de linking sounds dentro da frase. */
 export type AudiobookSentenceSegment = {
-  /** Texto falado: uma palavra ou um grupo, como "take a look". */
-  word: string;
+  /** Texto falado: uma palavra ou um grupo, como "take a look". Aceita RichContent para usar helpers como `underline`. */
+  text: string | RichContent;
   /**
    * Transcrição fonética (IPA) opcional, exibida junto do texto no player de
    * repetição — por exemplo, "/ˈfiːlɪks/" para o nome "Felix".
@@ -58,12 +58,14 @@ export type AudiobookSentenceSegment = {
 
 /** Grupo de linking sounds da frase, exibido com `underline(...)` do RichInlineContent. */
 export type AudiobookLinkingSound = {
-  words: string | RichContent;
+  text: string | RichContent;
 };
 
 /** Uma frase do parágrafo com o MP3 que o aluno repete. */
 export type AudiobookSentence = {
   text: string;
+  /** Marca o início de um novo parágrafo no texto derivado das frases. */
+  newParagraph?: boolean;
   /** Tradução em português exibida abaixo dos segmentos, quando houver. */
   translation?: string;
   /** Versão rápida (coelho e fala corrida da página) na raiz da seção. */

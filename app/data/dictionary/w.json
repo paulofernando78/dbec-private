@@ -6967,6 +6967,41 @@
             "ptExample": "A cerimônia marcou sua passagem para a vida adulta feminina."
           }
         ]
+      },
+      {
+        "word": "windowsill",
+        "phonetics": "/ˈwɪn.doʊ.sɪl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "the ledge at the bottom of a window, either inside or outside",
+        "ptDefinition": "parapeito; peitoril da janela",
+        "examples": [
+          {
+            "enExample": "She put a small plant on the windowsill.",
+            "ptExample": "Ela colocou uma pequena planta no parapeito da janela."
+          },
+          {
+            "enExample": "Rain was dripping onto the outside windowsill.",
+            "ptExample": "A chuva pingava sobre o peitoril externo da janela."
+          }
+        ],
+        "synonyms": ["window sill"],
+        "seeAlso": ["window", "glass", "plant"],
+        "notes": [
+          {
+            "enNote": "Windowsill is usually written as one word, though window sill is also common.",
+            "ptNote": "Windowsill geralmente é escrito como uma só palavra, embora window sill também seja comum."
+          }
+        ],
+        "imgs": [
+          {
+            "src": "windowsill-1.avif?v=1",
+            "alt": "An interior wooden windowsill with small potted plants and books beside a large window."
+          },
+          {
+            "src": "windowsill-2.avif?v=1",
+            "alt": "An exterior stone windowsill with potted plants on the wall of a modern wooden house."
+          }
+        ]
       }
     ]
   },

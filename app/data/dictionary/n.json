@@ -1599,6 +1599,30 @@
         "seeAlso": ["army", "blue"]
       },
       {
+        "word": "Nazareth",
+        "phonetics": "/ˈnæz.ə.rəθ/",
+        "partOfSpeech": "proper noun",
+        "enDefinition": "a town in northern Israel, known in the New Testament as the place where Jesus grew up",
+        "ptDefinition": "Nazaré: cidade no norte de Israel, conhecida no Novo Testamento como o lugar onde Jesus cresceu",
+        "examples": [
+          {
+            "enExample": "Jesus grew up in Nazareth with his family.",
+            "ptExample": "Jesus cresceu em Nazaré com sua família."
+          },
+          {
+            "enExample": "Many pilgrims travel to Nazareth to visit the places mentioned in the New Testament.",
+            "ptExample": "Muitos peregrinos viajam para Nazaré para visitar os lugares mencionados no Novo Testamento."
+          }
+        ],
+        "seeAlso": ["Jesus", "Israel", "Bethlehem", "Galilee"],
+        "notes": [
+          {
+            "enNote": "It is a proper name and is always capitalized.",
+            "ptNote": "É um nome próprio e é sempre escrito com inicial maiúscula."
+          }
+        ]
+      },
+      {
         "word": "nearby",
         "phonetics": "/ˌnɪrˈbaɪ/",
         "partOfSpeech": "adjective",

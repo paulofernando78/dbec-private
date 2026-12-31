@@ -53,12 +53,11 @@ export const aaa = {
       r2: `${imageBase}/page-1.avif`,
       imageAlt: "",
       mediaPosition: "left",
-      prose: ``,
       // SENTENCE BY SENTENCE
       sentences: sentenceTracks("page-1", [
         {
           segments: [
-            { word: "" },
+            { text: "" },
           ],
         },
       ]),

@@ -7012,7 +7012,11 @@
             "enNote": "In English “tennis” is only the sport; a sports shoe is a “trainer” or “sneaker”.",
             "ptNote": "Em inglês “tennis” é só o esporte; um tênis de vestir é “trainer” ou “sneaker”."
           }
-        ]
+        ],
+        "imgs": {
+          "src": "tennis.avif?v=1",
+          "alt": "A man in a gray T-shirt and dark shorts playing tennis, holding a racket next to a green ball."
+        }
       },
       {
         "word": "tenure",
@@ -8265,7 +8269,11 @@
             "ptExample": "Eles jogaram tênis de mesa no porão."
           }
         ],
-        "synonyms": ["ping-pong"]
+        "synonyms": ["ping-pong"],
+        "imgs": {
+          "src": "ping-pong.avif?v=1",
+          "alt": "A man in a gray T-shirt playing table tennis, hitting a red paddle at a ball over a green table."
+        }
       },
       {
         "word": "tacos",
@@ -8576,7 +8584,11 @@
             "ptExample": "Pare quando o semáforo ficar vermelho."
           }
         ],
-        "synonyms": ["stoplight"]
+        "synonyms": ["stoplight"],
+        "imgs": {
+          "src": "traffic-light.avif?v=1",
+          "alt": "A traffic light with red, yellow, and green lenses mounted on a metal pole."
+        }
       },
       {
         "word": "tram",
@@ -12207,6 +12219,32 @@
             "ptExample": "Ela tirou muitas fotos durante a fase de criança pequena do filho."
           }
         ]
+      },
+      {
+        "word": "TV antenna",
+        "phonetics": "/ˌtiːˈviː ænˌten.ə/",
+        "partOfSpeech": "noun phrase",
+        "ukSpelling": {
+          "word": "TV aerial"
+        },
+        "enDefinition": "a metal device, usually on a roof, that receives television signals",
+        "ptDefinition": "antena de TV",
+        "examples": [
+          {
+            "enExample": "The TV antenna on the roof needs to be repaired.",
+            "ptExample": "A antena de TV no telhado precisa ser consertada."
+          },
+          {
+            "enExample": "We moved the TV antenna to get a better signal.",
+            "ptExample": "Mudamos a antena de TV para conseguir um sinal melhor."
+          }
+        ],
+        "synonyms": ["television antenna", "aerial"],
+        "seeAlso": ["TV", "roof", "signal", "wire", "television"],
+        "imgs": {
+          "src": "tv-antenna.avif?v=1",
+          "alt": "A metal TV antenna mounted on the chimney of a tiled roof with trees behind it."
+        }
       }
     ]
   },

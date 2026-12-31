@@ -7,6 +7,7 @@ import { superlatives } from "../grammar-structures/superlatives";
 import { relativePronouns } from "../grammar-structures/relative-pronouns";
 import { verbBePresentPast } from "../verb-tenses/verb-be-present-past";
 import { presentProgressive } from "../verb-tenses/present-progressive";
+import { stativeDynamicVerbs } from "../verb-tenses/stative-dynamic-verbs";
 import { simplePresent } from "../verb-tenses/simple-present";
 import { simplePast } from "../verb-tenses/simple-past";
 import { presentPerfect } from "../verb-tenses/present-perfect";
@@ -30,6 +31,7 @@ export const coreGrammarTopics = [
   relativePronouns,
   verbBePresentPast,
   presentProgressive,
+  stativeDynamicVerbs,
   simplePresent,
   simplePast,
   presentPerfect,
