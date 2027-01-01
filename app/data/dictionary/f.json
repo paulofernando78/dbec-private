@@ -3739,6 +3739,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a tool with a handle and points, used for eating food",
         "ptDefinition": "garfo",
+        "imgs": {
+          "src": "fork.avif",
+          "alt": "A silver fork on a plain white background."
+        },
         "examples": [
           {
             "enExample": "She picked up her fork and started eating the salad.",
@@ -5662,6 +5666,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small green or brown animal that lives near water and jumps",
         "ptDefinition": "sapo; rã",
+        "imgs": {
+          "src": "frog.avif",
+          "alt": "A green frog sitting with its legs folded underneath it."
+        },
         "examples": [
           {
             "enExample": "A frog jumped into the pond in front of us.",
@@ -5942,6 +5950,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large pink bird with long thin legs and a curved neck",
         "ptDefinition": "flamingo",
+        "imgs": {
+          "src": "flamingo.avif",
+          "alt": "A pink flamingo standing on one long thin leg with its neck curved."
+        },
         "examples": [
           {
             "enExample": "A flock of flamingos stood in the shallow water.",
@@ -6040,6 +6052,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a wild animal like a small dog with a pointed nose and a thick tail",
         "ptDefinition": "raposa",
+        "imgs": {
+          "src": "fox.avif",
+          "alt": "A red fox standing with pointed ears and a white-tipped bushy tail."
+        },
         "examples": [
           {
             "enExample": "A red fox ran across the field.",

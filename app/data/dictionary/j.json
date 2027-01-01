@@ -702,6 +702,10 @@
         "uncountable": true,
         "enDefinition": "the liquid that comes from fruit or vegetables",
         "ptDefinition": "suco; sumo",
+        "imgs": {
+          "src": "juice.avif",
+          "alt": "A glass of orange juice beside a fresh orange with a leaf."
+        },
         "examples": [
           {
             "enExample": "Would you like a glass of orange juice?",
@@ -1055,6 +1059,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a soft sea animal with a round body and long tentacles that can sting",
         "ptDefinition": "água-viva",
+        "imgs": {
+          "src": "jellyfish.avif",
+          "alt": "A pale jellyfish floating with long trailing tentacles."
+        },
         "examples": [
           {
             "enExample": "A jellyfish floated near the shore.",

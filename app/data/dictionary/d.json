@@ -440,6 +440,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a movable barrier used to close off an entrance, typically to a room, building, or vehicle",
         "ptDefinition": "uma barreira móvel usada para fechar uma entrada, geralmente de um cômodo, edifício ou veículo",
+        "imgs": {
+          "src": "door.avif",
+          "alt": "A closed panelled wooden door with a metal handle."
+        },
         "examples": [
           {
             "enExample": "She knocked on the door before entering the office.",
@@ -512,6 +516,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a graceful, hoofed, grazing animal with antlers, commonly found in forests and grasslands",
         "ptDefinition": "animal herbívoro de casco, geralmente encontrado em florestas e campos, conhecido por seus chifres (galhadas)",
+        "imgs": {
+          "src": "deer.avif",
+          "alt": "A brown deer with large antlers standing in profile."
+        },
         "examples": [
           {
             "enExample": "A deer crossed the road in front of our car.",
@@ -9481,6 +9489,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a smart sea animal with a smooth body and a long nose",
         "ptDefinition": "golfinho",
+        "imgs": {
+          "src": "dolphin.avif",
+          "alt": "A grey dolphin leaping through the air with its body arched."
+        },
         "examples": [
           {
             "enExample": "A dolphin jumped out of the water.",
@@ -9557,6 +9569,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "small pieces of dough, often filled with meat or vegetables, cooked in water or steam",
         "ptDefinition": "bolinhos; dumplings",
+        "imgs": {
+          "src": "dumplings.avif",
+          "alt": "A plate of steamed dumplings with dipping sauce and chopsticks."
+        },
         "examples": [
           {
             "enExample": "We ordered steamed dumplings with sauce.",

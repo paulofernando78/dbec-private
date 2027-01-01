@@ -10642,6 +10642,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a very large white seabird with long narrow wings that flies over the ocean",
         "ptDefinition": "albatroz",
+        "imgs": {
+          "src": "albatross.avif",
+          "alt": "A white albatross gliding over the ocean with its long narrow wings spread wide."
+        },
         "examples": [
           {
             "enExample": "An albatross followed the ship for hours.",
@@ -10656,6 +10660,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a mammal with a long snout and tongue that eats ants and termites",
         "ptDefinition": "tamanduá",
+        "imgs": {
+          "src": "anteater.avif",
+          "alt": "An anteater walking on four legs with its long snout and bushy tail."
+        },
         "examples": [
           {
             "enExample": "The anteater used its long tongue to catch ants.",
@@ -10709,6 +10717,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal with a hard shell made of plates that lives in the Americas",
         "ptDefinition": "tatu",
+        "imgs": {
+          "src": "armadillo.avif",
+          "alt": "An armadillo standing on four legs with its banded shell and pointed snout."
+        },
         "examples": [
           {
             "enExample": "The armadillo rolled into a ball when it felt danger.",
@@ -10825,6 +10837,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a green fruit with a large seed and soft yellow-green flesh",
         "ptDefinition": "abacate",
+        "imgs": {
+          "src": "avocado.avif",
+          "alt": "A whole avocado next to a halved avocado with its large brown pit and slices of green flesh."
+        },
         "examples": [
           {
             "enExample": "She added sliced avocado to the salad.",

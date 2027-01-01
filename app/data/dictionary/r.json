@@ -6737,6 +6737,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large heavy African animal with thick skin and one or two horns",
         "ptDefinition": "rinoceronte",
+        "imgs": {
+          "src": "rhinoceros.avif",
+          "alt": "A grey rhinoceros standing in profile with two horns."
+        },
         "examples": [
           {
             "enExample": "The rhinoceros drank from the river.",
@@ -6765,6 +6769,10 @@
         "uncountable": true,
         "enDefinition": "a white or brown grain that is cooked and eaten as food",
         "ptDefinition": "arroz",
+        "imgs": {
+          "src": "rice.avif",
+          "alt": "A white bowl filled with cooked white rice."
+        },
         "examples": [
           {
             "enExample": "We had rice with chicken and vegetables.",
@@ -6791,6 +6799,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "an Italian rice dish cooked slowly with stock and other ingredients",
         "ptDefinition": "risoto",
+        "imgs": {
+          "src": "risotto.avif",
+          "alt": "A plate of creamy mushroom risotto with a fork."
+        },
         "examples": [
           {
             "enExample": "She made mushroom risotto for dinner.",
@@ -10381,6 +10393,46 @@
         ],
         "synonyms": ["cockerel"],
         "seeAlso": ["hen", "chick", "chicken"]
+      },
+      {
+        "word": "River Styx",
+        "phonetics": "/ˌrɪv.ɚ ˈstɪks/",
+        "partOfSpeech": "proper noun",
+        "enDefinition": "in Greek mythology, the river that formed the boundary between the world of the living and the underworld",
+        "ptDefinition": "Rio Estige; na mitologia grega, o rio que separava o mundo dos vivos do submundo",
+        "examples": [
+          {
+            "enExample": "According to Greek myth, Charon carried dead souls across the River Styx.",
+            "ptExample": "Segundo o mito grego, Caronte levava as almas dos mortos pelo Rio Estige."
+          },
+          {
+            "enExample": "The gods swore their strongest oaths by the River Styx.",
+            "ptExample": "Os deuses faziam seus juramentos mais fortes pelo Rio Estige."
+          }
+        ],
+        "seeAlso": ["mythology", "underworld", "river"]
+      },
+      {
+        "word": "raven",
+        "phonetics": "/ˈreɪ.vən/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large black bird with shiny feathers and a deep croaking call",
+        "ptDefinition": "corvo; ave preta grande de penas brilhantes e canto grave",
+        "imgs": {
+          "src": "raven.avif",
+          "alt": "A black raven standing in profile with a thick beak."
+        },
+        "examples": [
+          {
+            "enExample": "A raven perched on the old tower and watched us.",
+            "ptExample": "Um corvo pousou na velha torre e nos observou."
+          },
+          {
+            "enExample": "Ravens are often described as clever birds in stories.",
+            "ptExample": "Os corvos são frequentemente descritos como aves astutas nas histórias."
+          }
+        ],
+        "seeAlso": ["crow", "bird", "feather"]
       }
     ]
   },

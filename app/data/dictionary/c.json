@@ -837,6 +837,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet baked food made from flour, sugar, eggs, and other ingredients, often decorated and served as dessert",
         "ptDefinition": "um alimento doce assado feito de farinha, açúcar, ovos e outros ingredientes, geralmente decorado e servido como sobremesa",
+        "imgs": {
+          "src": "cake.avif",
+          "alt": "A layered sponge cake decorated with cream and berries, with one slice cut out."
+        },
         "examples": [
           {
             "enExample": "She baked a chocolate cake for her birthday.",
@@ -4238,6 +4242,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small, sweet, flat cake baked in an oven",
         "ptDefinition": "biscoito; bolacha",
+        "imgs": {
+          "src": "cookie.avif",
+          "alt": "A small pile of chocolate chip cookies with crumbs around them."
+        },
         "examples": [
           {
             "enExample": "She baked chocolate cookies for the party.",
@@ -5720,6 +5728,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small container with a handle that you drink from",
         "ptDefinition": "xícara; copo",
+        "imgs": {
+          "src": "cup.avif",
+          "alt": "A plain white ceramic cup with a handle resting on a wooden board."
+        },
         "examples": [
           {
             "enExample": "Would you like a cup of tea?",
@@ -7423,6 +7435,10 @@
         "uncountable": true,
         "enDefinition": "a hot drink made from roasted beans mixed with hot water",
         "ptDefinition": "café (bebida)",
+        "imgs": {
+          "src": "coffee.avif",
+          "alt": "A white cup of hot coffee on a saucer with a spoon and coffee beans."
+        },
         "examples": [
           {
             "enExample": "I drink coffee every morning.",
@@ -17287,6 +17303,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a breakfast food made from grains, usually eaten with milk",
         "ptDefinition": "cereal",
+        "imgs": {
+          "src": "cereal.avif",
+          "alt": "A bowl of breakfast cereal with milk, strawberries and blueberries, with a spoon."
+        },
         "examples": [
           {
             "enExample": "He eats cereal with milk every morning.",
@@ -17314,6 +17334,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small lizard that can change the color of its skin",
         "ptDefinition": "camaleão",
+        "imgs": {
+          "src": "chameleon.avif",
+          "alt": "A green chameleon gripping a branch with its tail curled."
+        },
         "examples": [
           {
             "enExample": "The chameleon turned green on the leaf.",
@@ -17363,6 +17387,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "thin pieces of potato that are fried and eaten as a snack or with a meal",
         "ptDefinition": "batatas fritas; chips",
+        "imgs": {
+          "src": "chips.avif",
+          "alt": "A pile of golden, crunchy potato chips with a few crumbs around them."
+        },
         "examples": [
           {
             "enExample": "We ordered fish and chips.",
@@ -17597,6 +17625,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small curved bread roll made from flaky pastry, often eaten for breakfast",
         "ptDefinition": "croissant",
+        "imgs": {
+          "src": "croissant.avif",
+          "alt": "A golden, flaky croissant with a curved shape."
+        },
         "examples": [
           {
             "enExample": "She ate a croissant with her coffee.",
@@ -17650,6 +17682,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small cake baked in a paper cup and often covered with frosting",
         "ptDefinition": "cupcake; bolinho",
+        "imgs": {
+          "src": "cupcake.avif",
+          "alt": "A cupcake in a paper case topped with swirled pink frosting and a cherry."
+        },
         "examples": [
           {
             "enExample": "She decorated the cupcakes with pink icing.",
@@ -17690,6 +17726,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet sauce or dessert made from milk, sugar, and eggs",
         "ptDefinition": "creme; creme de baunilha",
+        "imgs": {
+          "src": "custard.avif",
+          "alt": "A bowl of creamy yellow custard topped with raspberries, with a bottle of milk and an egg beside it."
+        },
         "examples": [
           {
             "enExample": "He served apple pie with warm custard.",
@@ -23903,6 +23943,28 @@
         ],
         "synonyms": ["young animal"],
         "seeAlso": ["lion", "bear", "tiger", "wolf"]
+      },
+      {
+        "word": "crow",
+        "phonetics": "/kroʊ/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a large black bird with a strong beak and a loud cawing call",
+        "ptDefinition": "corvo; ave preta de grande porte com bico forte e canto áspero",
+        "imgs": {
+          "src": "crow.avif",
+          "alt": "A black crow standing in profile with its beak slightly open."
+        },
+        "examples": [
+          {
+            "enExample": "A crow sat on the fence and called loudly.",
+            "ptExample": "Um corvo pousou na cerca e gritou alto."
+          },
+          {
+            "enExample": "Crows are very smart birds that can use simple tools.",
+            "ptExample": "Os corvos são aves muito inteligentes que conseguem usar ferramentas simples."
+          }
+        ],
+        "seeAlso": ["raven", "bird", "feather"]
       }
     ]
   },

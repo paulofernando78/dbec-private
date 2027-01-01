@@ -120,6 +120,11 @@ export default [
       "/culture/history/english-civil-war",
       "routes/history/english-civil-war.tsx",
     ),
+    route("/culture/history/philosophers", "routes/history/philosophers.tsx"),
+    route(
+      "/culture/history/philosophers/:slug",
+      "routes/history/philosopher.tsx",
+    ),
     route("/songs", "routes/songs.tsx"),
     route("/songs/:band", "routes/songs/band.tsx"),
     route("/songs/:band/albums/:album", "routes/songs/album.tsx"),

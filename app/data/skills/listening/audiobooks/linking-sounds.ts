@@ -1,23 +1,6 @@
 import type { AudiobookLinkingSound } from "./index";
 import { underline, type RichContent } from "@/helpers/content";
 
-/**
- * Marcação pronta dos linking sounds usados nos audiobooks. A chave é o texto
- * plano que aparece no conteúdo; o valor é o mesmo texto com a parte ligada
- * sublinhada por `underline(...)`.
- *
- * O `createSentenceTracks` aplica isso automaticamente: basta escrever
- *
- *   segments: [{ text: "get a" }]
- *   linkingSounds: ["for a"],
- *
- * e o texto vira `["ge", underline("t a")]` / `["fo", underline("r a")]`. Os
- * helpers abaixo também podem ser chamados diretamente quando forem usados
- * fora do player de frases.
- *
- * Se o termo ainda não existir no catálogo, o texto plano é devolvido como
- * fallback, sem quebrar o audiobook.
- */
 const linkingSoundMarkup: Record<string, RichContent> = {
   // Trechos já usados em audiobooks
   "for a": ["fo", underline("r a")],

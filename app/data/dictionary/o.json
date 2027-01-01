@@ -3281,6 +3281,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sea animal with eight arms and a soft body",
         "ptDefinition": "polvo",
+        "imgs": {
+          "src": "octopus.avif",
+          "alt": "A pinkish-brown octopus with curled arms."
+        },
         "examples": [
           {
             "enExample": "The octopus hid behind a rock.",
@@ -3294,6 +3298,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a dish made of eggs beaten and cooked in a pan",
         "ptDefinition": "omelete",
+        "imgs": {
+          "src": "omelette.avif",
+          "alt": "A folded omelette on a white plate with a fork."
+        },
         "examples": [
           {
             "enExample": "She made a cheese omelette for breakfast.",

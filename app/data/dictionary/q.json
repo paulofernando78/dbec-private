@@ -629,6 +629,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small round seed from South America that is cooked and eaten like rice",
         "ptDefinition": "quinoa",
+        "imgs": {
+          "src": "quinoa.avif",
+          "alt": "A bowl of cooked quinoa with a spoon on a plain white background."
+        },
         "examples": [
           {
             "enExample": "She added quinoa to the salad.",

@@ -42,6 +42,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "an African animal like a horse with black and white stripes",
         "ptDefinition": "zebra",
+        "imgs": {
+          "src": "zebra.avif",
+          "alt": "A zebra standing in profile with black and white stripes."
+        },
         "examples": [
           {
             "enExample": "A zebra ran with the herd.",

@@ -3432,6 +3432,10 @@
         "uncountable": true,
         "enDefinition": "a hot drink made by pouring boiling water onto dried leaves",
         "ptDefinition": "chá",
+        "imgs": {
+          "src": "tea.avif",
+          "alt": "A cup of hot tea with lemon slices on a saucer, with loose tea leaves beside it."
+        },
         "examples": [
           {
             "enExample": "Would you like a cup of tea with your cake?",
@@ -8280,6 +8284,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "Mexican food made of a folded tortilla filled with meat, beans, or cheese",
         "ptDefinition": "tacos",
+        "imgs": {
+          "src": "tacos.avif",
+          "alt": "Three soft tacos filled with meat, onions and herbs, with lime wedges and salsa."
+        },
         "examples": [
           {
             "enExample": "We ate tacos with spicy sauce.",
@@ -8333,6 +8341,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large hairy spider",
         "ptDefinition": "tarântula",
+        "imgs": {
+          "src": "tarantula.avif",
+          "alt": "A dark hairy tarantula spider standing with its eight legs spread."
+        },
         "examples": [
           {
             "enExample": "The tarantula crawled slowly across the floor.",
@@ -12285,6 +12297,32 @@
           {
             "enNote": "Tortoises live on land, while turtles usually live in water or spend much of their time there.",
             "ptNote": "Os jabutis vivem em terra firme, enquanto as tartarugas aquáticas geralmente vivem na água ou passam boa parte do tempo nela."
+          }
+        ]
+      },
+      {
+        "word": "tipsy",
+        "phonetics": "/ˈtɪpsi/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "slightly drunk, but not very drunk",
+        "ptDefinition": "um pouco bêbado; ligeiramente embriagado",
+        "examples": [
+          {
+            "enExample": "He was a little tipsy after two glasses of wine.",
+            "ptExample": "Ele estava um pouco bêbado depois de duas taças de vinho."
+          },
+          {
+            "enExample": "She felt tipsy and decided to take a taxi home.",
+            "ptExample": "Ela se sentiu um pouco bêbada e decidiu pegar um táxi para casa."
+          }
+        ],
+        "synonyms": ["buzzed", "merry", "slightly drunk"],
+        "antonyms": ["sober"],
+        "seeAlso": ["drunk", "sober", "alcohol"],
+        "notes": [
+          {
+            "enNote": "Tipsy is milder than drunk: a tipsy person has had only a little alcohol.",
+            "ptNote": "Tipsy é mais brando que drunk: uma pessoa tipsy bebeu só um pouco de álcool."
           }
         ]
       }

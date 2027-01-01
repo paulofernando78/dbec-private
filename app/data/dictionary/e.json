@@ -1464,6 +1464,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small oval object with a shell that a bird lays and people eat",
         "ptDefinition": "ovo",
+        "imgs": {
+          "src": "egg.avif",
+          "alt": "A single smooth white egg."
+        },
         "examples": [
           {
             "enExample": "I had two eggs and toast for breakfast.",
@@ -6211,6 +6215,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "strong coffee made by forcing hot water through finely ground coffee",
         "ptDefinition": "café expresso",
+        "imgs": {
+          "src": "espresso.avif",
+          "alt": "A small cup of dark espresso on a saucer with a spoon and coffee beans."
+        },
         "examples": [
           {
             "enExample": "He drank a small cup of espresso after lunch.",

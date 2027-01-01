@@ -4806,6 +4806,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "an Italian dish made with layers of pasta, meat, and cheese sauce",
         "ptDefinition": "lasanha",
+        "imgs": {
+          "src": "lasagna.avif",
+          "alt": "A plate of layered lasagna with fresh basil and a fork."
+        },
         "examples": [
           {
             "enExample": "We had lasagna for dinner.",
@@ -4834,6 +4838,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large wild cat with yellow fur and black spots",
         "ptDefinition": "leopardo",
+        "imgs": {
+          "src": "leopard.avif",
+          "alt": "A spotted leopard standing in profile with its long tail stretched out."
+        },
         "examples": [
           {
             "enExample": "The leopard climbed the tree with its catch.",
@@ -4916,6 +4924,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small reptile with four legs and a long tail",
         "ptDefinition": "lagarto",
+        "imgs": {
+          "src": "lizard.avif",
+          "alt": "A grey-green lizard resting on a branch with its long tail hanging down."
+        },
         "examples": [
           {
             "enExample": "A lizard ran across the hot stone.",

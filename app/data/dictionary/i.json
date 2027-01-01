@@ -1139,6 +1139,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet frozen food made from milk, sugar and flavours",
         "ptDefinition": "sorvete",
+        "imgs": {
+          "src": "ice-cream.avif",
+          "alt": "A cone with two scoops of pink ice cream."
+        },
         "examples": [
           {
             "enExample": "The children asked for chocolate ice cream after lunch.",
@@ -5177,6 +5181,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large tropical lizard with a long tail and spiny skin",
         "ptDefinition": "iguana",
+        "imgs": {
+          "src": "iguana.avif",
+          "alt": "A green iguana perched on a branch with a spiny crest and long tail."
+        },
         "examples": [
           {
             "enExample": "The iguana sat still on the warm rock.",

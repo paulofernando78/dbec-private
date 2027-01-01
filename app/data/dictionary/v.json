@@ -1581,6 +1581,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a dressing made of oil, vinegar, and seasonings",
         "ptDefinition": "vinagrete",
+        "imgs": {
+          "src": "vinaigrette.avif",
+          "alt": "A bowl of vinaigrette being whisked, with a bottle of oil, vinegar and small bowls of seasonings."
+        },
         "examples": [
           {
             "enExample": "She poured vinaigrette over the salad.",
@@ -1625,6 +1629,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large bird that eats the flesh of dead animals",
         "ptDefinition": "abutre",
+        "imgs": {
+          "src": "vulture.avif",
+          "alt": "A large vulture standing with a bare pink head and dark feathers."
+        },
         "examples": [
           {
             "enExample": "Vultures circled above the empty plain.",

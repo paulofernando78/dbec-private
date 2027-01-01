@@ -5230,6 +5230,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal covered with sharp points that eats insects",
         "ptDefinition": "ouriço",
+        "imgs": {
+          "src": "hedgehog.avif",
+          "alt": "A small hedgehog covered in sharp spines, standing on short legs."
+        },
         "examples": [
           {
             "enExample": "A hedgehog was hiding under the leaves.",
@@ -5257,6 +5261,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet sticky food made by bees",
         "ptDefinition": "mel",
+        "imgs": {
+          "src": "honey.avif",
+          "alt": "A glass jar of honey with a wooden dipper and pieces of honeycomb."
+        },
         "examples": [
           {
             "enExample": "He put honey in his tea.",
@@ -5335,6 +5343,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick soft food made from chickpeas, olive oil, and garlic",
         "ptDefinition": "homus; pasta de grão-de-bico",
+        "imgs": {
+          "src": "hummus.avif",
+          "alt": "A bowl of hummus topped with olive oil and chickpeas, with triangles of pita bread."
+        },
         "examples": [
           {
             "enExample": "They served hummus with warm bread.",
@@ -7871,6 +7883,25 @@
         ],
         "synonyms": ["hippo"],
         "seeAlso": ["elephant", "rhinoceros", "river"]
+      },
+      {
+        "word": "hominid",
+        "phonetics": "/ˈhɑː.mə.nɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a member of the family of primates that includes modern humans and their extinct ancestors",
+        "ptDefinition": "hominídeo; membro da família de primatas que inclui os humanos modernos e seus ancestrais extintos",
+        "examples": [
+          {
+            "enExample": "Hominids walked upright long before modern humans appeared.",
+            "ptExample": "Os hominídeos andavam eretos muito antes de os humanos modernos aparecerem."
+          },
+          {
+            "enExample": "Fossil skulls help scientists understand how hominids evolved.",
+            "ptExample": "Crânios fósseis ajudam os cientistas a entender como os hominídeos evoluíram."
+          }
+        ],
+        "synonyms": ["early human", "hominin"],
+        "seeAlso": ["Neanderthal", "primate", "human"]
       }
     ]
   },

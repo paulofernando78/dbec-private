@@ -3607,6 +3607,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a hot or sweet vegetable, or a spice used to flavour food",
         "ptDefinition": "pimenta; pimentão",
+        "imgs": {
+          "src": "pepper.avif",
+          "alt": "Red, yellow and green peppers with a halved red pepper and basil leaves."
+        },
         "examples": [
           {
             "enExample": "Add a little salt and pepper to the soup.",
@@ -10344,6 +10348,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large black and white animal like a bear that eats bamboo",
         "ptDefinition": "panda",
+        "imgs": {
+          "src": "panda.avif",
+          "alt": "A black and white giant panda sitting and holding bamboo."
+        },
         "examples": [
           {
             "enExample": "The panda ate bamboo all afternoon.",
@@ -10402,6 +10410,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large male bird with a long tail of colorful feathers",
         "ptDefinition": "pavão",
+        "imgs": {
+          "src": "peacock.avif",
+          "alt": "A blue peacock standing with its long colorful tail feathers spread behind it."
+        },
         "examples": [
           {
             "enExample": "The peacock opened its feathers in the sun.",
@@ -10415,6 +10427,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large water bird with a very long beak and a pouch under it",
         "ptDefinition": "pelicano",
+        "imgs": {
+          "src": "pelican.avif",
+          "alt": "A white pelican standing with its large orange beak and pouch."
+        },
         "examples": [
           {
             "enExample": "The pelican caught a fish in its beak.",
@@ -10530,6 +10546,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small fierce fish with sharp teeth that lives in South American rivers",
         "ptDefinition": "piranha",
+        "imgs": {
+          "src": "piranha.avif",
+          "alt": "A silver and orange piranha swimming with sharp teeth showing."
+        },
         "examples": [
           {
             "enExample": "The piranhas attacked the meat in the water.",
@@ -10543,6 +10563,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a flat bread baked with tomato, cheese, and other toppings",
         "ptDefinition": "pizza",
+        "imgs": {
+          "src": "pizza.avif",
+          "alt": "A whole baked pizza topped with tomato, melted cheese and basil leaves."
+        },
         "examples": [
           {
             "enExample": "We ordered a large pizza with mushrooms.",
@@ -10556,6 +10580,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "an Australian animal with a duck-like beak and a flat tail that lays eggs",
         "ptDefinition": "ornitorrinco",
+        "imgs": {
+          "src": "platypus.avif",
+          "alt": "A brown platypus standing with its duck-like bill and flat tail."
+        },
         "examples": [
           {
             "enExample": "The platypus swam in the river.",
@@ -10661,6 +10689,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal covered with long sharp spines",
         "ptDefinition": "porco-espinho",
+        "imgs": {
+          "src": "porcupine.avif",
+          "alt": "A porcupine covered with long sharp quills."
+        },
         "examples": [
           {
             "enExample": "The porcupine raised its spines when it felt scared.",
@@ -16761,6 +16793,47 @@
         ],
         "synonyms": ["pup"],
         "seeAlso": ["dog", "kitten", "pet"]
+      },
+      {
+        "word": "polytheistic",
+        "phonetics": "/ˌpɑː.li.θiˈɪs.tɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "believing in or relating to the belief that there are many gods",
+        "ptDefinition": "politeísta; relativo ao politeísmo, a crença em vários deuses",
+        "examples": [
+          {
+            "enExample": "Ancient Greek and Roman religion was polytheistic.",
+            "ptExample": "A religião da Grécia e de Roma antigas era politeísta."
+          },
+          {
+            "enExample": "The polytheistic temple honored several gods under one roof.",
+            "ptExample": "O templo politeísta homenageava vários deuses sob o mesmo teto."
+          }
+        ],
+        "antonyms": ["monotheistic"],
+        "seeAlso": ["polytheism", "religion", "god"]
+      },
+      {
+        "word": "pancake",
+        "phonetics": "/ˈpæn.keɪk/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a thin, flat cake made from batter and fried in a pan, often eaten for breakfast",
+        "ptDefinition": "panqueca",
+        "imgs": {
+          "src": "pancake.avif",
+          "alt": "A stack of pancakes drizzled with syrup and topped with banana, blueberries and strawberries."
+        },
+        "examples": [
+          {
+            "enExample": "We made pancakes with maple syrup for breakfast.",
+            "ptExample": "Fizemos panquecas com xarope de bordo no café da manhã."
+          },
+          {
+            "enExample": "She flipped the pancake carefully in the hot pan.",
+            "ptExample": "Ela virou a panqueca com cuidado na frigideira quente."
+          }
+        ],
+        "seeAlso": ["breakfast", "syrup", "waffle"]
       }
     ]
   },

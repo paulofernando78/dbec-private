@@ -4528,6 +4528,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a deep round dish for food or liquid",
         "ptDefinition": "tigela",
+        "imgs": {
+          "src": "bowl.avif",
+          "alt": "An empty off-white ceramic bowl on a plain white background."
+        },
         "examples": [
           {
             "enExample": "He ate a bowl of soup for lunch.",
@@ -4655,6 +4659,10 @@
         "uncountable": true,
         "enDefinition": "a food made from flour and baked in an oven",
         "ptDefinition": "pão",
+        "imgs": {
+          "src": "bread.avif",
+          "alt": "A round loaf of crusty brown bread with a scored top."
+        },
         "examples": [
           {
             "enExample": "We bought fresh bread at the bakery this morning.",
@@ -7308,6 +7316,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a meal or party where food is cooked outdoors over a fire",
         "ptDefinition": "churrasco",
+        "imgs": {
+          "src": "barbecue.avif",
+          "alt": "A round charcoal grill covered with meat, sausages and vegetables cooking over smoky coals."
+        },
         "examples": [
           {
             "enExample": "We had a barbecue in the garden on Saturday.",
@@ -7609,6 +7621,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small chocolate cake cut into squares, often with nuts",
         "ptDefinition": "brownie; bolinho de chocolate",
+        "imgs": {
+          "src": "brownie.avif",
+          "alt": "A stack of chocolate brownies cut into squares with crumbs scattered beside them."
+        },
         "examples": [
           {
             "enExample": "We shared a warm brownie with ice cream.",
@@ -7636,6 +7652,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large wild animal like a cow with thick hair and horns",
         "ptDefinition": "búfalo",
+        "imgs": {
+          "src": "buffalo.avif",
+          "alt": "A dark brown buffalo standing with curved horns and a sturdy body."
+        },
         "examples": [
           {
             "enExample": "A herd of buffalo crossed the plain.",
@@ -7715,6 +7735,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a flat round piece of meat in a bread roll, usually with other fillings",
         "ptDefinition": "hambúrguer",
+        "imgs": {
+          "src": "burger.avif",
+          "alt": "A cheeseburger in a sesame seed bun with lettuce, tomato and sauce."
+        },
         "examples": [
           {
             "enExample": "He ordered a burger and fries.",

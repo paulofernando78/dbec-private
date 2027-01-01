@@ -595,6 +595,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick food made from milk with helpful bacteria",
         "ptDefinition": "iogurte",
+        "imgs": {
+          "src": "yogurt.avif",
+          "alt": "A bowl of yogurt topped with berries and granola, with a spoon."
+        },
         "examples": [
           {
             "enExample": "She eats yogurt with fruit for breakfast.",

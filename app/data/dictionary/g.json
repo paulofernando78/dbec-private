@@ -5697,6 +5697,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a farm animal with horns that gives milk and eats grass",
         "ptDefinition": "cabra",
+        "imgs": {
+          "src": "goat.avif",
+          "alt": "A white goat standing with curved horns and a small beard."
+        },
         "examples": [
           {
             "enExample": "The goat climbed onto the rocks.",

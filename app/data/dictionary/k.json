@@ -91,6 +91,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a tool or weapon with a sharp blade used for cutting",
         "ptDefinition": "uma ferramenta ou arma com uma lâmina afiada usada para cortar",
+        "imgs": {
+          "src": "knife.avif",
+          "alt": "A kitchen knife with a silver blade and a dark handle on a plain white background."
+        },
         "examples": [
           {
             "enExample": "He used a knife to cut the vegetables.",
@@ -141,6 +145,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small piece of metal used to open or lock something",
         "ptDefinition": "chave; pequeno pedaço de metal usado para abrir ou trancar algo",
+        "imgs": {
+          "src": "key.avif",
+          "alt": "A single metal key on a plain white background."
+        },
         "examples": [
           {
             "enExample": "She lost the key to her apartment.",
@@ -1168,6 +1176,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "an Australian animal that jumps on strong back legs and carries its baby in a pouch",
         "ptDefinition": "canguru",
+        "imgs": {
+          "src": "kangaroo.avif",
+          "alt": "A brown kangaroo standing upright with its long tail resting behind it."
+        },
         "examples": [
           {
             "enExample": "The kangaroo jumped across the field.",
@@ -1283,6 +1295,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small Australian animal that lives in trees and eats leaves",
         "ptDefinition": "coala",
+        "imgs": {
+          "src": "koala.avif",
+          "alt": "A grey koala holding onto a tree branch."
+        },
         "examples": [
           {
             "enExample": "The koala slept in the eucalyptus tree.",

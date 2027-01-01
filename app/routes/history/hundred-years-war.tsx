@@ -1,41 +1,72 @@
+import { useState } from "react";
 import { useNavigate } from "react-router";
 import { PageHeader } from "@/components/content/PageHeader";
 import { SequenceNavigation } from "@/components/content/SequenceNavigation";
+import {
+  HistoryHeading,
+  HistoryParagraph,
+  HistoryTimeline,
+} from "@/components/content/HistoryArticleParts";
+import { LanguageVariantControls } from "@/components/ui/LanguageVariantControls";
 import { Surface } from "@/components/ui/Surface";
 import { hundredYearsWar } from "@/data/content/culture/history/hundred-years-war";
 
 export default function HundredYearsWar() {
   const navigate = useNavigate();
+  const [showPortuguese, setShowPortuguese] = useState(true);
 
   return (
-    <article className="space-y-6" lang="pt-BR">
+    <article className="space-y-6" lang="en">
       <PageHeader eyebrow="Culture • History" title={hundredYearsWar.title} />
 
-      <p className="leading-7">{hundredYearsWar.introduction}</p>
+      <LanguageVariantControls
+        showPortuguese={showPortuguese}
+        onPortugueseChange={setShowPortuguese}
+      />
+
+      <HistoryParagraph
+        text={hundredYearsWar.introduction}
+        showPortuguese={showPortuguese}
+      />
 
       <Surface as="section" className="space-y-3">
-        <h2 className="text-xl font-bold">Contexto</h2>
-        <p className="leading-7">{hundredYearsWar.context}</p>
+        <HistoryHeading
+          en="Context"
+          pt="Contexto"
+          showPortuguese={showPortuguese}
+        />
+        <HistoryParagraph
+          text={hundredYearsWar.context}
+          showPortuguese={showPortuguese}
+        />
       </Surface>
 
       <Surface as="section" className="space-y-3">
-        <h2 className="text-xl font-bold">Linha do tempo</h2>
-        <ol className="grid gap-3">
-          {hundredYearsWar.timeline.map((event) => (
-            <li key={event.year} className="leading-7">
-              <strong>{event.year}.</strong> {event.text}
-            </li>
-          ))}
-        </ol>
+        <HistoryHeading
+          en="Timeline"
+          pt="Linha do tempo"
+          showPortuguese={showPortuguese}
+        />
+        <HistoryTimeline
+          events={hundredYearsWar.timeline}
+          showPortuguese={showPortuguese}
+        />
       </Surface>
 
       <Surface as="section" className="space-y-3">
-        <h2 className="text-xl font-bold">Consequências</h2>
-        <p className="leading-7">{hundredYearsWar.outcome}</p>
+        <HistoryHeading
+          en="Consequences"
+          pt="Consequências"
+          showPortuguese={showPortuguese}
+        />
+        <HistoryParagraph
+          text={hundredYearsWar.outcome}
+          showPortuguese={showPortuguese}
+        />
       </Surface>
 
       <p className="text-sm">
-        Fonte:{" "}
+        {showPortuguese ? "Fonte" : "Source"}:{" "}
         <a
           href={hundredYearsWar.sourceUrl}
           className="underline underline-offset-4 focus-visible:outline-2"

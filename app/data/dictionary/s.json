@@ -905,6 +905,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a liquid food made by boiling meat, vegetables, or fish in water, usually served hot",
         "ptDefinition": "alimento líquido feito ao ferver carne, legumes ou peixe em água, geralmente servido quente",
+        "imgs": {
+          "src": "soup.avif",
+          "alt": "A white bowl of hot soup topped with herbs."
+        },
         "examples": [
           {
             "enExample": "She made a delicious tomato soup for lunch.",
@@ -4161,6 +4165,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a cold dish made mostly of raw vegetables",
         "ptDefinition": "salada",
+        "imgs": {
+          "src": "salad.avif",
+          "alt": "A plate of green salad with tomatoes, cucumber and red onion."
+        },
         "examples": [
           {
             "enExample": "I ordered a green salad with grilled chicken.",
@@ -4210,6 +4218,10 @@
         "uncountable": true,
         "enDefinition": "a white powder used to give food more flavour",
         "ptDefinition": "sal",
+        "imgs": {
+          "src": "salt.avif",
+          "alt": "A glass salt shaker tipped over with white salt spilled beside it."
+        },
         "examples": [
           {
             "enExample": "Could you pass me the salt, please?",
@@ -5786,6 +5798,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a long thin animal with no legs that moves along the ground",
         "ptDefinition": "cobra; serpente",
+        "imgs": {
+          "src": "snake.avif",
+          "alt": "A brown and tan snake coiled up with its head raised."
+        },
         "examples": [
           {
             "enExample": "A green snake moved slowly through the grass.",
@@ -6788,6 +6804,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a tool with a small bowl used for eating soft food",
         "ptDefinition": "colher",
+        "imgs": {
+          "src": "spoon.avif",
+          "alt": "A silver spoon on a plain white background."
+        },
         "examples": [
           {
             "enExample": "He ate the soup with a big spoon.",
@@ -12460,6 +12480,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "two slices of bread with food between them",
         "ptDefinition": "sanduíche",
+        "imgs": {
+          "src": "sandwich.avif",
+          "alt": "A sandwich cut in half, filled with lettuce, tomato, cheese and meat."
+        },
         "examples": [
           {
             "enExample": "I made a cheese sandwich for lunch and ate it in the park.",
@@ -13916,6 +13940,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal like a lizard that lives near water",
         "ptDefinition": "salamandra",
+        "imgs": {
+          "src": "salamander.avif",
+          "alt": "A yellow and black spotted salamander walking with its tail curved."
+        },
         "examples": [
           {
             "enExample": "The salamander hid under a wet stone.",
@@ -13955,6 +13983,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a tube of meat that is cooked and eaten",
         "ptDefinition": "linguiça; salsicha",
+        "imgs": {
+          "src": "sausage.avif",
+          "alt": "A grilled sausage with sprigs of rosemary and peppercorns."
+        },
         "examples": [
           {
             "enExample": "We grilled sausages for lunch.",
@@ -14021,6 +14053,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal with a curved tail that stings",
         "ptDefinition": "escorpião",
+        "imgs": {
+          "src": "scorpion.avif",
+          "alt": "A dark scorpion with its pincers open and tail arched above its body."
+        },
         "examples": [
           {
             "enExample": "A scorpion was hiding under the rock.",
@@ -14034,6 +14070,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small fish with a head like a horse that swims upright",
         "ptDefinition": "cavalo-marinho",
+        "imgs": {
+          "src": "seahorse.avif",
+          "alt": "A yellow seahorse floating upright with its curled tail."
+        },
         "examples": [
           {
             "enExample": "A seahorse clung to the seaweed.",
@@ -14099,6 +14139,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large sea fish with sharp teeth that hunts other animals",
         "ptDefinition": "tubarão",
+        "imgs": {
+          "src": "shark.avif",
+          "alt": "A grey shark swimming forward with its dorsal fin visible."
+        },
         "examples": [
           {
             "enExample": "A shark swam near the boat.",
@@ -14231,6 +14275,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick drink made by blending fruit with milk or juice",
         "ptDefinition": "smoothie; vitamina de frutas",
+        "imgs": {
+          "src": "smoothie.avif",
+          "alt": "A tall glass of berry smoothie with a straw and fresh berries."
+        },
         "examples": [
           {
             "enExample": "She made a banana smoothie for breakfast.",
@@ -14339,6 +14387,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "bread made with flour and water that is allowed to ferment",
         "ptDefinition": "pão de fermentação natural",
+        "imgs": {
+          "src": "sourdough.avif",
+          "alt": "A round loaf of sourdough bread, half sliced, next to a small jar."
+        },
         "examples": [
           {
             "enExample": "The bakery sells fresh sourdough every morning.",
@@ -14366,6 +14418,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "long thin pieces of pasta",
         "ptDefinition": "espaguete",
+        "imgs": {
+          "src": "spaghetti.avif",
+          "alt": "A plate of spaghetti with tomato sauce and meatballs, with a fork."
+        },
         "examples": [
           {
             "enExample": "We had spaghetti with tomato sauce.",
@@ -14429,6 +14485,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal with a long bushy tail that climbs trees",
         "ptDefinition": "esquilo",
+        "imgs": {
+          "src": "squirrel.avif",
+          "alt": "A brown squirrel sitting up with a large bushy tail curled behind it."
+        },
         "examples": [
           {
             "enExample": "A squirrel ran up the tree.",
@@ -14495,6 +14555,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sea animal shaped like a star with five arms",
         "ptDefinition": "estrela-do-mar",
+        "imgs": {
+          "src": "starfish.avif",
+          "alt": "An orange starfish with five arms spread out."
+        },
         "examples": [
           {
             "enExample": "A starfish lay on the wet sand.",
@@ -23222,6 +23286,50 @@
           }
         ],
         "seeAlso": ["crab", "ghost crab", "beach"]
+      },
+      {
+        "word": "squid",
+        "phonetics": "/skwɪd/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sea animal with a long soft body and long arms around its mouth",
+        "ptDefinition": "lula; animal marinho de corpo mole e alongado com vários braços",
+        "imgs": {
+          "src": "squid.avif",
+          "alt": "A pinkish squid floating with its tentacles trailing below."
+        },
+        "examples": [
+          {
+            "enExample": "A squid swam away quickly when the shark approached.",
+            "ptExample": "Uma lula nadou para longe rapidamente quando o tubarão se aproximou."
+          },
+          {
+            "enExample": "People often cook squid with garlic, lemon and herbs.",
+            "ptExample": "As pessoas costumam cozinhar lula com alho, limão e ervas."
+          }
+        ],
+        "seeAlso": ["octopus", "cuttlefish", "sea"]
+      },
+      {
+        "word": "seal",
+        "phonetics": "/siːl/",
+        "partOfSpeech": "noun",
+        "enDefinition": "a sea animal with flippers and thick fur that lives in cold water and rests on land",
+        "ptDefinition": "foca; animal marinho com nadadeiras e pelo grosso que vive em águas frias",
+        "imgs": {
+          "src": "seal.avif",
+          "alt": "A grey seal resting on its belly with its head raised."
+        },
+        "examples": [
+          {
+            "enExample": "A seal lay on the rocks in the sun.",
+            "ptExample": "Uma foca estava deitada nas pedras ao sol."
+          },
+          {
+            "enExample": "Seals can hold their breath for a long time underwater.",
+            "ptExample": "As focas conseguem prender a respiração por muito tempo debaixo d’água."
+          }
+        ],
+        "seeAlso": ["walrus", "sea lion", "ocean"]
       }
     ]
   },

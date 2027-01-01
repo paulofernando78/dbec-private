@@ -78,6 +78,10 @@
 
 - Organize page-specific data under `app/data/` using the navbar hierarchy. For example, Language → Vocabulary → Which One? → Accept vs. Except belongs in `app/data/language/vocabulary/which-one/accept-except.ts`.
 
+# History content
+
+- Everything in History is bilingual: every entry and page includes both the English text and the Portuguese translation for all shown content (descriptions, paragraphs, headings, timeline entries and image alt text). Show the English version as the main text and the Portuguese translation below it, controlled by the shared `LanguageVariantControls` “Translation” toggle (Portuguese visible by default). Use the shared `HistoryHeading`, `HistoryParagraph` and `HistoryTimeline` helpers from `app/components/content/HistoryArticleParts.tsx`, and store the text as `{ en, pt }` objects.
+
 # Project image style
 
 - Organize new page-specific images under `local-media/images/` using the full navigation breadcrumb as lowercase, hyphenated folders. For example, Language → Vocabulary → Which One? maps to `local-media/images/language/vocabulary/which-one/`. Use the same hierarchy for lesson audio under `local-media/audio/`. The shared dictionary uses the same letter folders across data, images, and audio.

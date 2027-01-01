@@ -2270,6 +2270,10 @@
         "uncountable": true,
         "enDefinition": "the clear liquid that falls as rain and that people drink",
         "ptDefinition": "água",
+        "imgs": {
+          "src": "water.avif",
+          "alt": "A clear glass filled with water."
+        },
         "examples": [
           {
             "enExample": "Drink plenty of water on hot days.",
@@ -3269,6 +3273,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "an opening in a wall with glass that lets in light",
         "ptDefinition": "janela",
+        "imgs": {
+          "src": "window.avif",
+          "alt": "A white wooden window frame with glass panes and a handle."
+        },
         "examples": [
           {
             "enExample": "Open the window; it’s very hot in here.",
@@ -4627,6 +4635,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a large Arctic sea animal with long tusks",
         "ptDefinition": "morsa",
+        "imgs": {
+          "src": "walrus.avif",
+          "alt": "A brown walrus resting on the ground with long white tusks."
+        },
         "examples": [
           {
             "enExample": "The walrus rested on the ice.",
@@ -4797,6 +4809,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a strong wild animal with thick fur that lives in cold northern countries",
         "ptDefinition": "carcaju",
+        "imgs": {
+          "src": "wolverine.avif",
+          "alt": "A dark brown wolverine standing with thick fur and strong legs."
+        },
         "examples": [
           {
             "enExample": "The wolverine crossed the snowy valley.",

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { PageHeader } from "@/components/content/PageHeader";
 import { BookOpenText } from "lucide-react";
 import { Link } from "react-router";
@@ -9,16 +10,27 @@ import { magnaCarta } from "@/data/content/culture/history/magna-carta";
 import { hundredYearsWar } from "@/data/content/culture/history/hundred-years-war";
 import { gunpowderPlot } from "@/data/content/culture/history/gunpowder-plot";
 import { englishCivilWar } from "@/data/content/culture/history/english-civil-war";
+import { philosophersIndex } from "@/data/content/culture/history/philosophers";
 import { Surface } from "@/components/ui/Surface";
 import { ActionTextRow } from "@/components/content/ActionTextRow";
+import { LanguageVariantControls } from "@/components/ui/LanguageVariantControls";
 
 export default function History() {
+  const [showPortuguese, setShowPortuguese] = useState(true);
+
   return (
-    <div className="space-y-4">
+    <article className="space-y-4" lang="en">
       <PageHeader eyebrow="Content • Culture" title="History" />
+
+      <LanguageVariantControls
+        showPortuguese={showPortuguese}
+        onPortugueseChange={setShowPortuguese}
+      />
+
       <Surface>
         <ul role="list" className="grid gap-2">
           {[
+            philosophersIndex,
             ukGreatBritainAndIreland,
             bluetoothHistory,
             warsOfTheRoses,
@@ -47,15 +59,23 @@ export default function History() {
                   }
                 >
                   <span className="block">{entry.title}</span>
-                  <span lang="pt-BR" className="block font-normal text-slate-600">
-                    {entry.description}
+                  <span lang="en" className="block font-normal text-slate-600">
+                    {entry.description.en}
                   </span>
+                  {showPortuguese && (
+                    <span
+                      lang="pt-BR"
+                      className="block font-normal text-slate-500"
+                    >
+                      {entry.description.pt}
+                    </span>
+                  )}
                 </ActionTextRow>
               </Link>
             </li>
           ))}
         </ul>
       </Surface>
-    </div>
+    </article>
   );
 }

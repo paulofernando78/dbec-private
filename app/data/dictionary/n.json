@@ -3362,6 +3362,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small whale that lives in the Arctic and has a long tusk",
         "ptDefinition": "narval",
+        "imgs": {
+          "src": "narwhal.avif",
+          "alt": "A grey narwhal swimming with its long spiral tusk pointing forward."
+        },
         "examples": [
           {
             "enExample": "The narwhal swam under the ice.",
@@ -3389,6 +3393,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "long thin strips of food made from flour and water",
         "ptDefinition": "macarrão; noodles",
+        "imgs": {
+          "src": "noodles.avif",
+          "alt": "A bowl of noodle soup with an egg, slices of meat and chopsticks resting on top."
+        },
         "examples": [
           {
             "enExample": "He ate a bowl of hot noodles.",
@@ -5193,6 +5201,31 @@
           {
             "enExample": "They moved to a quiet neighborhood near the park.",
             "ptExample": "Eles se mudaram para um bairro tranquilo perto do parque."
+          }
+        ]
+      },
+      {
+        "word": "Neanderthal",
+        "phonetics": "/niˈæn.dɚ.tɑːl/ (US), /niˈæn.də.tɑːl/ (UK)",
+        "partOfSpeech": "noun",
+        "enDefinition": "a type of early human who lived in Europe and western Asia thousands of years ago",
+        "ptDefinition": "neandertal; um tipo de humano primitivo que viveu na Europa e no oeste da Ásia há milhares de anos",
+        "examples": [
+          {
+            "enExample": "Neanderthals made tools and lived in caves.",
+            "ptExample": "Os neandertais faziam ferramentas e viviam em cavernas."
+          },
+          {
+            "enExample": "Scientists found the bones of a Neanderthal in the cave.",
+            "ptExample": "Os cientistas encontraram os ossos de um neandertal na caverna."
+          }
+        ],
+        "synonyms": ["early human", "hominin"],
+        "seeAlso": ["caveman", "prehistoric", "human"],
+        "notes": [
+          {
+            "enNote": "Neanderthal is usually capitalized when it names the species, but lowercase neanderthal is also common.",
+            "ptNote": "Neanderthal geralmente é escrito com letra maiúscula ao nomear a espécie, mas a forma minúscula neanderthal também é comum."
           }
         ]
       }

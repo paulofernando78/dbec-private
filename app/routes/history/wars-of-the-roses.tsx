@@ -1,41 +1,81 @@
+import { useState } from "react";
 import { useNavigate } from "react-router";
 import { PageHeader } from "@/components/content/PageHeader";
 import { SequenceNavigation } from "@/components/content/SequenceNavigation";
-import { warsOfTheRoses } from "@/data/content/culture/history/wars-of-the-roses";
+import {
+  HistoryHeading,
+  HistoryParagraph,
+  HistoryTimeline,
+} from "@/components/content/HistoryArticleParts";
+import { LanguageVariantControls } from "@/components/ui/LanguageVariantControls";
 import { Surface } from "@/components/ui/Surface";
+import { warsOfTheRoses } from "@/data/content/culture/history/wars-of-the-roses";
 
 export default function WarsOfTheRoses() {
   const navigate = useNavigate();
+  const [showPortuguese, setShowPortuguese] = useState(true);
 
   return (
-    <article className="space-y-6" lang="pt-BR">
+    <article className="space-y-6" lang="en">
       <PageHeader eyebrow="Culture • History" title={warsOfTheRoses.title} />
 
-      <p className="leading-7">{warsOfTheRoses.introduction}</p>
+      <LanguageVariantControls
+        showPortuguese={showPortuguese}
+        onPortugueseChange={setShowPortuguese}
+      />
+
+      <HistoryParagraph
+        text={warsOfTheRoses.introduction}
+        showPortuguese={showPortuguese}
+      />
 
       <Surface as="section" className="space-y-3">
-        <h2 className="text-xl font-bold">Como tudo começou</h2>
-        <p className="leading-7">{warsOfTheRoses.causes}</p>
+        <HistoryHeading
+          en="How it all began"
+          pt="Como tudo começou"
+          showPortuguese={showPortuguese}
+        />
+        <HistoryParagraph
+          text={warsOfTheRoses.causes}
+          showPortuguese={showPortuguese}
+        />
       </Surface>
 
       <Surface as="section" className="space-y-3">
-        <h2 className="text-xl font-bold">Linha do tempo</h2>
-        <ol className="grid gap-3">
-          {warsOfTheRoses.timeline.map((event) => (
-            <li key={event.year} className="leading-7">
-              <strong>{event.year}.</strong> {event.text}
-            </li>
-          ))}
-        </ol>
+        <HistoryHeading
+          en="Timeline"
+          pt="Linha do tempo"
+          showPortuguese={showPortuguese}
+        />
+        <HistoryTimeline
+          events={warsOfTheRoses.timeline}
+          showPortuguese={showPortuguese}
+        />
       </Surface>
 
       <Surface as="section" className="space-y-3">
-        <h2 className="text-xl font-bold">A rosa Tudor</h2>
-        <p className="leading-7">{warsOfTheRoses.result}</p>
+        <HistoryHeading
+          en="The Tudor rose"
+          pt="A rosa Tudor"
+          showPortuguese={showPortuguese}
+        />
+        <HistoryParagraph
+          text={warsOfTheRoses.result}
+          showPortuguese={showPortuguese}
+        />
       </Surface>
 
       <p className="text-sm">
-        Fonte: <a href={warsOfTheRoses.sourceUrl} className="underline underline-offset-4 focus-visible:outline-2" target="_blank" rel="noopener noreferrer">The Royal Family</a>.
+        {showPortuguese ? "Fonte" : "Source"}:{" "}
+        <a
+          href={warsOfTheRoses.sourceUrl}
+          className="underline underline-offset-4 focus-visible:outline-2"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          The Royal Family
+        </a>
+        .
       </p>
 
       <SequenceNavigation

@@ -3193,6 +3193,10 @@
         "uncountable": true,
         "enDefinition": "the flesh of animals that people eat as food",
         "ptDefinition": "carne; carne de animais usada como alimento",
+        "imgs": {
+          "src": "meat.avif",
+          "alt": "A raw cut of red meat with marbled fat."
+        },
         "examples": [
           {
             "enExample": "He doesn’t eat meat, but he eats fish and eggs.",
@@ -3719,6 +3723,10 @@
         "uncountable": true,
         "enDefinition": "the white liquid that comes from cows, or a similar drink from plants",
         "ptDefinition": "leite",
+        "imgs": {
+          "src": "milk.avif",
+          "alt": "A glass filled with fresh white milk."
+        },
         "examples": [
           {
             "enExample": "He drinks a glass of milk before bed every night.",
@@ -4585,6 +4593,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal with a long tail, or a device for a computer",
         "ptDefinition": "camundongo; mouse",
+        "imgs": {
+          "src": "mouse.avif",
+          "alt": "A small brown mouse crouching with round ears and a long tail."
+        },
         "examples": [
           {
             "enExample": "A little mouse ran under the kitchen table.",
@@ -6573,6 +6585,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a sweet spread made from oranges or other fruit",
         "ptDefinition": "marmelada; geleia de laranja",
+        "imgs": {
+          "src": "marmalade.avif",
+          "alt": "A jar of orange marmalade with orange slices and a slice of toast spread with marmalade."
+        },
         "examples": [
           {
             "enExample": "He spread marmalade on his toast.",
@@ -6637,6 +6653,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a thick cold drink made of milk and ice cream",
         "ptDefinition": "milk-shake",
+        "imgs": {
+          "src": "milkshake.avif",
+          "alt": "A tall glass of chocolate milkshake topped with whipped cream, a cherry and a striped straw."
+        },
         "examples": [
           {
             "enExample": "She ordered a chocolate milkshake.",
@@ -6679,6 +6699,10 @@
         "partOfSpeech": "noun",
         "enDefinition": "a small animal with a long body that eats snakes and rats",
         "ptDefinition": "mangusto",
+        "imgs": {
+          "src": "mongoose.avif",
+          "alt": "A small brown mongoose standing alert with a long tail."
+        },
         "examples": [
           {
             "enExample": "A mongoose killed the snake in the grass.",
@@ -10111,6 +10135,25 @@
             "ptExample": "Ela escreveu sobre as alegrias e os desafios da maternidade."
           }
         ]
+      },
+      {
+        "word": "monotheistic",
+        "phonetics": "/ˌmɑː.nə.θiˈɪs.tɪk/",
+        "partOfSpeech": "adjective",
+        "enDefinition": "believing in or relating to the belief that there is only one god",
+        "ptDefinition": "monoteísta; relativo ao monoteísmo, a crença em um único deus",
+        "examples": [
+          {
+            "enExample": "Judaism, Christianity and Islam are monotheistic religions.",
+            "ptExample": "O judaísmo, o cristianismo e o islamismo são religiões monoteístas."
+          },
+          {
+            "enExample": "In a monotheistic society, people worship a single god.",
+            "ptExample": "Em uma sociedade monoteísta, as pessoas adoram um único deus."
+          }
+        ],
+        "antonyms": ["polytheistic"],
+        "seeAlso": ["monotheism", "religion", "god"]
       }
     ]
   },
