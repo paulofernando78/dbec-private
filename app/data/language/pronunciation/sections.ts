@@ -16,8 +16,8 @@ export const pronunciationSectionLinks: readonly PronunciationSectionLink[] = [
     description: "Hear how stress changes between nouns and verbs",
   },
   {
-    slug: "linking-sounds",
-    title: "Linking Sounds",
+    slug: "connected-speech",
+    title: "Connected Speech",
     description: "Understand how native speakers connect words",
   },
   {

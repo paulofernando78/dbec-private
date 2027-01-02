@@ -13,7 +13,7 @@ export type DictionaryTtsHooks = {
 };
 
 export type DictionaryTtsOptions = {
-  /** Pasta do áudio (dicionário, chunks ou narração offline de audiobook). */
+  /** Pasta do áudio (dicionário ou narração offline de audiobook). */
   folder?: string | null;
   /** Tipo de texto falado: palavra isolada ou frase de exemplo. */
   kind?: "word" | "example";

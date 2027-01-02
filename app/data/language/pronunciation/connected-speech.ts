@@ -1,9 +1,10 @@
 import { underline } from "@/helpers/content";
+import { connectedSpeechFolder } from "@/utils/tts-audio-url";
 import { phoneticsMedia } from "./phonetics";
 import type { PronunciationSection } from "./types";
 
 const media = (path: string) =>
-  `/media/audio/language/pronunciation/linking-sounds/${path}?v=1`;
+  `/media/${connectedSpeechFolder}/${path}`;
 
 export const pronunciationSections: PronunciationSection[] = [
   {
@@ -18,19 +19,19 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["G", underline("o o"), "n."],
             translation: "Vá em frente.",
-            audio: media("vowel-vowel/w/go-on.mp3"),
+            audio: media("g/go-on.mp3"),
           },
           // Do it again.
           {
             english: ["D", underline("o i"), "t again."],
             translation: "Faça novamente.",
-            audio: media("vowel-vowel/w/do-it-again.mp3"),
+            audio: media("d/do-it-again.mp3"),
           },
           // Get used to it.
           {
             english: ["Ge(t) used t", underline("o i"), "(t)"],
             translation: "Se acostumar.",
-            audio: media("vowel-vowel/w/get-used-to-it.mp3"),
+            audio: media("g/get-used-to-it.mp3"),
           },
         ],
       },
@@ -43,7 +44,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: [underline("I a"), "gree with you."],
             translation: "Eu concordo com você.",
-            audio: media("vowel-vowel/j/i-agree-with-you.mp3"),
+            audio: media("i/i-agree-with-you.mp3"),
           },
           // She asked me a question.
           {
@@ -55,7 +56,7 @@ export const pronunciationSections: PronunciationSection[] = [
               " question.",
             ],
             translation: "Ela me fez uma pergunta.",
-            audio: media("vowel-vowel/j/she-asked-me-a-question.mp3"),
+            audio: media("s/she-asked-me-a-question.mp3"),
           },
         ],
       },
@@ -77,7 +78,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["Ta", underline("k(e) a"), " look!"],
             translation: "Dê uma olhada.",
-            audio: media("consonant-vowel/k-ə/take-a-look.mp3"),
+            audio: media("t/take-a-look.mp3"),
           },
         ],
       },
@@ -93,19 +94,19 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["I lik", underline("(e) i"), "(t)."],
             translation: "Eu gosto.",
-            audio: media("consonant-vowel/k-ɪ/i-like-it.mp3"),
+            audio: media("i/i-like-it.mp3"),
           },
             // Make it.
           {
             english: ["Mak", underline("(e) i"), "(t)."],
             translation: "Faça",
-            audio: media("consonant-vowel/k-ɪ/make-it.mp3"),
+            audio: media("m/make-it.mp3"),
           },
           // Pick it up.
           {
             english: ["Pic", underline("k i"), "t u(p)."],
             translation: "Pegue.",
-            audio: media("consonant-vowel/t-ə/pick-it-up.mp3"),
+            audio: media("p/pick-it-up.mp3"),
           },
         ],
       },
@@ -121,7 +122,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["Tur", underline("n o"), "ff the lights."],
             translation: "Apague as luzes.",
-            audio: media("consonant-vowel/n-ɑ/turn-off-the-lights.mp3"),
+            audio: media("t/turn-off-the-lights.mp3"),
           },
         ],
       },
@@ -137,13 +138,13 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["i(t) does", underline("n’t e"), "ven matter."],
             translation: "Não importa.",
-            audio: media("consonant-vowel/n-i/it-doesnt-even-matter.mp3"),
+            audio: media("i/it-doesnt-even-matter.mp3"),
           },
           // An easy task.
           {
             english: ["A", underline("n ea"), "sy task."],
             translation: "Uma tarefa fácil.",
-            audio: media("consonant-vowel/n-i/an-easy-task.mp3"),
+            audio: media("a/an-easy-task.mp3"),
           },
         ],
       },
@@ -159,7 +160,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["A", underline("n i"), "ncredibl(e) memory."],
             translation: "Uma memória incrível.",
-            audio: media("consonant-vowel/n-ɪ/an-incredible-memory.mp3"),
+            audio: media("a/an-incredible-memory.mp3"),
           },
         ],
       },
@@ -174,7 +175,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["I’", underline("m o"), "u(t)."],
             translation: "Estou fora.",
-            audio: media("consonant-vowel/m-aʊ/im-out.mp3"),
+            audio: media("i/im-out.mp3"),
           },
         ],
       },
@@ -190,7 +191,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["U", underline("s(e) i"), "(t)."],
             translation: "Use.",
-            audio: media("consonant-vowel/z-ɪ/use-it.mp3"),
+            audio: media("u/use-it.mp3"),
           },
         ],
       },
@@ -206,13 +207,13 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["Ha", underline("v(e) a"), " sea(t), please."],
             translation: "Sente-se, por favor.",
-            audio: media("consonant-vowel/v-ə/have-a-seat-please.mp3"),
+            audio: media("h/have-a-seat-please.mp3"),
           },
           // I've always wanted it.
           {
             english: ["I’", underline("v(e) a"), "lways wanted it."],
             translation: "Eu sempre quis.",
-            audio: media("consonant-vowel/v-ə/Ive-always-wanted-it.mp3"),
+            audio: media("i/ive-always-wanted-it.mp3"),
           },
         ],
       },
@@ -228,7 +229,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["I lo", underline("v(e) i"), " (t)."],
             translation: "Eu amo.",
-            audio: media("consonant-vowel/v-ɪ/i-love-it.mp3"),
+            audio: media("i/i-love-it.mp3"),
           }
         ],
       },
@@ -245,25 +246,25 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["I lik(e) i", underline("t a"), " lo(t)."],
             translation: "Eu gosto muito.",
-            audio: media("consonant-vowel/t-ə/i-like-it-a-lot.mp3"),
+            audio: media("i/i-like-it-a-lot.mp3"),
           },
           // I’m out of time.
           {
             english: ["I’m ou", underline("t o"), "f tim(e)."],
             translation: "Estou sem tempo.",
-            audio: media("consonant-vowel/t-ə/im-out-of-time.mp3"),
+            audio: media("i/im-out-of-time.mp3"),
           },
           // Get a job.
           {
             english: ["Ge", underline("t a"), " jo(b)."],
             translation: "Arranje um emprego.",
-            audio: media("consonant-vowel/t-ə/get-a-job.mp3"),
+            audio: media("g/get-a-job.mp3"),
           },
           // Pick it up.
           {
             english: ["Pick i", underline("t u"), "(p)."],
             translation: "Pegue.",
-            audio: media("consonant-vowel/t-ə/pick-it-up.mp3"),
+            audio: media("p/pick-it-up.mp3"),
           },
         ],
       },
@@ -282,25 +283,25 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["Di", underline("d y"), "ou like i(t)?"],
             translation: "Você gostou?",
-            audio: media("d+y/did-you-like-it.mp3"),
+            audio: media("d/did-you-like-it.mp3"),
           },
           // Did you eat?
           {
             english: ["Di", underline("d y"), "ou ea(t)?"],
             translation: "Você comeu?",
-            audio: media("d+y/did-you-eat.mp3"),
+            audio: media("d/did-you-eat.mp3"),
           },
           // Do you know what I mean?
           {
             english: [underline("D(o) y"), "ou know what I mean?"],
             translation: "Você me entende?",
-            audio: media("d+y/do-you-know-what-I-mean.mp3"),
+            audio: media("d/do-you-know-what-i-mean.mp3"),
           },
           // Would you like i(t)?
           {
             english: ["Woul", underline("d y"), "ou like i(t)?"],
             translation: "Você gostaria?",
-            audio: media("d+y/would-you-like-it.mp3"),
+            audio: media("w/would-you-like-it.mp3"),
           },
         ],
       },
@@ -318,25 +319,25 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["Wha", underline("t’(s) y"), "our name?"],
             translation: "Qual é o seu nome?",
-            audio: media("t+y/whats-your-name.mp3"),
+            audio: media("w/whats-your-name.mp3"),
           },
           // Dont’t you like it?
           {
             english: ["Don’", underline("t y"), "ou like it?"],
             translation: "Você não gosta?",
-            audio: media("t+y/dont-you-like-it.mp3"),
+            audio: media("d/dont-you-like-it.mp3"),
           },
           // Dont’t you want it?
           {
             english: ["Don’", underline("t y"), "ou want it?"],
             translation: "Você não quer?",
-            audio: media("t+y/dont-you-want-it.mp3"),
+            audio: media("d/dont-you-want-it.mp3"),
           },
           // Didn’t you like it?
           {
             english: ["Didn’", underline("t y"), "ou like it?"],
             translation: "Você não gostou?",
-            audio: media("t+y/didnt-you-like-it.mp3"),
+            audio: media("d/didnt-you-like-it.mp3"),
           },
         ],
       },
@@ -354,7 +355,7 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["Thi", underline("s y"), "ear I wanna learn Spanish."],
             translation: "Este ano eu quero aprender espanhol.",
-            audio: media("s+y/ʃ/this-year-i-wanna-learn-spanish.mp3"),
+            audio: media("t/this-year-i-wanna-learn-spanish.mp3"),
           },
         ],
       },
@@ -367,13 +368,13 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["How’", underline("s y"), "our family?"],
             translation: "Como está a sua família?",
-            audio: media("s+y/ʒ/hows-your-family.mp3"),
+            audio: media("h/hows-your-family.mp3"),
           },
           // Where’s your phone?
           {
             english: ["Where’", underline("s y"), "our phone?"],
             translation: "Cadê o seu telefone?",
-            audio: media("s+y/ʒ/wheres-your-phone.mp3"),
+            audio: media("w/wheres-your-phone.mp3"),
           },
         ],
       },
@@ -389,25 +390,25 @@ export const pronunciationSections: PronunciationSection[] = [
           {
             english: ["Al", underline("l it t"), "ak(e)s ", "i", underline("s an u"), "pload."],
             translation: "Basta fazer um upload.",
-            audio: media("multiple-linking/.mp3"),
+            audio: media("a/all-it-takes-is-an-upload.mp3"),
           },
           // I work in an office.
           {
             english: ["I wor", underline("k in an o"), "ffic(e)."],
             translation: "Trabalho em um escritório.",
-            audio: media("multiple-linking/i-work-in-an-office.mp3"),
+            audio: media("i/i-work-in-an-office.mp3"),
           },
           // He works n an office.
           {
             english: ["He work", underline("s in an o"), "ffic(e)."],
             translation: "Ele trabalha em um escritório.",
-            audio: media("multiple-linking/he-works-in-an-office.mp3"),
+            audio: media("h/he-works-in-an-office.mp3"),
           },
           // He’s on an adventure.
           {
             english: ["He’", underline("s on an a"), "dventure."],
             translation: "Ele está em uma aventura.",
-            audio: media("multiple-linking/hes-on-an-adventure.mp3"),
+            audio: media("h/hes-on-an-adventure.mp3"),
           },
         ],
       },

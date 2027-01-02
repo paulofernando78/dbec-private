@@ -23,15 +23,17 @@ Images and audio are separated by media type. Keep everything after
 `local-media/` identical to its R2 object key. In production, the existing
 `/media/*` Cloudflare Function reads that key from the `MEDIA` R2 binding.
 
-The same mapping is used for pronunciation audio:
+The same mapping is used for pronunciation audio. The Connected Speech page and
+the audiobooks share the manual connected-speech collection, one folder per
+first letter, with an optional recording number:
 
 ```text
 Application URL:
-/media/audio/language/pronunciation/linking-sounds/flap-t/i-like-it-a-lot.mp3
+/media/audio/language/pronunciation/connected-speech/f/for-a.mp3
 
 Local file:
-local-media/audio/language/pronunciation/linking-sounds/flap-t/i-like-it-a-lot.mp3
+local-media/audio/language/pronunciation/connected-speech/f/for-a.mp3
 
 R2 key:
-audio/language/pronunciation/linking-sounds/flap-t/i-like-it-a-lot.mp3
+audio/language/pronunciation/connected-speech/f/for-a.mp3
 ```

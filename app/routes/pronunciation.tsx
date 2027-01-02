@@ -12,7 +12,7 @@ import { VocabularyExample } from "@/components/content/VocabularyExample";
 import { Surface } from "@/components/ui/Surface";
 import { Section } from "@/components/ui/Section";
 import { accentSections } from "@/data/language/pronunciation/accents";
-import { pronunciationSections } from "@/data/language/pronunciation/linking-sounds";
+import { pronunciationSections } from "@/data/language/pronunciation/connected-speech";
 import { phoneticSections } from "@/data/language/pronunciation/phonetics";
 import { pronunciationSites } from "@/data/language/pronunciation/sites";
 import { wordStressPairs, type WordStressForm } from "@/data/language/pronunciation/word-stress";
@@ -170,14 +170,17 @@ export default function Pronunciation() {
   if (!topic) {
     return <Navigate to="/pronunciation/phonetics" replace />;
   }
+  if (topic === "linking-sounds") {
+    return <Navigate to="/pronunciation/connected-speech" replace />;
+  }
 
   const isPhonetics = topic === "phonetics";
   const isWordStress = topic === "word-stress";
-  const isLinkingSounds = topic === "linking-sounds";
+  const isConnectedSpeech = topic === "connected-speech";
   const isAccents = topic === "accents";
   const isSites = topic === "sites";
 
-  if (!isPhonetics && !isWordStress && !isLinkingSounds && !isAccents && !isSites) {
+  if (!isPhonetics && !isWordStress && !isConnectedSpeech && !isAccents && !isSites) {
     return <Navigate to="/pronunciation/phonetics" replace />;
   }
 
@@ -194,7 +197,7 @@ export default function Pronunciation() {
               ? "Accents"
               : isSites
                 ? "Sites"
-                : "Linking Sounds"
+                : "Connected Speech"
         }
         description={
           isPhonetics
@@ -257,7 +260,7 @@ export default function Pronunciation() {
               </Surface>
             </Section>
           ))}
-        {isLinkingSounds &&
+        {isConnectedSpeech &&
           pronunciationSections.map((section) => (
             <Section
               key={section.title}

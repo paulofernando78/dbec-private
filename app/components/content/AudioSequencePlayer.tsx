@@ -10,6 +10,8 @@ import { portuguese } from "@/helpers/content";
 
 type AudioSequencePlayerProps = {
   sentences: readonly AudiobookSentence[];
+  /** Livros do STARTER: título “Connected Speech” na coleção manual. */
+  connectedSpeech?: boolean;
   className?: string;
 };
 
@@ -21,6 +23,7 @@ type AudioSequencePlayerProps = {
  */
 export function AudioSequencePlayer({
   sentences,
+  connectedSpeech = false,
   className = "",
 }: AudioSequencePlayerProps) {
   const [sentenceIndex, setSentenceIndex] = useState(0);
@@ -37,10 +40,12 @@ export function AudioSequencePlayer({
       .map((segment) => ({
         text: segment.text,
         kind: "linking" as const,
+        audio: segment.audio,
       })),
     ...(sentence.linkingSounds ?? []).map((sound) => ({
       text: sound.text,
       kind: "linking" as const,
+      audio: sound.audio,
     })),
   ];
   const goToSentence = (index: number) => {
@@ -87,10 +92,13 @@ export function AudioSequencePlayer({
       </White>
       {linkingSounds.length > 0 && (
         <White>
-          <h3 className="mb-3 text-base font-black uppercase">Linking Sounds</h3>
+          <h3 className="mb-3 text-base font-black uppercase">
+            {connectedSpeech ? "Connected Speech" : "Linking Sounds"}
+          </h3>
           <AudioChunks
             key={`linking-${sentence.text}`}
             chunks={linkingSounds}
+            connectedSpeech={connectedSpeech}
           />
         </White>
       )}

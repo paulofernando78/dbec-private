@@ -3,8 +3,8 @@ export const maxTtsTextLength = 2000;
 // v12: dicionário passou a ser sintetizado pelo ElevenLabs (substituído na v15 pelo Fish Audio).
 // v13: Everyday Activities passaram a usar a voz Chris (não mais os MP3 antigos).
 // v14: força regeneração dos MP3 de Everyday Activities gravados antes da troca.
-// v15: dicionário e chunks passaram a ser sintetizados pelo Fish Audio.
-// v16: chunks passaram a ser MP3s manuais e descarta o cache anterior deles.
+// v15: dicionário e falas conectadas passaram a ser sintetizados pelo Fish Audio.
+// v16: falas conectadas passaram a ser MP3s manuais e descarta o cache anterior deles.
 export const ttsAudioVersion = 16;
 
 export type TtsAudioOptions = {
@@ -17,13 +17,6 @@ export type TtsAudioOptions = {
    * estabilidades diferentes, então a distinção vai na URL.
    */
   kind?: "word" | "example";
-  /**
-   * Palavra isolada: procura primeiro o MP3 do dicionário
-   * (`dictionary/{letra}/{nome}`); se não existir, o áudio é sintetizado e
-   * gravado nessa mesma pasta do dicionário. Frases ficam em
-   * `dictionary/chunks/{letra}`.
-   */
-  reuseDictionary?: boolean;
   /** Sotaque da pronúncia; `uk` usa a voz britânica do dicionário. */
   accent?: "uk";
 };
@@ -81,17 +74,20 @@ export const ttsAudioName = (text: string) => {
 export const dictionaryTtsFolder = (word: string) =>
   `dictionary/${slug(word).charAt(0) || "a"}`;
 
-/**
- * Audio compartilhado de um trecho de texto dos audiobooks. Fica na coleção do
- * dicionário porque é a mesma voz e a mesma síntese: dois livros com o mesmo
- * trecho (“are going to”) reaproveitam o mesmo MP3.
- */
-export const chunkTtsFolder = (text: string) =>
-  `dictionary/chunks/${slug(text).charAt(0) || "a"}`;
+/** URL pública do MP3 do dicionário, servida direto de `/media`. */
+export const dictionaryTtsMediaUrl = (word: string) =>
+  `/media/audio/${dictionaryTtsFolder(word)}/${ttsAudioName(word)}.mp3`;
 
-/** Palavra isolada e frase usam arquivos e identidades de cache separados. */
-export const chunkTtsKind = (text: string): "word" | "example" =>
-  /\s/.test(text.trim()) ? "example" : "word";
+/** Pasta da coleção manual de falas conectadas, espelhando a Pronúncia. */
+export const connectedSpeechFolder =
+  "audio/language/pronunciation/connected-speech";
+
+/** URL pública do MP3 manual de uma fala conectada. */
+export const connectedSpeechMediaUrl = (text: string) => {
+  const name = ttsAudioName(text);
+  const letter = name.charAt(0) || "a";
+  return `/media/${connectedSpeechFolder}/${letter}/${name}.mp3`;
+};
 
 export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
   const value = text.trim();
@@ -114,7 +110,6 @@ export const ttsAudioUrl = (text: string, options: TtsAudioOptions = {}) => {
 
   if (options.folder) params.set("folder", options.folder);
   if (options.name) params.set("name", options.name);
-  if (options.reuseDictionary) params.set("reuse", "dictionary");
   if (options.accent) params.set("accent", options.accent);
   params.set("kind", options.kind ?? "word");
 

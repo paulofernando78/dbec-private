@@ -147,10 +147,10 @@ const pageItems: readonly SearchItem[] = [
     keywords: "pronunciation sounds",
   },
   {
-    title: "Linking Sounds",
+    title: "Connected Speech",
     category: "Language · Pronunciation",
     description: "How sounds connect across words in spoken English.",
-    href: "/pronunciation/linking-sounds",
+    href: "/pronunciation/connected-speech",
   },
   {
     title: "Songs",

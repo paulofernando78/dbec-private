@@ -954,21 +954,11 @@ const localAuth = (): Plugin => ({
             url.searchParams.get("kind") === "example" ? "example" : "word";
           const accent =
             url.searchParams.get("accent") === "uk" ? "uk" : undefined;
-          const reuseDictionary =
-            url.searchParams.get("reuse") === "dictionary" && Boolean(name);
           const named = folder && name ? { folder, name } : null;
-          const chunkLetter = reuseDictionary
-            ? /^dictionary\/chunks\/([a-z0-9-]+)$/.exec(folder ?? "")?.[1]
-            : null;
-          // Palavra isolada de chunk procura e grava como entrada normal do
-          // dicionário (`dictionary/{letra}`); frases ficam em `chunks`.
-          const dictionaryNamed =
-            chunkLetter && name ? { folder: `dictionary/${chunkLetter}`, name } : null;
-          const baseStoreNamed = dictionaryNamed ?? named;
           const storeNamed =
-            accent === "uk" && baseStoreNamed
-              ? { ...baseStoreNamed, name: `${baseStoreNamed.name}-uk` }
-              : baseStoreNamed;
+            accent === "uk" && named
+              ? { ...named, name: `${named.name}-uk` }
+              : named;
 
           // A voz entra na identidade do áudio, então trocar de voz descarta o
           // arquivo gerado antes.
@@ -1003,7 +993,6 @@ const localAuth = (): Plugin => ({
             ? `${storeNamed.folder}/${storeNamed.name}:${voiceTag}`
             : hash;
 
-          const isChunkRequest = folder?.startsWith("dictionary/chunks/");
           // Sem hash gravado o arquivo é tratado como a versão oficial (foi
           // colocado ali à mão); com hash diferente, o texto ou a voz mudou.
           const matchesText = (entry: { textHash?: string }) =>
@@ -1011,33 +1000,20 @@ const localAuth = (): Plugin => ({
             !textHash ||
             entry.textHash === withVoice(textHash);
 
-          let entry = isChunkRequest
-            ? null
-            : (localDictionaryTtsCache.get(cacheKey) ?? null);
+          let entry = localDictionaryTtsCache.get(cacheKey) ?? null;
           if (entry && !matchesText(entry)) entry = null;
           let cacheStatus = entry ? "hit" : "miss";
 
           if (!entry && storeNamed) {
-            // Palavra isolada de chunk já nasce na pasta normal do dicionário;
-            // frases continuam em `chunks`.
             entry = await readNamedLocalTts(
               storeNamed.folder,
               storeNamed.name,
             );
-            // Chunks são manuais: o arquivo no disco é sempre a versão oficial.
-            if (
-              entry &&
-              !storeNamed.folder.startsWith("dictionary/chunks/") &&
-              !matchesText(entry)
-            ) {
-              entry = null;
-            }
+            if (entry && !matchesText(entry)) entry = null;
 
             if (entry) {
               cacheStatus = "hit";
-              if (!isChunkRequest) {
-                localDictionaryTtsCache.set(cacheKey, entry);
-              }
+              localDictionaryTtsCache.set(cacheKey, entry);
             }
           }
 
@@ -1052,13 +1028,6 @@ const localAuth = (): Plugin => ({
           }
 
           if (!entry) {
-            // Chunks são gravados manualmente: sem arquivo, o navegador fala.
-            if (isChunkRequest) {
-              response.statusCode = 404;
-              response.end(JSON.stringify({ error: "Audio not available." }));
-              return;
-            }
-
             // Só o dicionário é sintetizado no servidor; lições usam MP3s curados.
             if (!isDictionaryFolder(folder)) {
               response.statusCode = 404;

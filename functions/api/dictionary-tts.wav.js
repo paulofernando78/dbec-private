@@ -223,19 +223,8 @@ export async function onRequestGet(context) {
   const textHash = normalizeTextHash(url.searchParams.get("h"));
   const kind = normalizeKind(url.searchParams.get("kind"));
   const accent = normalizeAccent(url.searchParams.get("accent"));
-  const reuseDictionary =
-    url.searchParams.get("reuse") === "dictionary" && Boolean(name);
-  const chunkLetter = reuseDictionary
-    ? /^dictionary\/chunks\/([a-z0-9-]+)$/.exec(folder ?? "")?.[1]
-    : null;
-  // Palavra isolada de chunk: procura e grava como entrada normal do dicionário
-  // (`dictionary/{letra}`). Frases continuam na pasta de chunks.
-  const dictionaryPath =
-    chunkLetter && name ? `audio/dictionary/${chunkLetter}/${name}` : null;
-  const isChunksFolder = folder?.startsWith("dictionary/chunks/") ?? false;
-  const baseStorePath = dictionaryPath ?? namedPath;
   const storePath =
-    baseStorePath && accent === "uk" ? `${baseStorePath}-uk` : baseStorePath;
+    namedPath && accent === "uk" ? `${namedPath}-uk` : namedPath;
 
   // A voz/modelo entram na identidade do áudio: trocar qualquer um deles muda a
   // chave do cache e o textHash gravado no R2, então o áudio antigo é
@@ -300,10 +289,7 @@ export async function onRequestGet(context) {
       // extensão.
       // O rclone grava a metadata em minúsculas; aceita as duas formas.
       const custom = stored.object.customMetadata ?? {};
-      // Chunks são manuais: o arquivo no R2 é sempre a versão oficial.
-      const storedHash = isChunksFolder
-        ? null
-        : (custom.textHash ?? custom.texthash ?? null);
+      const storedHash = custom.textHash ?? custom.texthash ?? null;
       const upToDate =
         !storedHash ||
         !textHash ||
@@ -316,14 +302,6 @@ export async function onRequestGet(context) {
       }
       return response;
     }
-  }
-
-  // Chunks são gravados manualmente: sem arquivo no R2, o navegador fala.
-  if (isChunksFolder) {
-    return Response.json(
-      { error: "Audio not available." },
-      { status: 404, headers: { "Cache-Control": "no-store" } },
-    );
   }
 
   // Só o dicionário é sintetizado no servidor; as lições usam MP3s curados

@@ -4,7 +4,7 @@ import type {
   AudiobookSentence,
   AudiobookSentenceSegment,
 } from "./index";
-import { linkingSound, linkingText } from "./linking-sounds";
+import { linkingSound, linkingText } from "./connected-speech";
 
 export type AudiobookSentenceTrack = AudiobookSentence;
 

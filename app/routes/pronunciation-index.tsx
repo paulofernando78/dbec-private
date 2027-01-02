@@ -9,7 +9,7 @@ export default function PronunciationIndex() {
       <PageHeader
         eyebrow="Language • Pronunciation"
         title="Pronunciation"
-        description="Sounds, stress, linking and accents to speak more clearly."
+        description="Sounds, stress, connected speech and accents to speak more clearly."
       />
 
       <Surface>

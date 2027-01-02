@@ -26,6 +26,8 @@ const estimatedSpeechDurationFor = (text: string) =>
 
 type AudioProps = {
   src: string | readonly AudioSource[];
+  /** URL alternativa tocada uma vez quando o `src` principal falha. */
+  fallbackSrc?: string;
   ariaLabel?: string;
   className?: string;
   wrapperClassName?: string;
@@ -120,6 +122,7 @@ const waitForVoices = () =>
 
 export const Audio = ({
   src,
+  fallbackSrc,
   ariaLabel,
   className,
   wrapperClassName,
@@ -144,6 +147,8 @@ export const Audio = ({
   const playbackRequestRef = useRef(0);
   const playbackActiveRef = useRef(false);
   const fallbackStartedRef = useRef(false);
+  const fallbackSrcTriedRef = useRef(false);
+  const fallbackSrcActiveRef = useRef(false);
   const speechFullTextRef = useRef("");
   const speechCompleteRef = useRef<(() => void) | undefined>(undefined);
   const playbackRateRef = useRef<1 | 0.75>(initialPlaybackRate);
@@ -323,6 +328,8 @@ export const Audio = ({
     advancingPlaylistRef.current = false;
     playbackActiveRef.current = false;
     fallbackStartedRef.current = false;
+    fallbackSrcTriedRef.current = false;
+    fallbackSrcActiveRef.current = false;
     pendingSeekRef.current = null;
     resumeAfterSeekRef.current = false;
     if (sources.length > 1) setProgress(0);
@@ -490,7 +497,25 @@ export const Audio = ({
   };
 
   const playCurrentSourceFallback = () => {
-    if (!playbackActiveRef.current || fallbackStartedRef.current) return;
+    if (!playbackActiveRef.current) return;
+    const el = audioRef.current;
+
+    if (fallbackSrc && !isPlaylist && !fallbackSrcTriedRef.current && el) {
+      fallbackSrcTriedRef.current = true;
+      fallbackSrcActiveRef.current = true;
+      setLoading(true);
+      el.src = fallbackSrc;
+      el.load();
+      startAudio(audioElementOwner(el));
+      void el.play().catch(() => playCurrentSourceFallback());
+      return;
+    }
+
+    // Um erro atrasado do áudio principal depois de já termos trocado para o
+    // fallbackSrc não deve disparar a voz enquanto o fallback ainda carrega.
+    if (fallbackSrcActiveRef.current && el && !el.error) return;
+
+    if (fallbackStartedRef.current) return;
 
     fallbackStartedRef.current = true;
     if (!allowSpeechFallback) {
@@ -534,6 +559,8 @@ export const Audio = ({
     playbackRequestRef.current += 1;
     playbackActiveRef.current = true;
     fallbackStartedRef.current = false;
+    fallbackSrcTriedRef.current = false;
+    fallbackSrcActiveRef.current = false;
     advancingPlaylistRef.current = false;
     pendingSeekRef.current = null;
     resumeAfterSeekRef.current = false;
@@ -576,6 +603,8 @@ export const Audio = ({
     playbackRequestRef.current += 1;
     playbackActiveRef.current = false;
     fallbackStartedRef.current = false;
+    fallbackSrcTriedRef.current = false;
+    fallbackSrcActiveRef.current = false;
     playlistIndexRef.current = 0;
     setPlaylistIndex(0);
     pendingSeekRef.current = null;

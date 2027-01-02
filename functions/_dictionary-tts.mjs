@@ -60,7 +60,7 @@ export const resolveDictionarySpeed = (env) => {
 };
 
 /**
- * Voz usada em toda a síntese Fish Audio (dicionário, chunks e narração dos
+ * Voz usada em toda a síntese Fish Audio (dicionário e narração dos
  * audiobooks): sempre `FISH_DICTIONARY_VOICE_ID`, exceto a pronúncia britânica
  * do dicionário, que usa `FISH_DICTIONARY_UK_VOICE_ID` quando configurada
  * (sem ela, usa a mesma voz padrão).
@@ -135,8 +135,6 @@ export async function synthesizeDictionaryTts(
   // Só dicionário e narração offline de audiobook são sintetizados. As lições
   // usam MP3s curados, servidos em /media; sem o arquivo, o navegador fala.
   if (!audiobook && !isDictionaryFolder(options.folder)) return null;
-  // Chunks são gravados manualmente em local-media/R2; nunca sintetiza.
-  if (options.folder?.startsWith("dictionary/chunks/")) return null;
 
   if (hooks.isCoolingDown && (await hooks.isCoolingDown("fish"))) {
     return null;

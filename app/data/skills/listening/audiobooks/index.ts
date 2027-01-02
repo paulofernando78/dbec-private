@@ -47,18 +47,26 @@ export type AudiobookSentenceSegment = {
    */
   phonetics?: string;
   /**
-   * Início do segmento no MP3 da frase, em segundos. Opcional: os chunks agora
-   * tocam o próprio áudio (dicionário/chunks) e podem ser autorados sem tempos.
+   * Início do segmento no MP3 da frase, em segundos. Opcional: os trechos
+   * tocam o próprio MP3 (dicionário ou falas conectadas) e podem ser
+   * autorados sem tempos.
    */
   start?: number;
   /** Palavras que formam o grupo quando o segmento é um linking sound. */
   words?: readonly string[];
   kind?: "word" | "linking";
+  /**
+   * MP3s manuais do grupo: um por versão gravada na coleção de falas
+   * conectadas. Sem ele, o grupo usa a coleção de falas conectadas.
+   */
+  audio?: readonly string[];
 };
 
 /** Grupo de linking sounds da frase, exibido com `underline(...)` do RichInlineContent. */
 export type AudiobookLinkingSound = {
   text: string | RichContent;
+  /** MP3s manuais do grupo: um por versão gravada na coleção de falas conectadas. */
+  audio?: readonly string[];
 };
 
 /** Uma frase do parágrafo com o MP3 que o aluno repete. */
@@ -164,6 +172,7 @@ const withSectionAudioPaths = <
   audioVersion?: number,
 ) => ({
   ...audiobook,
+  level,
   mediaFolder: `skills/listening/audiobooks/${level}/${audiobook.slug}`,
   sections: audiobook.sections.map((section) => {
     // Seções com frases não têm um MP3 único de fala corrida: ela é montada
